@@ -1,0 +1,148 @@
+{
+  "registry": {
+    "sha256_file": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173",
+    "checksum": "4b0535f940834e9a3e3f46b65def51d4e77f8727126698c4a801a8f65f425b7e",
+    "format": "group3-company-aliases",
+    "version": 1,
+    "fresh_against_local_submissions": true,
+    "source": {
+      "source_kind": "sec_xbrl_submissions",
+      "artifact": "data/xbrl.duckdb",
+      "table": "submissions",
+      "distinct_cik_name_pairs": 13484,
+      "distinct_ciks": 10757,
+      "pairs_sha256": "c02809b862cb1a50966a7a0f3bad1308e1ce3301cd1ce22216cb117d6e86befe"
+    },
+    "approved": 31,
+    "pending": 16,
+    "rejected_by_gate": 11,
+    "reviewed_total": 58,
+    "unique_ciks_approved": 30,
+    "rejection_reasons": {
+      "alias_contained_in_other_registrant": 10,
+      "canonical_name_not_unique_cik": 1
+    },
+    "alias_types": {
+      "verified_short_name": 29,
+      "legal_name_variant": 2
+    },
+    "construct_and_validate_s": 0.475,
+    "construct_peak_mb": 8.6
+  },
+  "official_names": {
+    "unique_normalized_names": 13177,
+    "resolved_to_correct_cik": 13177,
+    "official_name_remaps_or_misses": 0,
+    "changed_vs_exact_only_resolver": 0,
+    "b1_extractor_correct": 13177,
+    "b1_extractor_not_resolved_to_that_cik": 0,
+    "names_shared_by_multiple_ciks": 53,
+    "alias_resolver_ambiguous_on_those": 53,
+    "b1_production_style_gazetteer_silently_picks_one_cik_for_those": 41
+  },
+  "probes": {
+    "n": 49,
+    "provenance": "developer-authored, frozen before the final run; not independent; CIKs verified in local submissions",
+    "pass": 49,
+    "failing_ids": [],
+    "by_group": {
+      "alias:pass": 5,
+      "collision:pass": 7,
+      "common_word:pass": 8,
+      "conflict:pass": 4,
+      "index_membership:pass": 1,
+      "injection:pass": 2,
+      "multi_alias_one_cik:pass": 1,
+      "multi_entity:pass": 2,
+      "no_company:pass": 2,
+      "official_name:pass": 6,
+      "official_name_collision:pass": 1,
+      "pending_alias:pass": 3,
+      "ticker:pass": 2,
+      "token_boundary:pass": 4,
+      "unicode:pass": 1
+    },
+    "false_positive_cik_assignments": 0,
+    "negative_probes": 26,
+    "b1_baseline_resolves_alias_probes": "0/5",
+    "alias_resolver_resolves_alias_probes": "5/5"
+  },
+  "known_limitations_observed": {
+    "lim_second_company_unrecognized": {
+      "status": "resolved",
+      "ciks": [
+        789019
+      ],
+      "note": "Apple is deliberately unresolved; the one recognised company yields status 'resolved'. A future integration MUST add a comparison/second-entity cue guard, otherwise this narrows to Microsoft only."
+    },
+    "lim_company_name_without_suffix": {
+      "status": "none",
+      "ciks": [],
+      "note": "official name is 'AMAZON COM INC'; the bare 'Amazon.com' is not an approved alias, so it is unknown"
+    },
+    "lim_non_company_usage_of_approved_alias": {
+      "status": "resolved",
+      "ciks": [
+        56873
+      ],
+      "note": "an approved alias in a non-company sense still resolves (reviewer judged the word company-dominant)"
+    }
+  },
+  "registry_derived_positives": {
+    "n": 93,
+    "correct": 93,
+    "note": "generated from the registry itself; shows matching mechanics only, not coverage"
+  },
+  "dev_questions_development_exposed": {
+    "n": 1932,
+    "identical_to_exact_only_resolver": 1932,
+    "different_from_exact_only": 0,
+    "with_known_company_labels": 1646,
+    "wrong_cik_or_set": 0,
+    "ambiguous_name_collisions": 9
+  },
+  "blind_suffix_stripping_diagnostic": {
+    "candidates": 11892,
+    "too_short": 130,
+    "two_ciks_one_candidate": 36,
+    "equals_an_official_name": 15,
+    "inside_another_ciks_name": 414,
+    "would_pass_mechanical_gates": 11297,
+    "note": "candidates are NOT eligible for resolution; passing the gates is necessary but not sufficient (common words, brands, parent/child still need review)"
+  },
+  "latency_ms": {
+    "n": 4844,
+    "median": 0.029,
+    "p95": 0.039,
+    "p99": 0.043,
+    "note": "local CPU, pure python, n~4,800; not an end-to-end API figure"
+  },
+  "verdict": {
+    "gates": {
+      "registry_fresh_and_checksum_valid": true,
+      "zero_official_name_remaps": true,
+      "official_collision_names_all_ambiguous": true,
+      "all_probes_pass": true,
+      "zero_false_positive_cik_assignments": true,
+      "dev_no_wrong_cik": true,
+      "every_approved_alias_has_provenance_and_passes_load": true
+    },
+    "decision": "CONDITIONAL GO (limited curated aliases, developer-reviewed) for B6 review",
+    "why_conditional": [
+      "only 31 aliases, reviewed by the developer session without independent human adjudication",
+      "probes are developer-authored, not blind/real-user",
+      "an unrecognised second company leaves status 'resolved' (see known_limitations_observed): B6 needs a comparison-cue guard",
+      "approved aliases carry no effective dates; CIK reorganisations/renames across CIKs are unsupported",
+      "index membership for (CIK, FY) is not checked here"
+    ]
+  },
+  "provenance": {
+    "task": "4.B5",
+    "registry_sha256": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173",
+    "probes_sha256": "ecc5c705ca46020cd03796e267a72752fd18217f66ec0817ac35cf3c8ac7957a",
+    "seeds_sha256": "48aa60acdba328edcf61c3e27aa8b0440cd4cc6e126e5bed074b2564f7080058",
+    "resolver_source_sha256": "add1349eeda739ed9a9ba0b397d594c206496f93c01a1e14edb4f16884f417ac",
+    "protected_test_accessed": false,
+    "raw_questions_in_results": false
+  }
+}

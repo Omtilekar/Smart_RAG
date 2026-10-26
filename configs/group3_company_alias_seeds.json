@@ -1,0 +1,412 @@
+{
+  "purpose": "Reviewer-curated alias SEEDS for scripts/build_group3_company_aliases.py. A seed is only a proposal: the builder re-verifies every approve against the local SEC XBRL submissions table and downgrades any that fail an automatic gate. Reviewer = the developer session; this is NOT independent human adjudication.",
+  "reviewed_on": "2026-10-25",
+  "seeds": [
+    {
+      "alias": "Microsoft",
+      "canonical_name": "MICROSOFT CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined brand equal to the registrant name minus 'Corp'"
+    },
+    {
+      "alias": "NVIDIA",
+      "canonical_name": "NVIDIA CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Walmart",
+      "canonical_name": "WALMART INC.",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Boeing",
+      "canonical_name": "BOEING CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive proper name"
+    },
+    {
+      "alias": "Netflix",
+      "canonical_name": "NETFLIX INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Starbucks",
+      "canonical_name": "STARBUCKS CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "PepsiCo",
+      "canonical_name": "PEPSICO INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Pfizer",
+      "canonical_name": "PFIZER INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive proper name"
+    },
+    {
+      "alias": "Comcast",
+      "canonical_name": "COMCAST CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Citigroup",
+      "canonical_name": "CITIGROUP INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Lockheed Martin",
+      "canonical_name": "LOCKHEED MARTIN CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive proper name"
+    },
+    {
+      "alias": "AbbVie",
+      "canonical_name": "ABBVIE INC.",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Amgen",
+      "canonical_name": "AMGEN INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name"
+    },
+    {
+      "alias": "Exxon Mobil",
+      "canonical_name": "EXXON MOBIL CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive proper name"
+    },
+    {
+      "alias": "Chevron",
+      "canonical_name": "CHEVRON CORP",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company"
+    },
+    {
+      "alias": "Cisco Systems",
+      "canonical_name": "CISCO SYSTEMS INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Honeywell International",
+      "canonical_name": "HONEYWELL INTERNATIONAL INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Kroger",
+      "canonical_name": "KROGER CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive surname brand"
+    },
+    {
+      "alias": "Nike",
+      "canonical_name": "NIKE INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company"
+    },
+    {
+      "alias": "Tesla",
+      "canonical_name": "TESLA INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company"
+    },
+    {
+      "alias": "Texas Instruments",
+      "canonical_name": "TEXAS INSTRUMENTS INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Home Depot",
+      "canonical_name": "HOME DEPOT INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Verizon Communications",
+      "canonical_name": "VERIZON COMMUNICATIONS INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Goldman Sachs Group",
+      "canonical_name": "GOLDMAN SACHS GROUP INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "UnitedHealth Group",
+      "canonical_name": "UNITEDHEALTH GROUP INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Micron Technology",
+      "canonical_name": "MICRON TECHNOLOGY INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Advanced Micro Devices",
+      "canonical_name": "ADVANCED MICRO DEVICES INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "JPMorgan Chase",
+      "canonical_name": "JPMORGAN CHASE & CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus '& Co'"
+    },
+    {
+      "alias": "Johnson and Johnson",
+      "canonical_name": "JOHNSON & JOHNSON",
+      "alias_type": "legal_name_variant",
+      "decision": "approve",
+      "reason": "'and' spelling of the exact legal name"
+    },
+    {
+      "alias": "Procter and Gamble",
+      "canonical_name": "PROCTER & GAMBLE CO",
+      "alias_type": "legal_name_variant",
+      "decision": "approve",
+      "reason": "'and' spelling of the legal name (still carries 'Co' as written there)"
+    },
+    {
+      "alias": "Procter & Gamble",
+      "canonical_name": "PROCTER & GAMBLE CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Co'"
+    },
+    {
+      "alias": "Costco Wholesale",
+      "canonical_name": "COSTCO WHOLESALE CORP NEW",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Corp /new'"
+    },
+    {
+      "alias": "Adobe",
+      "canonical_name": "ADOBE INC.",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company"
+    },
+    {
+      "alias": "Salesforce",
+      "canonical_name": "SALESFORCE INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "distinctive coined name (gate checks sibling names)"
+    },
+    {
+      "alias": "Apple",
+      "canonical_name": "APPLE INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "famous brand - EXPECTED TO FAIL the containment gate (Apple Hospitality REIT, Apple REIT Ten, ...)"
+    },
+    {
+      "alias": "Intel",
+      "canonical_name": "INTEL CORP",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "famous brand - expected containment failure (Arias Intel Corp)"
+    },
+    {
+      "alias": "Meta",
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "famous brand - expected containment failure (other Meta ... registrants)"
+    },
+    {
+      "alias": "Meta Platforms",
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "registrant name minus 'Inc'"
+    },
+    {
+      "alias": "Caterpillar",
+      "canonical_name": "CATERPILLAR INC",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "parent/subsidiary risk - expected containment failure (Caterpillar Financial Services)"
+    },
+    {
+      "alias": "General Electric",
+      "canonical_name": "GENERAL ELECTRIC CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "expected containment failure (Portland General Electric)"
+    },
+    {
+      "alias": "General Motors",
+      "canonical_name": "GENERAL MOTORS CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "parent/subsidiary risk - expected containment failure (General Motors Financial)"
+    },
+    {
+      "alias": "Ford Motor",
+      "canonical_name": "FORD MOTOR CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "parent/subsidiary risk - expected containment failure (Ford Motor Credit)"
+    },
+    {
+      "alias": "Alphabet",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "expected containment failure (Alphabet Holding Company)"
+    },
+    {
+      "alias": "Coca Cola",
+      "canonical_name": "COCA COLA CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "expected containment failure (Coca-Cola Consolidated, bottlers)"
+    },
+    {
+      "alias": "Disney",
+      "canonical_name": "WALT DISNEY CO",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "expected failure: the exact name WALT DISNEY CO maps to two CIKs"
+    },
+    {
+      "alias": "Wells Fargo",
+      "canonical_name": "WELLS FARGO & COMPANY/MN",
+      "alias_type": "verified_short_name",
+      "decision": "approve",
+      "reason": "expected containment failure (Wells Fargo Real Estate Investment Corp)"
+    },
+    {
+      "alias": "Google",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "product/subsidiary brand, not a registrant name; no local evidence ties the word to the CIK"
+    },
+    {
+      "alias": "IBM",
+      "canonical_name": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "acronym; no local evidence; acronyms need independent collision tests"
+    },
+    {
+      "alias": "MSFT",
+      "canonical_name": "MICROSOFT CORP",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "ticker; the local submissions table carries no ticker field"
+    },
+    {
+      "alias": "AAPL",
+      "canonical_name": "APPLE INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "ticker; no local ticker evidence"
+    },
+    {
+      "alias": "Amazon",
+      "canonical_name": "AMAZON COM INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "common geographic word; the registrant is 'Amazon.com' - needs reviewed disambiguation policy"
+    },
+    {
+      "alias": "Visa",
+      "canonical_name": "VISA INC.",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "common English word (travel visa)"
+    },
+    {
+      "alias": "Target",
+      "canonical_name": "TARGET CORP",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "common English word"
+    },
+    {
+      "alias": "Gap",
+      "canonical_name": "GAP INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "common English word"
+    },
+    {
+      "alias": "Oracle",
+      "canonical_name": "ORACLE CORP",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "common noun"
+    },
+    {
+      "alias": "Facebook",
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "historical/product brand; renamed registrant, no year-effective dates available locally"
+    },
+    {
+      "alias": "YouTube",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "subsidiary product brand"
+    },
+    {
+      "alias": "Cisco",
+      "canonical_name": "CISCO SYSTEMS INC",
+      "alias_type": "verified_short_name",
+      "decision": "pending",
+      "reason": "further truncation of the registrant name is not supported by local evidence"
+    }
+  ]
+}

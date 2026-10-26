@@ -1,0 +1,1285 @@
+{
+  "format": "group3-company-aliases",
+  "version": 1,
+  "checksum": "4b0535f940834e9a3e3f46b65def51d4e77f8727126698c4a801a8f65f425b7e",
+  "source": {
+    "source_kind": "sec_xbrl_submissions",
+    "artifact": "data/xbrl.duckdb",
+    "table": "submissions",
+    "distinct_cik_name_pairs": 13484,
+    "distinct_ciks": 10757,
+    "pairs_sha256": "c02809b862cb1a50966a7a0f3bad1308e1ce3301cd1ce22216cb117d6e86befe"
+  },
+  "built_by": "scripts/build_group3_company_aliases.py",
+  "approved": [
+    {
+      "alias": "AbbVie",
+      "key": "abbvie",
+      "cik": 1551152,
+      "canonical_name": "ABBVIE INC.",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1551152,
+          "name": "ABBVIE INC."
+        },
+        "observed_names_for_cik": [
+          "ABBVIE INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'abbvie' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Advanced Micro Devices",
+      "key": "advanced micro devices",
+      "cik": 2488,
+      "canonical_name": "ADVANCED MICRO DEVICES INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 2488,
+          "name": "ADVANCED MICRO DEVICES INC"
+        },
+        "observed_names_for_cik": [
+          "ADVANCED MICRO DEVICES INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'advanced micro devices' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Amgen",
+      "key": "amgen",
+      "cik": 318154,
+      "canonical_name": "AMGEN INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 318154,
+          "name": "AMGEN INC"
+        },
+        "observed_names_for_cik": [
+          "AMGEN INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'amgen' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Boeing",
+      "key": "boeing",
+      "cik": 12927,
+      "canonical_name": "BOEING CO",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 12927,
+          "name": "BOEING CO"
+        },
+        "observed_names_for_cik": [
+          "BOEING CO"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive proper name",
+        "non_confusability": "alias key 'boeing' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Cisco Systems",
+      "key": "cisco systems",
+      "cik": 858877,
+      "canonical_name": "CISCO SYSTEMS, INC.",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 858877,
+          "name": "CISCO SYSTEMS, INC."
+        },
+        "observed_names_for_cik": [
+          "CISCO SYSTEMS, INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'cisco systems' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Citigroup",
+      "key": "citigroup",
+      "cik": 831001,
+      "canonical_name": "CITIGROUP INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 831001,
+          "name": "CITIGROUP INC"
+        },
+        "observed_names_for_cik": [
+          "CITIGROUP INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'citigroup' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Comcast",
+      "key": "comcast",
+      "cik": 1166691,
+      "canonical_name": "COMCAST CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1166691,
+          "name": "COMCAST CORP"
+        },
+        "observed_names_for_cik": [
+          "COMCAST CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'comcast' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Costco Wholesale",
+      "key": "costco wholesale",
+      "cik": 909832,
+      "canonical_name": "COSTCO WHOLESALE CORP /NEW",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 909832,
+          "name": "COSTCO WHOLESALE CORP /NEW"
+        },
+        "observed_names_for_cik": [
+          "COSTCO WHOLESALE CORP /NEW"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Corp /new'",
+        "non_confusability": "alias key 'costco wholesale' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Exxon Mobil",
+      "key": "exxon mobil",
+      "cik": 34088,
+      "canonical_name": "EXXON MOBIL CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 34088,
+          "name": "EXXON MOBIL CORP"
+        },
+        "observed_names_for_cik": [
+          "EXXON MOBIL CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive proper name",
+        "non_confusability": "alias key 'exxon mobil' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Goldman Sachs Group",
+      "key": "goldman sachs group",
+      "cik": 886982,
+      "canonical_name": "GOLDMAN SACHS GROUP INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 886982,
+          "name": "GOLDMAN SACHS GROUP INC"
+        },
+        "observed_names_for_cik": [
+          "GOLDMAN SACHS GROUP INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'goldman sachs group' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Home Depot",
+      "key": "home depot",
+      "cik": 354950,
+      "canonical_name": "HOME DEPOT INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 354950,
+          "name": "HOME DEPOT INC"
+        },
+        "observed_names_for_cik": [
+          "HOME DEPOT INC",
+          "HOME DEPOT, INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'home depot' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Honeywell International",
+      "key": "honeywell international",
+      "cik": 773840,
+      "canonical_name": "HONEYWELL INTERNATIONAL INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 773840,
+          "name": "HONEYWELL INTERNATIONAL INC"
+        },
+        "observed_names_for_cik": [
+          "HONEYWELL INTERNATIONAL INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'honeywell international' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Johnson and Johnson",
+      "key": "johnson and johnson",
+      "cik": 200406,
+      "canonical_name": "JOHNSON & JOHNSON",
+      "alias_type": "legal_name_variant",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 200406,
+          "name": "JOHNSON & JOHNSON"
+        },
+        "observed_names_for_cik": [
+          "JOHNSON & JOHNSON"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "'and' spelling of the exact legal name",
+        "non_confusability": "alias key 'johnson and johnson' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "JPMorgan Chase",
+      "key": "jpmorgan chase",
+      "cik": 19617,
+      "canonical_name": "JPMORGAN CHASE & CO",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 19617,
+          "name": "JPMORGAN CHASE & CO"
+        },
+        "observed_names_for_cik": [
+          "JPMORGAN CHASE & CO"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus '& Co'",
+        "non_confusability": "alias key 'jpmorgan chase' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Kroger",
+      "key": "kroger",
+      "cik": 56873,
+      "canonical_name": "KROGER CO",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 56873,
+          "name": "KROGER CO"
+        },
+        "observed_names_for_cik": [
+          "KROGER CO"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive surname brand",
+        "non_confusability": "alias key 'kroger' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Lockheed Martin",
+      "key": "lockheed martin",
+      "cik": 936468,
+      "canonical_name": "LOCKHEED MARTIN CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 936468,
+          "name": "LOCKHEED MARTIN CORP"
+        },
+        "observed_names_for_cik": [
+          "LOCKHEED MARTIN CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive proper name",
+        "non_confusability": "alias key 'lockheed martin' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Meta Platforms",
+      "key": "meta platforms",
+      "cik": 1326801,
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1326801,
+          "name": "META PLATFORMS, INC."
+        },
+        "observed_names_for_cik": [
+          "FACEBOOK INC",
+          "META PLATFORMS, INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'meta platforms' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Micron Technology",
+      "key": "micron technology",
+      "cik": 723125,
+      "canonical_name": "MICRON TECHNOLOGY INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 723125,
+          "name": "MICRON TECHNOLOGY INC"
+        },
+        "observed_names_for_cik": [
+          "MICRON TECHNOLOGY INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'micron technology' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Microsoft",
+      "key": "microsoft",
+      "cik": 789019,
+      "canonical_name": "MICROSOFT CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 789019,
+          "name": "MICROSOFT CORP"
+        },
+        "observed_names_for_cik": [
+          "MICROSOFT CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined brand equal to the registrant name minus 'Corp'",
+        "non_confusability": "alias key 'microsoft' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Netflix",
+      "key": "netflix",
+      "cik": 1065280,
+      "canonical_name": "NETFLIX INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1065280,
+          "name": "NETFLIX INC"
+        },
+        "observed_names_for_cik": [
+          "NETFLIX INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'netflix' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "NVIDIA",
+      "key": "nvidia",
+      "cik": 1045810,
+      "canonical_name": "NVIDIA CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1045810,
+          "name": "NVIDIA CORP"
+        },
+        "observed_names_for_cik": [
+          "NVIDIA CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'nvidia' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "PepsiCo",
+      "key": "pepsico",
+      "cik": 77476,
+      "canonical_name": "PEPSICO INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 77476,
+          "name": "PEPSICO INC"
+        },
+        "observed_names_for_cik": [
+          "PEPSICO INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'pepsico' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Pfizer",
+      "key": "pfizer",
+      "cik": 78003,
+      "canonical_name": "PFIZER INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 78003,
+          "name": "PFIZER INC"
+        },
+        "observed_names_for_cik": [
+          "PFIZER INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive proper name",
+        "non_confusability": "alias key 'pfizer' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Procter and Gamble",
+      "key": "procter and gamble",
+      "cik": 80424,
+      "canonical_name": "PROCTER & GAMBLE CO",
+      "alias_type": "legal_name_variant",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 80424,
+          "name": "PROCTER & GAMBLE CO"
+        },
+        "observed_names_for_cik": [
+          "PROCTER & GAMBLE CO"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "'and' spelling of the legal name (still carries 'Co' as written there)",
+        "non_confusability": "alias key 'procter and gamble' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Procter & Gamble",
+      "key": "procter gamble",
+      "cik": 80424,
+      "canonical_name": "PROCTER & GAMBLE CO",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 80424,
+          "name": "PROCTER & GAMBLE CO"
+        },
+        "observed_names_for_cik": [
+          "PROCTER & GAMBLE CO"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Co'",
+        "non_confusability": "alias key 'procter gamble' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Salesforce",
+      "key": "salesforce",
+      "cik": 1108524,
+      "canonical_name": "SALESFORCE, INC.",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 1108524,
+          "name": "SALESFORCE, INC."
+        },
+        "observed_names_for_cik": [
+          "SALESFORCE COM INC",
+          "SALESFORCE, INC.",
+          "SALESFORCE.COM, INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name (gate checks sibling names)",
+        "non_confusability": "alias key 'salesforce' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Starbucks",
+      "key": "starbucks",
+      "cik": 829224,
+      "canonical_name": "STARBUCKS CORP",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 829224,
+          "name": "STARBUCKS CORP"
+        },
+        "observed_names_for_cik": [
+          "STARBUCKS CORP"
+        ],
+        "xbrl_fiscal_year_range": [
+          2016,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'starbucks' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Texas Instruments",
+      "key": "texas instruments",
+      "cik": 97476,
+      "canonical_name": "TEXAS INSTRUMENTS INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 97476,
+          "name": "TEXAS INSTRUMENTS INC"
+        },
+        "observed_names_for_cik": [
+          "TEXAS INSTRUMENTS INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'texas instruments' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "UnitedHealth Group",
+      "key": "unitedhealth group",
+      "cik": 731766,
+      "canonical_name": "UNITEDHEALTH GROUP INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 731766,
+          "name": "UNITEDHEALTH GROUP INC"
+        },
+        "observed_names_for_cik": [
+          "UNITEDHEALTH GROUP INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'unitedhealth group' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Verizon Communications",
+      "key": "verizon communications",
+      "cik": 732712,
+      "canonical_name": "VERIZON COMMUNICATIONS INC",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 732712,
+          "name": "VERIZON COMMUNICATIONS INC"
+        },
+        "observed_names_for_cik": [
+          "VERIZON COMMUNICATIONS INC"
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2024
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "registrant name minus 'Inc'",
+        "non_confusability": "alias key 'verizon communications' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    },
+    {
+      "alias": "Walmart",
+      "key": "walmart",
+      "cik": 104169,
+      "canonical_name": "WALMART INC.",
+      "alias_type": "verified_short_name",
+      "provenance": {
+        "source_kind": "sec_xbrl_submissions",
+        "artifact": "data/xbrl.duckdb",
+        "table": "submissions",
+        "lookup": {
+          "cik": 104169,
+          "name": "WALMART INC."
+        },
+        "observed_names_for_cik": [
+          "WAL MART STORES INC",
+          "WALMART INC."
+        ],
+        "xbrl_fiscal_year_range": [
+          2015,
+          2025
+        ],
+        "year_scope": "cik-scoped; no effective dates; says nothing about dense-index coverage for any fiscal year"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "rationale": "distinctive coined name",
+        "non_confusability": "alias key 'walmart' is not an official name and is not a whole-token part of any other CIK's name among 13484 (cik, name) rows"
+      }
+    }
+  ],
+  "pending": [
+    {
+      "alias": "Chevron",
+      "key": "chevron",
+      "canonical_name": "CHEVRON CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Nike",
+      "key": "nike",
+      "canonical_name": "NIKE INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Tesla",
+      "key": "tesla",
+      "canonical_name": "TESLA INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Adobe",
+      "key": "adobe",
+      "canonical_name": "ADOBE INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "also an ordinary noun/proper name unrelated to the registrant (a physics unit/person, a pattern, a goddess, a building material); a bare mention cannot be assumed to mean the company",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Google",
+      "key": "google",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "product/subsidiary brand, not a registrant name; no local evidence ties the word to the CIK",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "IBM",
+      "key": "ibm",
+      "canonical_name": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "acronym; no local evidence; acronyms need independent collision tests",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "MSFT",
+      "key": "msft",
+      "canonical_name": "MICROSOFT CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "ticker; the local submissions table carries no ticker field",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "AAPL",
+      "key": "aapl",
+      "canonical_name": "APPLE INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "ticker; no local ticker evidence",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Amazon",
+      "key": "amazon",
+      "canonical_name": "AMAZON COM INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "common geographic word; the registrant is 'Amazon.com' - needs reviewed disambiguation policy",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Visa",
+      "key": "visa",
+      "canonical_name": "VISA INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "common English word (travel visa)",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Target",
+      "key": "target",
+      "canonical_name": "TARGET CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "common English word",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Gap",
+      "key": "gap",
+      "canonical_name": "GAP INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "common English word",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Oracle",
+      "key": "oracle",
+      "canonical_name": "ORACLE CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "common noun",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Facebook",
+      "key": "facebook",
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "historical/product brand; renamed registrant, no year-effective dates available locally",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "YouTube",
+      "key": "youtube",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "subsidiary product brand",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    },
+    {
+      "alias": "Cisco",
+      "key": "cisco",
+      "canonical_name": "CISCO SYSTEMS INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "further truncation of the registrant name is not supported by local evidence",
+      "review": {
+        "status": "pending",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "alias": "Apple",
+      "key": "apple",
+      "canonical_name": "APPLE INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "famous brand - EXPECTED TO FAIL the containment gate (Apple Hospitality REIT, Apple REIT Ten, ...)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (3 names, e.g. 'apple hospitality reit inc')"
+        ]
+      }
+    },
+    {
+      "alias": "Intel",
+      "key": "intel",
+      "canonical_name": "INTEL CORP",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "famous brand - expected containment failure (Arias Intel Corp)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'arias intel corp')"
+        ]
+      }
+    },
+    {
+      "alias": "Meta",
+      "key": "meta",
+      "canonical_name": "META PLATFORMS, INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "famous brand - expected containment failure (other Meta ... registrants)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (2 names, e.g. 'meta financial group inc')"
+        ]
+      }
+    },
+    {
+      "alias": "Caterpillar",
+      "key": "caterpillar",
+      "canonical_name": "CATERPILLAR INC",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "parent/subsidiary risk - expected containment failure (Caterpillar Financial Services)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'caterpillar financial services corp')"
+        ]
+      }
+    },
+    {
+      "alias": "General Electric",
+      "key": "general electric",
+      "canonical_name": "GENERAL ELECTRIC CO",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "expected containment failure (Portland General Electric)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'portland general electric co or')"
+        ]
+      }
+    },
+    {
+      "alias": "General Motors",
+      "key": "general motors",
+      "canonical_name": "GENERAL MOTORS CO",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "parent/subsidiary risk - expected containment failure (General Motors Financial)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'general motors financial company inc')"
+        ]
+      }
+    },
+    {
+      "alias": "Ford Motor",
+      "key": "ford motor",
+      "canonical_name": "FORD MOTOR CO",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "parent/subsidiary risk - expected containment failure (Ford Motor Credit)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'ford motor credit co llc')"
+        ]
+      }
+    },
+    {
+      "alias": "Alphabet",
+      "key": "alphabet",
+      "canonical_name": "ALPHABET INC.",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "expected containment failure (Alphabet Holding Company)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'alphabet holding company inc')"
+        ]
+      }
+    },
+    {
+      "alias": "Coca Cola",
+      "key": "coca cola",
+      "canonical_name": "COCA COLA CO",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "expected containment failure (Coca-Cola Consolidated, bottlers)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (3 names, e.g. 'coca cola bottling co consolidated de')"
+        ]
+      }
+    },
+    {
+      "alias": "Disney",
+      "key": "disney",
+      "canonical_name": "WALT DISNEY CO",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "expected failure: the exact name WALT DISNEY CO maps to two CIKs",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "canonical_name_not_unique_cik"
+        ]
+      }
+    },
+    {
+      "alias": "Wells Fargo",
+      "key": "wells fargo",
+      "canonical_name": "WELLS FARGO & COMPANY/MN",
+      "alias_type": "verified_short_name",
+      "reviewer_reason": "expected containment failure (Wells Fargo Real Estate Investment Corp)",
+      "review": {
+        "status": "rejected_by_gate",
+        "reviewer": "developer review (Claude Code session); not independent human adjudication",
+        "failed_gates": [
+          "alias_contained_in_other_registrant (1 names, e.g. 'wells fargo real estate investment corp')"
+        ]
+      }
+    }
+  ]
+}

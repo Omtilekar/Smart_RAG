@@ -1,0 +1,427 @@
+{
+  "created_at_utc": "2026-10-25T20:47:45+00:00",
+  "safety": {
+    "openrouter_calls": 0,
+    "aws_access": 0,
+    "protected_test_opened": false,
+    "unscoped_scans_run": 0
+  },
+  "app_startup_s": 28.2,
+  "config": {
+    "dense_retriever_mode": "production",
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+    "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "embedding_dimension": 1024,
+    "dense_index_row_count": 10487096,
+    "metadata_scope_routing": "enabled",
+    "unscoped_dense_search": "refused"
+  },
+  "hardware": {
+    "device": "auto",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  "companies": [
+    {
+      "name": "MICROSOFT CORP",
+      "cik": 789019,
+      "year_range": [
+        1994,
+        2014
+      ]
+    },
+    {
+      "name": "INTEL CORP",
+      "cik": 50863,
+      "year_range": [
+        1993,
+        2011
+      ]
+    },
+    {
+      "name": "EXXON MOBIL CORP",
+      "cik": 34088,
+      "year_range": [
+        1993,
+        2017
+      ]
+    },
+    {
+      "name": "BOEING CO",
+      "cik": 12927,
+      "year_range": [
+        1993,
+        2006
+      ]
+    },
+    {
+      "name": "WALMART INC.",
+      "cik": 104169,
+      "year_range": [
+        1995,
+        2013
+      ]
+    }
+  ],
+  "query_understanding_ms_mean": 2.844,
+  "gazetteer_entries": 13443,
+  "status_scope_fields": {
+    "metadata_scope_routing": "enabled",
+    "unscoped_dense_search": "refused"
+  },
+  "runs": [
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "789019_2014.htm::chunk000051"
+      ],
+      "end_to_end_ms": 723.3,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 789019,
+            "fiscal_year": 2014
+          },
+          "total_ms": 711.3,
+          "embed_ms": 673.5,
+          "predicate": "cik = 789019 AND fiscal_year = 2014",
+          "result_ciks": [
+            789019
+          ],
+          "result_years": [
+            2014
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "789019_2014.htm::chunk000051"
+      ],
+      "end_to_end_ms": 11.9,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "789019_2002.htm::chunk000111"
+      ],
+      "end_to_end_ms": 64.2,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 789019
+          },
+          "total_ms": 52.9,
+          "embed_ms": 39.3,
+          "predicate": "cik = 789019",
+          "result_ciks": [
+            789019
+          ],
+          "result_years": [
+            1995,
+            2000,
+            2002,
+            2004
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "789019_2002.htm::chunk000111"
+      ],
+      "end_to_end_ms": 10.7,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "50863_2011.htm::chunk000193"
+      ],
+      "end_to_end_ms": 129.2,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 50863,
+            "fiscal_year": 2011
+          },
+          "total_ms": 118.5,
+          "embed_ms": 80.0,
+          "predicate": "cik = 50863 AND fiscal_year = 2011",
+          "result_ciks": [
+            50863
+          ],
+          "result_years": [
+            2011
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "50863_2011.htm::chunk000193"
+      ],
+      "end_to_end_ms": 11.6,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "50863_1998.txt::chunk000035"
+      ],
+      "end_to_end_ms": 133.3,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 50863
+          },
+          "total_ms": 121.9,
+          "embed_ms": 108.7,
+          "predicate": "cik = 50863",
+          "result_ciks": [
+            50863
+          ],
+          "result_years": [
+            1995,
+            1998,
+            2006
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "50863_1998.txt::chunk000035"
+      ],
+      "end_to_end_ms": 11.3,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "34088_2017.htm::chunk000001"
+      ],
+      "end_to_end_ms": 152.8,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 34088,
+            "fiscal_year": 2017
+          },
+          "total_ms": 140.0,
+          "embed_ms": 82.6,
+          "predicate": "cik = 34088 AND fiscal_year = 2017",
+          "result_ciks": [
+            34088
+          ],
+          "result_years": [
+            2017
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "34088_2017.htm::chunk000001"
+      ],
+      "end_to_end_ms": 14.5,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "cold_or_miss",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "34088_2017.htm::chunk000003"
+      ],
+      "end_to_end_ms": 163.8,
+      "retrieve_calls": [
+        {
+          "filters": {
+            "cik": 34088
+          },
+          "total_ms": 148.9,
+          "embed_ms": 136.6,
+          "predicate": "cik = 34088",
+          "result_ciks": [
+            34088
+          ],
+          "result_years": [
+            2000,
+            2003,
+            2010,
+            2017
+          ]
+        }
+      ],
+      "filter_assertion_passed": true
+    },
+    {
+      "label": "cache_hit_repeat",
+      "http": 200,
+      "status": "answered",
+      "route": "dense",
+      "reason_code": null,
+      "citations": [
+        "34088_2017.htm::chunk000003"
+      ],
+      "end_to_end_ms": 14.4,
+      "retrieve_calls": [],
+      "retrieve_calls_on_hit": 0
+    },
+    {
+      "label": "refuse_unscoped",
+      "http": 200,
+      "status": "rejected",
+      "route": null,
+      "reason_code": "scope_company_required",
+      "citations": [],
+      "end_to_end_ms": 8.4,
+      "retrieve_calls": [],
+      "retriever_untouched": true
+    },
+    {
+      "label": "refuse_multi_company",
+      "http": 200,
+      "status": "rejected",
+      "route": null,
+      "reason_code": "scope_multi_value_unsupported",
+      "citations": [],
+      "end_to_end_ms": 8.0,
+      "retrieve_calls": [],
+      "retriever_untouched": true
+    },
+    {
+      "label": "refuse_multi_year",
+      "http": 200,
+      "status": "rejected",
+      "route": null,
+      "reason_code": "scope_multi_value_unsupported",
+      "citations": [],
+      "end_to_end_ms": 7.3,
+      "retrieve_calls": [],
+      "retriever_untouched": true
+    },
+    {
+      "label": "refuse_unsupported_form",
+      "http": 200,
+      "status": "rejected",
+      "route": null,
+      "reason_code": "scope_form_type_unsupported",
+      "citations": [],
+      "end_to_end_ms": 6.6,
+      "retrieve_calls": [],
+      "retriever_untouched": true
+    },
+    {
+      "label": "refuse_year_outside_corpus",
+      "http": 200,
+      "status": "rejected",
+      "route": null,
+      "reason_code": "scope_fiscal_year_unsupported",
+      "citations": [],
+      "end_to_end_ms": 7.0,
+      "retrieve_calls": [],
+      "retriever_untouched": true
+    }
+  ],
+  "summary": {
+    "scoped_requests": 6,
+    "filter_assertions_passed": 6,
+    "refusals_reaching_retriever": 0,
+    "cache_hit_requests_with_zero_retrieves": 6,
+    "miss_end_to_end_ms": [
+      723.3,
+      64.2,
+      129.2,
+      133.3,
+      152.8,
+      163.8
+    ],
+    "miss_end_to_end_ms_median": 143.05,
+    "hit_end_to_end_ms": [
+      11.9,
+      10.7,
+      11.6,
+      11.3,
+      14.5,
+      14.4
+    ],
+    "scoped_retrieve_total_ms": [
+      711.3,
+      52.9,
+      118.5,
+      121.9,
+      140.0,
+      148.9
+    ],
+    "scoped_embed_ms": [
+      673.5,
+      39.3,
+      80.0,
+      108.7,
+      82.6,
+      136.6
+    ],
+    "note": "Sample sizes are tiny (single digits); only raw values and a median are reported, no p95. First request is cold (CUDA/Lance warm-up). Component times are local, not an SLA. The ~33 s unscoped exact scan is Gate A's recorded measurement and was NOT re-run."
+  },
+  "gate_b_smoke": "PASS"
+}

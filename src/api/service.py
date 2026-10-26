@@ -49,8 +49,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from src.api.scope import ACTION_REFUSE, ScopePolicy
 from src.guards.input import check_input
 from src.guards.output import check_structured_numeric_output
+from src.eval.truth_contract import SUPPORTED_FISCAL_YEAR_MAX, SUPPORTED_FISCAL_YEAR_MIN
+from src.router.concepts import ConceptResolver, rules_with_concept_matching
 from src.router.rules import CompanyGazetteer, classify_intent
 from src.sql.xbrl_lookup import XbrlFactIndex
 
@@ -65,6 +68,7 @@ class QueryOutcome:
     citations: list[str]
     route: str | None
     reason_code: str | None
+    scope: str | None = None  # low-cardinality diagnostic label; not part of the HTTP response
 
 
 def _resolved_single_cik_and_year(decision) -> tuple[int, int] | None:
@@ -76,7 +80,8 @@ def _resolved_single_cik_and_year(decision) -> tuple[int, int] | None:
 
 
 def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, registry,
-                                xbrl_index: XbrlFactIndex) -> QueryOutcome | None:
+                                xbrl_index: XbrlFactIndex,
+                                concept_resolver: ConceptResolver | None = None) -> QueryOutcome | None:
     """Returns a QueryOutcome if the structured route fully resolved and
     passed its provenance guard; None if the caller should fall back to
     the dense route (incomplete routing signal, fact not found/ambiguous/
@@ -84,14 +89,22 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
     is never expected with real eligible facts per Task 2.1/2.2's truth
     contract, but is never silently trusted either)."""
     decision = classify_intent(question, gazetteer=gazetteer, registry=registry)
-    if decision.intent != "xbrl_fact" or decision.concept is None:
+    intent, concept, r2_used = decision.intent, decision.concept, False
+    if concept_resolver is not None:
+        # B6: B4's R2 may only upgrade a `no_known_concept_matched` verdict, and only for exactly
+        # one resolved concept inside the XBRL fiscal-year window; everything else is R0 unchanged.
+        intent, concept = rules_with_concept_matching(
+            decision, concept_resolver.resolve(question),
+            window=(SUPPORTED_FISCAL_YEAR_MIN, SUPPORTED_FISCAL_YEAR_MAX))
+        r2_used = (intent, concept) != (decision.intent, decision.concept)
+    if intent != "xbrl_fact" or concept is None:
         return None
     resolved = _resolved_single_cik_and_year(decision)
     if resolved is None:
         return None
     cik, fiscal_year = resolved
 
-    result = xbrl_index.lookup(cik=cik, fiscal_year=fiscal_year, tag=decision.concept)
+    result = xbrl_index.lookup(cik=cik, fiscal_year=fiscal_year, tag=concept)
     if result.outcome != "found":
         return None
 
@@ -100,17 +113,20 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
         return None
 
     answer = (
-        f"{decision.concept} for {result.company} (CIK {result.cik}), "
+        f"{concept} for {result.company} (CIK {result.cik}), "
         f"fiscal year {result.fiscal_year}: {result.value} {result.unit}."
     )
     return QueryOutcome(
         status="answered", answer=answer, citations=[result.adsh],
         route=ROUTE_STRUCTURED_XBRL, reason_code=None,
+        scope="structured_xbrl_concept_r2" if r2_used else "structured_xbrl",
     )
 
 
 def handle_query(question, *, max_length: int, generator, gazetteer: CompanyGazetteer,
-                  registry, xbrl_index: XbrlFactIndex) -> QueryOutcome:
+                  registry, xbrl_index: XbrlFactIndex,
+                  scope_policy: ScopePolicy | None = None,
+                  concept_resolver: ConceptResolver | None = None) -> QueryOutcome:
     """The one live entry point composing Task 4.7's input guard, Task
     3.8's router, Task 3.10's structured lookup, and Task 1.7/4.8/4.9's
     dense generation pipeline (context/output guards already inside
@@ -124,16 +140,45 @@ def handle_query(question, *, max_length: int, generator, gazetteer: CompanyGaze
             reason_code=guard_decision.reason_code,
         )
 
+    # B6: ambiguity / comparison / multi-entity refusals precede BOTH routes, so the structured
+    # route can never answer half of a comparison or pick a CIK for a shared company name.
+    if scope_policy is not None:
+        early = scope_policy.precheck(question)
+        if early is not None:
+            return QueryOutcome(
+                status="rejected", answer=None, citations=[], route=None,
+                reason_code=early.reason_code, scope=early.label,
+            )
+
     structured_outcome = _try_structured_xbrl_route(
         question, gazetteer=gazetteer, registry=registry, xbrl_index=xbrl_index,
+        concept_resolver=concept_resolver,
     )
     if structured_outcome is not None:
         return structured_outcome
 
-    result = generator.answer(question)
+    # Gate B: deterministic scope (after the input guard, after the XBRL
+    # route declined). `None` = legacy unscoped behavior, only for injected
+    # test fakes; production dependencies always carry a policy.
+    if scope_policy is None:
+        result = generator.answer(question)
+        return QueryOutcome(
+            status="answered", answer=result.answer, citations=list(result.citations),
+            route=ROUTE_DENSE, reason_code=None,
+        )
+    scope = scope_policy.decide(question)
+    if scope.action == ACTION_REFUSE:
+        return QueryOutcome(
+            status="rejected", answer=None, citations=[], route=None,
+            reason_code=scope.reason_code, scope=scope.label,
+        )
+    if scope.filters:
+        result = generator.answer(question, retrieval_filters=scope.filters)
+    else:
+        result = generator.answer(question)
     return QueryOutcome(
         status="answered", answer=result.answer, citations=list(result.citations),
-        route=ROUTE_DENSE, reason_code=None,
+        route=ROUTE_DENSE, reason_code=None, scope=scope.label,
     )
 
 

@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import duckdb
 
+from src.api.scope import DENSE_CORPUS_FISCAL_YEAR_WINDOW, ScopePolicy
 from src.config import Settings, get_settings, resolve_device
 from src.embeddings.bge import EMBEDDING_DIMENSION, MODEL_REVISION, load_model
 from src.embeddings.model_registry import QWEN3_EMBEDDING
@@ -38,7 +39,9 @@ from src.retrieval.production import (
     ProductionDenseRetriever, ProductionIndexError, build_production_cache_identity,
     load_production_contract, smoke_lookup, validate_production_table,
 )
+from src.router.concepts import CONCEPT_MATCHING_VERSION, ConceptResolver
 from src.router.rules import CompanyGazetteer
+from src.router.understanding import QueryUnderstandingExtractor
 from src.security import RetrievalSecurityGuard
 from src.storage import get_storage
 from src.sql.xbrl_lookup import XbrlFactIndex
@@ -90,11 +93,10 @@ def build_production_gazetteer(con) -> CompanyGazetteer:
     `src.nav.section_navigation.resolve_filing_document_id()` already
     reads) - never a new, independently-decided company-name source."""
     rows = con.execute("SELECT DISTINCT cik, name FROM submissions WHERE name IS NOT NULL").fetchall()
-    entries: dict[str, int] = {}
-    for cik, name in rows:
-        if name and name.strip():
-            entries[name] = cik
-    return CompanyGazetteer(entries)
+    # Gate B/B6: keep EVERY (name, cik) pair. A `{name: cik}` dict silently kept an
+    # arbitrary CIK for names shared by several registrants; the extractor now sees
+    # them all and reports such a name as ambiguous.
+    return CompanyGazetteer.from_pairs((name, cik) for cik, name in rows if name and name.strip())
 
 
 class ProductionDependencies:
@@ -105,7 +107,10 @@ class ProductionDependencies:
                  registry, xbrl_index: XbrlFactIndex, settings: Settings,
                  xbrl_con, lancedb_table, retrieval_cache: ExactRetrievalCache | None = None,
                  retrieval_security_guard: RetrievalSecurityGuard | None = None,
-                 dense_runtime: dict | None = None):
+                 dense_runtime: dict | None = None, scope_policy: ScopePolicy | None = None,
+                 concept_resolver: ConceptResolver | None = None):
+        self.scope_policy = scope_policy
+        self.concept_resolver = concept_resolver
         self.generator = generator
         self.gazetteer = gazetteer
         self.registry = registry
@@ -139,6 +144,11 @@ class ProductionDependencies:
             })
             return config
         config.update(runtime)
+        config["concept_matching"] = CONCEPT_MATCHING_VERSION if self.concept_resolver is not None else "frozen_rules"
+        config["company_alias_resolution"] = "disabled"
+        if self.scope_policy is not None:
+            config["metadata_scope_routing"] = "enabled" if self.scope_policy.filtering_supported else "disabled"
+            config["unscoped_dense_search"] = "allowed" if self.scope_policy.allow_unscoped else "refused"
         if runtime.get("dense_retriever_mode") == "dev":
             config["dev_chunk_config_hash"] = DEV_CHUNK_CONFIG_HASH
             config["dev_embedding_model"] = DEV_EMBEDDING_MODEL_REPO
@@ -269,7 +279,18 @@ def build_production_dependencies(settings: Settings | None = None) -> Productio
     gazetteer = build_production_gazetteer(xbrl_con)
     xbrl_index = XbrlFactIndex(xbrl_con, registry.supported_tags())
 
+    # Production's retriever accepts cik/fiscal_year; the dev BGE retriever does not.
+    filtering = dense_runtime["dense_retriever_mode"] == "production"
+    scope_policy = ScopePolicy(
+        QueryUnderstandingExtractor(gazetteer, registry, fiscal_year_window=DENSE_CORPUS_FISCAL_YEAR_WINDOW)
+        if filtering else None,
+        filtering_supported=filtering, allow_unscoped=settings.allow_unscoped_dense_search,
+    )
+
+    concept_resolver = ConceptResolver(registry) if settings.concept_matching_r2 else None
+
     return ProductionDependencies(
+        scope_policy=scope_policy, concept_resolver=concept_resolver,
         generator=generator, gazetteer=gazetteer, registry=registry, xbrl_index=xbrl_index,
         settings=settings, xbrl_con=xbrl_con, lancedb_table=table,
         retrieval_cache=retrieval_cache,

@@ -93,6 +93,10 @@ class Settings:
     prompt_cache_provider_mode: str = DEFAULT_PROMPT_CACHE_PROVIDER_MODE
     prompt_cache_metrics_enabled: bool = DEFAULT_PROMPT_CACHE_METRICS_ENABLED
     dense_retriever_mode: str = DEFAULT_DENSE_RETRIEVER_MODE
+    # Gate B: opt-in to the slow (~33 s) unscoped production scan. Default: refuse.
+    allow_unscoped_dense_search: bool = False
+    # B6: structured-XBRL concept matching (src.router.concepts, R2). False = frozen R0 rules only.
+    concept_matching_r2: bool = True
 
 
 def _require_choice(name: str, value: str, choices: set[str]) -> str:
@@ -197,6 +201,14 @@ def load_settings() -> Settings:
         _VALID_DENSE_RETRIEVER_MODES,
     )
 
+    allow_unscoped_dense_search = _parse_bool(
+        "ALLOW_UNSCOPED_DENSE_SEARCH", os.getenv("ALLOW_UNSCOPED_DENSE_SEARCH", ""), default=False,
+    )
+
+    concept_matching_r2 = _parse_bool(
+        "CONCEPT_MATCHING_R2", os.getenv("CONCEPT_MATCHING_R2", ""), default=True,
+    )
+
     return Settings(
         app_env=app_env,
         repo_root=_REPO_ROOT,
@@ -216,6 +228,8 @@ def load_settings() -> Settings:
         prompt_cache_provider_mode=prompt_cache_provider_mode,
         prompt_cache_metrics_enabled=prompt_cache_metrics_enabled,
         dense_retriever_mode=dense_retriever_mode,
+        allow_unscoped_dense_search=allow_unscoped_dense_search,
+        concept_matching_r2=concept_matching_r2,
     )
 
 

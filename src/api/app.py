@@ -113,11 +113,13 @@ def create_app(*, dependencies=None, settings=None, request_id_factory=None) -> 
             request.question, max_length=settings.input_guard_max_length,
             generator=deps.generator, gazetteer=deps.gazetteer,
             registry=deps.registry, xbrl_index=deps.xbrl_index,
+            scope_policy=getattr(deps, "scope_policy", None),
+            concept_resolver=getattr(deps, "concept_resolver", None),
         )
         elapsed_ms = (time.perf_counter() - start) * 1000
         log_event(
             log, logging.INFO, "request_completed", request_id=request_id, route=outcome.route,
-            status=outcome.status, reason_code=outcome.reason_code,
+            status=outcome.status, reason_code=outcome.reason_code, scope=outcome.scope,
             citation_count=len(outcome.citations), elapsed_ms=round(elapsed_ms, 1),
         )
         return QueryResponse(

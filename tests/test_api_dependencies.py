@@ -94,7 +94,7 @@ def _mock_everything_except_load_model_and_device(monkeypatch, deps_module, tmp_
     monkeypatch.setattr(deps_module, "BaselineRetriever", lambda model, table: object())
     monkeypatch.setattr(deps_module, "get_generation_provider", lambda settings: object())
     monkeypatch.setattr(deps_module, "MinimalGenerator", lambda retriever, provider, **kwargs: object())
-    monkeypatch.setattr(deps_module, "get_registry", lambda: types.SimpleNamespace(supported_tags=lambda: ()))
+    monkeypatch.setattr(deps_module, "get_registry", lambda: types.SimpleNamespace(supported_tags=lambda: (), tags={}))
     monkeypatch.setattr(deps_module, "build_production_gazetteer", lambda con: object())
     monkeypatch.setattr(deps_module, "XbrlFactIndex", lambda con, tags: object())
     monkeypatch.setattr(deps_module.duckdb, "connect", lambda path, read_only=True: object())

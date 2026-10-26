@@ -10,6 +10,7 @@ Phase 1 baseline).
 from __future__ import annotations
 
 import time
+from collections.abc import Mapping
 from dataclasses import dataclass
 
 from src.guards.context import check_dense_context, format_evidence_block
@@ -155,11 +156,12 @@ class MinimalGenerator:
     def retrieval_security_guard(self) -> RetrievalSecurityGuard:
         return self._retrieval_security_guard
 
-    def answer(self, question: str) -> GenerationResult:
-        result, _provider_response, _retrieval_ms = self._answer_with_diagnostics(question)
+    def answer(self, question: str, *, retrieval_filters: Mapping[str, int] | None = None) -> GenerationResult:
+        result, _provider_response, _retrieval_ms = self._answer_with_diagnostics(
+            question, retrieval_filters=retrieval_filters)
         return result
 
-    def _answer_with_diagnostics(self, question: str) -> tuple[GenerationResult, ProviderResponse | None, float]:
+    def _answer_with_diagnostics(self, question: str, *, retrieval_filters: Mapping[str, int] | None = None) -> tuple[GenerationResult, ProviderResponse | None, float]:
         """Same as answer(), but also returns the raw ProviderResponse
         (None if the Task 4.8 context guard rejected the retrieved
         evidence - see below) and retrieval latency (ms) for
@@ -169,7 +171,7 @@ class MinimalGenerator:
         _validate_question(question)
 
         t0 = time.perf_counter()
-        retrieved = self._retriever.retrieve(question, k=RETRIEVAL_K)
+        retrieved = self._retriever.retrieve(question, k=RETRIEVAL_K, **dict(retrieval_filters or {}))
         retrieval_ms = (time.perf_counter() - t0) * 1000
 
         # Task 4.14 - retrieval security: cache hits and cache misses both

@@ -13589,3 +13589,107 @@ suite is not fully green.
 chunks/embeddings/indexes rebuilt. Group 3 (`RAG-router`, `experiment/group3-router-bakeoff`)
 not touched and not started. Commit "Finalize production dense retrieval integration"
 (hash is reported in the release summary; a commit cannot contain its own hash).
+
+## 2026-10-25 - Archify refresh complete
+
+Closes the pending Archify refresh recorded in Task 4.A1 above.
+[Current architecture](.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.html)
+and [source / reproduction notes](.archify/README.md) now describe the committed
+Gate A runtime at `bf1e358`: Qwen3-Embedding-0.6B, 1024-d, 10,487,096 production
+LanceDB rows, exact retrieval cache, structured XBRL, evidence/context/output
+guards, and the separate frozen offline build. Source badges cite pinned code,
+configuration and build reports. Existing October 14 diagrams remain historical.
+
+Official Archify 3.2.0 was fetched into ignored `.tmp/archify-tools` because the
+previous installation had no executable files. Archify validation, delivery,
+strict artifact and real-browser checks all passed with no diagnostics. Light
+1440x900 and dark 2048x1320 captures were visually inspected; the structured
+return route's three-bend advisory is acceptable and has no crossings.
+
+Gate B remains open: live dense requests do not pass CIK/year filters. Existing
+local smoke measurements are explicitly search-only: about 33 s unscoped on a
+cache miss, 61.5-77.4 ms CIK/year scoped, about 82 ms CIK-only. CRAG remains off;
+no reranker is used. The local query-understanding draft is not live-wired.
+
+This update changes diagram/documentation artifacts only. Application tests and
+runtime smokes were not rerun; the prior release's recorded pandas/Application
+Control failures are not claimed resolved. No generation API calls, AWS access,
+protected TEST access, production-artifact rebuild, commit or push occurred.
+
+---
+
+## Group 3 Task 3.1 (new workstream) — Deterministic query understanding (2026-10-25)
+
+Not the historical Phase 3 Task 3.1. Adds `src/router/understanding.py` (typed, immutable
+`QueryUnderstanding`, `QueryUnderstandingExtractor`, `ProposedRetrievalFilter`,
+`propose_retrieval_filter`), two additive read-only accessors on `CompanyGazetteer`
+(`entries()`, `known_ciks()`), `tests/test_query_understanding.py` (48 tests) and
+`project_plan/GROUP3_QUERY_UNDERSTANDING.md` (audited before/after contracts, edge cases,
+Gate B touchpoints). `classify_intent`, the frozen DEV baseline (85.82 %, macro-F1 0.8871, six
+intents) and all results are unchanged. No FastAPI/`/query` change, no LanceDB call, no
+classifier, no paid/AWS calls, protected TEST still 0/3, no commit/push.
+
+Gate B is NOT resolved: nothing calls the new layer, and unscoped dense search remains about
+33 s (scoped ~61-77 ms; local smoke, not an SLA). Multi-company/multi-year queries still need a
+fan-out or explicit unsupported route.
+
+Tests: `scripts/dev.py doctor` PASS; `test --portable` 2431 passed, 1 failed (see below);
+`pytest -m "not generation_api"` 2465 passed, 3 failed, 1 skipped. Recorded before fixing the
+unicode test: the portable/full runs included one failure in my own new test (a test-fixture
+typo), fixed afterwards (48/48 pass). Remaining 2 failures are the unchanged pandas
+Application Control DLL block (`test_phase3_trusted_baseline.py::TestRealCoverageAuditIntegration::
+test_real_dev_scope_is_nonempty_and_frozen_shape`, `test_primary_html_parser.py::
+test_real_primary_document_structural_parsing`); the suite is not fully green.
+
+---
+
+## Group 3 Task 3.2 (new workstream) — Gate B live metadata-filter routing (2026-10-25)
+
+Not historical Phase 3 Task 3.2. `/query` now runs the deterministic query-understanding layer
+(built once at startup) after the input guard and the unchanged XBRL route, and passes validated
+`cik` / explicit-`fiscal_year` ints to the live Qwen production retriever. New `src/api/scope.py`;
+`handle_query` (additive `scope_policy` arg), `MinimalGenerator.answer(retrieval_filters=)`,
+dependencies wiring, `ALLOW_UNSCOPED_DENSE_SEARCH` (default false), `/status` fields
+`metadata_scope_routing` / `unscoped_dense_search`. Unscoped, ambiguous, multi-company/year,
+unsupported-year (outside the corpus's FY1993-2020) and non-10-K questions get a typed
+`rejected` response with a `scope_*` reason code and never trigger the ~33 s scan.
+Bug found and fixed: the Group 3.1 layer used the 2016-2020 XBRL year window; the dense corpus is
+1993-2020 (window now a parameter; two-digit FY handling made corpus-aware). Cache needed no code
+change (filters already in the key); isolation is now tested. Details/policy table:
+`project_plan/GROUP3_LIVE_METADATA_ROUTING.md`.
+
+Real local smoke (`results/group3_gate_b_live_metadata_smoke.json`, fake provider, 6 scoped
+requests): 6/6 filter assertions passed via a spy on the real retriever; 0 refusals reached the
+retriever; scoped full-request 64-164 ms warm (723 ms cold), cache hit 11-15 ms, understanding
+2.8 ms. Tiny sample, local, not an SLA. Gazetteer matches registrant names only (no short aliases).
+
+Tests: `doctor` PASS; `test --portable` 2478 passed, 38 deselected; targeted (understanding +
+production retriever) 90 passed; `pytest -m "not generation_api"` 2513 passed, 2 failed - the same
+two pandas Application Control DLL failures as before (`test_phase3_trusted_baseline.py::
+TestRealCoverageAuditIntegration::test_real_dev_scope_is_nonempty_and_frozen_shape`,
+`test_primary_html_parser.py::test_real_primary_document_structural_parsing`); not fully green.
+Safety: OpenRouter 0, AWS 0, protected TEST 0/3, no index rebuild, no commit/push.
+
+---
+
+## Group 3 Task 4.B4 — Deterministic concept matching (2026-10-25)
+
+Offline `src/router/concepts.py` (registry-derived phrases: basic EPS, diluted EPS, revenue from contracts; ambiguity for basic+diluted; none for bare EPS or net sales). NOT integrated; live path, rules.py and understanding.py unchanged. Frozen DEV (R0 from git HEAD reproduces 1,658/1,932, macro-F1 0.8871): R2 fixes 272/272 xbrl_fact->unanswerable, 0 regressions, 0 unsafe routes, 0 basic/diluted conflations (accuracy .9990, macro-F1 .9870). G1 CI [0.000, 0.161], G2 [0.091, 0.110]; development-set-informed repair. 29/29 independent acceptance probes; B3 experimental R1 mis-routes "diluted net income per share" and must not be integrated. Verdict: GO for a separately reviewed integration only. Details: project_plan/GROUP3_DETERMINISTIC_CONCEPT_MATCHING.md
+
+---
+
+## Group 3 Task 4.B3 - Offline router classifier bake-off (2026-10-25; recorded retroactively in Task 4.B5)
+
+Result: NO PROMOTION of any ML candidate (NO-ML wins). Offline DEV-only; nothing integrated. R0 reproduced (1,658/1,932, macro-F1 0.8871). 5 group-aware folds (G1 held-out template families, strict; G2 held-out companies), calibration partition inside each train set, paired group bootstrap. DEV is template-generated (107 templates). C1 (BGE-small / Qwen3-0.6B + LR), H1 cascade, H2 diagnostic; C2 SetFit skipped (not installed); C3 not run. No ML candidate beat R0 under G1 (CIs include 0 or negative) and all added unsafe xbrl_fact misroutes (2-73 vs 0); G2 gains were template memorization. 272 of 274 R0 errors were xbrl_fact->unanswerable from three tags (basic EPS, diluted EPS, revenue-from-contracts); the experimental R1 fixed 87 (see Task 4.B4). Details: project_plan/GROUP3_ROUTER_CLASSIFIER_BAKEOFF.md.
+
+---
+
+## Group 3 Task 4.B5 - Safe company alias resolution (2026-10-25)
+
+Offline `src/router/aliases.py` (explicit none/resolved/multiple/ambiguous/conflicting outcomes, whole-token matching, fail-closed registry checks) plus checksum-verified `configs/group3_company_aliases.json`: 58 reviewed seeds -> 31 approved (30 CIKs, local SEC XBRL submissions provenance), 16 pending (tickers, brands, common words), 11 rejected by automatic collision gates (Apple, Intel, Meta, Caterpillar, GE, GM, Ford, Alphabet, Coca-Cola, Wells Fargo, Disney). 0 official-name remaps over 13,177 names, 49/49 developer-authored probes, 0 false-positive CIKs, 0 changes on 1,932 DEV questions. NOT wired to the live path (Gate B, understanding.py, rules.py, concepts.py unchanged). Finding: the production gazetteer silently keeps one CIK for 41 shared exact names. Verdict: CONDITIONAL GO for B6 review (developer-reviewed list, developer-authored probes; needs a comparison-cue guard because an unrecognised second company leaves status resolved). Details: project_plan/GROUP3_SAFE_COMPANY_ALIASES.md.
+
+---
+
+## Group 3 Task 4.B6 - Safety-gated production routing integration (2026-10-25)
+
+concept_integration GO; company_collision_fix GO; comparison_guard GO; alias_promotion NO-GO (no independent adjudication or blind probes exist; resolver stays offline, /status company_alias_resolution=disabled); production_smoke PASS; Gate B preserved. Live changes: (1) gazetteer keeps every (name,cik) pair - 53 normalized names are shared by several CIKs and the old dict silently collapsed 41 exact strings; shared names are now scope_company_ambiguous on both routes; (2) new src/api/comparison_guard.py + ScopePolicy.precheck run after the input guard and before the XBRL/dense choice (comparison cues, multi-year, unrecognised coordinated entity such as "Compare Microsoft Corp and Apple") -> scope_multi_value_unsupported, plus the 10-K-only form refusal now covers XBRL; (3) B4 R2 concept matching (src/router/concepts.py) feeds the structured-XBRL route behind CONCEPT_MATCHING_R2 (default on; off = frozen rules), only upgrading no_known_concept_matched for exactly one resolved concept in FY2016-2020. Live smoke (real Qwen retriever + real XBRL index, fake provider, 19 requests): basic EPS, diluted EPS and contract revenue returned the exact tag/fiscal year/accession with zero retrieval; 9 refusals reached no lookup, retriever or provider. Finding: dense and XBRL fiscal-year coverage differ per company (Abbott XBRL FY2018 has no dense rows; sound filter returned zero rows, no unfiltered retry). DEV R2 is a development-set-informed repair (G1 CI lower bound 0.000). Tests: portable 2,698 passed / 39 deselected; non-generation 2,736 passed / 0 failed / 1 deselected. Details: project_plan/GROUP3_PRODUCTION_ROUTING_INTEGRATION.md, results/group3_b6_integration_review.json.

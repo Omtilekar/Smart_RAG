@@ -336,8 +336,9 @@ class _FakeStorage:
 
 def _patch_non_dense(monkeypatch):
     monkeypatch.setattr(deps_module, "get_generation_provider", lambda settings: object())
-    monkeypatch.setattr(deps_module, "get_registry", lambda: types.SimpleNamespace(supported_tags=lambda: ()))
-    monkeypatch.setattr(deps_module, "build_production_gazetteer", lambda con: object())
+    monkeypatch.setattr(deps_module, "get_registry",
+                        lambda: types.SimpleNamespace(supported_tags=lambda: (), tags={}))
+    monkeypatch.setattr(deps_module, "build_production_gazetteer", lambda con: CompanyGazetteer({}))
     monkeypatch.setattr(deps_module, "XbrlFactIndex", lambda con, tags: object())
     monkeypatch.setattr(deps_module.duckdb, "connect", lambda path, read_only=True: object())
     monkeypatch.setattr(deps_module, "resolve_device", lambda requested: "cpu")
@@ -379,6 +380,9 @@ def test_production_mode_loads_qwen_never_bge_and_reports_production_status(monk
     assert config["embedding_dimension"] == 1024
     assert config["dense_index_row_count"] == 10_487_096
     assert config["artifact_status"] == "production"
+    assert config["metadata_scope_routing"] == "enabled"
+    assert config["unscoped_dense_search"] == "refused"
+    assert deps.scope_policy.filtering_supported
     assert "dev_embedding_model" not in config and "dev_chunk_config_hash" not in config
     flat = repr(deps.status_snapshot())
     assert str(tmp_path) not in flat and "vector" not in flat.replace("vector_", "")

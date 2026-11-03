@@ -89,3 +89,31 @@ class StatusResponse(BaseModel):
     retrieval_cache: dict[str, bool | int | float | str] | None = None
     retrieval_security: RetrievalSecurityStatusResponse | None = None
     prompt_cache: dict[str, bool | int | float | str | None] | None = None
+
+
+class PrepareResponse(BaseModel):
+    """confirmed_scope_v1 preparation result: suggestions, bounded reasons, authoritative choices and - only for a complete plan - the
+    canonical task and its confirmation digest. Never carries retrieved data, paths, prompts or model output."""
+    status: str = Field(..., description="'needs_selection', 'ready' or 'rejected'.")
+    reasons: list[str] = Field(default_factory=list)
+    choices: dict = Field(default_factory=dict)
+    suggestions: dict = Field(default_factory=dict)
+    flags: list[str] = Field(default_factory=list)
+    plan: dict | None = None
+    canonical_task: dict | None = None
+    confirmation_digest: str | None = None
+    notice: str
+    contract_version: str
+    request_id: str
+
+
+class ExecuteResponse(QueryResponse):
+    """The six /query keys plus the accepted canonical task and the human-readable scope statement (shown above every answer)."""
+    accepted_task: dict | None = None
+    scope_statement: str | None = None
+
+
+class WorkbenchExecuteResponse(ExecuteResponse):
+    """B7u4 opt-in `workbench_v1` only: adds the finer response type. `status` stays 'answered'/'rejected'; `outcome_kind` is one of
+    answered | generation_failed | abstained | no_evidence | rejected. The legacy and confirmed_scope_v1 responses do not carry this key."""
+    outcome_kind: str

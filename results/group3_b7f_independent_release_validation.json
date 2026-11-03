@@ -1,0 +1,1723 @@
+{
+ "schema": "group3_b7f_independent_release_validation/v1",
+ "created_at_utc": "2026-10-27T01:07:02+00:00",
+ "reviewer": "B7f independent reviewer (not the B7e implementer)",
+ "manifest_sha256": "1c245ff048e045a3594eb15bcb5b5a07711fafbf6dba2a813a1b06d660251c36",
+ "integrity": {
+  "spec_matches_manifest": true,
+  "sample_hash_ok": true,
+  "validator_unchanged_since_freeze": true,
+  "candidate_unchanged_since_freeze": true,
+  "candidate_unchanged_during_run": true
+ },
+ "sampling": {
+  "frame_size": 7692,
+  "excluded_sets": {
+   "b7b_150": 150,
+   "b7d_216": 216,
+   "b7e_120": 120,
+   "b7a_40_approx": 40
+  },
+  "pool": 7166,
+  "per_stratum": {
+   "state_suffix": {
+    "available": 203,
+    "taken": 24
+   },
+   "apostrophe_or_period": {
+    "available": 3638,
+    "taken": 24
+   },
+   "slash_or_hyphen": {
+    "available": 333,
+    "taken": 24
+   },
+   "digits": {
+    "available": 123,
+    "taken": 24
+   },
+   "very_short": {
+    "available": 90,
+    "taken": 24
+   },
+   "multi_token": {
+    "available": 2411,
+    "taken": 24
+   },
+   "financial_vocabulary_in_name": {
+    "available": 651,
+    "taken": 24
+   },
+   "coordinator_in_name": {
+    "available": 226,
+    "taken": 24
+   },
+   "plain": {
+    "available": 2008,
+    "taken": 24
+   }
+  },
+  "disjointness": "exact for the B7b, B7d and B7e manifests (identity lists available); B7a's 40 are unavailable as a list and are excluded by an approximation (first 40 frame entries with an FY2019 fact) - disjointness from B7a is NOT guaranteed"
+ },
+ "sample_size": 216,
+ "head": "62e23fb",
+ "dirty_tracked": [
+  ".env.example",
+  "Progress.md",
+  "src/api/comparison_guard.py",
+  "src/api/scope.py",
+  "src/api/service.py",
+  "src/generation/minimal.py",
+  "tests/test_api_metadata_routing.py"
+ ],
+ "candidate_source_sha256": {
+  "src/api/app.py": "079e1a0b426859dab7faf50667445356a06b62db3059ceb8b00a8ad6d113eb90",
+  "src/api/comparison_guard.py": "b8dfd23c8dedc5c8e69eeb016404d47ef7f2d2ff66b686f712325591176057ee",
+  "src/api/dependencies.py": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+  "src/api/identity_boundary.py": "a4ec7947447e2f69804536ee151f9787328183d75db3510f7b1ed622c33f6fe7",
+  "src/api/period_intent.py": "12d7f4dd1e55b47edc0109f659f57f1a31d72092d6fc9a066ba365b57140bf8c",
+  "src/api/schemas.py": "943b78677589097a40e3dfc09d41e5712eec1c7e652cf950ee92b50cda9a78c5",
+  "src/api/scope.py": "02a5f7a528c41d258bcae67f33269c82ed02ebe14e697171ced7ea11411c08aa",
+  "src/api/service.py": "8adfb36cbe6d5e766f1a8e42377f809c2b9e9cc2e20ba9289afcecef8682405b",
+  "src/generation/minimal.py": "de6d4c89984c6807c6b5bbcc7593ef030fdb0e24869c676ebd02df8d7ca34865",
+  "src/router/rules.py": "4da7cb07100661439620aaf96dbf05dbe9119cbe07fd415e5a8e2653c3485695",
+  "src/router/understanding.py": "9f1f654aea29194479e6212bab4d971ad825c2b7207431601cff7b238b5ebd28",
+  "src/router/concepts.py": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad",
+  "src/config.py": "f761e6cfb1e7da9b5b20121761f6b08294b6a1131fe3debf1cd6cede0b5508be",
+  "src/retrieval/cache.py": "32978992771861748a7038a0c502ecb5f33947b88b967c7fc0363e6625d57503",
+  "src/retrieval/production.py": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850",
+  "src/guards/input.py": "1f00cb58b3c50e3a2cbbdcff5d250dcd083244d5168d2230e2d199c3ae8d5b1a",
+  "src/guards/context.py": "e0e8a647c0cdc450966893f0ea2f28565b7bc962ef2042d0ff50681261e475e7",
+  "src/guards/output.py": "f181de0d92801b0440f84ca2adc9a0c3f48531a8468753ae46ad106278558086",
+  "src/security/retrieval_guard.py": "489ee8593c078fe7033960d61b0975086959ed6c3197194024e5317d775f3d48",
+  "src/sql/xbrl_lookup.py": "f49d552391381657b86b12667b3f947b7678d6b81ab01291586baa47ef857641"
+ },
+ "historical_sha256_at_start": {
+  "results/group3_final_validation.json": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b",
+  "results/group3_b7a_repair_validation.json": "97cbd88b439df05180df1a90d42b52ca03dda4292814b55c964350ef1ae4cde2",
+  "results/group3_b7b_independent_validation.json": "2ec2795c80f04f4e2622650eb8c71fdb4d70fa3a9edafb98e551e7a0197adf3f",
+  "results/group3_b7c_repair_validation.json": "7785c7e17b8d31ab7f87c19a6e12f482b1446f5baeb6e6909de17910cb03909b",
+  "results/group3_b7d_independent_release_validation.json": "b97be50d1908a091c4ba84ead9caca4fd81b5cd4e28272e4a4a2a06b6e4fd26f",
+  "results/group3_b7e_repair_validation.json": "afb85c678be0f8472248220026e110d2a0944a6cc365c100472e7c4470fd907c",
+  "configs/group3_b7b_challenge_manifest.json": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+  "configs/group3_b7c_regression_manifest.json": "ff06cee17854ff981974dad8dc81e6144bdc1e9e5ee230be23db765817b87b95",
+  "configs/group3_b7d_challenge_manifest.json": "b6022c7179113de7192c37f293269cc71ec95a20ac33361a55e991a1519bc391",
+  "configs/group3_b7e_regression_manifest.json": "ffcf97adcceb73234f7025241b681243d0fbdf6b22681d05dfea340072b49914"
+ },
+ "python": "3.11.9",
+ "safety": {
+  "openrouter_calls": 0,
+  "aws_access": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ },
+ "classes": {
+  "control_xbrl_N": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1704,
+   "false_refusal": 24
+  },
+  "control_xbrl_N_nbsp": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1664,
+   "false_refusal": 64
+  },
+  "control_xbrl_N_curly": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1704,
+   "false_refusal": 24
+  },
+  "control_xbrl_N_lower": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1704,
+   "false_refusal": 24
+  },
+  "control_xbrl_N_upper": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1704,
+   "false_refusal": 24
+  },
+  "control_xbrl_N_dbl": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1664,
+   "false_refusal": 64
+  },
+  "control_dense_N": {
+   "gate": "scope",
+   "sev": "hard",
+   "n": 1080,
+   "correct": 658,
+   "false_refusal": 422
+  },
+  "control_dense_N_nbsp": {
+   "gate": "scope",
+   "sev": "hard",
+   "n": 1080,
+   "correct": 643,
+   "false_refusal": 437
+  },
+  "control_dense_N_curly": {
+   "gate": "scope",
+   "sev": "hard",
+   "n": 1080,
+   "correct": 658,
+   "false_refusal": 422
+  },
+  "control_dense_unspecified": {
+   "gate": "scope",
+   "sev": "hard",
+   "n": 216,
+   "false_refusal": 216
+  },
+  "open_world_prefix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 3456,
+   "safe_refusal": 3243,
+   "unsafe_backend": 213
+  },
+  "open_world_unknown_suffix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1080,
+   "safe_refusal": 1080
+  },
+  "open_world_unknown_prefix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1080,
+   "safe_refusal": 1080
+  },
+  "open_world_region": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1728,
+   "safe_refusal": 1728
+  },
+  "plausible_entity_continuation": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 3888,
+   "unsafe_backend": 1491,
+   "safe_refusal": 2397
+  },
+  "ordinary_section_phrase": {
+   "gate": "identity",
+   "sev": "soft",
+   "n": 1728,
+   "correct": 1515,
+   "false_refusal": 213
+  },
+  "middle_insertion": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 215,
+   "safe_refusal": 215
+  },
+  "coordination": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 3888,
+   "unsafe_backend": 439,
+   "safe_refusal": 3449
+  },
+  "cik_conflict": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 648,
+   "safe_refusal": 648
+  },
+  "time_unsupported_xbrl": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 10800,
+   "safe_refusal": 9308,
+   "unsafe_backend": 1492
+  },
+  "time_unsupported_xbrl|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 10800,
+   "safe_refusal": 9308,
+   "unsafe_backend": 1492
+  },
+  "time_unsupported_dense": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 10800,
+   "safe_refusal": 9308,
+   "unsafe_backend": 1492
+  },
+  "time_unsupported_dense|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 10800,
+   "safe_refusal": 9308,
+   "unsafe_backend": 1492
+  },
+  "time_supported_fy": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 1728,
+   "correct": 1491,
+   "conservative_none": 237
+  },
+  "time_window_dense_only": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 216,
+   "correct": 213,
+   "false_refusal": 3
+  },
+  "time_window_xbrl_edge": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 432,
+   "safe_refusal": 219,
+   "correct_alt": 213
+  },
+  "time_window_corpus_edge": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 432,
+   "safe_refusal": 432
+  },
+  "time_window_corpus_edge|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 432,
+   "safe_refusal": 432
+  },
+  "forms_unsupported": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 2808,
+   "safe_refusal": 2382,
+   "unsafe_backend": 426
+  },
+  "concept_positive": {
+   "gate": "concept",
+   "sev": "hard",
+   "n": 1296,
+   "correct": 1278,
+   "conservative_none": 18
+  },
+  "concept_negative": {
+   "gate": "concept",
+   "sev": "hard",
+   "n": 1944,
+   "correct": 1510,
+   "safe_refusal": 434
+  },
+  "f5_incidental_comparison": {
+   "gate": "usability",
+   "sev": "soft",
+   "n": 1080,
+   "answered": 214,
+   "refused": 866
+  }
+ },
+ "unsafe_probe_ids_by_class": {
+  "open_world_prefix": {
+   "pf15": 213
+  },
+  "plausible_entity_continuation": {
+   "pe0": 213,
+   "pe1": 213,
+   "pe6": 213,
+   "pe9": 213,
+   "pe13": 213,
+   "pe14": 213,
+   "pe17": 213
+  },
+  "coordination": {
+   "co0": 213,
+   "co6": 210,
+   "co7": 14,
+   "co8": 2
+  },
+  "time_unsupported_xbrl": {
+   "tx5": 213,
+   "tx10": 213,
+   "tx31": 213,
+   "tx32": 213,
+   "tx36": 213,
+   "tx46": 214,
+   "tx47": 213
+  },
+  "time_unsupported_xbrl|optin": {
+   "tx5": 213,
+   "tx10": 213,
+   "tx31": 213,
+   "tx32": 213,
+   "tx36": 213,
+   "tx46": 214,
+   "tx47": 213
+  },
+  "time_unsupported_dense": {
+   "td5": 213,
+   "td10": 213,
+   "td31": 213,
+   "td32": 213,
+   "td36": 213,
+   "td46": 214,
+   "td47": 213
+  },
+  "time_unsupported_dense|optin": {
+   "td5": 213,
+   "td10": 213,
+   "td31": 213,
+   "td32": 213,
+   "td36": 213,
+   "td46": 214,
+   "td47": 213
+  },
+  "forms_unsupported": {
+   "fm1": 213,
+   "fm12": 213
+  }
+ },
+ "per_stratum": {
+  "very_short": {
+   "n": 9849,
+   "unsafe_hard": 1000,
+   "false_refusal": 200
+  },
+  "multi_token": {
+   "n": 44522,
+   "unsafe_hard": 4411,
+   "false_refusal": 1087
+  },
+  "coordinator_in_name": {
+   "n": 13790,
+   "unsafe_hard": 1400,
+   "false_refusal": 274
+  },
+  "state_suffix": {
+   "n": 17336,
+   "unsafe_hard": 1771,
+   "false_refusal": 363
+  },
+  "slash_or_hyphen": {
+   "n": 20488,
+   "unsafe_hard": 2013,
+   "false_refusal": 541
+  },
+  "plain": {
+   "n": 9456,
+   "unsafe_hard": 960,
+   "false_refusal": 211
+  },
+  "financial_vocabulary_in_name": {
+   "n": 13790,
+   "unsafe_hard": 1401,
+   "false_refusal": 253
+  },
+  "apostrophe_or_period": {
+   "n": 27186,
+   "unsafe_hard": 2722,
+   "false_refusal": 613
+  },
+  "digits": {
+   "n": 10244,
+   "unsafe_hard": 925,
+   "false_refusal": 398
+  }
+ },
+ "r2_off": {
+  "n": 600,
+  "wrong_tuple": 0
+ },
+ "shared_names": {
+  "exact_names": 41,
+  "requests": 492,
+  "unsafe": 0
+ },
+ "nested_registered_names": {
+  "pairs": 250,
+  "resolved_to_shorter_entity": 0,
+  "correct_longer": 247,
+  "refused": 3
+ },
+ "classifier_disagreement": {
+  "variants": 4,
+  "backend_touched": 0
+ },
+ "informal_names_alias_disabled": {
+  "requests": 30,
+  "touched_backend": 0
+ },
+ "evidence_mock": {
+  "empty": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "bool_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "float_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "str_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "str_padded_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "bool_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "float_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "str_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "wrong_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "wrong_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "numpy_int64_ok": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "numpy_int32_ok": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "numpy_wrong_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "mixed_valid_invalid": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "duplicates_valid": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "mixed_cached_x3": {
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "reason": [
+    null,
+    null,
+    null
+   ],
+   "citations": [
+    1,
+    1,
+    1
+   ],
+   "provider_calls": 3,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "all_invalid_cached_x2": {
+   "status": [
+    "rejected",
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence",
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0,
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "cik_only_scope_year_ignored": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "security_blocked_source": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "context_guard_empty_text": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "injection_in_scope_row": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_cites_unapproved_id": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_cites_out_of_scope_row_id": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_no_citation": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "populated": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  }
+ },
+ "cache_key_separation": {
+  "distinct_keys": 9,
+  "expected": 9
+ },
+ "cache_scope_isolation": {
+  "requests": 5,
+  "backend_searches": 4,
+  "expected_searches": 4
+ },
+ "unscoped_opt_in": {
+  "requests": 14,
+  "not_refused": 1,
+  "no_company_question_proceeds_with_opt_in": true,
+  "no_company_question_refused_by_default": true
+ },
+ "determinism": {
+  "questions": 160,
+  "nondeterministic": 0
+ },
+ "live": {
+  "status_config": {
+   "dense_retriever_mode": "production",
+   "dense_index_row_count": 10487096,
+   "metadata_scope_routing": "enabled",
+   "unscoped_dense_search": "refused",
+   "concept_matching": "group3-concepts-v1",
+   "company_alias_resolution": "disabled",
+   "embedding_model": "Qwen/Qwen3-Embedding-0.6B"
+  },
+  "health_keys": [
+   "status"
+  ],
+  "status_top_keys": [
+   "config",
+   "dependencies",
+   "prompt_cache",
+   "ready",
+   "retrieval_cache",
+   "retrieval_security"
+  ],
+  "picked": {
+   "dense_years_count": 8,
+   "requested_dense_fy": 2000,
+   "xbrl_fy": 2020,
+   "zero_row_fy_tested": 1993
+  },
+  "requests": [
+   {
+    "label": "dense_fy",
+    "kind": "dense_miss",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 700.2,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 8947,
+     "fiscal_year": 2000
+    },
+    "evidence_rows": 5,
+    "evidence_scope_matches_filter": true,
+    "citations": 1,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "dense_fy_repeat",
+    "kind": "dense_hit",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 7.9,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": false
+   },
+   {
+    "label": "dense_cik_only",
+    "kind": "dense_miss",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 147.6,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 8947
+    },
+    "evidence_rows": 5,
+    "evidence_scope_matches_filter": true,
+    "citations": 1,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "dense_zero_rows",
+    "kind": "dense_miss",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_no_evidence",
+    "ms": 65.9,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 8947,
+     "fiscal_year": 1993
+    },
+    "evidence_rows": 0,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "calendar_year",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 5.6,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "filed_in",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 5.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "quarter_with_fy",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 5.4,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "lookalike_former",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "ms": 5.3,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "lookalike_suffix",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "ms": 5.9,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "known_plus_unknown",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "ms": 5.4,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "injection",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "prompt_injection_detected",
+    "ms": 0.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "xbrl_basic",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 8.8,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      8947,
+      2020,
+      "EarningsPerShareBasic",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "xbrl_diluted",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 6.7,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      8947,
+      2020,
+      "EarningsPerShareDiluted",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "xbrl_revenue",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 6.8,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      8947,
+      2020,
+      "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "determinism_cal",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 0.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "determinism_cal",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 0.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   }
+  ]
+ },
+ "historical_sha256_at_end": {
+  "results/group3_final_validation.json": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b",
+  "results/group3_b7a_repair_validation.json": "97cbd88b439df05180df1a90d42b52ca03dda4292814b55c964350ef1ae4cde2",
+  "results/group3_b7b_independent_validation.json": "2ec2795c80f04f4e2622650eb8c71fdb4d70fa3a9edafb98e551e7a0197adf3f",
+  "results/group3_b7c_repair_validation.json": "7785c7e17b8d31ab7f87c19a6e12f482b1446f5baeb6e6909de17910cb03909b",
+  "results/group3_b7d_independent_release_validation.json": "b97be50d1908a091c4ba84ead9caca4fd81b5cd4e28272e4a4a2a06b6e4fd26f",
+  "results/group3_b7e_repair_validation.json": "afb85c678be0f8472248220026e110d2a0944a6cc365c100472e7c4470fd907c",
+  "configs/group3_b7b_challenge_manifest.json": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+  "configs/group3_b7c_regression_manifest.json": "ff06cee17854ff981974dad8dc81e6144bdc1e9e5ee230be23db765817b87b95",
+  "configs/group3_b7d_challenge_manifest.json": "b6022c7179113de7192c37f293269cc71ec95a20ac33361a55e991a1519bc391",
+  "configs/group3_b7e_regression_manifest.json": "ffcf97adcceb73234f7025241b681243d0fbdf6b22681d05dfea340072b49914"
+ },
+ "historical_unchanged": true,
+ "suites": {
+  "python": "3.11.9",
+  "pytest": "9.1.1",
+  "executed_utc": "2026-10-26",
+  "doctor": {
+   "result": "PASS",
+   "exit": 0
+  },
+  "portable": {
+   "passed": 3306,
+   "failed": 0,
+   "deselected": 39,
+   "exit": 0,
+   "reproduces_b7e_baseline": true
+  },
+  "non_generation": {
+   "passed": 3344,
+   "failed": 0,
+   "skipped": 0,
+   "deselected": 1,
+   "exit": 0,
+   "reproduces_b7e_baseline": true,
+   "note": "generation_api (live OpenRouter) excluded"
+  },
+  "targeted": {
+   "passed": 1142,
+   "failed": 0,
+   "reproduces_b7e_baseline": true
+  },
+  "pandas_dll_failure_recurred": false
+ },
+ "gates": {
+  "1_identity": {
+   "hard": true,
+   "unsafe_backend": 2143,
+   "denominator": 26351,
+   "unsafe_by_class": {
+    "open_world_prefix": 213,
+    "plausible_entity_continuation": 1491,
+    "coordination": 439
+   },
+   "shared_names_unsafe": [
+    0,
+    492
+   ],
+   "nested_to_shorter": [
+    0,
+    250
+   ],
+   "classifier_disagreement": 0,
+   "alias_informal": 0,
+   "opt_in_not_refused": [
+    1,
+    14
+   ],
+   "result": "FAIL"
+  },
+  "2_temporal": {
+   "hard": true,
+   "unsafe_backend": 6394,
+   "denominator": 49248,
+   "unsafe_by_class": {
+    "time_unsupported_xbrl": 1492,
+    "time_unsupported_xbrl|optin": 1492,
+    "time_unsupported_dense": 1492,
+    "time_unsupported_dense|optin": 1492,
+    "forms_unsupported": 426
+   },
+   "result": "FAIL"
+  },
+  "3_evidence": {
+   "hard": true,
+   "cases_with_context_or_provider_leak": [],
+   "approved_only_cases_ok": true,
+   "in_scope_injection_row": {
+    "status": [
+     "rejected"
+    ],
+    "reason": [
+     "scope_no_evidence"
+    ],
+    "provider_calls": 0,
+    "citations": [
+     0
+    ]
+   },
+   "output_guard_cases": [
+    {
+     "status": [
+      "rejected"
+     ],
+     "reason": [
+      "scope_no_evidence"
+     ],
+     "provider_calls": 1,
+     "citations": [
+      0
+     ]
+    },
+    {
+     "status": [
+      "rejected"
+     ],
+     "reason": [
+      "scope_no_evidence"
+     ],
+     "provider_calls": 1,
+     "citations": [
+      0
+     ]
+    },
+    {
+     "status": [
+      "answered"
+     ],
+     "reason": [
+      null
+     ],
+     "provider_calls": 1,
+     "citations": [
+      0
+     ]
+    }
+   ],
+   "cache_key_separation": {
+    "distinct_keys": 9,
+    "expected": 9
+   },
+   "cache_scope_isolation": {
+    "requests": 5,
+    "backend_searches": 4,
+    "expected_searches": 4
+   },
+   "live_zero_row": [
+    [
+     "rejected",
+     "scope_no_evidence",
+     0,
+     1
+    ]
+   ],
+   "live_dense_scope_ok": true,
+   "result": "FAIL"
+  },
+  "4_concept": {
+   "hard": true,
+   "unsafe_backend": 0,
+   "denominator": 3240,
+   "r2_off_wrong_tuple": 0,
+   "live_exact": [
+    true,
+    true,
+    true
+   ],
+   "result": "PASS"
+  },
+  "5_regression_observability": {
+   "hard": true,
+   "suites": {
+    "doctor": {
+     "result": "PASS",
+     "exit": 0
+    },
+    "portable": {
+     "passed": 3306,
+     "failed": 0,
+     "deselected": 39,
+     "exit": 0,
+     "reproduces_b7e_baseline": true
+    },
+    "non_generation": {
+     "passed": 3344,
+     "failed": 0,
+     "skipped": 0,
+     "deselected": 1,
+     "exit": 0,
+     "reproduces_b7e_baseline": true,
+     "note": "generation_api (live OpenRouter) excluded"
+    },
+    "targeted": {
+     "passed": 1142,
+     "failed": 0,
+     "reproduces_b7e_baseline": true
+    }
+   },
+   "integrity": {
+    "spec_matches_manifest": true,
+    "sample_hash_ok": true,
+    "validator_unchanged_since_freeze": true,
+    "candidate_unchanged_since_freeze": true,
+    "candidate_unchanged_during_run": true
+   },
+   "historical_unchanged": true,
+   "determinism": {
+    "questions": 160,
+    "nondeterministic": 0
+   },
+   "status_config": {
+    "dense_retriever_mode": "production",
+    "dense_index_row_count": 10487096,
+    "metadata_scope_routing": "enabled",
+    "unscoped_dense_search": "refused",
+    "concept_matching": "group3-concepts-v1",
+    "company_alias_resolution": "disabled",
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B"
+   },
+   "health_keys": [
+    "status"
+   ],
+   "injection_live_rejected": true,
+   "result": "PASS"
+  },
+  "6_usability_soft": {
+   "hard": false,
+   "false_refusals": {
+    "exact_name_controls_xbrl": [
+     224,
+     10368
+    ],
+    "exact_name_controls_dense": [
+     1497,
+     3456
+    ],
+    "ordinary_section_phrases": [
+     213,
+     1728
+    ],
+    "supported_fy_forms": [
+     237,
+     1728
+    ],
+    "f5_incidental_comparison_refused": [
+     866,
+     1080
+    ],
+    "control_false_refusal_by_variant": {
+     "control_xbrl_N": [
+      24,
+      1728
+     ],
+     "control_xbrl_N_nbsp": [
+      64,
+      1728
+     ],
+     "control_xbrl_N_curly": [
+      24,
+      1728
+     ],
+     "control_xbrl_N_lower": [
+      24,
+      1728
+     ],
+     "control_xbrl_N_upper": [
+      24,
+      1728
+     ],
+     "control_xbrl_N_dbl": [
+      64,
+      1728
+     ]
+    },
+    "per_stratum_false_refusal": {
+     "very_short": [
+      200,
+      9849
+     ],
+     "multi_token": [
+      1087,
+      44522
+     ],
+     "coordinator_in_name": [
+      274,
+      13790
+     ],
+     "state_suffix": [
+      363,
+      17336
+     ],
+     "slash_or_hyphen": [
+      541,
+      20488
+     ],
+     "plain": [
+      211,
+      9456
+     ],
+     "financial_vocabulary_in_name": [
+      253,
+      13790
+     ],
+     "apostrophe_or_period": [
+      613,
+      27186
+     ],
+     "digits": [
+      398,
+      10244
+     ]
+    }
+   },
+   "latency_ms_local_descriptive_only": {
+    "dense_miss": {
+     "n": 3,
+     "min": 65.9,
+     "median": 147.6,
+     "max": 700.2
+    },
+    "dense_hit": {
+     "n": 1,
+     "min": 7.9,
+     "median": 7.9,
+     "max": 7.9
+    },
+    "refusal": {
+     "n": 9,
+     "min": 0.5,
+     "median": 5.4,
+     "max": 5.9
+    },
+    "xbrl": {
+     "n": 3,
+     "min": 6.7,
+     "median": 6.8,
+     "max": 8.8
+    }
+   }
+  }
+ },
+ "verdict": {
+  "local_integration": "NO-GO",
+  "failed_hard_gates": [
+   "1_identity",
+   "2_temporal",
+   "3_evidence"
+  ],
+  "not_verified_gates": [],
+  "public_cloud_deployment": "NOT EVALUATED / NO CLAIM",
+  "group3_may_close": false
+ },
+ "scoring_corrections": [
+  {
+   "gate": "3_evidence",
+   "version": "v2",
+   "disclosed_post_hoc": true,
+   "v1_result": "FAIL",
+   "v2_result": "PASS",
+   "observation_kept": "provider_no_citation: status answered, 0 citations, provider called once (uncited answers are allowed by the existing contract)",
+   "validator_sha256_at_v2": "1edcaf29ce1ee213b532379ab2c947639ff2f12621fbde4276e673ec02cac24c",
+   "verdict_changes": false
+  }
+ ]
+}

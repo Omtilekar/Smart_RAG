@@ -34,31 +34,38 @@ decisions"). So only two routes are wired here:
        path Task 1.6/1.7 established, already carrying Task 4.8/4.9's
        context/output guards internally.
 
-Guard-rejection status: only Task 4.7's input guard (run directly here,
-before routing) produces `status="rejected"`. A context/output-guard-
-triggered abstention inside the dense route is NOT re-labeled
-"rejected" - `MinimalGenerator.answer()`'s frozen public contract already
-represents that as an ordinary `GenerationResult` (an abstention-shaped
-answer with empty citations), and this facade does not reach into its
-non-public `_answer_with_diagnostics()` to invent a second exposure of
-internal guard mechanics ("do not add new guard behavior merely because
-an HTTP API now exists").
+Input security and authoritative scope decisions precede both routes.
+A single resolved company supplies domain context for narrative questions.
+Empty evidence and context/output guard abstentions produce `rejected`;
+an output rejection happens after generation and still counts a provider call.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass
+import numbers
 
-from src.api.scope import ACTION_REFUSE, ScopePolicy
+from src.api.scope import ACTION_REFUSE, REASON_COMPANY_AMBIGUOUS, REASON_COMPANY_REQUIRED, ScopePolicy
+from src.generation.minimal import (
+    CONTEXT_GUARD_ABSTENTION_MESSAGE, GENERATION_FAILURE_ABSTENTION_MESSAGE, NO_EVIDENCE_ABSTENTION_MESSAGE, OUTPUT_GUARD_ABSTENTION_MESSAGE,
+)
 from src.guards.input import check_input
-from src.guards.output import check_structured_numeric_output
+from src.guards.output import (
+    WORKBENCH_OUTCOME_ABSTAINED, WORKBENCH_OUTCOME_GENERATION_FAILED, check_structured_numeric_output, classify_workbench_dense_answer,
+)
 from src.eval.truth_contract import SUPPORTED_FISCAL_YEAR_MAX, SUPPORTED_FISCAL_YEAR_MIN
 from src.router.concepts import ConceptResolver, rules_with_concept_matching
 from src.router.rules import CompanyGazetteer, classify_intent
+from src.router.understanding import normalize_query
 from src.sql.xbrl_lookup import XbrlFactIndex
 
 ROUTE_DENSE = "dense"
 ROUTE_STRUCTURED_XBRL = "structured_xbrl"
+# Task 4.B7a: a valid scope that matched no approved evidence (distinct from the pre-retrieval scope refusals).
+REASON_NO_EVIDENCE = "scope_no_evidence"
+REASON_GENERATION_FAILED = "generation_failed"          # B7n: provider called, no usable final answer (post-provider; additive)
+REASON_ANSWER_UNCITED = "answer_uncited"                # B7u4 workbench policy only: usable prose with zero citations is an abstention, never a sourced answer
+OUTPUT_POLICY_DEFAULT, OUTPUT_POLICY_WORKBENCH = "default", "workbench_v1"
 
 
 @dataclass(frozen=True)
@@ -81,7 +88,8 @@ def _resolved_single_cik_and_year(decision) -> tuple[int, int] | None:
 
 def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, registry,
                                 xbrl_index: XbrlFactIndex,
-                                concept_resolver: ConceptResolver | None = None) -> QueryOutcome | None:
+                                concept_resolver: ConceptResolver | None = None,
+                                understanding=None) -> QueryOutcome | None:
     """Returns a QueryOutcome if the structured route fully resolved and
     passed its provenance guard; None if the caller should fall back to
     the dense route (incomplete routing signal, fact not found/ambiguous/
@@ -89,6 +97,17 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
     is never expected with real eligible facts per Task 2.1/2.2's truth
     contract, but is never silently trusted either)."""
     decision = classify_intent(question, gazetteer=gazetteer, registry=registry)
+    if understanding is not None:
+        # B7a: the word-bounded, collision-aware extractor is the ONLY identity authority. The frozen
+        # classifier's substring company match is a disagreeing witness: if it saw a company the
+        # extractor did not confirm, fail closed BEFORE any lookup (never trust either alone).
+        classified, authoritative = set(decision.resolved_ciks), set(understanding.resolved_ciks)
+        if classified and classified != authoritative:
+            return QueryOutcome(
+                status="rejected", answer=None, citations=[], route=None,
+                reason_code=REASON_COMPANY_AMBIGUOUS if authoritative else REASON_COMPANY_REQUIRED,
+                scope="refused_identity_disagreement",
+            )
     intent, concept, r2_used = decision.intent, decision.concept, False
     if concept_resolver is not None:
         # B6: B4's R2 may only upgrade a `no_known_concept_matched` verdict, and only for exactly
@@ -99,11 +118,29 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
         r2_used = (intent, concept) != (decision.intent, decision.concept)
     if intent != "xbrl_fact" or concept is None:
         return None
-    resolved = _resolved_single_cik_and_year(decision)
-    if resolved is None:
-        return None
-    cik, fiscal_year = resolved
+    if understanding is not None:
+        # B7a: company AND period come from the authoritative extractor. Only one explicit fiscal year
+        # inside the XBRL window qualifies; calendar / filing / bare years are never promoted to a FY.
+        fys = understanding.fiscal_years
+        if (len(understanding.resolved_ciks) != 1 or len(fys) != 1 or understanding.filing_years
+                or understanding.unqualified_years or not (SUPPORTED_FISCAL_YEAR_MIN <= fys[0] <= SUPPORTED_FISCAL_YEAR_MAX)
+                or not set(decision.fiscal_years) <= {fys[0]}):
+            return None
+        cik, fiscal_year = understanding.resolved_ciks[0], fys[0]
+    else:
+        resolved = _resolved_single_cik_and_year(decision)
+        if resolved is None:
+            return None
+        cik, fiscal_year = resolved
 
+    return _structured_fact_outcome(xbrl_index, cik=cik, fiscal_year=fiscal_year, concept=concept,
+                                    scope="structured_xbrl_concept_r2" if r2_used else "structured_xbrl")
+
+
+def _structured_fact_outcome(xbrl_index, *, cik: int, fiscal_year: int, concept: str, scope: str) -> QueryOutcome | None:
+    """The one exact-tuple lookup used by the legacy router and by confirmed_scope_v1: a single frozen-eligibility lookup for
+    EXACTLY (cik, fiscal_year, tag), the provenance guard, and a check that the returned tuple is the requested one.
+    None = not found / ambiguous / unsupported / provenance guard denied (the caller decides what that means)."""
     result = xbrl_index.lookup(cik=cik, fiscal_year=fiscal_year, tag=concept)
     if result.outcome != "found":
         return None
@@ -111,6 +148,10 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
     guard = check_structured_numeric_output(result)
     if not guard.allowed:
         return None
+    if (any(isinstance(v, bool) or not isinstance(v, numbers.Integral) for v in (result.cik, result.fiscal_year))
+            or (result.cik, result.fiscal_year, result.tag) != (cik, fiscal_year, concept)):
+        return QueryOutcome(status="rejected", answer=None, citations=[], route=None,
+                            reason_code=REASON_NO_EVIDENCE, scope="structured_scope_mismatch")
 
     answer = (
         f"{concept} for {result.company} (CIK {result.cik}), "
@@ -118,8 +159,7 @@ def _try_structured_xbrl_route(question: str, *, gazetteer: CompanyGazetteer, re
     )
     return QueryOutcome(
         status="answered", answer=answer, citations=[result.adsh],
-        route=ROUTE_STRUCTURED_XBRL, reason_code=None,
-        scope="structured_xbrl_concept_r2" if r2_used else "structured_xbrl",
+        route=ROUTE_STRUCTURED_XBRL, reason_code=None, scope=scope,
     )
 
 
@@ -134,11 +174,14 @@ def handle_query(question, *, max_length: int, generator, gazetteer: CompanyGaze
     everything expensive is deferred to the already-existing components
     passed in."""
     guard_decision = check_input(question, max_length=max_length)
-    if not guard_decision.allowed:
+    if not guard_decision.allowed and guard_decision.reason_code != "out_of_scope":
         return QueryOutcome(
             status="rejected", answer=None, citations=[], route=None,
             reason_code=guard_decision.reason_code,
         )
+
+    # Structural/security checks see the original length and controls; every language check uses the same visible spelling.
+    question = normalize_query(question)
 
     # B6: ambiguity / comparison / multi-entity refusals precede BOTH routes, so the structured
     # route can never answer half of a comparison or pick a CIK for a shared company name.
@@ -150,9 +193,17 @@ def handle_query(question, *, max_length: int, generator, gazetteer: CompanyGaze
                 reason_code=early.reason_code, scope=early.label,
             )
 
+    authoritative = scope_policy.understanding(question) if scope_policy is not None else None
+    # An authoritative company is itself SEC-domain context for narrative questions (employees, properties, history, ...).
+    # Only the loose domain screen is deferred; injection, advice, PII and scope refusals above are unconditional.
+    if not guard_decision.allowed and (authoritative is None or len(authoritative.resolved_ciks) != 1):
+        return QueryOutcome(
+            status="rejected", answer=None, citations=[], route=None,
+            reason_code=guard_decision.reason_code,
+        )
     structured_outcome = _try_structured_xbrl_route(
         question, gazetteer=gazetteer, registry=registry, xbrl_index=xbrl_index,
-        concept_resolver=concept_resolver,
+        concept_resolver=concept_resolver, understanding=authoritative,
     )
     if structured_outcome is not None:
         return structured_outcome
@@ -172,14 +223,83 @@ def handle_query(question, *, max_length: int, generator, gazetteer: CompanyGaze
             status="rejected", answer=None, citations=[], route=None,
             reason_code=scope.reason_code, scope=scope.label,
         )
-    if scope.filters:
+    if scope.filters or scope_policy.filtering_supported:
         result = generator.answer(question, retrieval_filters=scope.filters)
     else:
         result = generator.answer(question)
+    if result.answer == GENERATION_FAILURE_ABSTENTION_MESSAGE and not result.citations:
+        # B7n: the provider was called but returned no usable answer (empty / contentless / malformed): a post-provider failure,
+        # reported as its own reason - never `answered`, never `scope_no_evidence`.
+        return QueryOutcome(
+            status="rejected", answer=None, citations=[], route=None,
+            reason_code=REASON_GENERATION_FAILED, scope="generation_failed",
+        )
+    if result.answer == OUTPUT_GUARD_ABSTENTION_MESSAGE and not result.citations:
+        # B7e: the output guard rejected the generated text AFTER the provider was called (so provider calls == 1, not 0).
+        # Never an `answered` response carrying refusal text; the blocked text itself is never returned.
+        return QueryOutcome(
+            status="rejected", answer=None, citations=[], route=None,
+            reason_code=REASON_NO_EVIDENCE, scope="output_guard_rejected",
+        )
+    if result.answer in (NO_EVIDENCE_ABSTENTION_MESSAGE, CONTEXT_GUARD_ABSTENTION_MESSAGE) and not result.citations:
+        # B7a/B7c: no APPROVED evidence for the (sound) scope - the search matched nothing, or the retrieval-security /
+        # context guard removed every candidate. Deterministic rejection: no provider call happened, no widened retry.
+        return QueryOutcome(
+            status="rejected", answer=None, citations=[], route=None,
+            reason_code=REASON_NO_EVIDENCE, scope="no_evidence_for_scope",
+        )
     return QueryOutcome(
         status="answered", answer=result.answer, citations=list(result.citations),
         route=ROUTE_DENSE, reason_code=None, scope=scope.label,
     )
 
 
-__all__ = ["QueryOutcome", "ROUTE_DENSE", "ROUTE_STRUCTURED_XBRL", "handle_query"]
+def workbench_outcome_kind(outcome: QueryOutcome) -> str:
+    """B7u4 response type for the opt-in workbench: answered | generation_failed | abstained | no_evidence | rejected. Derived only from the outcome, never from text."""
+    if outcome.status == "answered":
+        return "answered"
+    return {REASON_GENERATION_FAILED: "generation_failed", REASON_ANSWER_UNCITED: "abstained", REASON_NO_EVIDENCE: "no_evidence"}.get(outcome.reason_code, "rejected")
+
+
+def _dense_outcome(result, *, scope: str, output_policy: str = OUTPUT_POLICY_DEFAULT) -> QueryOutcome:
+    """Map the generator's abstentions to the documented rejections (shared by the legacy and confirmed paths). `output_policy="workbench_v1"` (opt-in only)
+    additionally refuses a final answer with no useful content (generation_failed) or no citation (abstained)."""
+    if result.answer == GENERATION_FAILURE_ABSTENTION_MESSAGE and not result.citations:
+        return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_GENERATION_FAILED, scope="generation_failed")
+    if result.answer == OUTPUT_GUARD_ABSTENTION_MESSAGE and not result.citations:
+        return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_NO_EVIDENCE, scope="output_guard_rejected")
+    if result.answer in (NO_EVIDENCE_ABSTENTION_MESSAGE, CONTEXT_GUARD_ABSTENTION_MESSAGE) and not result.citations:
+        return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_NO_EVIDENCE, scope="no_evidence_for_scope")
+    if output_policy == OUTPUT_POLICY_WORKBENCH:
+        kind = classify_workbench_dense_answer(result.answer, result.citations)
+        if kind == WORKBENCH_OUTCOME_GENERATION_FAILED:
+            return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_GENERATION_FAILED, scope="generation_failed")
+        if kind == WORKBENCH_OUTCOME_ABSTAINED:
+            return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_ANSWER_UNCITED, scope="workbench_uncited")
+    return QueryOutcome(status="answered", answer=result.answer, citations=list(result.citations), route=ROUTE_DENSE, reason_code=None, scope=scope)
+
+
+def execute_authorized(authorized, *, generator, xbrl_index, corpus_years: tuple[int, int], output_policy: str = OUTPUT_POLICY_DEFAULT) -> QueryOutcome:
+    """confirmed_scope_v1 execution. `authorized` is a server-minted AuthorizedQuery (validated CIK / period / form / task); nothing here
+    re-reads prose, consults the classifier, falls back across routes or widens a scope. The caller has already established that a
+    filtering-capable production executor is present."""
+    from src.api.query_contract import TASK_NARRATIVE, TASK_XBRL, is_authorized, render_task
+    if not is_authorized(authorized):
+        raise PermissionError("execute_authorized requires an AuthorizedQuery minted by ContractEngine.authorize")
+    if authorized.task_kind == TASK_XBRL:
+        outcome = _structured_fact_outcome(xbrl_index, cik=authorized.cik, fiscal_year=authorized.fiscal_year, concept=authorized.tag, scope="confirmed_structured_xbrl")
+        if outcome is not None:
+            return outcome
+        # an explicit fact task never falls back to dense retrieval; the user may separately prepare a narrative task
+        return QueryOutcome(status="rejected", answer=None, citations=[], route=None, reason_code=REASON_NO_EVIDENCE, scope="confirmed_structured_fact_not_found")
+    if authorized.task_kind != TASK_NARRATIVE:
+        raise ValueError("unknown task kind")
+    filters = {"cik": authorized.cik}
+    if authorized.period_mode == "fiscal_year":
+        filters["fiscal_year"] = authorized.fiscal_year
+    result = generator.answer(render_task(authorized), retrieval_filters=filters, evidence_year_window=corpus_years)
+    return _dense_outcome(result, scope="confirmed_narrative_" + authorized.period_mode, output_policy=output_policy)
+
+
+__all__ = ["QueryOutcome", "execute_authorized", "ROUTE_DENSE", "ROUTE_STRUCTURED_XBRL", "REASON_NO_EVIDENCE", "REASON_ANSWER_UNCITED", "OUTPUT_POLICY_DEFAULT", "OUTPUT_POLICY_WORKBENCH",
+           "workbench_outcome_kind", "handle_query"]

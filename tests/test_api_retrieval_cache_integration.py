@@ -123,9 +123,14 @@ def test_dependency_wired_cache_hits_skip_dense_retrieval_but_not_generation(mon
     monkeypatch.setattr(deps_module, "build_production_gazetteer", lambda con: CompanyGazetteer({}))
     monkeypatch.setattr(deps_module, "XbrlFactIndex", lambda con, tags: _FakeXbrlIndex())
 
-    with TestClient(create_app(settings=_settings())) as client:
-        first = client.post("/query", json={"question": "What was the company's total revenue?"})
-        second = client.post("/query", json={"question": "What was the company's total revenue?"})
+    # B7u3a: this is a deployment-like path (real factory + lifespan + HTTP /query), so it runs THROUGH the enforced local request boundary: a loopback
+    # client mints a session and sends it. (B7u3 had bypassed the boundary here with request_boundary="off"; that is now refused for this path.)
+    # Every cache/provider assertion below is the original one, unchanged.
+    with TestClient(create_app(settings=_settings()), base_url="http://127.0.0.1:8000", client=("127.0.0.1", 50000)) as client:
+        token = client.post("/session").json()["token"]
+        auth = {"X-Session-Token": token}
+        first = client.post("/query", json={"question": "What was the company's total revenue?"}, headers=auth)
+        second = client.post("/query", json={"question": "What was the company's total revenue?"}, headers=auth)
         status = client.get("/status").json()
 
     assert first.status_code == 200

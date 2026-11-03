@@ -318,7 +318,7 @@ def test_live_modules_do_not_import_the_alias_resolver():
             text = p.read_text(encoding="utf-8")
             assert "router.aliases" not in text and "group3_company_aliases" not in text, p.name
     for p in (REPO / "src" / "router").glob("*.py"):
-        if p.name not in ("aliases.py",):
+        if p.name not in ("aliases.py", "catalogue.py"):  # catalogue.py (B7u2) is offline and reuses aliases by design
             assert "router.aliases" not in p.read_text(encoding="utf-8") or p.name == "__init__.py", p.name
 
 

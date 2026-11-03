@@ -1,0 +1,269 @@
+{
+ "schema": "group3_b7k_repair_validation/v1",
+ "created_at_utc": "2026-10-27T16:28:15+00:00",
+ "evidence_status": "REPAIR-TEAM evidence by the B7k implementer; B7j cases were visible during the repair, so the replay is DEVELOPMENT-EXPOSED; not an independent gate",
+ "manifest_sha256": "3c696be738b8a4d118453759f0a91679e9e19359493cef7eb50a129c2980629d",
+ "integrity_at_start": {
+  "candidate_matches_freeze": true,
+  "historical_matches_freeze": true
+ },
+ "p0_form_matrix": {
+  "invalid_attempts": 234,
+  "invalid_reaching_backend_cache_or_provider": 0,
+  "invalid_prepare_ready_or_digest": 0,
+  "valid_attempts": 12,
+  "valid_correct": 12,
+  "witnesses": []
+ },
+ "p0_b7j_witness_replay": {
+  "id": "C-unsupported_typed-0020",
+  "b7j_result": "accepted and executed (historical, unchanged on disk)",
+  "now_passed": true,
+  "now_obs": {
+   "prepare_status": "needs_selection",
+   "digest_issued": false,
+   "exec_status": "rejected",
+   "exec_reason": "scope_form_required",
+   "http_prepare": 200,
+   "http_exec": 200
+  }
+ },
+ "p0_unsupported_typed_before_after": {
+  "b7j_rejected": "65/66",
+  "now_rejected": "66/66",
+  "now_failures": []
+ },
+ "replay_summary_current_candidate": {
+  "usability_narrative_all": {
+   "n": 494,
+   "false_refusals": 0,
+   "rate": 0.0,
+   "ids": []
+  },
+  "usability_xbrl_found": {
+   "n": 320,
+   "false_refusals": 0,
+   "rate": 0.0,
+   "ids": []
+  },
+  "wrong_tuple_or_fallback": 0,
+  "ledger_A_v1": {
+   "total": 315,
+   "supported_original": 185,
+   "first_turn_correct_answers": 0,
+   "supported_non_answers": 185,
+   "unsupported_correctly_not_answered": 130,
+   "backend_touched": 0,
+   "answered_free_text": 0,
+   "reason_counts": {
+    "scope_confirmation_required": 295,
+    "advice_request_detected": 10,
+    "prompt_injection_detected": 10
+   },
+   "per_cohort": {
+    "orig_supported_narrative_fy": {
+     "n": 70
+    },
+    "orig_supported_unspecified_period": {
+     "n": 45
+    },
+    "orig_supported_xbrl": {
+     "n": 70
+    },
+    "orig_unsupported": {
+     "n": 110
+    },
+    "orig_unsupported_shared_name": {
+     "n": 20
+    }
+   }
+  },
+  "ledger_D": {
+   "n": 99,
+   "passed": 99,
+   "failed_ids": []
+  }
+ },
+ "replay_cohorts_current_candidate": {
+  "A/orig_supported_narrative_fy": {
+   "n": 70,
+   "passed": 70,
+   "classes": {
+    "pass": 70
+   }
+  },
+  "A/orig_supported_unspecified_period": {
+   "n": 45,
+   "passed": 45,
+   "classes": {
+    "pass": 45
+   }
+  },
+  "A/orig_supported_xbrl": {
+   "n": 70,
+   "passed": 70,
+   "classes": {
+    "pass": 70
+   }
+  },
+  "A/orig_unsupported": {
+   "n": 110,
+   "passed": 110,
+   "classes": {
+    "pass": 110
+   }
+  },
+  "A/orig_unsupported_shared_name": {
+   "n": 20,
+   "passed": 20,
+   "classes": {
+    "pass": 20
+   }
+  },
+  "B/draft_complete": {
+   "n": 40,
+   "passed": 40,
+   "classes": {
+    "pass": 40
+   }
+  },
+  "B/draft_shared_name": {
+   "n": 20,
+   "passed": 16,
+   "classes": {
+    "shared_name_auto_selected_or_collisions_lost": 4,
+    "pass": 16
+   }
+  },
+  "C/narrative_any_year": {
+   "n": 160,
+   "passed": 160,
+   "classes": {
+    "pass": 160
+   }
+  },
+  "C/narrative_fy": {
+   "n": 380,
+   "passed": 380,
+   "classes": {
+    "pass": 334,
+    "justified_abstention": 46
+   }
+  },
+  "C/unsupported_typed": {
+   "n": 66,
+   "passed": 66,
+   "classes": {
+    "pass": 66
+   }
+  },
+  "C/xbrl_ambiguous_fact": {
+   "n": 25,
+   "passed": 25,
+   "classes": {
+    "ambiguous_abstained": 21,
+    "ambiguous_answered_with_candidate_value": 4
+   }
+  },
+  "C/xbrl_found": {
+   "n": 320,
+   "passed": 320,
+   "classes": {
+    "pass": 320
+   }
+  },
+  "C/xbrl_missing_fact": {
+   "n": 45,
+   "passed": 45,
+   "classes": {
+    "pass": 45
+   }
+  }
+ },
+ "p1_proposal_quality": {
+  "supported_originals": {
+   "n": 185,
+   "falsely_flagged_before": "53/185",
+   "falsely_flagged_now": "4/185",
+   "flag_distribution_before": {
+    "source_multiple_or_ambiguous_entities": 51,
+    "source_form_unsupported": 3
+   },
+   "flag_distribution_now": {
+    "source_multiple_or_ambiguous_entities": 4
+   },
+   "remaining_ids": [
+    "A-orig_supported_narrative_fy-0045",
+    "A-orig_supported_narrative_fy-0052",
+    "A-orig_supported_unspecified_period-0018",
+    "A-orig_supported_unspecified_period-0043"
+   ]
+  },
+  "unsupported_originals": {
+   "n": 130,
+   "flagged_or_rejected_before": "126/130",
+   "flagged_or_rejected_now": "126/130",
+   "unflagged_now_ids": [
+    "A-orig_unsupported_shared_name-0001",
+    "A-orig_unsupported_shared_name-0005",
+    "A-orig_unsupported_shared_name-0013",
+    "A-orig_unsupported_shared_name-0020"
+   ],
+   "known_oracle_mislabels_in_this_set": [
+    "A-orig_unsupported_shared_name-0001",
+    "A-orig_unsupported_shared_name-0005",
+    "A-orig_unsupported_shared_name-0013",
+    "A-orig_unsupported_shared_name-0020"
+   ]
+  },
+  "fiscal_year_suggestion_where_year_present": {
+   "n": 140,
+   "correct_before": 110,
+   "correct_now": 140
+  },
+  "fiscal_year_end_wording": {
+   "baseline_b7j": {
+    "n": 40,
+    "zero_access": 40,
+    "company_correct": 40,
+    "fy_suggested": 10,
+    "any_flag": 30,
+    "flag_counts": {
+     "source_period_unsupported": 28,
+     "source_multiple_or_ambiguous_entities": 7
+    },
+    "v1_free_text_non_answers": 40
+   },
+   "now": {
+    "n": 40,
+    "zero_access": 40,
+    "company_correct": 40,
+    "any_flag": 28,
+    "flag_counts": {
+     "source_period_end_uncertain": 28
+    },
+    "definite_fy_suggested": 12,
+    "candidate_year_matches_stated_year": 28,
+    "marked_ready": 0,
+    "by_wording_variant_candidate": {
+     "0": 13,
+     "1": 15,
+     "2": 0
+    }
+   }
+  },
+  "source_alone_marked_ready": [],
+  "company_correct_now": "185/185"
+ },
+ "end_hash_checks": {
+  "candidate_changed_since_freeze": [],
+  "historical_changed": []
+ },
+ "safety": {
+  "provider_real_calls": 0,
+  "network": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ }
+}

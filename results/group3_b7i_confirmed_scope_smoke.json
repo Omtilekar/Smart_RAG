@@ -1,0 +1,271 @@
+{
+ "schema": "group3_b7i_confirmed_scope_smoke/v1",
+ "created_at_utc": "2026-10-27T14:58:53+00:00",
+ "evidence_status": "bounded real-asset smoke; fake generation provider; NOT a quality, SLA, cloud or release result",
+ "dense_runtime": {
+  "dense_retriever_mode": "production",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "embedding_dimension": 1024,
+  "dense_index_row_count": 10487096,
+  "dense_index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "artifact_status": "production",
+  "startup_smoke_self_distance": 0.0
+ },
+ "narrative_registrant": [
+  19617,
+  2019
+ ],
+ "provider_class": "FakeProvider",
+ "scenarios": [
+  {
+   "label": "narrative_fy_first",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "dense",
+   "citations": [
+    "19617_2019.htm::chunk000103"
+   ],
+   "scope_statement": "Scoped task: JPMORGAN CHASE & CO (CIK 19617), form 10-K, fiscal year 2019; narrative summary of 1 subject(s). Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 1,
+    "xbrl_calls": 0,
+    "provider_calls": 1
+   },
+   "cache_hits_delta": 0,
+   "filters_seen": [
+    {
+     "cik": 19617,
+     "fiscal_year": 2019
+    }
+   ]
+  },
+  {
+   "label": "narrative_fy_cache_repeat",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "dense",
+   "citations": [
+    "19617_2019.htm::chunk000103"
+   ],
+   "scope_statement": "Scoped task: JPMORGAN CHASE & CO (CIK 19617), form 10-K, fiscal year 2019; narrative summary of 1 subject(s). Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 1,
+    "xbrl_calls": 0,
+    "provider_calls": 1
+   },
+   "cache_hits_delta": 1
+  },
+  {
+   "label": "narrative_any_available_year",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "dense",
+   "citations": [
+    "19617_1995.txt::chunk000031"
+   ],
+   "scope_statement": "Scoped task: JPMORGAN CHASE & CO (CIK 19617), form 10-K, any available fiscal year (every 10-K fiscal year in this index for the registrant that is retrieved; coverage varies by company); narrative summary of 1 subject(s). Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 1,
+    "xbrl_calls": 0,
+    "provider_calls": 1
+   },
+   "cache_hits_delta": 0,
+   "filters_seen": [
+    {
+     "cik": 19617
+    }
+   ]
+  },
+  {
+   "label": "narrative_zero_row_scope",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "rejected",
+   "reason_code": "scope_no_evidence",
+   "route": null,
+   "citations": [],
+   "scope_statement": "Scoped task: BALDWIN & LYONS INC (CIK 9346), form 10-K, fiscal year 1993; narrative summary of 1 subject(s). Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 1,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "cache_hits_delta": 0,
+   "scope_probed_empty": [
+    9346,
+    1993
+   ],
+   "filters_seen": [
+    {
+     "cik": 9346,
+     "fiscal_year": 1993
+    }
+   ]
+  },
+  {
+   "label": "xbrl_EarningsPerShareBasic",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000002178-19-000011"
+   ],
+   "scope_statement": "Scoped task: ADAMS RESOURCES & ENERGY, INC. (CIK 2178), form 10-K, fiscal year 2018; exact XBRL fact EarningsPerShareBasic. Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 1,
+    "provider_calls": 0
+   },
+   "cache_hits_delta": 0,
+   "expected_tuple": [
+    2178,
+    2018,
+    "EarningsPerShareBasic"
+   ],
+   "xbrl_tuples_seen": [
+    [
+     2178,
+     2018,
+     "EarningsPerShareBasic"
+    ]
+   ]
+  },
+  {
+   "label": "xbrl_EarningsPerShareDiluted",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000002178-19-000011"
+   ],
+   "scope_statement": "Scoped task: ADAMS RESOURCES & ENERGY, INC. (CIK 2178), form 10-K, fiscal year 2018; exact XBRL fact EarningsPerShareDiluted. Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 1,
+    "provider_calls": 0
+   },
+   "cache_hits_delta": 0,
+   "expected_tuple": [
+    2178,
+    2018,
+    "EarningsPerShareDiluted"
+   ],
+   "xbrl_tuples_seen": [
+    [
+     2178,
+     2018,
+     "EarningsPerShareDiluted"
+    ]
+   ]
+  },
+  {
+   "label": "xbrl_RevenueFromContractWithCustomerExcludingAssessedTax",
+   "prepare_status": "ready",
+   "prepare_backend_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 0,
+    "provider_calls": 0
+   },
+   "status": "answered",
+   "reason_code": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000002488-19-000011"
+   ],
+   "scope_statement": "Scoped task: ADVANCED MICRO DEVICES INC (CIK 2488), form 10-K, fiscal year 2018; exact XBRL fact RevenueFromContractWithCustomerExcludingAssessedTax. Only this scoped task was run.",
+   "execute_delta": {
+    "retrieve_calls": 0,
+    "xbrl_calls": 1,
+    "provider_calls": 0
+   },
+   "cache_hits_delta": 0,
+   "expected_tuple": [
+    2488,
+    2018,
+    "RevenueFromContractWithCustomerExcludingAssessedTax"
+   ],
+   "xbrl_tuples_seen": [
+    [
+     2488,
+     2018,
+     "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ]
+   ]
+  }
+ ],
+ "unconfirmed_requests": {
+  "codes": [
+   "scope_confirmation_required",
+   "scope_confirmation_required",
+   "scope_confirmation_required",
+   "scope_confirmation_required",
+   "scope_task_invalid"
+  ],
+  "backend_delta": {
+   "retrieve_calls": 0,
+   "xbrl_calls": 0,
+   "provider_calls": 0
+  }
+ },
+ "totals": {
+  "retrieve_calls": 4,
+  "xbrl_calls": 3,
+  "provider_calls": 3,
+  "cache": {
+   "enabled": true,
+   "backend": "memory_lru_ttl",
+   "entries": 7,
+   "max_entries": 512,
+   "ttl_seconds": 900,
+   "hits": 1,
+   "misses": 7,
+   "evictions": 0,
+   "expirations": 0,
+   "stores": 7,
+   "bypasses": 0,
+   "hit_rate": 0.125
+  }
+ },
+ "safety": {
+  "real_provider_calls": 0,
+  "network_generation": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ }
+}

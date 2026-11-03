@@ -44,7 +44,7 @@ _RANGE_RE = re.compile(
 _FY4_RE = re.compile(rf"\bfy\s*['’]?\s*({_YEAR})\b")
 _FY2_RE = re.compile(r"\bfy\s*['’]?\s*(\d{2})\b")
 _FISCAL_RE = re.compile(
-    rf"\bfiscal(?:\s+years?)?\s+({_YEAR}(?:\s*(?:,|and|&)\s*(?:and\s+)?{_YEAR})*)\b")
+    rf"\bfiscal(?:\s+years?(?:[\s-]+end)?)?\s+({_YEAR}(?:\s*(?:,|and|&)\s*(?:and\s+)?{_YEAR})*)\b")
 _DATE_RES = (
     re.compile(rf"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+"
                rf"(?:\d{{1,2}}(?:st|nd|rd|th)?,?\s+)?({_YEAR})\b"),
@@ -123,12 +123,39 @@ class ProposedRetrievalFilter:
         return {k: v for k, v in (("cik", self.cik), ("fiscal_year", self.fiscal_year)) if v is not None}
 
 
+def normalize_query(text: str) -> str:
+    """One visible spelling for guards, identity, periods, routing and cache keys.
+
+    Preserve script identity: a Cyrillic letter must never become a Latin company name.
+    """
+    text = unicodedata.normalize("NFKC", text)
+    return "".join(
+        "-" if unicodedata.category(ch) == "Pd" or ch == "\u2212" else
+        "'" if ch in "\u2018\u2019" else ch
+        for ch in text if unicodedata.category(ch) not in ("Cf", "Cs")
+    )
+
+
 def _normalize(text: str) -> str:
-    return unicodedata.normalize("NFKC", text).casefold()
+    return normalize_query(text).casefold()
 
 
 def _squash(text: str) -> str:
     return _NON_ALNUM.sub(" ", text).strip()
+
+
+def mask_company_names(text: str, name_keys) -> str:
+    """Keep offsets while excluding authoritative name tokens from period/form intent."""
+    tokens = list(re.finditer(r"[^\W_]+", text))
+    words = [m.group().casefold() for m in tokens]
+    chars = list(text)
+    for name in name_keys:
+        parts = name.split()
+        for i in range(len(words) - len(parts) + 1):
+            if words[i:i + len(parts)] == parts:
+                start, end = tokens[i].start(), tokens[i + len(parts) - 1].end()
+                chars[start:end] = " " * (end - start)
+    return "".join(chars)
 
 
 def _find_all(hay: str, needle: str):
@@ -205,8 +232,9 @@ class QueryUnderstandingExtractor:
             return QueryUnderstanding(extraction_reasons=("empty_query",))
 
         mentions, ciks = self._companies(norm, reasons, ambiguities)
-        fiscal, filing, unqualified = self._years(norm, reasons, ambiguities)
-        form = self._form_type(text, reasons, ambiguities)
+        scope_text = mask_company_names(norm, (m.name for m in mentions))
+        fiscal, filing, unqualified = self._years(scope_text, reasons, ambiguities)
+        form = self._form_type(scope_text, reasons, ambiguities)
         items = self._items(norm, reasons, ambiguities)
         concepts = self._concepts(norm, reasons, ambiguities)
         return QueryUnderstanding(
@@ -391,5 +419,5 @@ def _candidate_ciks(u: QueryUnderstanding) -> tuple[int, ...]:
 __all__ = [
     "SCOPED", "UNSCOPED", "AMBIGUOUS", "MULTI_VALUE", "UNSUPPORTED_YEAR", "FILTER_STATES",
     "CompanyMention", "Ambiguity", "QueryUnderstanding", "ProposedRetrievalFilter",
-    "QueryUnderstandingExtractor", "propose_retrieval_filter",
+    "QueryUnderstandingExtractor", "propose_retrieval_filter", "normalize_query", "mask_company_names",
 ]

@@ -1,0 +1,127 @@
+{
+ "schema": "group3-b7u3a-security-matrix-v1",
+ "captured": "2026-10-29",
+ "single_document": true,
+ "verdict": "CONDITIONAL GO (gates 1,2,4,5,6 met; gate 3 not fully met: narrow viewport NOT RUN, New-chat stale confirmation reproduced). NO GO for public/LAN/network release.",
+ "default_enforcement": {
+  "before": {
+   "code": "request_boundary='auto' (off when dependencies injected)",
+   "legacy_injected_default_plain_client": {
+    "http": 200,
+    "status": "answered",
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "confirmed_injected_default_unprepared_digest_text_plain_null_origin": {
+    "http": 200,
+    "status": "answered",
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   }
+  },
+  "after": {
+   "code": "request_boundary=None -> DEFAULT 'enforce'; 'off' explicit, warns, refused when dependencies=None",
+   "legacy_injected_default": {
+    "http": 401,
+    "error": "session_invalid",
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "confirmed_unprepared_digest": "401/403/415 without session; 'plan_invalid' with session; all 0 backend",
+   "local_server": "always enforce, loopback only, no opt-out flag, exit 2 on non-loopback host"
+  }
+ },
+ "tests": {
+  "b7u3a_module": 19,
+  "b7u3_module": 170,
+  "combined_with_cache_test_passed": 190,
+  "mutants": {
+   "b7u3": "10/10 detected",
+   "b7u3a_new": "2/2 detected (default removed; off allowed on real path)"
+  },
+  "doctor": "PASS",
+  "focused": {
+   "failed": 38,
+   "passed": 313
+  },
+  "portable": {
+   "failed": 38,
+   "passed": 5309,
+   "deselected": 39
+  },
+  "failing_ids_identical_to_baseline": true,
+  "failures_outside_b7t": 0
+ },
+ "limits_checked_at_edges": {
+  "body_bytes_64KiB_passes_transport": true,
+  "body_bytes_64KiB_plus_1_413": true,
+  "chunked_both": true,
+  "exec_rate_edge": "N ok, N+1 429; prepare not counted",
+  "defaults": {
+   "max_body_bytes": 65536,
+   "exec_per_min": 30,
+   "max_inflight_exec": 4
+  }
+ },
+ "defect_found_by_browser": {
+  "id": "sec_fetch_site_blocked_get_navigation",
+  "symptom": "top-level GET / returned 403 cross_site_request",
+  "fix": "Sec-Fetch-Site applied to state-changing methods only",
+  "reproducing_test": "test_safe_get_navigation_to_the_static_shell_is_not_blocked_by_sec_fetch_site (4 params), failed 2/4 before the fix"
+ },
+ "defect_found_by_full_suite": {
+  "id": "module_scoped_fixture_exemption",
+  "symptom": "408 failures: function-scoped conftest fixture ran after module-scoped app fixtures",
+  "fix": "exemption fixture made module-scoped",
+  "note": "first final portable run was red with 370 extra failures; corrected and rerun; history kept in the report"
+ },
+ "files": {
+  "edited": {
+   "src/api/app.py": {
+    "before": "0bcc4f083dc18193ab50623f4c52850e9475159392c0b4cf08d626773a4494b6",
+    "after": "cfee9a6b97819107bb9a316fd4b54ac5d34b31375f80ce345653caf751275b33",
+    "changed": true
+   },
+   "src/api/request_boundary.py": {
+    "before": "13e3834b41538fb96ed77ac89129a42eb9c100067e53df08ee857f3e7c6bd9db",
+    "after": "f858a10bf901438cc1a4be45dad9331cb81daf452b9f3356d053b3f7a2a72540",
+    "changed": true
+   },
+   "src/api/local_server.py": {
+    "before": "4bcc37108c22082a26ba50377042e31f1cac6c6e6bed1706f7d4badb3d060550",
+    "after": "7c6d19510edb52865b02c87a0e14aafa7c06b01980cff9ab2d2e06e21321b1b3",
+    "changed": true
+   },
+   "src/api/static/app.js": {
+    "before": "7e16d2cd3495339e9e5078c8a86e999eaf499aaa2a3e61f6655ba1b58c2a828f",
+    "after": "7e16d2cd3495339e9e5078c8a86e999eaf499aaa2a3e61f6655ba1b58c2a828f",
+    "changed": false
+   },
+   "tests/conftest.py": {
+    "before": "8a6c0e2730ebaa7ebdce2a4b0a0e644f3313cf5e20ecf3700a8cc5e05db46681",
+    "after": "57210fa2a601b7d4e44866c09044963a0df4d8b84339c359584e146c462bff36",
+    "changed": true
+   },
+   "tests/test_api_retrieval_cache_integration.py": {
+    "before": "9d5c0f53212088545f989c36bb46917cd059fa6a2c720ba9bf5b567cb27e9f4b",
+    "after": "b3f84197a947415e3ec49867e8b681d8b0988ca4d6cf7383783b337f01c90ba0",
+    "changed": true
+   },
+   "tests/test_b7u3_execution_request_boundary.py": {
+    "before": "c5471c2e402fd12f3567b183a951f489938d10cb5ca8402a789a2a6aa61b066e",
+    "after": "1cb560cf7029a9e79189e3aac245507c5f1359f971c6f45459bd10309fcf9afa",
+    "changed": true
+   }
+  },
+  "new": {
+   "tests/test_b7u3a_default_enforcement.py": "2c7afb3309e9f59729333b9303b147df6cfe26367ff5b4e2d7d3b94068c7c084",
+   "scripts/serve_b7u3a_fake_backend.py": "60c7f0a4deb804f033797b43685b4e73ea72eb51bc7ef0b1484f94ca47b50b54",
+   "scripts/score_group3_b7u3a_browser.py": "930babab5c0510ff11bc367b558f2e86bdb68cf4d7baf150d39bfe9a09e77a86",
+   "results/group3_b7u3a_browser_cases.jsonl": "63e36c87a07d57057cb5ba731dc2c238b099b2fe363a8a143e47b9708ecff983",
+   "project_plan/GROUP3_B7U3A_REQUEST_BOUNDARY_DESIGN_AND_TEST_EXCEPTION_REVIEW.md": "ddfb9aef1a8223eba41a2984837267a8fd7adddffcbdde21741c3bc05a069039"
+  }
+ }
+}

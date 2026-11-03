@@ -1,0 +1,29 @@
+{
+ "manifest_version": "1-instrument-rev2",
+ "protocol_version": "b7u5-audit-protocol-1",
+ "written_utc": "2026-11-02T22:58:00.716298+00:00",
+ "supersedes_for_instruments_only": "configs/group3_b7u5_audit_manifest.json",
+ "candidate_unchanged": true,
+ "candidate_combined_sha256": "28ad9cbd4f62cae9b8160d3e857f87ba1921fe78578eb303abdf5bd4670a8fc6",
+ "reason": "the technical validation script was revised twice after the freeze (harness revisions 2 and 3: isolated oracle sections; a mutant that had been inverted). The candidate is NOT affected. Run-1 evidence is preserved in results/*_run1.json and results/group3_b7u5_mutants_rev2_raw.json; see results/group3_b7u5_corrections_ledger.jsonl.",
+ "instrument_files_changed_since_freeze": [
+  "scripts/validate_group3_b7u5_technical.py"
+ ],
+ "instrument_files_now": {
+  "scripts/b7u4_browser.py": "4b5f4b825a4c99297f0151e4095c7b7159f30aaddba893cf5903f8afcca6b162",
+  "scripts/serve_b7u4_fake_workbench.py": "05ef005c39ee0fda17adaf10a4555bc8e1491600e2383901b245afad8a7340ee",
+  "scripts/b7u4a_confirmed_trials.py": "e3e3f9afb197ce68a05d542675c1224816a54b18bfe366a7114479df55f7c7b9",
+  "scripts/b7u4a_real_server.py": "0b36651c8e9fc8533e3a75bd62ee08568b3ff9cc11a383920e8cd3c41c158f35",
+  "scripts/b7u4a_real_index_binding.py": "54ce189ae8af6eba1e002e472dbc36cc643951b62c208ac8fe74008add9a48c7",
+  "scripts/b7u4a_real_authority.py": "b69c11541a0400257239762f62bae282c7861661cfb10af80e173acceb50bcb0",
+  "scripts/validate_group3_b7u5_technical.py": "1697eb81ceaa7cc0923fbc2b2e38cc353f7f9a6fe0eb58194f4a9eed3b2a8b66",
+  "scripts/b7u5_browser_audit.py": "bbcb23002396619a2b44e61d94dc7ef0dcb8110030e81407c843eb998dea440f",
+  "tests/test_b7u3_execution_request_boundary.py": "1cb560cf7029a9e79189e3aac245507c5f1359f971c6f45459bd10309fcf9afa",
+  "tests/test_confirmed_query_api.py": "bc53d6f7a189b2c2407c7acb2fd5c2cb2952ecaafe6de0f34b670fd72001dfc3",
+  "tests/test_b7u4_workbench_contract.py": "afbdc4e8a211bd637459fdec650a6dbb78a5cf2c4df052aa089d6f53beed403d"
+ },
+ "instrument_files_added_after_freeze": {
+  "scripts/validate_group3_b7u5_preservation.py": "e713f65e26cb6c045846652287f5cc2572959b5931e3a9139d22a374b26cb162",
+  "tests/test_b7u5_technical_audit.py": "22e2f5366804141b713c00be80bc38f4cb985da0a6f2b9be4cb78d68194c03fe"
+ }
+}

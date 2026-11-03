@@ -1,0 +1,858 @@
+{
+ "task": "4.B7u4a",
+ "provenance": {
+  "real": [
+   "create_app(dependencies=None) lifespan",
+   "build_production_dependencies()",
+   "frozen config/summary identity check",
+   "real LanceDB table open + validate_production_table",
+   "real data/xbrl.duckdb gazetteer + XbrlFactIndex (read-only)",
+   "request boundary enforced",
+   "real catalogue + inventory files"
+  ],
+  "stubbed": [
+   "Qwen model loader (no model loaded)",
+   "1-row vector smoke lookup (no vector column read)",
+   "retriever encode/search (scoped spy)",
+   "generation provider (deterministic fake; no paid/network call)"
+  ]
+ },
+ "inventory": {
+  "identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "table_version": 56,
+  "row_count_manifest": 10487096,
+  "complete": true
+ },
+ "live": {
+  "actual_table_version": 56,
+  "actual_row_count": 10487096,
+  "config_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "recomputed_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "identity_matches_inventory": true,
+  "version_matches_inventory": true,
+  "row_count_matches_inventory": true
+ },
+ "representatives": {
+  "overlap": {
+   "cik": 1750,
+   "fy": 2017,
+   "rows": 154
+  },
+  "dense_only": {
+   "cik": 20,
+   "fy": 1995,
+   "rows": 71
+  },
+  "xbrl_only": {
+   "cik": 16875,
+   "fy": 2018,
+   "rows": 0
+  },
+  "counts": {
+   "dense_ciks": 25785,
+   "xbrl_ciks": 10757,
+   "dense_only": 18914,
+   "xbrl_only": 3886,
+   "overlap": 4288
+  }
+ },
+ "cases": [
+  {
+   "case": "valid_real_inventory_real_index",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": true,
+   "validation_reasons": [],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "present",
+     "dense_fy_state": "present",
+     "indexed_chunks_fy": 154,
+     "reasons": [],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "present",
+     "dense_fy_state": "present",
+     "indexed_chunks_fy": 71,
+     "reasons": [],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "absent",
+     "dense_fy_state": "absent",
+     "indexed_chunks_fy": null,
+     "reasons": [],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": true,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_claims_other_table_version",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 57,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "table version differs from the running index"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "table version differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "table version differs from the running index"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "table version differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_claims_other_identity",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "index identity differs from the running index"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_row_count_differs_from_live_table",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487095,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "row count differs from the running index"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "row count differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "row count differs from the running index"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "row count differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_missing",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": null,
+   "inventory_identity": null,
+   "inventory_row_count": null,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "dense inventory missing or unreadable"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_partial_flag",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "inventory is not a complete enumeration"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory is not a complete enumeration"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory is not a complete enumeration"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory is not a complete enumeration"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_malformed_json",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": null,
+   "inventory_identity": null,
+   "inventory_row_count": null,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "dense inventory missing or unreadable"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "dense inventory missing or unreadable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_bad_checksum",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "inventory pair hash mismatch"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "inventory_pairs_tampered",
+   "break": "none",
+   "actual_table_version": 56,
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "inventory pair hash mismatch"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "inventory pair hash mismatch"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "index_handle_unreachable",
+   "break": "table_unreachable",
+   "actual_table_version": "(handle altered: table_unreachable)",
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "running index identity/version unavailable"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "index_handle_missing",
+   "break": "table_missing",
+   "actual_table_version": "(handle altered: table_missing)",
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "running index identity/version unavailable"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "runtime_identity_missing",
+   "break": "runtime_identity_missing",
+   "actual_table_version": "(handle altered: runtime_identity_missing)",
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "running index identity/version unavailable"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "running index identity/version unavailable"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  },
+  {
+   "case": "runtime_identity_differs",
+   "break": "runtime_identity_differs",
+   "actual_table_version": "(handle altered: runtime_identity_differs)",
+   "actual_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "actual_row_count": 10487096,
+   "inventory_version": 56,
+   "inventory_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+   "inventory_row_count": 10487096,
+   "validation_fresh": false,
+   "validation_reasons": [
+    "index identity differs from the running index"
+   ],
+   "coverage": {
+    "overlap": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    },
+    "dense_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "absent",
+     "xbrl_facts": "absent",
+     "exact_fact": "checked only when the task is run"
+    },
+    "xbrl_only": {
+     "http": 200,
+     "dense_cik_state": "unverified",
+     "dense_fy_state": "unverified",
+     "indexed_chunks_fy": null,
+     "reasons": [
+      "index identity differs from the running index"
+     ],
+     "xbrl_submissions": "present",
+     "xbrl_facts": "present",
+     "exact_fact": "checked only when the task is run"
+    }
+   },
+   "expected_fresh": false,
+   "backend_calls": {
+    "dense": 0,
+    "provider": 0,
+    "xbrl": 0
+   },
+   "pass": true
+  }
+ ],
+ "live_crosscheck": {
+  "pairs": [
+   {
+    "which": "overlap",
+    "cik": 1750,
+    "fy": 2017,
+    "inventory_rows": 154,
+    "live_rows": 154,
+    "match": true
+   },
+   {
+    "which": "dense_only",
+    "cik": 20,
+    "fy": 1995,
+    "inventory_rows": 71,
+    "live_rows": 71,
+    "match": true
+   },
+   {
+    "which": "xbrl_only",
+    "cik": 16875,
+    "fy": 2018,
+    "inventory_rows": 0,
+    "live_rows": 0,
+    "match": true
+   }
+  ],
+  "all_match": true,
+  "elapsed_ms": 119.4,
+  "method": "table.count_rows(filter='cik = X AND fiscal_year = Y') through a fresh read-only handle"
+ },
+ "summary": {
+  "cases": 13,
+  "all_pass": true,
+  "failed": [],
+  "live_matches_inventory": true,
+  "crosscheck_all_match": true
+ }
+}

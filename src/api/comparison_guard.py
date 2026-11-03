@@ -1,11 +1,10 @@
 """Group 3 Task 4.B6 - conservative comparison / multi-entity / multi-period
 guard. Pure and deterministic (no I/O, no model).
 
-It runs after the input guard and BEFORE either the structured-XBRL or the
-dense route is chosen, so a question that asks about more than one company or
-period can never be answered as a single-company question - including the
-case the CIK count alone cannot see: one recognised company plus a second,
-unrecognised one ("Compare Microsoft and Apple").
+It runs after the input guard and BEFORE either route. It checks explicit
+comparisons, entity-reference grammar and residual company-shaped tokens,
+including one recognised company plus an unrecognised one. Ordinary-word
+names remain ambiguous; this parser is not an unrestricted English oracle.
 
 Bias: when in doubt, REFUSE (the caller maps a hit to the existing
 `scope_multi_value_unsupported` code). No fan-out is implemented.
@@ -16,6 +15,9 @@ from __future__ import annotations
 import re
 import unicodedata
 from typing import Collection
+
+from src.api.identity_boundary import DENY, SAFE, word_is_safe
+from src.router.understanding import normalize_query
 
 _CUES: tuple[tuple[str, re.Pattern], ...] = tuple((name, re.compile(rx, re.IGNORECASE)) for name, rx in (
     ("compare", r"\bcompar(?:e|es|ed|ing|ison|isons|ative|atively)\b"),
@@ -41,8 +43,12 @@ _NOT_ENTITY = frozenset(w.casefold() for w in (
     "Capital", "Resources", "Income", "Assets", "Liabilities", "Equity", "Earnings", "Basic", "Diluted", "EPS", "Section",
     "Part", "Notes", "Note", "Exhibit", "Q", "Inc", "Corp", "Co", "Ltd", "LLC", "Plc", "SEC", "GAAP", "Chief", "Executive",
 ))
-_WORD_RE = re.compile(r"[^\W_][\w&.'’\-]*|[,&/]")
+_WORD_RE = re.compile(r"[^\W_]+|[^\w\s]|\n")
 _NON_ALNUM = re.compile(r"[\W_]+")
+# B7e: multi-word coordinators ("along with", "as well as", ...) are detected at WORD level and only when none of their words
+# belongs to a recognised company name (a registrant called "... PLUS LP" must not turn its own name into a coordinator).
+_STRONG_PHRASES = (("along", "with"), ("together", "with"), ("as", "well", "as"), ("in", "addition", "to"), ("and", "also"), ("as", "opposed", "to"),
+                   ("coupled", "with"), ("combined", "with"), ("alongside",), ("plus",), ("including",))
 
 
 def _tokens(word: str) -> list[str]:
@@ -50,6 +56,7 @@ def _tokens(word: str) -> list[str]:
 
 
 def _covered_words(words: list[str], name_keys: Collection[str], max_tokens: int) -> set[int]:
+    max_tokens = max(max_tokens, max((len(k.split()) for k in name_keys), default=1))
     flat, owner = [], []
     for wi, w in enumerate(words):
         for t in _tokens(w):
@@ -59,14 +66,36 @@ def _covered_words(words: list[str], name_keys: Collection[str], max_tokens: int
     for n in range(1, min(max_tokens, len(flat)) + 1):
         for i in range(len(flat) - n + 1):
             if " ".join(flat[i:i + n]) in name_keys:
-                covered.update(owner[i:i + n])
+                covered.update(range(owner[i], owner[i + n - 1] + 1))
     return covered
+
+
+_GENERAL_SEPARATORS = frozenset({"and", "or", "nor", "&", ";", ",", "/", "versus", "vs", "vs.", "against", "with", "plus",
+                                "|", "-", "•", "+", "\n", ".", "?", "!", ":", "(", "["})
+_DETERMINERS = frozenset({"also", "the", "a", "an", "its", "their", "both"})
+_REFERENCE_WORDS = frozenset({"for", "of", "about", "on", "at", "to", "regarding", "concerning", "including", "include", "includes", "besides",
+                              "did", "does", "do", "was", "were", "is", "are", "describe", "explain", "summarize", "summarise",
+                              "discuss", "show", "review", "analyze", "analyse", "cover", "mention", "called", "named", "as"})
+_GENERIC_REFERENTS = frozenset({"company", "companies", "corporation", "subsidiary", "subsidiaries", "affiliates", "division", "divisions"})
+_LEGAL_ENTITY_SUFFIXES = frozenset({"inc", "incorporated", "corp", "ltd", "llc", "llp", "plc", "gmbh", "bancorp", "bancshares"})
+_ENTITY_SUFFIXES = DENY | frozenset({"industries", "ventures", "systems", "technologies", "logistics", "labs", "services", "securities"})
+
+
+def _unknown_entity_start(word: str) -> bool:
+    """True when the word is not safe question/finance vocabulary and not a number: it may begin another entity's name."""
+    toks = _tokens(word)
+    if not toks:
+        return False
+    first = toks[0]
+    if not any(c.isalpha() for c in first) or len(first) < 2:
+        return False
+    return not word_is_safe(first, SAFE)
 
 
 def _entity_like(word: str) -> bool:
     core = word.strip(".,;:()'’\"")
     return (len(core) >= 2 and core[0].isupper() and core[0].isalpha() and not any(c.isdigit() for c in core)
-            and core.casefold() not in _NOT_ENTITY)
+            and core.casefold() not in _NOT_ENTITY and _unknown_entity_start(core))
 
 
 def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_name_tokens: int = 1,
@@ -74,16 +103,35 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
     """Reasons (rule ids) why the question looks multi-entity / multi-period; empty = none found.
     `years` = every distinct year mentioned in any role (fiscal, filing, bare);
     `explicit_fiscal_years` = those marked as fiscal years."""
+    question = normalize_query(question)
+    matches = list(_WORD_RE.finditer(question))
+    words = [m.group() for m in matches]
+    covered = _covered_words(words, name_keys, max_name_tokens) if name_keys else set()
+    cue_text = list(question)
+    for i in covered:
+        cue_text[matches[i].start():matches[i].end()] = " " * len(words[i])
+    cue_text = "".join(cue_text)
     reasons: list[str] = []
     for name, rx in _CUES:
-        if rx.search(question):
+        if rx.search(cue_text):
             reasons.append(f"cue:{name}")
     if len(set(years)) > 1:
         reasons.append("multiple_distinct_years")
-    words = _WORD_RE.findall(question)
+    # EDGAR state-of-incorporation suffixes ("CORP /DE/") are part of a registrant name, not coordinators
     if name_keys:
-        covered = _covered_words(words, name_keys, max_name_tokens)
         for i, w in enumerate(words):
+            strong = next((ph for ph in _STRONG_PHRASES if tuple(x.casefold().strip(".,;:()'’\"") for x in words[i:i + len(ph)]) == ph
+                           and not any(j in covered for j in range(i, i + len(ph)))), None)
+            if strong is not None:
+                # whatever follows must be a recognised company or plain safe vocabulary
+                nxt = next((j for j in range(i + len(strong), len(words))), None)
+                if covered and nxt is not None and nxt not in covered:
+                    cand = words[nxt]
+                    toks = _tokens(cand)
+                    if _entity_like(cand) or (toks and toks[0].isalpha() and len(toks[0]) >= 3 and toks[0] not in SAFE and toks[0] not in DENY):
+                        reasons.append("unrecognized_coordinated_entity")
+                        break
+                continue
             if w.casefold() not in _COORDINATORS or i == 0 or i + 1 >= len(words):
                 continue
             left, right = i - 1, i + 1
@@ -93,6 +141,65 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
                 if other_idx not in covered and _entity_like(other):
                     reasons.append("unrecognized_coordinated_entity")
                     break
+        # B7g: coordination is examined over the WHOLE question, not only beside the first recognised company ("N total assets FY2019
+        # and Zzyzx Industries"). With a company recognised anywhere, a coordinator (and/or/&/;/,//plus/versus/with/...) outside every
+        # recognised name must be followed (and, if capitalised, preceded) only by safe vocabulary, a number or another recognised
+        # company; an unknown word signals an additional entity. Separators sitting BETWEEN two recognised-name words belong to a
+        # name ("O'BRIEN & SONS", "TWO RIVERS / AB", "... PLUS LP") and are skipped.
+        if covered and "unrecognized_coordinated_entity" not in reasons:
+            lw = [x.casefold().strip(".,;:()'’\"") or x.casefold() for x in words]
+            for i, w in enumerate(words):
+                if i in covered:
+                    continue
+                strong = next((ph for ph in _STRONG_PHRASES if tuple(lw[i:i + len(ph)]) == ph and not any(j in covered for j in range(i, i + len(ph)))), None)
+                if strong is None and lw[i] not in _GENERAL_SEPARATORS:
+                    continue
+                if strong is None and (i - 1) in covered and (i + 1) in covered:
+                    continue
+                if lw[i] == "/" and strong is None and (re.fullmatch(r"(?:10|8|20|40)-?[a-z]{1,2}", lw[i - 1]) or (i + 1 < len(words) and len(lw[i + 1]) <= 2 and lw[i + 1] in ("a", "t", "ab"))):
+                    continue                              # form suffix / short code ("10-K/A"), not a company separator
+                j = i + (len(strong) if strong else 1)
+                possessive = False
+                while j < len(words) and lw[j] in _DETERMINERS:
+                    possessive = possessive or lw[j] in ("its", "their")
+                    j += 1
+                if possessive:
+                    continue                              # "N and its subsidiaries": refers back to the recognised company
+                if j < len(words) and j not in covered and _unknown_entity_start(words[j]):
+                    reasons.append("unrecognized_coordinated_entity")
+                    break
+                if strong is None and i > 1 and (i - 1) not in covered and _entity_like(words[i - 1]) and _tokens(words[i - 1])[:1] and _tokens(words[i - 1])[0] not in SAFE:
+                    reasons.append("unrecognized_coordinated_entity")
+                    break
+    # Inspect references over the entire request, including later sentences and requests with no known name.
+    # shortcut: noun phrases made entirely of ordinary vocabulary are linguistically ambiguous; require an explicit identity field to resolve them.
+    low = [w.casefold() for w in words]
+    for i, word in enumerate(words):
+        if i in covered:
+            continue
+        if i >= 2 and low[i - 1] in {"called", "named"} and low[i - 2] in _GENERIC_REFERENTS:
+            reasons.append("unrecognized_coordinated_entity")
+            break
+        if low[i] in _LEGAL_ENTITY_SUFFIXES or (low[i] in _ENTITY_SUFFIXES and i > 0 and i - 1 not in covered
+                                               and _unknown_entity_start(words[i - 1])):
+            reasons.append("unrecognized_coordinated_entity")
+            break
+        generic_referent = low[i] in _GENERIC_REFERENTS and i > 0 and low[i - 1] in {"the", "its", "their"}
+        if _entity_like(word) and not generic_referent:
+            reasons.append("unrecognized_coordinated_entity")
+            break
+        if i != 0 and low[i - 1] not in _GENERAL_SEPARATORS | _REFERENCE_WORDS:
+            continue
+        j = i
+        while j < len(words) and low[j] in _DETERMINERS:
+            j += 1
+        if j >= len(words) or j in covered:
+            continue
+        if low[j] in _GENERIC_REFERENTS and j > i:
+            continue
+        if _unknown_entity_start(words[j]):
+            reasons.append("unrecognized_coordinated_entity")
+            break
     return tuple(dict.fromkeys(reasons))
 
 

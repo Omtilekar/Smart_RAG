@@ -1,0 +1,271 @@
+{
+ "schema": "group3_b7l_independent_real_index_smoke/v1",
+ "created_at_utc": "2026-10-28T01:27:06+00:00",
+ "evidence_status": "bounded read-only real-asset smoke, FAKE provider; no SLA/quality claim; timings descriptive only",
+ "manifest_sha256": "e43c06fc7fedc02ff0447e23838efb5b9dcef69a53702b3e8443ba7a3a0f55fd",
+ "dependency_build_s": 23.0,
+ "dense_runtime": {
+  "dense_retriever_mode": "production",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "embedding_dimension": 1024,
+  "dense_index_row_count": 10487096,
+  "dense_index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "artifact_status": "production",
+  "startup_smoke_self_distance": 0.0
+ },
+ "scenarios": [
+  {
+   "label": "C-narrative_fy-0003",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1432987_2011.htm::chunk000032"
+   ],
+   "filters": [
+    {
+     "cik": 1432987,
+     "fiscal_year": 2011
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "ms": 203.4,
+   "cited_in_scope": true
+  },
+  {
+   "label": "C-narrative_fy-0004",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1398137_2014.htm::chunk000048"
+   ],
+   "filters": [
+    {
+     "cik": 1398137,
+     "fiscal_year": 2014
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "ms": 103.3,
+   "cited_in_scope": true
+  },
+  {
+   "label": "C-narrative_fy-0011",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1089063_2007.htm::chunk000127"
+   ],
+   "filters": [
+    {
+     "cik": 1089063,
+     "fiscal_year": 2007
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "ms": 207.3,
+   "cited_in_scope": true
+  },
+  {
+   "label": "C-narrative_any_year-0003",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1472468_2010.htm::chunk000008"
+   ],
+   "filters": [
+    {
+     "cik": 1472468
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "ms": 72.7,
+   "cited_in_scope": true
+  },
+  {
+   "label": "C-narrative_any_year-0007",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "712771_1998.txt::chunk000009"
+   ],
+   "filters": [
+    {
+     "cik": 712771
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "ms": 71.9,
+   "cited_in_scope": true
+  },
+  {
+   "label": "cache_repeat",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1432987_2011.htm::chunk000032"
+   ],
+   "filters": [
+    {
+     "cik": 1432987,
+     "fiscal_year": 2011
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 1,
+   "ms": 8.1,
+   "cited_in_scope": true
+  },
+  {
+   "label": "zero_row_scope",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "rejected",
+   "reason": "scope_no_evidence",
+   "route": null,
+   "citations": [],
+   "filters": [
+    {
+     "cik": 1432987,
+     "fiscal_year": 1993
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "ms": 53.5
+  },
+  {
+   "label": "xbrl_EarningsPerShareBasic",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000801337-19-000011"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     801337,
+     2018,
+     "EarningsPerShareBasic"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "ms": 4.6,
+   "expected_tuple": [
+    801337,
+    2018,
+    "EarningsPerShareBasic"
+   ],
+   "exact": true
+  },
+  {
+   "label": "xbrl_EarningsPerShareDiluted",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000046619-19-000095"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     46619,
+     2019,
+     "EarningsPerShareDiluted"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "ms": 3.9,
+   "expected_tuple": [
+    46619,
+    2019,
+    "EarningsPerShareDiluted"
+   ],
+   "exact": true
+  },
+  {
+   "label": "xbrl_RevenueFromContractWithCustomerExcludingAssessedTax",
+   "prepare": "ready",
+   "prepare_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0001564590-21-007648"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     944314,
+     2020,
+     "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "ms": 3.3,
+   "expected_tuple": [
+    944314,
+    2020,
+    "RevenueFromContractWithCustomerExcludingAssessedTax"
+   ],
+   "exact": true
+  }
+ ],
+ "invalid_form_real_backend": {
+  "statuses": [
+   "rejected",
+   "rejected",
+   "rejected",
+   "rejected"
+  ],
+  "backend_touched": false
+ },
+ "free_text_codes": [
+  "scope_confirmation_required",
+  "scope_confirmation_required"
+ ],
+ "safety": {
+  "real_provider_calls": 0,
+  "protected_test": false,
+  "index_writes": 0,
+  "downloads": 0
+ }
+}

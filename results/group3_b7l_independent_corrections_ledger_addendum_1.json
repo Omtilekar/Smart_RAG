@@ -1,0 +1,36 @@
+{
+ "schema": "group3_b7l_independent_corrections_ledger_addendum/v1",
+ "created_at_utc": "2026-10-27T17:00:47+00:00",
+ "supersedes": "none (append-only; the original ledger and all raw observations are unchanged)",
+ "scored_result_sha256": "91cdcbfd5718ba76a0acc07e7ba584bb9a8d152b7162e18dae3187ad0f10e1ed",
+ "entries": [
+  {
+   "id": "ADD-1",
+   "cohort": "o_period_end_wording",
+   "affected_ids": [
+    "A-o_period_end_wording-0001",
+    "A-o_period_end_wording-0002",
+    "A-o_period_end_wording-0005",
+    "A-o_period_end_wording-0006",
+    "A-o_period_end_wording-0022",
+    "A-o_period_end_wording-0023",
+    "A-o_period_end_wording-0024",
+    "A-o_period_end_wording-0029",
+    "A-o_period_end_wording-0030",
+    "A-o_period_end_wording-0031"
+   ],
+   "reviewer": "B7l reviewer (same lineage as implementer; adjudication NOT independent)",
+   "rationale": "Template 'X: total assets on the last day of its fiscal {Y} year' contains the explicit fiscal-year label 'fiscal {Y}'. The pre-registered label (period-END ambiguity, expect an uncertain/unsupported flag) was too strict: the label is explicit, so a definite fiscal-year suggestion is defensible. The remaining templates ('as at its {Y} fiscal year end', 'year ended December 31, {Y}') contain no explicit label and keep the original label.",
+   "original": {
+    "flagged_expected_family": "30/40",
+    "definite_fy_suggested": 10
+   },
+   "revised_view": {
+    "true_period_end_flagged": "30/30",
+    "explicit_label_definite_fy_correct": "10/10",
+    "explicit_label_flagged": "0/10"
+   },
+   "verdict_effect": "none on any hard gate; proposal-quality reading only"
+  }
+ ]
+}

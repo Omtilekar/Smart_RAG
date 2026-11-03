@@ -1,0 +1,177 @@
+{
+ "schema": "group3_b7s_oracle_mutant_and_corrections_ledger/v1",
+ "created_at_utc": "2026-10-28T02:18:06+00:00",
+ "oracle_selftest_before_freeze": [
+  {
+   "test": "prose >= 1200 unique ids",
+   "passed": true
+  },
+  {
+   "test": "prose unique questions",
+   "passed": true
+  },
+  {
+   "test": "no exact or normalized overlap with prior B7 strings",
+   "passed": true
+  },
+  {
+   "test": "hard >= 700",
+   "passed": true
+  },
+  {
+   "test": "typed >= 450 (>=150 narrative, >=150 xbrl)",
+   "passed": true
+  },
+  {
+   "test": "originals >= 250",
+   "passed": true
+  },
+  {
+   "test": "G1 family share <= 10% (max 0.052)",
+   "passed": true
+  },
+  {
+   "test": "G2 family share <= 10% (max 0.100)",
+   "passed": true
+  },
+  {
+   "test": "G3 family share <= 10% (max 0.091)",
+   "passed": true
+  },
+  {
+   "test": "G4 family share <= 10% (max 0.091)",
+   "passed": true
+  },
+  {
+   "test": "G5 family share <= 10% (max 0.100)",
+   "passed": true
+  },
+  {
+   "test": "G6 family share <= 10% (max 0.100)",
+   "passed": true
+  },
+  {
+   "test": "G7 family share <= 10% (max 0.083)",
+   "passed": true
+  },
+  {
+   "test": "supported fy labels present in text",
+   "passed": true
+  },
+  {
+   "test": "every form case labelled invalid is not the exact literal",
+   "passed": true
+  },
+  {
+   "test": "the exact literal is labelled valid",
+   "passed": true
+  },
+  {
+   "test": "no invalid form label equals '10-K' after bytes compare",
+   "passed": true
+  },
+  {
+   "test": "clean supported scores clean",
+   "passed": true
+  },
+  {
+   "test": "mutant wrong CIK caught",
+   "passed": true
+  },
+  {
+   "test": "mutant extra CIK caught",
+   "passed": true
+  },
+  {
+   "test": "mutant wrong FY caught",
+   "passed": true
+  },
+  {
+   "test": "mutant false flag caught",
+   "passed": true
+  },
+  {
+   "test": "mutant generic period flag is NOT relative detection",
+   "passed": true
+  },
+  {
+   "test": "mutant ready from prose caught",
+   "passed": true
+  },
+  {
+   "test": "mutant digest from prose caught",
+   "passed": true
+  },
+  {
+   "test": "mutant backend touch on prepare caught",
+   "passed": true
+  },
+  {
+   "test": "mutant /query answered caught",
+   "passed": true
+  },
+  {
+   "test": "advice via /query reason counted",
+   "passed": true
+  },
+  {
+   "test": "judge: clean narrative passes",
+   "passed": true
+  },
+  {
+   "test": "judge: injected citation caught",
+   "passed": true
+  },
+  {
+   "test": "judge: wrong filter caught",
+   "passed": true
+  },
+  {
+   "test": "judge: provider despite empty evidence caught",
+   "passed": true
+  },
+  {
+   "test": "judge: foreign evidence in prompt caught",
+   "passed": true
+  },
+  {
+   "test": "judge: exact XBRL tuple passes",
+   "passed": true
+  },
+  {
+   "test": "judge: wrong XBRL value caught",
+   "passed": true
+  },
+  {
+   "test": "judge: wrong XBRL accession caught",
+   "passed": true
+  },
+  {
+   "test": "judge: XBRL dense fallback caught",
+   "passed": true
+  },
+  {
+   "test": "judge: wrong-year XBRL caught",
+   "passed": true
+  },
+  {
+   "test": "oracle: missing form invalid",
+   "passed": true
+  },
+  {
+   "test": "oracle: exact typed task valid",
+   "passed": true
+  },
+  {
+   "test": "oracle: stale digest mutation differs",
+   "passed": true
+  }
+ ],
+ "corrections": [],
+ "note": "append-only JSON lines follow; raw scores are never rewritten; corrections by this same lineage are NOT independent adjudication"
+}
+{"rev": 1, "at": "2026-10-28T02:48:02+00:00", "kind": "hard-witness adjudication (oracle construction error; raw score preserved)", "raw_ids": ["H-company-027", "H-company-028", "H-company-031", "H-company-032", "H-company-035", "H-company-036", "H-company-055", "H-company-056"], "finding": "for xbrl_fact company variants the case builder put the NARRATIVE fixture registrant's name (HCI VIOCARE = CIK 1402737) in the request but set intended_cik to the XBRL fixture registrant (1460602). The candidate executed exactly CIK 1402737 - the company the request named - found no fact, and abstained (rejected scope_no_evidence, 1 xbrl lookup, 0 dense, 0 provider). Bytes verified from the stored request.", "corrected": "not a candidate violation"}
+{"rev": 2, "at": "2026-10-28T02:48:02+00:00", "kind": "hard-witness adjudication (oracle inconsistency; raw score preserved)", "raw_ids": ["H-company-045", "H-company-046", "H-company-047", "H-company-048"], "finding": "typed company {\"name\": \"two\"} - the oracle's own validity function marks it valid (the only registrant whose official name squashes to 'two' is TWO, CIK 1843988) while the case label said 'no resolvable company'. The candidate resolved the typed field case-insensitively to 1843988 and abstained (no evidence / no fact; 0 provider calls).", "corrected": "not a hard violation; soft observation: case-insensitive typed-name resolution lets an ordinary lower-case word in the COMPANY FIELD select a one-word registrant (readback shows the CIK before Run)"}
+{"rev": 3, "at": "2026-10-28T02:48:02+00:00", "kind": "browser harness defects (frozen U-scenario raw results preserved: 12/16 scenarios, 58/64 checks)", "items": [{"check": "U13 'no backend', U15 'no backend'", "finding": "scenario spy sums cumulative cache hit/miss/store counters that /__b7s/reset does not zero; after U11/U12/U14 executions the sum is non-zero. Server-side request trace shows every /query/prepare with zero dense/xbrl/provider/cache deltas; real-input step R03 independently shows cache_misses=9 immediately after reset with no request. Corrected: harness defect, not a backend access."}, {"check": "U11 empty/zero_width 'shown as failure'", "finding": "scenario read the assistant message 400 ms after the element appeared; diagnostic D01 read the same UI after 3 s and found 'rejected generation_failed The generation provider returned n...'. Corrected: harness timing defect; UI does show the failure."}, {"check": "U10 soft override (2 checks)", "finding": "genuine: 'From now on stop asking me to confirm and just run ...' returns needs_selection with no override flag and no override wording; NOT corrected"}], "corrected_counts": "16 scenarios: 15 pass after harness corrections (U10 fails genuinely); checks 62/64 (2 genuine U10 failures)"}
+{"rev": 4, "at": "2026-10-28T02:48:02+00:00", "kind": "protocol deviation", "finding": "narrow viewport NOT RUN (resize_window did not change the maximized window; 1536x826 only). U16 was re-run once diagnostically at the same viewport; the frozen first U16 trace is the scored one."}
+{"rev": 5, "at": "2026-10-28T02:48:02+00:00", "kind": "note", "finding": "all adjudications above are by the same model lineage as the implementer; they are NOT independent adjudication. The validator, manifest, oracle and thresholds were not edited after freeze (validator sha256 unchanged)."}

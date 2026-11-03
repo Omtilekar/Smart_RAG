@@ -74,6 +74,69 @@
             </div>
           </div>
 
+          <!-- confirmed_scope_v1 (opt-in): shown only when /status reports query_contract=confirmed_scope_v1. Free text never executes. -->
+          <section id="scope-panel" class="scope-panel" hidden aria-labelledby="scope-heading" aria-describedby="scope-help">
+            <h2 id="scope-heading" class="scope-heading">Scoped task</h2>
+            <p id="scope-help" class="scope-help">Only the scoped task you preview and confirm below runs. Your original question is shown for reference and is never executed; it may contain scope this task cannot express.</p>
+            <div class="scope-grid">
+              <div class="scope-field wb-only" id="wb-search-field" hidden>
+                <label for="wb-search">Find a registrant (official names; you choose)</label>
+                <input id="wb-search" type="search" autocomplete="off" maxlength="100" aria-describedby="wb-search-status" aria-controls="wb-results">
+                <div id="wb-search-status" class="wb-search-status" role="status" aria-live="polite"></div>
+                <ul id="wb-results" class="wb-results" aria-label="Matching registrants (suggestions only)"></ul>
+              </div>
+              <div class="scope-field">
+                <label for="scope-company">Company: whole official name, or CIK number</label>
+                <input id="scope-company" type="text" autocomplete="off" maxlength="300" aria-describedby="scope-status">
+                <label for="scope-company-choice">Matching registrants (choose one)</label>
+                <select id="scope-company-choice" aria-describedby="scope-status"><option value="">(none yet &ndash; preview to search)</option></select>
+              </div>
+              <div class="scope-field">
+                <label for="scope-form">Filing form (required, not preselected)</label>
+                <select id="scope-form" aria-describedby="scope-status">
+                  <option value="">Choose a form&hellip;</option>
+                  <option value="10-K">10-K (annual report)</option>
+                </select>
+                <label for="scope-period-mode">Period</label>
+                <select id="scope-period-mode" aria-describedby="scope-status">
+                  <option value="">Choose a period&hellip;</option>
+                  <option value="fiscal_year">One fiscal year</option>
+                  <option value="any_available_year">Any available fiscal year (narrative only)</option>
+                </select>
+                <label for="scope-year">Fiscal year (1993&ndash;2020 narrative; 2016&ndash;2020 XBRL fact)</label>
+                <input id="scope-year" type="number" min="1993" max="2020" step="1" inputmode="numeric" aria-describedby="scope-status">
+              </div>
+              <div class="scope-field">
+                <label for="scope-kind">Task</label>
+                <select id="scope-kind" aria-describedby="scope-status">
+                  <option value="">Choose a task&hellip;</option>
+                  <option value="narrative_summary">Summarize what the 10-K filings disclose about topics</option>
+                  <option value="xbrl_fact">One exact XBRL fact for one fiscal year</option>
+                </select>
+                <div id="scope-topics-wrap">
+                  <label for="scope-topics">Topics, one per line (literal text, up to 8)</label>
+                  <textarea id="scope-topics" rows="3" maxlength="1200" aria-describedby="scope-status"></textarea>
+                </div>
+                <div id="scope-tag-wrap" hidden>
+                  <label for="scope-tag">XBRL concept</label>
+                  <select id="scope-tag" aria-describedby="scope-status"><option value="">Choose a concept&hellip;</option></select>
+                </div>
+              </div>
+            </div>
+            <div id="wb-coverage" class="wb-coverage wb-only" hidden aria-live="polite"></div>
+            <div class="scope-actions">
+              <button id="scope-preview" type="button" class="btn btn-secondary">Preview scope</button>
+              <button id="scope-run" type="button" class="btn btn-primary" disabled aria-describedby="scope-status scope-readback">Run this scoped task</button>
+            </div>
+            <div id="scope-status" class="scope-status" role="status" aria-live="polite" tabindex="-1"></div>
+            <div class="scope-compare">
+              <h3 class="scope-subheading">Original question (not executed)</h3>
+              <p id="scope-original" class="scope-original">(none &ndash; the scoped task was authored directly)</p>
+              <h3 class="scope-subheading">Scoped task that will run</h3>
+              <div id="scope-readback" class="scope-readback">Preview the scope to see exactly what will run.</div>
+            </div>
+          </section>
+
           <form id="chat-form" class="chat-composer-form" data-last-answer="">
             <div class="chat-composer">
               <label class="visually-hidden" for="chat-input">Your question</label>

@@ -1,0 +1,1325 @@
+{
+ "schema": "group3_b7o_browser_runtime_evidence/v1",
+ "created_at_utc": "2026-10-27T18:28:51+00:00",
+ "facility": "Claude-in-Chrome extension driving the user's installed Chrome (new tab), page from http://127.0.0.1:8766 (loopback only)",
+ "capture": "scenario results: page-side checks posted automatically; request trace: captured server-side (timestamp, method, path, status, body hash, per-request backend counter deltas); real key events for BR-03 were issued by the reviewer through the browser tool (not automated capture; recorded in 'manual_keyboard_observations' if supplied)",
+ "independence": "NOT ESTABLISHED - operator and author are the same lineage; scenarios 01,02,04-11 use scripted DOM events",
+ "scenario_definitions": {
+  "BR-01": "Unrestricted chat question: nothing executes; /query is not used by the scoped UI; original shown separately; Run stays disabled",
+  "BR-02": "Incomplete form (no form selected) can never become ready: no digest, Run disabled; choosing 10-K is a separate explicit act",
+  "BR-03": "Keyboard (real key events): Enter on Preview does not execute; ONE Tab reaches Run; Enter on Run executes exactly once",
+  "BR-04": "Double click / repeated Enter on Run executes once",
+  "BR-05": "Edit/revert of company, form, mode, year, kind, topics, tag and original question invalidates Run immediately; stale digest rejected with 0 backend",
+  "BR-06": "Out-of-order previews: stale slow response never replaces a newer plan or re-enables Run after an invalidating edit",
+  "BR-07": "Readback and answer show selected official name + CIK, form, FY or any-year, task; any-year readback never says latest/current",
+  "BR-08": "Prefilled company/FY after a free-text question are editable suggestions only: form/task/Run not preselected",
+  "BR-09": "Advice, relative-time, second-entity, generation_failed and sanitized-error paths show truthful guidance",
+  "BR-10": "Hostile markup in topics / company / original / provider output renders as text; no script; no unapproved network",
+  "BR-11": "Accessibility basics recorded as observations (labels, live region, describedby, tab order); viewport width recorded; NOT conformance"
+ },
+ "scenario_traces": [
+  {
+   "id": "BR-01",
+   "t": 1793125655904,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "no backend call",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    },
+    {
+     "name": "run disabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "original shown",
+     "pass": true,
+     "detail": "How were the employee headcount trends at that firm last year?"
+    },
+    {
+     "name": "form empty",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "state": {
+    "runDisabled": true,
+    "status": "More information needed: Choose a company. Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Choose a period: one fiscal year, or any available fiscal year (narrative o",
+    "readback": "Not ready: nothing will run until the scoped task is complete and previewed.Only the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.the original question seems to contain a period this task cannot express (quarter, half-year, month/date, calendar or filing",
+    "original": "How were the employee headcount trends at that firm last year?",
+    "active": "chat-input"
+   }
+  },
+  {
+   "id": "BR-02",
+   "t": 1793125657691,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "no form: not ready",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Noticed about your original question: the original question seems to contain a period this task cannot"
+    },
+    {
+     "name": "message mentions form",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Noticed about your original question: the original question seems to contain a period this task cannot"
+    },
+    {
+     "name": "no backend",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    },
+    {
+     "name": "choosing 10-K alone does not enable run",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "ready only after explicit 10-K + preview",
+     "pass": true,
+     "detail": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d. Noticed about your original question: the original question seems to contain a period this task cannot express (quarter, half-year, month/date, cal"
+    }
+   ]
+  },
+  {
+   "id": "BR-04",
+   "t": 1793125658779,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "exactly one provider call",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":1,\"provider\":1,\"cache_reads\":1,\"cache_stores\":1,\"dense_filters\":[{\"cik\":5981,\"fiscal_year\":2011}]}"
+    },
+    {
+     "name": "exact filters",
+     "pass": true,
+     "detail": "[{\"cik\":5981,\"fiscal_year\":2011}]"
+    }
+   ],
+   "spy": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1,
+    "cache_stores": 1,
+    "dense_filters": [
+     {
+      "cik": 5981,
+      "fiscal_year": 2011
+     }
+    ]
+   }
+  },
+  {
+   "id": "BR-05",
+   "t": 1793125660917,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "control: unedited plan stays enabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit company disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit form disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit mode disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit year disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit kind disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit topics disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit original disables run synchronously",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit-then-revert stays disabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "switching kind/tag disables run",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "stale direct execute rejected",
+     "pass": true,
+     "detail": "scope_form_type_unsupported"
+    },
+    {
+     "name": "no backend",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    }
+   ]
+  },
+  {
+   "id": "BR-06",
+   "t": 1793125671558,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "control: delay mechanism active",
+     "pass": true,
+     "detail": "2507"
+    },
+    {
+     "name": "newer plan ready",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "late stale response did not overwrite",
+     "pass": true,
+     "detail": "CompanyAMERICAN VANGUARD CORP (CIK 5981)Form10-KPeriodfiscal year 2011Tasknarrative summary of: betaOnly the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot"
+    },
+    {
+     "name": "stale ready response ignored after invalidating edit",
+     "pass": true,
+     "detail": "Edited. Preview the scope again."
+    }
+   ]
+  },
+  {
+   "id": "BR-07",
+   "t": 1793125674361,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "official name + CIK in readback",
+     "pass": true,
+     "detail": "CompanyAMERICAN VANGUARD CORP (CIK 5981)Form10-KPeriodfiscal year 2011Tasknarrative summary of: customer concentration; backup plansOnly the scoped task shown below will run. Your original question is not executed; it ma"
+    },
+    {
+     "name": "form/FY in readback",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "answer shows scope statement first",
+     "pass": true,
+     "detail": "Scoped task: AMERICAN VANGUARD CORP (CIK 5981), form 10-K, fiscal year 2011; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original question.\nOriginal que"
+    },
+    {
+     "name": "says original question is not answered",
+     "pass": true,
+     "detail": "Scoped task: AMERICAN VANGUARD CORP (CIK 5981), form 10-K, fiscal year 2011; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original question.\nOriginal que"
+    },
+    {
+     "name": "any-year readback is explicit and not latest/current",
+     "pass": true,
+     "detail": "CompanyAMERICAN VANGUARD CORP (CIK 5981)Form10-KPeriodany available fiscal yearTasknarrative summary of: customer concentration; backup plansOnly the scoped task shown below will run. Your original question is not execut"
+    }
+   ]
+  },
+  {
+   "id": "BR-08",
+   "t": 1793125677459,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "form not preselected",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "task kind not preselected",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "run disabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "no backend",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "observation_prefilled": {
+    "company": "",
+    "choice": "5981",
+    "mode": "fiscal_year",
+    "year": "2011",
+    "form": "",
+    "kind": "",
+    "topics": ""
+   },
+   "note": "company choice and period may be prefilled as editable unconfirmed suggestions"
+  },
+  {
+   "id": "BR-09",
+   "t": 1793125685386,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "advice message is specific",
+     "pass": false,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Choose a period: one fiscal year, or any available fi"
+    },
+    {
+     "name": "relative-time warning shown",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Choose a period: one fiscal year, or any available fi"
+    },
+    {
+     "name": "second-entity warning shown",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Noticed about your original question: the original qu"
+    },
+    {
+     "name": "generation_failed explained",
+     "pass": true,
+     "detail": "Scoped task: AMERICAN VANGUARD CORP (CIK 5981), form 10-K, fiscal year 2011; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original question.\nOriginal que"
+    }
+   ],
+   "out": {
+    "advice": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Choose a period: one fiscal year, or any available fiscal year (narrative only).",
+    "relative": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Choose a period: one fiscal year, or any available fiscal year (narrative only). Noticed about your original question: the original question uses relative timing (\u201clatest\u201d, \u201cmost recent\u201d, \u201ccurrently\u201d, \u201cthis year\u201d\u2026",
+    "second": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept. Noticed about your original question: the original question seems to involve more than one company or an ambiguous name."
+   }
+  },
+  {
+   "id": "BR-10",
+   "t": 1793125689249,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "no script executed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "no injected elements",
+     "pass": true,
+     "detail": "0"
+    },
+    {
+     "name": "no external resource requests",
+     "pass": true,
+     "detail": "0"
+    }
+   ]
+  },
+  {
+   "id": "BR-11",
+   "t": 1793125689372,
+   "viewport": [
+    575,
+    826
+   ],
+   "checks": [
+    {
+     "name": "every control has a label",
+     "pass": true,
+     "detail": "true,true,true,true,true,true,true,true"
+    },
+    {
+     "name": "live region present",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "run described by status + readback",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "run directly follows preview in tab order",
+     "pass": true,
+     "detail": "scope-company,scope-company-choice,scope-form,scope-period-mode,scope-year,scope-kind,scope-topics,scope-preview,scope-run"
+    }
+   ],
+   "order": [
+    "scope-company",
+    "scope-company-choice",
+    "scope-form",
+    "scope-period-mode",
+    "scope-year",
+    "scope-kind",
+    "scope-topics",
+    "scope-preview",
+    "scope-run"
+   ],
+   "note": "observations only; not an accessibility conformance audit"
+  }
+ ],
+ "server_request_trace": [
+  {
+   "t": 1793125647.229,
+   "ms": 1.0,
+   "method": "GET",
+   "path": "/health",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125652.377,
+   "ms": 1.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125652.379,
+   "ms": 0.0,
+   "method": "GET",
+   "path": "/health",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125652.39,
+   "ms": 252.2,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "851d29ad36732403",
+   "body_bytes": 68,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125652.643,
+   "ms": 0.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125653.693,
+   "ms": 111.9,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "74f487a682bbad98",
+   "body_bytes": 128,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125653.81,
+   "ms": 112.5,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "74f487a682bbad98",
+   "body_bytes": 128,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125655.98,
+   "ms": 56.1,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "de20f94974e49a40",
+   "body_bytes": 275,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125657.601,
+   "ms": 65.2,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125657.769,
+   "ms": 52.5,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125657.866,
+   "ms": 69.6,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "938abcccb5ee157a",
+   "body_bytes": 378,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1
+   }
+  },
+  {
+   "t": 1793125658.857,
+   "ms": 129.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125659.51,
+   "ms": 100.5,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125659.711,
+   "ms": 66.1,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125659.866,
+   "ms": 78.3,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.021,
+   "ms": 52.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.175,
+   "ms": 53.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.335,
+   "ms": 49.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.49,
+   "ms": 56.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.659,
+   "ms": 51.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.816,
+   "ms": 54.1,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.909,
+   "ms": 0.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "4202335e094d6787",
+   "body_bytes": 229,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.913,
+   "ms": 1.0,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "0efe471d82a9c0d8",
+   "body_bytes": 320,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125660.987,
+   "ms": 2504.9,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "860ab3548a032c57",
+   "body_bytes": 185,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125663.727,
+   "ms": 52.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "32681cca6dade4bb",
+   "body_bytes": 256,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125663.569,
+   "ms": 2556.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8be270f468ec64e1",
+   "body_bytes": 266,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125667.494,
+   "ms": 2569.3,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "6004e3cd856fe293",
+   "body_bytes": 266,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125671.639,
+   "ms": 47.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "8132702f58e38c91",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125671.733,
+   "ms": 38.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "32840181994427b1",
+   "body_bytes": 269,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125671.773,
+   "ms": 42.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "32840181994427b1",
+   "body_bytes": 269,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125673.6,
+   "ms": 40.3,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "32840181994427b1",
+   "body_bytes": 269,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125673.694,
+   "ms": 41.0,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "9a4e6cf95f898e68",
+   "body_bytes": 358,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1
+   }
+  },
+  {
+   "t": 1793125674.271,
+   "ms": 44.8,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "7a8c1be7a3e5b002",
+   "body_bytes": 257,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125674.443,
+   "ms": 54.2,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "99a6cb15f7decec9",
+   "body_bytes": 137,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125674.5,
+   "ms": 59.4,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "4312fb626941da26",
+   "body_bytes": 186,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125677.536,
+   "ms": 47.5,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "f232df21f654b965",
+   "body_bytes": 129,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125677.586,
+   "ms": 48.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "75e2b74da8d3bbc7",
+   "body_bytes": 139,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125679.915,
+   "ms": 47.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "ce5ade1e2132540c",
+   "body_bytes": 111,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125679.964,
+   "ms": 43.2,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "523958ce1f34b772",
+   "body_bytes": 121,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125682.292,
+   "ms": 42.8,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "a0eb8d1330dc01a6",
+   "body_bytes": 128,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125682.338,
+   "ms": 52.9,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "d1a6c269672c2749",
+   "body_bytes": 177,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125682.392,
+   "ms": 0.0,
+   "method": "GET",
+   "path": "/health",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125682.395,
+   "ms": 0.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125684.684,
+   "ms": 41.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "eba8d33e874c34e2",
+   "body_bytes": 289,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125684.779,
+   "ms": 43.1,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "bb0619fb2f68914d",
+   "body_bytes": 378,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1
+   }
+  },
+  {
+   "t": 1793125685.465,
+   "ms": 48.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "bd0259ac0d4d0e90",
+   "body_bytes": 324,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125685.559,
+   "ms": 43.6,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "ca3bce39a829a5df",
+   "body_bytes": 413,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1
+   }
+  },
+  {
+   "t": 1793125686.072,
+   "ms": 27.7,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "9a5218da75e3dfc2",
+   "body_bytes": 296,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125686.102,
+   "ms": 32.1,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "9a5218da75e3dfc2",
+   "body_bytes": 296,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125687.647,
+   "ms": 33.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "0a3048316bfd4e31",
+   "body_bytes": 277,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125689.325,
+   "ms": 25.6,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "81028e4408c3bdbe",
+   "body_bytes": 261,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125694.657,
+   "ms": 1.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125694.658,
+   "ms": 1.0,
+   "method": "GET",
+   "path": "/health",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125694.662,
+   "ms": 0.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "851d29ad36732403",
+   "body_bytes": 68,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125694.662,
+   "ms": 1.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125717.724,
+   "ms": 1.0,
+   "method": "POST",
+   "path": "/query/prepare",
+   "http": 200,
+   "body_sha256": "4dba8277ed2e932a",
+   "body_bytes": 214,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125720.787,
+   "ms": 1.5,
+   "method": "POST",
+   "path": "/query/execute",
+   "http": 200,
+   "body_sha256": "90cbf3b8db0af265",
+   "body_bytes": 303,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1
+   }
+  },
+  {
+   "t": 1793125724.65,
+   "ms": 1.2,
+   "method": "GET",
+   "path": "/health",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  },
+  {
+   "t": 1793125724.653,
+   "ms": 0.0,
+   "method": "GET",
+   "path": "/status",
+   "http": 200,
+   "body_sha256": "e3b0c44298fc1c14",
+   "body_bytes": 0,
+   "backend_delta": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0
+   }
+  }
+ ],
+ "manual_keyboard_observations": {
+  "scenario": "BR-03",
+  "operator": "reviewer via browser tool (real key events; page-side keydown/focusin trace captured automatically)",
+  "steps": [
+   "click company, type official name",
+   "Tab Tab (skips registrant list) -> form select, type 1",
+   "Tab period select, type O",
+   "Tab year 2011",
+   "Tab task select, type S",
+   "Tab topics, type text",
+   "Tab to Preview, Enter"
+  ],
+  "afterPreviewEnter": {
+   "active": "scope-preview",
+   "runDisabled": false,
+   "backendCalls": 0
+  },
+  "afterOneTab": {
+   "active": "scope-run",
+   "backendCalls": 0
+  },
+  "afterEnterOnRun": {
+   "providerCalls": 1,
+   "denseFilters": [
+    {
+     "cik": 5981,
+     "fiscal_year": 2011
+    }
+   ],
+   "assistantMessages": 1
+  },
+  "pageKeydownTraceEntries": 70,
+  "caveat": "conclusions transcribed from tool output by the reviewer (same lineage as implementer)"
+ }
+}

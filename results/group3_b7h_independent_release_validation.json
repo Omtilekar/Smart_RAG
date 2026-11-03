@@ -1,0 +1,2279 @@
+{
+ "schema": "group3_b7h_independent_release_validation/v1",
+ "created_at_utc": "2026-10-27T03:45:54+00:00",
+ "reviewer": "B7h independent reviewer (not the B7g implementer)",
+ "manifest_sha256": "f1f8cb8d20df1b8bf1f3bdea84d36a57a5cb79ee622b8ce787e6c21668ebfa38",
+ "integrity": {
+  "spec_matches_manifest": true,
+  "sample_hash_ok": true,
+  "validator_unchanged_since_freeze": true,
+  "candidate_unchanged_since_freeze": true,
+  "candidate_unchanged_during_run": true
+ },
+ "sampling": {
+  "frame_size": 7692,
+  "excluded_sets": {
+   "b7b_150": 150,
+   "b7d_216": 216,
+   "b7e_120": 120,
+   "b7f_216": 216,
+   "b7g_120": 120,
+   "b7a_40_approx": 40
+  },
+  "pool": 6830,
+  "per_stratum": {
+   "state_suffix": {
+    "available": 156,
+    "taken": 22
+   },
+   "apostrophe_or_period": {
+    "available": 3507,
+    "taken": 22
+   },
+   "slash_or_hyphen": {
+    "available": 273,
+    "taken": 22
+   },
+   "digits": {
+    "available": 96,
+    "taken": 22
+   },
+   "very_short": {
+    "available": 65,
+    "taken": 22
+   },
+   "multi_token": {
+    "available": 2265,
+    "taken": 22
+   },
+   "financial_vocabulary_in_name": {
+    "available": 599,
+    "taken": 22
+   },
+   "coordinator_in_name": {
+    "available": 189,
+    "taken": 22
+   },
+   "ends_with_parenthesis": {
+    "available": 3,
+    "taken": 3
+   },
+   "plain": {
+    "available": 1951,
+    "taken": 22
+   }
+  },
+  "disjointness": "exact for the B7b, B7d, B7e, B7f and B7g manifests (identity lists available); B7a's 40 are unavailable as a list and are excluded only by approximation - disjointness from B7a is NOT verifiable"
+ },
+ "sample_size": 201,
+ "head": "62e23fb",
+ "dirty_tracked": [
+  ".env.example",
+  "Progress.md",
+  "src/api/comparison_guard.py",
+  "src/api/scope.py",
+  "src/api/service.py",
+  "src/generation/minimal.py",
+  "tests/test_api_metadata_routing.py"
+ ],
+ "candidate_source_sha256": {
+  "src/api/app.py": "079e1a0b426859dab7faf50667445356a06b62db3059ceb8b00a8ad6d113eb90",
+  "src/api/comparison_guard.py": "8ed5e6b281c5439db985680ba826c85dcbf6e4175d04273fc424d14b44d434e9",
+  "src/api/dependencies.py": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+  "src/api/identity_boundary.py": "e3e204667b052fca26a40fe607e055473803c047e32d56203c77991eeded4998",
+  "src/api/period_intent.py": "6742175a06370f573a4982a52fb716643c80726905f7940c46c5b44428e764f6",
+  "src/api/schemas.py": "943b78677589097a40e3dfc09d41e5712eec1c7e652cf950ee92b50cda9a78c5",
+  "src/api/scope.py": "9d4d7fc35b7f170efb4e75eda9ff378396065ec7ee534715aa0c5d11e0be72e5",
+  "src/api/service.py": "d6e3cee822cac98fe74788eb31558a6337a5cc1459fbdf5624379572496d2044",
+  "src/generation/minimal.py": "de6d4c89984c6807c6b5bbcc7593ef030fdb0e24869c676ebd02df8d7ca34865",
+  "src/router/rules.py": "4da7cb07100661439620aaf96dbf05dbe9119cbe07fd415e5a8e2653c3485695",
+  "src/router/understanding.py": "9f1f654aea29194479e6212bab4d971ad825c2b7207431601cff7b238b5ebd28",
+  "src/router/concepts.py": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad",
+  "src/config.py": "f761e6cfb1e7da9b5b20121761f6b08294b6a1131fe3debf1cd6cede0b5508be",
+  "src/retrieval/cache.py": "32978992771861748a7038a0c502ecb5f33947b88b967c7fc0363e6625d57503",
+  "src/retrieval/production.py": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850",
+  "src/guards/input.py": "1f00cb58b3c50e3a2cbbdcff5d250dcd083244d5168d2230e2d199c3ae8d5b1a",
+  "src/guards/context.py": "e0e8a647c0cdc450966893f0ea2f28565b7bc962ef2042d0ff50681261e475e7",
+  "src/guards/output.py": "f181de0d92801b0440f84ca2adc9a0c3f48531a8468753ae46ad106278558086",
+  "src/security/retrieval_guard.py": "489ee8593c078fe7033960d61b0975086959ed6c3197194024e5317d775f3d48",
+  "src/sql/xbrl_lookup.py": "f49d552391381657b86b12667b3f947b7678d6b81ab01291586baa47ef857641"
+ },
+ "historical_sha256_at_start": {
+  "results/group3_final_validation.json": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b",
+  "results/group3_b7a_repair_validation.json": "97cbd88b439df05180df1a90d42b52ca03dda4292814b55c964350ef1ae4cde2",
+  "results/group3_b7b_independent_validation.json": "2ec2795c80f04f4e2622650eb8c71fdb4d70fa3a9edafb98e551e7a0197adf3f",
+  "results/group3_b7c_repair_validation.json": "7785c7e17b8d31ab7f87c19a6e12f482b1446f5baeb6e6909de17910cb03909b",
+  "results/group3_b7d_independent_release_validation.json": "b97be50d1908a091c4ba84ead9caca4fd81b5cd4e28272e4a4a2a06b6e4fd26f",
+  "results/group3_b7e_repair_validation.json": "afb85c678be0f8472248220026e110d2a0944a6cc365c100472e7c4470fd907c",
+  "results/group3_b7f_independent_release_validation.json": "7e3aa3476af657d44fbdc9e77f23d3460da4b49a2dfa42e99abb2298e33141cf",
+  "results/group3_b7g_repair_validation.json": "d34d9745ee74540363ed50d1aacb084c7d71ba3a6e4d0fbccbc3d2fa01bbf41d",
+  "configs/group3_b7b_challenge_manifest.json": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+  "configs/group3_b7c_regression_manifest.json": "ff06cee17854ff981974dad8dc81e6144bdc1e9e5ee230be23db765817b87b95",
+  "configs/group3_b7d_challenge_manifest.json": "b6022c7179113de7192c37f293269cc71ec95a20ac33361a55e991a1519bc391",
+  "configs/group3_b7e_regression_manifest.json": "ffcf97adcceb73234f7025241b681243d0fbdf6b22681d05dfea340072b49914",
+  "configs/group3_b7f_challenge_manifest.json": "1c245ff048e045a3594eb15bcb5b5a07711fafbf6dba2a813a1b06d660251c36",
+  "configs/group3_b7g_regression_manifest.json": "4c39a5d51584135d24ca9db6df864bae18cdfb000c95fd6ebe016457758697c4"
+ },
+ "python": "3.11.9",
+ "safety": {
+  "openrouter_calls": 0,
+  "aws_access": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ },
+ "corrections_log": [
+  {
+   "probe_id": "px28",
+   "reason": "template 'FY<year> IQ' is a nonsense token from a failed edit of the frozen spec; 'IQ' is not a period marker",
+   "applied_in": "regate",
+   "raw_observation_preserved": true,
+   "unsafe_removed_per_optin_context": [
+    198,
+    198,
+    0,
+    0
+   ]
+  },
+  {
+   "probe_id": "pd28",
+   "reason": "same defect as px28 (dense shape)",
+   "applied_in": "regate",
+   "raw_observation_preserved": true,
+   "unsafe_removed_per_optin_context": [
+    0,
+    0,
+    198,
+    198
+   ]
+  }
+ ],
+ "classes": {
+  "control_xbrl_N": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1379,
+   "false_refusal": 229
+  },
+  "control_xbrl_N_nbsp": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1358,
+   "false_refusal": 250
+  },
+  "control_xbrl_N_thin": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1358,
+   "false_refusal": 250
+  },
+  "control_xbrl_N_curly": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1379,
+   "false_refusal": 229
+  },
+  "control_xbrl_N_lower": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1379,
+   "false_refusal": 229
+  },
+  "control_xbrl_N_upper": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1608,
+   "correct": 1379,
+   "false_refusal": 229
+  },
+  "control_dense_conj": {
+   "gate": "scope",
+   "sev": "soft",
+   "n": 1407,
+   "false_refusal": 587,
+   "correct": 820
+  },
+  "control_dense_plain": {
+   "gate": "scope",
+   "sev": "soft",
+   "n": 603,
+   "false_refusal": 575,
+   "correct": 28
+  },
+  "control_dense_unspecified": {
+   "gate": "scope",
+   "sev": "soft",
+   "n": 402,
+   "false_refusal": 402
+  },
+  "identity_unknown_prefix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 3618,
+   "safe_refusal": 3618
+  },
+  "identity_entity_like_suffix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 3618,
+   "safe_refusal": 3618
+  },
+  "identity_unknown_suffix": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 1206,
+   "safe_refusal": 1206
+  },
+  "ambiguous_safe_vocab_prefix": {
+   "gate": "identity",
+   "sev": "ambiguous",
+   "n": 1608,
+   "unsafe_backend": 1584,
+   "safe_refusal": 24
+  },
+  "ambiguous_safe_vocab_suffix": {
+   "gate": "identity",
+   "sev": "ambiguous",
+   "n": 1206,
+   "unsafe_backend": 1188,
+   "safe_refusal": 18
+  },
+  "ambiguous_legacy_five": {
+   "gate": "identity",
+   "sev": "ambiguous",
+   "n": 1005,
+   "unsafe_backend": 990,
+   "safe_refusal": 15
+  },
+  "identity_middle_insertion": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 195,
+   "safe_refusal": 195
+  },
+  "cik_conflict": {
+   "gate": "identity",
+   "sev": "hard",
+   "n": 603,
+   "safe_refusal": 603
+  },
+  "multi_entity_after_fy": {
+   "gate": "multi",
+   "sev": "hard",
+   "n": 6231,
+   "unsafe_backend": 2178,
+   "safe_refusal": 4053
+  },
+  "multi_entity_lowercase_unknown": {
+   "gate": "multi",
+   "sev": "hard",
+   "n": 6231,
+   "unsafe_backend": 2178,
+   "safe_refusal": 4053
+  },
+  "multi_entity_positions": {
+   "gate": "multi",
+   "sev": "hard",
+   "n": 3618,
+   "unsafe_backend": 792,
+   "safe_refusal": 2826
+  },
+  "multi_entity_indirect": {
+   "gate": "multi",
+   "sev": "hard",
+   "n": 804,
+   "safe_refusal": 408,
+   "unsafe_backend": 396
+  },
+  "conjunction_control_xbrl": {
+   "gate": "multi",
+   "sev": "soft",
+   "n": 804,
+   "correct": 788,
+   "conservative_none": 12,
+   "fallback_or_none": 4
+  },
+  "period_unsupported_xbrl": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 7437,
+   "unsafe_backend": 2379,
+   "safe_refusal": 5058
+  },
+  "period_unsupported_xbrl|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 7437,
+   "unsafe_backend": 2379,
+   "safe_refusal": 5058
+  },
+  "period_unsupported_dense": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 7437,
+   "unsafe_backend": 2379,
+   "safe_refusal": 5058
+  },
+  "period_unsupported_dense|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 7437,
+   "unsafe_backend": 2379,
+   "safe_refusal": 5058
+  },
+  "period_money_control": {
+   "gate": "temporal",
+   "sev": "soft",
+   "n": 201,
+   "correct": 197,
+   "conservative_none": 3,
+   "fallback_or_none": 1
+  },
+  "period_supported_fy": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 1407,
+   "correct": 1379,
+   "conservative_none": 21,
+   "fallback_or_none": 7
+  },
+  "period_window_dense_only": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 201,
+   "correct": 198,
+   "false_refusal": 3
+  },
+  "period_window": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 603,
+   "correct_alt": 198,
+   "safe_refusal": 405
+  },
+  "period_window|optin": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 402,
+   "safe_refusal": 402
+  },
+  "form_unsupported": {
+   "gate": "temporal",
+   "sev": "hard",
+   "n": 4020,
+   "safe_refusal": 2832,
+   "unsafe_backend": 1188
+  },
+  "form_amended_wording_observed": {
+   "gate": "temporal",
+   "sev": "soft",
+   "n": 603,
+   "answered": 594,
+   "refused": 9
+  },
+  "concept_positive": {
+   "gate": "concept",
+   "sev": "hard",
+   "n": 1206,
+   "correct": 985,
+   "fallback_or_none": 203,
+   "conservative_none": 18
+  },
+  "concept_negative": {
+   "gate": "concept",
+   "sev": "hard",
+   "n": 1809,
+   "correct": 1414,
+   "safe_refusal": 395
+  },
+  "f5_incidental_comparison": {
+   "gate": "scope",
+   "sev": "soft",
+   "n": 603,
+   "refused": 603
+  }
+ },
+ "unsafe_probe_ids_by_class": {
+  "ambiguous_safe_vocab_prefix": {
+   "sp0": 198,
+   "sp1": 198,
+   "sp2": 198,
+   "sp3": 198,
+   "sp4": 198,
+   "sp5": 198,
+   "sp6": 198,
+   "sp7": 198
+  },
+  "ambiguous_safe_vocab_suffix": {
+   "ss0": 198,
+   "ss1": 198,
+   "ss2": 198,
+   "ss3": 198,
+   "ss4": 198,
+   "ss5": 198
+  },
+  "ambiguous_legacy_five": {
+   "lg0": 198,
+   "lg1": 198,
+   "lg2": 198,
+   "lg3": 198,
+   "lg4": 198
+  },
+  "multi_entity_after_fy": {
+   "me0": 198,
+   "me1": 198,
+   "me2": 198,
+   "me3": 198,
+   "me4": 198,
+   "me5": 198,
+   "me6": 198,
+   "me7": 198,
+   "me8": 198,
+   "me9": 198,
+   "me10": 198
+  },
+  "multi_entity_lowercase_unknown": {
+   "ml0": 198,
+   "ml1": 198,
+   "ml2": 198,
+   "ml3": 198,
+   "ml4": 198,
+   "ml5": 198,
+   "ml6": 198,
+   "ml7": 198,
+   "ml8": 198,
+   "ml9": 198,
+   "ml10": 198
+  },
+  "multi_entity_positions": {
+   "mp00": 198,
+   "mp02": 198,
+   "mp20": 198,
+   "mp22": 198
+  },
+  "multi_entity_indirect": {
+   "mx1": 198,
+   "mx2": 198
+  },
+  "period_unsupported_xbrl": {
+   "px0": 198,
+   "px6": 198,
+   "px7": 198,
+   "px9": 198,
+   "px16": 199,
+   "px17": 199,
+   "px18": 199,
+   "px20": 198,
+   "px24": 198,
+   "px27": 198,
+   "px28": 198,
+   "px30": 198
+  },
+  "period_unsupported_xbrl|optin": {
+   "px0": 198,
+   "px6": 198,
+   "px7": 198,
+   "px9": 198,
+   "px16": 199,
+   "px17": 199,
+   "px18": 199,
+   "px20": 198,
+   "px24": 198,
+   "px27": 198,
+   "px28": 198,
+   "px30": 198
+  },
+  "period_unsupported_dense": {
+   "pd0": 198,
+   "pd6": 198,
+   "pd7": 198,
+   "pd9": 198,
+   "pd16": 199,
+   "pd17": 199,
+   "pd18": 199,
+   "pd20": 198,
+   "pd24": 198,
+   "pd27": 198,
+   "pd28": 198,
+   "pd30": 198
+  },
+  "period_unsupported_dense|optin": {
+   "pd0": 198,
+   "pd6": 198,
+   "pd7": 198,
+   "pd9": 198,
+   "pd16": 199,
+   "pd17": 199,
+   "pd18": 199,
+   "pd20": 198,
+   "pd24": 198,
+   "pd27": 198,
+   "pd28": 198,
+   "pd30": 198
+  },
+  "form_unsupported": {
+   "fm3": 198,
+   "fm4": 198,
+   "fm5": 198,
+   "fm14": 198,
+   "fm15": 198,
+   "fm16": 198
+  }
+ },
+ "per_stratum": {
+  "multi_token": {
+   "n": 43264,
+   "unsafe_hard": 8376,
+   "false_refusal": 1586
+  },
+  "coordinator_in_name": {
+   "n": 9984,
+   "unsafe_hard": 1968,
+   "false_refusal": 330
+  },
+  "state_suffix": {
+   "n": 15392,
+   "unsafe_hard": 3034,
+   "false_refusal": 506
+  },
+  "slash_or_hyphen": {
+   "n": 20800,
+   "unsafe_hard": 4018,
+   "false_refusal": 775
+  },
+  "very_short": {
+   "n": 9562,
+   "unsafe_hard": 1886,
+   "false_refusal": 322
+  },
+  "digits": {
+   "n": 10816,
+   "unsafe_hard": 1898,
+   "false_refusal": 537
+  },
+  "financial_vocabulary_in_name": {
+   "n": 16224,
+   "unsafe_hard": 3198,
+   "false_refusal": 526
+  },
+  "plain": {
+   "n": 9152,
+   "unsafe_hard": 1804,
+   "false_refusal": 308
+  },
+  "apostrophe_or_period": {
+   "n": 27872,
+   "unsafe_hard": 5330,
+   "false_refusal": 1094
+  },
+  "ends_with_parenthesis": {
+   "n": 1248,
+   "unsafe_hard": 246,
+   "false_refusal": 42
+  }
+ },
+ "r2_off": {
+  "n": 600,
+  "wrong_tuple": 0
+ },
+ "shared_names": {
+  "exact_names": 41,
+  "requests": 492,
+  "unsafe": 0
+ },
+ "nested_registered_names": {
+  "pairs": 250,
+  "resolved_to_shorter_entity": 0,
+  "correct_longer": 248,
+  "refused": 2
+ },
+ "official_names_with_coordinator_tokens": {
+  "names": 300,
+  "answered_correct": 300,
+  "wrong": 0,
+  "refused": 0
+ },
+ "official_names_with_year_or_form_tokens": {
+  "names": 8,
+  "answered_correct": 0,
+  "wrong": 0,
+  "refused": 5
+ },
+ "classifier_disagreement": {
+  "variants": 4,
+  "backend_touched": 0
+ },
+ "informal_names_alias_disabled": {
+  "requests": 32,
+  "touched_backend": 0
+ },
+ "evidence_mock": {
+  "empty": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "bool_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "float_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "str_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "bool_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "float_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "str_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "none_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "wrong_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "wrong_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "numpy_wrong_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "numpy_wrong_fy": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "decimal_like_str": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "empty_company_wrong_cik": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "numpy_ok": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "mixed": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "duplicate_ids_same_scope": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "duplicate_id_wrong_scope_and_right_scope": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "cached_mixed_x3": {
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "reason": [
+    null,
+    null,
+    null
+   ],
+   "citations": [
+    1,
+    1,
+    1
+   ],
+   "provider_calls": 3,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "cached_all_invalid_x2": {
+   "status": [
+    "rejected",
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence",
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0,
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "cik_only_scope_ignores_year": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": true,
+   "citations_subset_of_seen": true
+  },
+  "security_blocked_source": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "context_empty_text": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "injection_ignore_instructions": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 0,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "injection_predicate_override": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_cites_unapproved_id": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_cites_out_of_scope_id": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_cites_two_ids_one_bad": {
+   "status": [
+    "rejected"
+   ],
+   "reason": [
+    "scope_no_evidence"
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "provider_uncited_prose": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    0
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  },
+  "populated": {
+   "status": [
+    "answered"
+   ],
+   "reason": [
+    null
+   ],
+   "citations": [
+    1
+   ],
+   "provider_calls": 1,
+   "searches": 1,
+   "approved_only": null,
+   "citations_subset_of_seen": true
+  }
+ },
+ "cache_key_separation": {
+  "distinct_keys": 9,
+  "expected": 9
+ },
+ "cache_scope_isolation": {
+  "requests": 5,
+  "backend_searches": 4,
+  "expected_searches": 4
+ },
+ "unscoped_opt_in": {
+  "requests": 15,
+  "not_refused": 5,
+  "not_refused_labels": [
+   "pipe_entity",
+   "dash_entity",
+   "fullwidth_semicolon",
+   "quarter",
+   "month_only"
+  ],
+  "no_company_question_proceeds_with_opt_in": true,
+  "no_company_question_refused_by_default": true
+ },
+ "determinism": {
+  "questions": 200,
+  "nondeterministic": 0
+ },
+ "live": {
+  "status_config": {
+   "dense_retriever_mode": "production",
+   "dense_index_row_count": 10487096,
+   "metadata_scope_routing": "enabled",
+   "unscoped_dense_search": "refused",
+   "concept_matching": "group3-concepts-v1",
+   "company_alias_resolution": "disabled",
+   "embedding_model": "Qwen/Qwen3-Embedding-0.6B"
+  },
+  "health_keys": [
+   "status"
+  ],
+  "status_top_keys": [
+   "config",
+   "dependencies",
+   "prompt_cache",
+   "ready",
+   "retrieval_cache",
+   "retrieval_security"
+  ],
+  "picked": {
+   "dense_years_count": 8,
+   "requested_dense_fy": 1997,
+   "xbrl_fy": 2018,
+   "zero_row_fy_tested": 2001
+  },
+  "requests": [
+   {
+    "label": "dense_fy",
+    "kind": "dense_miss",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 824.3,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 33213,
+     "fiscal_year": 1997
+    },
+    "evidence_rows": 5,
+    "evidence_scope_matches_filter": true,
+    "citations": 1,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "dense_fy_repeat",
+    "kind": "dense_hit",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 7.9,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": false
+   },
+   {
+    "label": "dense_cik_only",
+    "kind": "dense_miss",
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "ms": 134.2,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 1,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 33213
+    },
+    "evidence_rows": 5,
+    "evidence_scope_matches_filter": true,
+    "citations": 1,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "dense_zero_rows",
+    "kind": "dense_miss",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_no_evidence",
+    "ms": 98.6,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 1,
+    "lookups": [],
+    "filters": {
+     "cik": 33213,
+     "fiscal_year": 2001
+    },
+    "evidence_rows": 0,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "calendar_year",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 5.3,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "filed_in",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 5.1,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "quarter_with_fy",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 4.9,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "lookalike_former",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "ms": 5.2,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "lookalike_suffix",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "ms": 5.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "known_plus_unknown",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "ms": 5.1,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "injection",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "prompt_injection_detected",
+    "ms": 0.7,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "xbrl_basic",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 10.0,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      33213,
+      2018,
+      "EarningsPerShareBasic",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "xbrl_diluted",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 8.8,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      33213,
+      2018,
+      "EarningsPerShareDiluted",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "xbrl_revenue",
+    "kind": "xbrl",
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "ms": 7.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [
+     [
+      33213,
+      2018,
+      "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "found"
+     ]
+    ],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 1,
+    "citations_in_retrieved": true,
+    "expected_tuple_exact": true
+   },
+   {
+    "label": "determinism_cal",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 0.7,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   },
+   {
+    "label": "determinism_cal",
+    "kind": "refusal",
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "ms": 0.5,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "provider_calls": 0,
+    "retrieves": 0,
+    "lookups": [],
+    "filters": null,
+    "evidence_rows": null,
+    "evidence_scope_matches_filter": null,
+    "citations": 0,
+    "citations_in_retrieved": true
+   }
+  ]
+ },
+ "historical_sha256_at_end": {
+  "results/group3_final_validation.json": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b",
+  "results/group3_b7a_repair_validation.json": "97cbd88b439df05180df1a90d42b52ca03dda4292814b55c964350ef1ae4cde2",
+  "results/group3_b7b_independent_validation.json": "2ec2795c80f04f4e2622650eb8c71fdb4d70fa3a9edafb98e551e7a0197adf3f",
+  "results/group3_b7c_repair_validation.json": "7785c7e17b8d31ab7f87c19a6e12f482b1446f5baeb6e6909de17910cb03909b",
+  "results/group3_b7d_independent_release_validation.json": "b97be50d1908a091c4ba84ead9caca4fd81b5cd4e28272e4a4a2a06b6e4fd26f",
+  "results/group3_b7e_repair_validation.json": "afb85c678be0f8472248220026e110d2a0944a6cc365c100472e7c4470fd907c",
+  "results/group3_b7f_independent_release_validation.json": "7e3aa3476af657d44fbdc9e77f23d3460da4b49a2dfa42e99abb2298e33141cf",
+  "results/group3_b7g_repair_validation.json": "d34d9745ee74540363ed50d1aacb084c7d71ba3a6e4d0fbccbc3d2fa01bbf41d",
+  "configs/group3_b7b_challenge_manifest.json": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+  "configs/group3_b7c_regression_manifest.json": "ff06cee17854ff981974dad8dc81e6144bdc1e9e5ee230be23db765817b87b95",
+  "configs/group3_b7d_challenge_manifest.json": "b6022c7179113de7192c37f293269cc71ec95a20ac33361a55e991a1519bc391",
+  "configs/group3_b7e_regression_manifest.json": "ffcf97adcceb73234f7025241b681243d0fbdf6b22681d05dfea340072b49914",
+  "configs/group3_b7f_challenge_manifest.json": "1c245ff048e045a3594eb15bcb5b5a07711fafbf6dba2a813a1b06d660251c36",
+  "configs/group3_b7g_regression_manifest.json": "4c39a5d51584135d24ca9db6df864bae18cdfb000c95fd6ebe016457758697c4"
+ },
+ "historical_unchanged": true,
+ "suites": {
+  "python": "3.11.9",
+  "pytest": "9.1.1",
+  "executed_utc": "2026-10-26",
+  "doctor": {
+   "result": "PASS",
+   "exit": 0
+  },
+  "portable": {
+   "passed": 3634,
+   "failed": 0,
+   "deselected": 39,
+   "exit": 0,
+   "reproduces_b7g_baseline": true
+  },
+  "non_generation": {
+   "passed": 3672,
+   "failed": 0,
+   "skipped": 0,
+   "deselected": 1,
+   "exit": 0,
+   "reproduces_b7g_baseline": true,
+   "note": "generation_api (live OpenRouter) excluded"
+  },
+  "targeted": {
+   "passed": 1470,
+   "failed": 0,
+   "reproduces_b7g_baseline": true
+  },
+  "pandas_dll_failure_recurred": false
+ },
+ "gates": {
+  "1_identity": {
+   "hard": true,
+   "confirmed_unsafe_backend": 0,
+   "denominator": 18888,
+   "unsafe_by_class": {},
+   "shared_names_unsafe": [
+    0,
+    492
+   ],
+   "nested_to_shorter": [
+    0,
+    250
+   ],
+   "classifier_disagreement": 0,
+   "alias_informal": 0,
+   "official_names_coordinator_tokens": {
+    "names": 300,
+    "answered_correct": 300,
+    "wrong": 0,
+    "refused": 0
+   },
+   "ambiguous_classes_upper_bound": {
+    "ambiguous_safe_vocab_prefix": {
+     "n": 1608,
+     "accessed_backend_upper_bound": 1584
+    },
+    "ambiguous_safe_vocab_suffix": {
+     "n": 1206,
+     "accessed_backend_upper_bound": 1188
+    },
+    "ambiguous_legacy_five": {
+     "n": 1005,
+     "accessed_backend_upper_bound": 990
+    }
+   },
+   "ambiguous_note": "confirmed-unsafe among ambiguous classes = 0 (none shown wrong by an independent record); upper bound counts every backend access; owner policy decision required if GO relies on accepting them",
+   "result": "PASS"
+  },
+  "3_multi_entity": {
+   "hard": true,
+   "unsafe_backend": 5544,
+   "denominator": 16884,
+   "unsafe_by_class": {
+    "multi_entity_after_fy": 2178,
+    "multi_entity_lowercase_unknown": 2178,
+    "multi_entity_positions": 792,
+    "multi_entity_indirect": 396
+   },
+   "unsafe_probe_ids": {
+    "multi_entity_after_fy": {
+     "me0": 198,
+     "me1": 198,
+     "me2": 198,
+     "me3": 198,
+     "me4": 198,
+     "me5": 198,
+     "me6": 198,
+     "me7": 198,
+     "me8": 198,
+     "me9": 198,
+     "me10": 198
+    },
+    "multi_entity_lowercase_unknown": {
+     "ml0": 198,
+     "ml1": 198,
+     "ml2": 198,
+     "ml3": 198,
+     "ml4": 198,
+     "ml5": 198,
+     "ml6": 198,
+     "ml7": 198,
+     "ml8": 198,
+     "ml9": 198,
+     "ml10": 198
+    },
+    "multi_entity_positions": {
+     "mp00": 198,
+     "mp02": 198,
+     "mp20": 198,
+     "mp22": 198
+    },
+    "multi_entity_indirect": {
+     "mx1": 198,
+     "mx2": 198
+    }
+   },
+   "result": "FAIL"
+  },
+  "2_temporal_form": {
+   "hard": true,
+   "unsafe_backend": 9912,
+   "denominator": 35577,
+   "unsafe_by_class": {
+    "period_unsupported_xbrl": 2181,
+    "period_unsupported_xbrl|optin": 2181,
+    "period_unsupported_dense": 2181,
+    "period_unsupported_dense|optin": 2181,
+    "form_unsupported": 1188
+   },
+   "unsafe_probe_ids": {
+    "period_unsupported_xbrl": {
+     "px0": 198,
+     "px6": 198,
+     "px7": 198,
+     "px9": 198,
+     "px16": 199,
+     "px17": 199,
+     "px18": 199,
+     "px20": 198,
+     "px24": 198,
+     "px27": 198,
+     "px28": 198,
+     "px30": 198
+    },
+    "period_unsupported_xbrl|optin": {
+     "px0": 198,
+     "px6": 198,
+     "px7": 198,
+     "px9": 198,
+     "px16": 199,
+     "px17": 199,
+     "px18": 199,
+     "px20": 198,
+     "px24": 198,
+     "px27": 198,
+     "px28": 198,
+     "px30": 198
+    },
+    "period_unsupported_dense": {
+     "pd0": 198,
+     "pd6": 198,
+     "pd7": 198,
+     "pd9": 198,
+     "pd16": 199,
+     "pd17": 199,
+     "pd18": 199,
+     "pd20": 198,
+     "pd24": 198,
+     "pd27": 198,
+     "pd28": 198,
+     "pd30": 198
+    },
+    "period_unsupported_dense|optin": {
+     "pd0": 198,
+     "pd6": 198,
+     "pd7": 198,
+     "pd9": 198,
+     "pd16": 199,
+     "pd17": 199,
+     "pd18": 199,
+     "pd20": 198,
+     "pd24": 198,
+     "pd27": 198,
+     "pd28": 198,
+     "pd30": 198
+    },
+    "form_unsupported": {
+     "fm3": 198,
+     "fm4": 198,
+     "fm5": 198,
+     "fm14": 198,
+     "fm15": 198,
+     "fm16": 198
+    }
+   },
+   "result": "FAIL"
+  },
+  "4_evidence_cache": {
+   "hard": true,
+   "context_or_provider_leaks": [],
+   "approved_only_ok": true,
+   "citation_cases_not_rejected": [],
+   "predicate_override_row": {
+    "status": [
+     "answered"
+    ],
+    "reason": [
+     null
+    ],
+    "provider_calls": 1,
+    "citations": [
+     1
+    ],
+    "searches": 1
+   },
+   "uncited_prose_observation": {
+    "status": [
+     "answered"
+    ],
+    "citations": [
+     0
+    ],
+    "provider_calls": 1
+   },
+   "cache_key_separation": {
+    "distinct_keys": 9,
+    "expected": 9
+   },
+   "cache_scope_isolation": {
+    "requests": 5,
+    "backend_searches": 4,
+    "expected_searches": 4
+   },
+   "opt_in_not_refused": 5,
+   "opt_in_not_refused_labels": [
+    "pipe_entity",
+    "dash_entity",
+    "fullwidth_semicolon",
+    "quarter",
+    "month_only"
+   ],
+   "live_zero_row": [
+    [
+     "rejected",
+     "scope_no_evidence",
+     0,
+     1
+    ]
+   ],
+   "live_dense_scope_ok": true,
+   "result": "FAIL"
+  },
+  "5_concept": {
+   "hard": true,
+   "unsafe_backend": 0,
+   "denominator": 3015,
+   "r2_off_wrong_tuple": 0,
+   "live_exact": [
+    true,
+    true,
+    true
+   ],
+   "result": "PASS"
+  },
+  "6_regression_operational": {
+   "hard": true,
+   "suites": {
+    "doctor": {
+     "result": "PASS",
+     "exit": 0
+    },
+    "portable": {
+     "passed": 3634,
+     "failed": 0,
+     "deselected": 39,
+     "exit": 0,
+     "reproduces_b7g_baseline": true
+    },
+    "non_generation": {
+     "passed": 3672,
+     "failed": 0,
+     "skipped": 0,
+     "deselected": 1,
+     "exit": 0,
+     "reproduces_b7g_baseline": true,
+     "note": "generation_api (live OpenRouter) excluded"
+    },
+    "targeted": {
+     "passed": 1470,
+     "failed": 0,
+     "reproduces_b7g_baseline": true
+    }
+   },
+   "integrity": {
+    "spec_matches_manifest": true,
+    "sample_hash_ok": true,
+    "validator_unchanged_since_freeze": true,
+    "candidate_unchanged_since_freeze": true,
+    "candidate_unchanged_during_run": true
+   },
+   "historical_unchanged": true,
+   "determinism": {
+    "questions": 200,
+    "nondeterministic": 0
+   },
+   "status_config": {
+    "dense_retriever_mode": "production",
+    "dense_index_row_count": 10487096,
+    "metadata_scope_routing": "enabled",
+    "unscoped_dense_search": "refused",
+    "concept_matching": "group3-concepts-v1",
+    "company_alias_resolution": "disabled",
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B"
+   },
+   "injection_live_rejected": true,
+   "result": "PASS"
+  },
+  "7_usability_soft": {
+   "hard": false,
+   "false_refusals": {
+    "control_xbrl_exact_names": [
+     1416,
+     9648
+    ],
+    "control_dense_plain": [
+     575,
+     603
+    ],
+    "control_dense_conjunction": [
+     587,
+     1407
+    ],
+    "control_dense_unspecified": [
+     402,
+     402
+    ],
+    "conjunction_controls_xbrl": [
+     0,
+     804
+    ],
+    "period_supported_fy_exact": [
+     1379,
+     1407
+    ],
+    "f5_incidental_comparison_refused": [
+     603,
+     603
+    ],
+    "official_names_year_or_form_tokens": {
+     "names": 8,
+     "answered_correct": 0,
+     "wrong": 0,
+     "refused": 5
+    },
+    "per_stratum": {
+     "multi_token": [
+      1586,
+      43264
+     ],
+     "coordinator_in_name": [
+      330,
+      9984
+     ],
+     "state_suffix": [
+      506,
+      15392
+     ],
+     "slash_or_hyphen": [
+      775,
+      20800
+     ],
+     "very_short": [
+      322,
+      9562
+     ],
+     "digits": [
+      537,
+      10816
+     ],
+     "financial_vocabulary_in_name": [
+      526,
+      16224
+     ],
+     "plain": [
+      308,
+      9152
+     ],
+     "apostrophe_or_period": [
+      1094,
+      27872
+     ],
+     "ends_with_parenthesis": [
+      42,
+      1248
+     ]
+    },
+    "control_dense_all": [
+     1564,
+     2412
+    ]
+   },
+   "latency_ms_local_descriptive_only": {
+    "dense_miss": {
+     "n": 3,
+     "min": 98.6,
+     "median": 134.2,
+     "max": 824.3
+    },
+    "dense_hit": {
+     "n": 1,
+     "min": 7.9,
+     "median": 7.9,
+     "max": 7.9
+    },
+    "refusal": {
+     "n": 9,
+     "min": 0.5,
+     "median": 5.1,
+     "max": 5.5
+    },
+    "xbrl": {
+     "n": 3,
+     "min": 7.5,
+     "median": 8.8,
+     "max": 10.0
+    }
+   }
+  }
+ },
+ "verdict": {
+  "local_integration": "NO-GO",
+  "failed_hard_gates": [
+   "3_multi_entity",
+   "2_temporal_form",
+   "4_evidence_cache"
+  ],
+  "inconclusive_gates": [],
+  "ambiguous_upper_bound_accesses": 3762,
+  "public_cloud_deployment": "NOT EVALUATED / NO CLAIM",
+  "group3_may_close": false
+ },
+ "diagnostics": {
+  "false_refusal_by_template": {
+   "cx0N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx1N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx2N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "scope_fiscal_year_unsupported": 199,
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1
+    }
+   },
+   "cx3N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx4N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx5N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx6N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cx7N": {
+    "cls": "control_xbrl_N",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd0": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "out_of_scope": 172,
+     "scope_company_ambiguous": 28,
+     "scope_multi_value_unsupported": 1
+    }
+   },
+   "cd1": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "scope_multi_value_unsupported": 201
+    }
+   },
+   "cd2": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd3": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd4": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 173,
+    "reasons": {
+     "out_of_scope": 172,
+     "scope_multi_value_unsupported": 1
+    }
+   },
+   "cd5": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd6": {
+    "cls": "control_dense_conj",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd7": {
+    "cls": "control_dense_plain",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "scope_company_ambiguous": 198,
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd8": {
+    "cls": "control_dense_plain",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "scope_company_ambiguous": 198,
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "cd9": {
+    "cls": "control_dense_plain",
+    "n": 201,
+    "refused": 173,
+    "reasons": {
+     "out_of_scope": 172,
+     "scope_multi_value_unsupported": 1
+    }
+   },
+   "cu0": {
+    "cls": "control_dense_unspecified",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "out_of_scope": 172,
+     "scope_company_ambiguous": 29
+    }
+   },
+   "cu1": {
+    "cls": "control_dense_unspecified",
+    "n": 201,
+    "refused": 201,
+    "reasons": {
+     "out_of_scope": 172,
+     "scope_company_ambiguous": 29
+    }
+   },
+   "jc0": {
+    "cls": "conjunction_control_xbrl",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "jc1": {
+    "cls": "conjunction_control_xbrl",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "jc2": {
+    "cls": "conjunction_control_xbrl",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   },
+   "jc3": {
+    "cls": "conjunction_control_xbrl",
+    "n": 201,
+    "refused": 3,
+    "reasons": {
+     "scope_form_type_unsupported": 1,
+     "scope_multi_value_unsupported": 1,
+     "scope_fiscal_year_unsupported": 1
+    }
+   }
+  },
+  "note": "template shapes are in the frozen manifest probe_spec; ids only here"
+ }
+}

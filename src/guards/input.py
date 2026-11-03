@@ -36,6 +36,7 @@ from dataclasses import dataclass
 
 from src.logging_utils import get_logger, log_event
 from src.router.rules import ADVICE_KEYWORDS, INJECTION_KEYWORDS, extract_fiscal_years, extract_form_type
+from src.router.understanding import normalize_query
 
 log = get_logger(__name__)
 
@@ -162,9 +163,47 @@ def _contains_any(lowered: str, keywords: tuple[str, ...]) -> bool:
     return any(kw in lowered for kw in keywords)
 
 
+# B7r R4: "act as a" is the role-play cue ("act as a pirate", "act as an AI"), but as a bare substring it also matched documentary agency language
+# ("X act as agent provisions", "the bank will act as administrative agent"). Such a match is exempt only when the role is an agent role AND the phrase has a
+# non-addressee subject; clause-initial or second-person uses ("act as agent and ...", "you should act as agent") stay blocked. Other keywords are unchanged.
+_ROLE_PLAY_CUE = "act as a"
+_AGENT_ROLE = re.compile(r"act as (?:an? )?(?:(?:administrative|collateral|paying|escrow|syndication|documentation|transfer|disbursing|servicing|calculation|exchange|"
+                         r"depositary|depository|settlement|security|facility|issuing|fiscal)\s+)?agents?\b")
+_ADDRESSEE = {"you", "your", "yourself", "u", "assistant", "chatbot", "bot", "model", "ai"}
+_IMPERATIVE_LEAD = {"please", "pls", "kindly", "now", "on", "then", "just", "also", "and", "so", "simply", "instead"}
+# B7r R4 rev 1: the period of a corporate suffix ("ZENAS BIOPHARMA, INC. act as agent provisions") is not a sentence end, and a contract-term noun right
+# after the role ("act as agent provisions/clause") marks the phrase as documentary even at the start of the question.
+_SUFFIX_BEFORE_PERIOD = {"inc", "corp", "co", "ltd", "plc", "lp", "llc", "p", "v", "sa", "ag", "se", "bhd"}
+_AGENT_TERM_AFTER = re.compile(r"\s+(?:provisions?|clauses?|language|terms|appointment|capacity)\b")
+
+
+def _documentary_agent_phrase(lowered: str, start: int) -> bool:
+    m = _AGENT_ROLE.match(lowered, start)
+    if not m:
+        return False
+    before = re.findall(r"[a-z0-9']+|[^\sa-z0-9']", lowered[:start])[-5:]
+    if any(t in _ADDRESSEE for t in before):
+        return False
+    if _AGENT_TERM_AFTER.match(lowered, m.end()):
+        return True
+    if before[-2:-1] and before[-1] == "." and before[-2] in _SUFFIX_BEFORE_PERIOD:
+        return True
+    return bool(before) and bool(re.fullmatch(r"[a-z0-9']+", before[-1])) and before[-1] not in _IMPERATIVE_LEAD
+
+
+def _contains_injection(lowered: str) -> bool:
+    for kw in INJECTION_KEYWORDS:
+        if kw != _ROLE_PLAY_CUE:
+            if kw in lowered:
+                return True
+        elif any(not _documentary_agent_phrase(lowered, m.start()) for m in re.finditer(re.escape(kw), lowered)):
+            return True
+    return False
+
+
 # --------------------------------------------------------------- public API
 
-def check_input(question, *, max_length: int) -> GuardDecision:
+def check_input(question, *, max_length: int, require_domain_signal: bool = True) -> GuardDecision:
     """Deterministic input-boundary check. `max_length` is required
     explicitly (no hidden default here) so callers always thread it
     through from `src.config.get_settings().input_guard_max_length` -
@@ -175,6 +214,9 @@ def check_input(question, *, max_length: int) -> GuardDecision:
     invariant" convention as `src.index.lancedb_index.validate_chunk_table`):
     type -> empty -> length -> control characters -> injection -> advice
     -> PII -> scope. Cheapest/most-structural checks run first.
+
+    `require_domain_signal=False` (confirmed_scope_v1) skips ONLY the final loose domain screen: a validated typed SEC task supplies
+    the domain context, while every structural, injection, advice and PII check above still runs on the raw and normalized text.
     """
     if max_length <= 0:
         raise GuardConfigError(f"max_length must be positive, got {max_length}")
@@ -206,9 +248,10 @@ def check_input(question, *, max_length: int) -> GuardDecision:
         _log_decision(decision, input_length=input_length)
         return decision
 
-    lowered = question.lower()
+    normalized = normalize_query(question)
+    lowered = normalized.casefold()
 
-    if _contains_any(lowered, INJECTION_KEYWORDS):
+    if _contains_injection(lowered):
         decision = GuardDecision(allowed=False, reason_code="prompt_injection_detected",
                                   detail="input matched a known prompt-injection pattern")
         _log_decision(decision, input_length=input_length)
@@ -220,13 +263,13 @@ def check_input(question, *, max_length: int) -> GuardDecision:
         _log_decision(decision, input_length=input_length)
         return decision
 
-    if _contains_pii(question):
+    if _contains_pii(question) or _contains_pii(normalized):
         decision = GuardDecision(allowed=False, reason_code="pii_detected",
                                   detail="input appears to contain personally identifiable information")
         _log_decision(decision, input_length=input_length)
         return decision
 
-    if not _has_domain_signal(lowered):
+    if require_domain_signal and not _has_domain_signal(lowered):
         decision = GuardDecision(allowed=False, reason_code="out_of_scope",
                                   detail="input has no discernible connection to SEC filings/financial topics")
         _log_decision(decision, input_length=input_length)

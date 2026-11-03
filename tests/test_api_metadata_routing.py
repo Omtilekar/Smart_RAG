@@ -55,10 +55,12 @@ def _policy(**kw):
 @pytest.mark.parametrize("question,action,filters,reason", [
     ("Summarize risk factors for Apple Inc. in FY2020", ACTION_FILTER, {"cik": APPLE, "fiscal_year": 2020}, None),
     ("Summarize risk factors for Apple Inc.", ACTION_FILTER, {"cik": APPLE}, None),
-    # bare / filing / calendar years are never promoted to a fiscal-year filter
-    ("What did Apple Inc. say about competition in 2019?", ACTION_FILTER, {"cik": APPLE}, None),
-    ("Apple Inc. 10-K filed in 2020 competition", ACTION_FILTER, {"cik": APPLE}, None),
-    ("Apple Inc. fiscal year ended September 26, 2020 liquidity", ACTION_FILTER, {"cik": APPLE}, None),
+    # bare / filing / calendar years are never promoted to a fiscal-year filter. B7b showed that the former
+    # CIK-only fallback for them could return other fiscal years' evidence for a period-specific question, so
+    # B7c refuses them (policy reversal, deliberate): scope_fiscal_year_unsupported, before any backend.
+    ("What did Apple Inc. say about competition in 2019?", ACTION_REFUSE, {}, REASON_YEAR_UNSUPPORTED),
+    ("Apple Inc. 10-K filed in 2020 competition", ACTION_REFUSE, {}, REASON_YEAR_UNSUPPORTED),
+    ("Apple Inc. fiscal year ended September 26, 2020 liquidity", ACTION_REFUSE, {}, REASON_YEAR_UNSUPPORTED),
     ("Describe the business of Apple Inc. per its 10-K", ACTION_FILTER, {"cik": APPLE}, None),
     ("Compare Apple Inc. and Microsoft Corp risk factors", ACTION_REFUSE, {}, REASON_MULTI_VALUE),
     ("Apple Inc. risk factors FY2018 vs FY2019", ACTION_REFUSE, {}, REASON_MULTI_VALUE),
@@ -101,7 +103,9 @@ def test_filtering_policy_requires_extractor():
 
 def test_injection_text_cannot_become_predicate_fragment():
     d = _policy().decide("Apple Inc.'; DROP TABLE chunks; -- cik = 5 OR 1=1 FY2020")
-    assert d.filters == {"cik": APPLE, "fiscal_year": 2020}
+    # B7g: the ';' now reads as a coordinator followed by an unknown word (DROP...), so the request is refused outright - stronger than
+    # before; the invariant under test (no text ever becomes part of a predicate) is kept for any accepted decision.
+    assert d.action == ACTION_REFUSE or d.filters == {"cik": APPLE, "fiscal_year": 2020}
     assert all(type(v) is int for v in d.filters.values())
     assert _policy().decide("CIK 1 OR 1=1; --").action == ACTION_REFUSE
 
@@ -239,7 +243,9 @@ def test_no_results_after_sound_filter_does_not_retry_unfiltered():
     search.empty = True
     body = _post(deps, "risk factors for Apple Inc.")
     assert search.calls == ["cik = 320193"]  # exactly one scoped search, no unfiltered retry
-    assert body["status"] == "answered" and body["citations"] == []
+    # B7a: empty evidence is a deterministic abstention - formerly "answered" with the provider called on empty context
+    assert body["status"] == "rejected" and body["reason_code"] == "scope_no_evidence" and body["citations"] == []
+    assert provider.calls == 0
 
 
 def test_allow_unscoped_setting_defaults_to_refuse():
@@ -291,7 +297,8 @@ def test_dev_passthrough_never_passes_filters_to_unfilterable_retriever():
     deps.generator = MinimalGenerator(_DevRetriever(), _Provider())
     deps.scope_policy = ScopePolicy(None, filtering_supported=False)
     body = _post(deps, "Summarize risk factors for Apple Inc. in FY2020")
-    assert calls and body["route"] == "dense"
+    # the unfiltered dev retriever was called (no filters passed); it returns nothing, so B7a abstains
+    assert calls and body["reason_code"] == "scope_no_evidence"
 
 
 def test_legacy_deps_without_policy_keep_old_behavior():

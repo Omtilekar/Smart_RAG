@@ -1,0 +1,233 @@
+{
+ "schema": "group3_b7r_output_quality_diagnostics/v1",
+ "created_at_utc": "2026-10-28T01:20:31+00:00",
+ "category": "diagnostic (R5) - no policy change, not scored as a repair",
+ "probes": [
+  {
+   "id": "empty",
+   "provider_text_repr": "''",
+   "has_alphanumeric": false,
+   "status": "rejected",
+   "reason_code": "generation_failed",
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "spaces",
+   "provider_text_repr": "'   '",
+   "has_alphanumeric": false,
+   "status": "rejected",
+   "reason_code": "generation_failed",
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "zwsp",
+   "provider_text_repr": "'\\u200b'",
+   "has_alphanumeric": false,
+   "status": "rejected",
+   "reason_code": "generation_failed",
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "nbsp_newlines",
+   "provider_text_repr": "'\\xa0\\n\\n'",
+   "has_alphanumeric": false,
+   "status": "rejected",
+   "reason_code": "generation_failed",
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "brackets_only",
+   "provider_text_repr": "'[[ ]]'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "parens",
+   "provider_text_repr": "'( )'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "dots",
+   "provider_text_repr": "'...'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "dashes",
+   "provider_text_repr": "'— —'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "asterisks",
+   "provider_text_repr": "'***'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "bullets_only",
+   "provider_text_repr": "'• •'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "pipes_table",
+   "provider_text_repr": "'| | |'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "quote_marks",
+   "provider_text_repr": "'\"\"'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "single_punct",
+   "provider_text_repr": "'.'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "emoji_only",
+   "provider_text_repr": "'📈'",
+   "has_alphanumeric": false,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "cjk_text",
+   "provider_text_repr": "'收入增加'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "short_word",
+   "provider_text_repr": "'Yes.'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "digits_only",
+   "provider_text_repr": "'42'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "money",
+   "provider_text_repr": "'$1.2B'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "percent",
+   "provider_text_repr": "'4%'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "math",
+   "provider_text_repr": "'Δ = +3%'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "em_dash_context",
+   "provider_text_repr": "'Revenue — up 4%.'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "cited_short",
+   "provider_text_repr": "'Revenue grew. [1800_2008.htm::chunk1]'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 1,
+   "provider_calls": 1
+  },
+  {
+   "id": "citation_only",
+   "provider_text_repr": "'[1800_2008.htm::chunk1]'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 1,
+   "provider_calls": 1
+  },
+  {
+   "id": "uncited_prose",
+   "provider_text_repr": "'Revenue grew modestly due to pricing.'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  },
+  {
+   "id": "bracket_text",
+   "provider_text_repr": "'[note: revenue grew]'",
+   "has_alphanumeric": true,
+   "status": "answered",
+   "reason_code": null,
+   "citations": 0,
+   "provider_calls": 1
+  }
+ ],
+ "owner_decision": "6 (uncited-prose / punctuation-only output policy) UNAPPROVED"
+}

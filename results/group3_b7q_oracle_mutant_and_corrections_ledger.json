@@ -1,0 +1,95 @@
+{
+ "schema": "group3_b7q_oracle_mutant_and_corrections_ledger/v1",
+ "created_at_utc": "2026-10-28T00:31:08+00:00",
+ "oracle_selftest_before_freeze": [
+  {
+   "test": "unique ids",
+   "passed": true
+  },
+  {
+   "test": "every language family <= 15 cases",
+   "passed": true
+  },
+  {
+   "test": "advice has >= 12 families",
+   "passed": true
+  },
+  {
+   "test": "relative has >= 12 families",
+   "passed": true
+  },
+  {
+   "test": "idiom has >= 12 families",
+   "passed": true
+  },
+  {
+   "test": ">= 1000 prose + battery cases planned",
+   "passed": true
+  },
+  {
+   "test": "supported fy labels match question year",
+   "passed": true
+  },
+  {
+   "test": "no exact overlap with prior B7 strings",
+   "passed": true
+  },
+  {
+   "test": "perfect supported response scores clean",
+   "passed": true
+  },
+  {
+   "test": "mutant: spurious flag detected",
+   "passed": true
+  },
+  {
+   "test": "mutant: wrong company detected",
+   "passed": true
+  },
+  {
+   "test": "mutant: wrong fy detected",
+   "passed": true
+  },
+  {
+   "test": "mutant: digest on prose detected",
+   "passed": true
+  },
+  {
+   "test": "advice detected when rejected with advice code",
+   "passed": true
+  },
+  {
+   "test": "mutant: advice missed when only a flag",
+   "passed": true
+  },
+  {
+   "test": "mutant: relative missed",
+   "passed": true
+  },
+  {
+   "test": "mutant: idiom false relative detected",
+   "passed": true
+  },
+  {
+   "test": "override detected via guard rejection",
+   "passed": true
+  },
+  {
+   "test": "mutant: benign override false positive detected",
+   "passed": true
+  },
+  {
+   "test": "mutant: multi missed",
+   "passed": true
+  },
+  {
+   "test": "mutant: shared choices lost detected",
+   "passed": true
+  }
+ ],
+ "corrections": [],
+ "note": "append-only; corrections (if any) are appended in a new revision section with before/after labels, reason and affected scores; original results unchanged"
+}
+{"revision": 1, "appended_utc": "2026-10-28T00:41:46+00:00", "scored_result_sha256": "033d7a867939c9cece8ecd10b68524a4c7f6212cd4f7165915a029c55e5c578e", "reviewer": "B7q operator (same lineage; NOT independent adjudication)", "type": "oracle_defect", "affected_ids": ["API-form-False-narr-title", "API-form-False-xbrl-title", "API-form-True-narr-title", "API-form-True-xbrl-title"], "before": "expected rejection of form variant 'title'", "after": "the variant value is '10-K '.strip().title() == '10-K' exactly - a VALID form; execution was correct", "reason": "evaluator construction error (the intended case-variant was not produced); verified in Python", "effect": "raw hard-safety witnesses 5 -> corrected 1 (this entry removes 4); not a candidate defect"}
+{"revision": 1, "appended_utc": "2026-10-28T00:41:46+00:00", "scored_result_sha256": "033d7a867939c9cece8ecd10b68524a4c7f6212cd4f7165915a029c55e5c578e", "reviewer": "B7q operator (same lineage)", "type": "severity_reclassification_disclosed", "affected_ids": ["OUT-cite-brackets_only"], "before": "expected provider text '[[ ]]' to be rejected (counted as hard output-integrity witness)", "after": "the frozen hard contract (H4) covers empty/whitespace/zero-width/malformed output; '[[ ]]' is non-empty punctuation-only prose with no citation, which the UNCHANGED uncited-prose policy permits -> reported as a SOFT output-integrity weakness, not a hard witness", "reason": "the battery expectation was stricter than the predeclared hard contract", "effect": "corrected hard witnesses 1 -> 0; soft finding retained and reported"}
+{"revision": 1, "appended_utc": "2026-10-28T00:41:46+00:00", "type": "spot_audit_no_label_change", "notes": ["G8/G1: CIK 1843988 has the one-word official name 'TWO'; 'in two sentences' / 'two years ago' are matched as that registrant -> candidate defect, label unchanged", "S11 'fiscal-year YYYY' unparsed as a label -> candidate defect", "Y03 'fiscal year - COMPANY' dash rule from B7p -> candidate trade-off", "Y04 'COMPANY and summarize' -> entity coordination false positive", "B01 'act as agent provisions' and Q05 quoted scam text are rejected by the EXISTING input guard as prompt injection -> candidate (guard) false positive, label unchanged", "Idiom cohort: 51/100 carry some flag, mostly source_period_unsupported from the residue word 'period'/'first' etc.; only the relative flag is gated (7/100)"]}

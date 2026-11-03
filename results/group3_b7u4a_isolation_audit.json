@@ -1,0 +1,411 @@
+{
+ "task": "4.B7u4a",
+ "generated_by": "scripts/b7u4a_real_authority.py",
+ "provenance": "real workbench_v1 app, real index handle + xbrl.duckdb, fake provider, scoped spy retriever; boundary enforced",
+ "dense_only_cik_used": {
+  "cik": 20,
+  "fy": 1995,
+  "rows": 71
+ },
+ "overlap_cik_used": {
+  "cik": 1750,
+  "fy": 2017,
+  "rows": 154
+ },
+ "guard_diff_evaluation": {
+  "file": "tests/test_b7u2a_dense_metadata_coverage.py::test_module_is_offline_and_not_imported_by_live_code",
+  "original_assertion": "no module in src/{api,generation,retrieval,router} contains 'dense_metadata_coverage' OR 'dense_coverage_inventory'",
+  "b7u4_change": "allowed the inventory FILE NAME in app.py and workbench_catalogue.py (the enumerator name stays banned everywhere)",
+  "audit_finding": "the change was NARROWER than a removal but BROADER than needed: only app.py names the inventory file; workbench_catalogue.py never did",
+  "action": "tightened to app.py only; added tests/test_b7u4a_isolation.py: exact whole-src scan ({'api/app.py'} / empty set) with a negative test showing the scanner can fail, static authority-flow checks and behavioural attacks",
+  "what_the_guard_never_proved": "that metadata cannot become authority; that is now covered by behaviour tests and the real-app probes below"
+ },
+ "authority_trace": [
+  {
+   "stage": "catalogue search / coverage routes",
+   "authority": "none (display only)",
+   "evidence": "handlers reference no engine/plan/backend (AST test); responses are suggestions"
+  },
+  {
+   "stage": "displayed suggestions / coverage",
+   "authority": "none",
+   "evidence": "coverage may be absent/unverified/forged-present and the validated task result is unchanged (test_coverage_is_display_only...)"
+  },
+  {
+   "stage": "user selection (click / typed CIK)",
+   "authority": "a proposal in the request body only",
+   "evidence": "the body goes through ContractEngine strict parse and identity resolution"
+  },
+  {
+   "stage": "ContractEngine.prepare / authorize",
+   "authority": "THE validator: gazetteer CIK membership, exact period/form/tag windows; the only place an AuthorizedQuery is minted",
+   "evidence": "_mint_authorized referenced only in query_contract.py; exactly one .authorize( call, in the execute route"
+  },
+  {
+   "stage": "plan / digest / session",
+   "authority": "server-minted, single-use, session-bound",
+   "evidence": "tampered/missing/cross-session/stale -> refused with 0 backend calls"
+  },
+  {
+   "stage": "execute_authorized -> filtered backend",
+   "authority": "consumes only the minted object",
+   "evidence": "filters = {cik, fiscal_year} from the object; no catalogue/inventory/coverage text in the function"
+  }
+ ],
+ "probes": [
+  {
+   "probe": "dense_only: search shows a nameless indexed CIK",
+   "response": {
+    "candidate": {
+     "cik": 20,
+     "name": null,
+     "identified": false,
+     "accepted_by_validator": false,
+     "provenance": null
+    },
+    "dense_cik_state": "present",
+    "notices": [
+     "CIK 20 has indexed chunks, but no registrant name is identified in the catalogue (indexed metadata only; registrant identity not verified by this catalogue; not currently executable here). No name is shown or guessed"
+    ]
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "dense_only: typed CIK, narrative -> validator rejects (company_unknown)",
+   "response": {
+    "http": 200,
+    "status": "rejected",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "dense_only: typed CIK, XBRL fact -> validator rejects (company_unknown)",
+   "response": {
+    "http": 200,
+    "status": "rejected",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "dense_only: forged digest + forged plan -> refused",
+   "response": {
+    "http": 200,
+    "status": "rejected",
+    "reason_code": "scope_company_unknown",
+    "answer": null
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "shared real name stays ambiguous (needs_selection, >=2 CIKs)",
+   "response": {
+    "http": 200,
+    "status": "needs_selection",
+    "reasons": [
+     "company_ambiguous"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 2
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "legacy short alias typed as a name -> not accepted",
+   "response": {
+    "http": 200,
+    "status": "needs_selection",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 1
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "quarantined ticker 'MSFT' typed as a name -> not accepted",
+   "response": {
+    "http": 200,
+    "status": "needs_selection",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "unmatched CIK",
+   "response": {
+    "http": 200,
+    "status": "rejected",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "SQL-looking company name",
+   "response": {
+    "http": 200,
+    "status": "needs_selection",
+    "reasons": [
+     "company_unknown"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "smuggled coverage/authority fields",
+   "response": {
+    "http": 200,
+    "status": "rejected",
+    "reasons": [
+     "task_invalid"
+    ],
+    "has_digest": false,
+    "has_canonical": false,
+    "n_company_choices": 0
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "changed form/tag/FY/CIK after preview -> every execute refused",
+   "response": {
+    "tag": {
+     "status": "rejected",
+     "answer": null
+    },
+    "form": {
+     "status": "rejected",
+     "answer": null
+    },
+    "fy": {
+     "status": "rejected",
+     "answer": null
+    },
+    "cik": {
+     "status": "rejected",
+     "answer": null
+    }
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "tampered / missing / cross-session plan id -> refused",
+   "response": {
+    "tampered": {
+     "status": "rejected",
+     "reason_code": "plan_invalid",
+     "answer": null
+    },
+    "missing": {
+     "status": "rejected",
+     "reason_code": "plan_required",
+     "answer": null
+    },
+    "other_session_token": {
+     "status": "rejected",
+     "reason_code": "plan_invalid",
+     "answer": null
+    }
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "hostile coverage query parameters",
+   "response": {
+    "sql_cik": 422,
+    "bad_fy": 422,
+    "neg": 200
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "dense_filters": [],
+   "xbrl_calls": [],
+   "expected_zero_calls": true,
+   "pass": true
+  },
+  {
+   "probe": "LEGIT reviewed narrative task runs with the exact scope",
+   "response": {
+    "status": "answered",
+    "outcome_kind": "answered",
+    "route": "dense",
+    "citations": [
+     "d1.htm::chunk1"
+    ],
+    "accepted_cik": 1750
+   },
+   "backend_calls": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "dense_filters": [
+    {
+     "cik": 1750,
+     "fiscal_year": 2017
+    }
+   ],
+   "xbrl_calls": [],
+   "expected_zero_calls": false,
+   "pass": true,
+   "scope_exact": true
+  },
+  {
+   "probe": "LEGIT exact XBRL fact (real xbrl.duckdb, exact tuple lookup, no dense)",
+   "response": {
+    "cik": 1750,
+    "fy": 2019,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "citations": [
+     "0001047469-19-004266"
+    ],
+    "tried": 1
+   },
+   "backend_calls": {
+    "dense": 0,
+    "xbrl": 1,
+    "provider": 0
+   },
+   "xbrl_calls": [
+    {
+     "cik": 1750,
+     "fiscal_year": 2019,
+     "tag": "EarningsPerShareBasic"
+    }
+   ],
+   "pass": true
+  }
+ ],
+ "summary": {
+  "probes": 15,
+  "all_pass": true,
+  "failed": [],
+  "unauthorized_probe_backend_calls_total": 0
+ }
+}

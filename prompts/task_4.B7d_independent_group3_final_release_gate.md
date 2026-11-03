@@ -1,0 +1,85 @@
+# Task 4.B7d — Independent Group 3 Final Release Gate
+
+**Role:** You are Claude Code acting as an *independent release reviewer*, not the B7a/B7c repair author. Evaluate the current Group 3 release candidate and provide a defensible local-integration GO / CONDITIONAL GO / NO-GO decision. Be skeptical of developer-created tests. **This is validation-only: do not change production source or existing tests to make a gate pass.**
+
+## 0. Mandatory context and boundaries
+
+- Repository: `C:\Om\Codes\RAG`, branch `main`. Last reported committed HEAD `62e23fb`; B7/B7a/B7b/B7c changes may still be uncommitted. **Inspect actual Git state; never assume the report is current.** If a reviewed checkpoint commit is already present, record its hash. Otherwise record `HEAD`, `git diff` / `git diff --cached` hashes and precise release-candidate file hashes. Do not create a commit or push without explicit authorization. Do not reset, clean, checkout, rebase, cherry-pick, prune worktrees, or delete scratch material.
+- Preserve **69 pre-existing tracked deletions**, user-owned `.env.example` changes, nine unrelated untracked items (`.archify/`, `CLEANUP_ANALYSIS.md`, ChatGPT PNG, `architecture*` assets), ignored `artifacts/`, and the prunable paused `RAG-router` worktree (last reported `a1f2a4b`). Never use `git add -A`, `git add .`, `git add -u`, or destructive cleanup.
+- Protected SEC **TEST remains 0/3**: no TEST questions, labels, manifests, queries, evaluations, or peeking. Do not call paid LLM providers, AWS, SEC network, or download models; do not modify frozen data, rebuild/write the 10,487,096-row LanceDB index, or write to production XBRL DuckDB. Open real corpora/indexes read-only. Use stub/fake providers and spies. Respect existing provider guards.
+- Company aliases, ML classifier and CRAG remain disabled; unscoped dense retrieval disabled by default (`ALLOW_UNSCOPED_DENSE_SEARCH=false`), and any opt-in must never bypass refusal policy. R2 matching behavior must remain correct. No new feature rollout or public/cloud deployment.
+- Do not edit historical B7/B7a/B7b/B7c results, manifests, scripts or reports. Their results are provenance, not mutable fixtures. If invoking a historical script would overwrite a historical result, write to a *new B7d-specific output path* if supported, otherwise use an isolated disposable copy outside the repository; do not silently overwrite and restore evidence. Record historical artifact hashes.
+- This task can add a new B7d validation script, a challenge manifest, aggregate-only results, B7d report, and an append-only `Progress.md` entry. New tests may be written **only as B7d-specific independent challenge tests**; do not edit production modules or earlier tests. If you discover a defect, reproduce, describe and stop short of patching.
+
+## 1. Preflight: define the actual release candidate
+
+1. Read `Progress.md` recent Group 3 sections, `project_plan/GROUP3_FINAL_VALIDATION_AND_RELEASE_GATE.md`, `project_plan/GROUP3_B7A_IDENTITY_AND_ABSTENTION_REPAIRS.md`, `project_plan/GROUP3_B7B_INDEPENDENT_RELEASE_REVALIDATION.md`, `project_plan/GROUP3_B7C_IDENTITY_BOUNDARIES_AND_YEAR_SEMANTICS.md`, and scripts/tests/configs/results associated with B7–B7c if present. Identify missing files explicitly; do not invent content.
+2. Inspect `src/api/scope.py`, `src/api/comparison_guard.py`, `src/api/service.py`, `src/router/*`, `src/generation/minimal.py`, `src/api/dependencies.py`, `src/api/app.py`, config, guards, cache, and retrieval call path. Establish true execution order, company/year identity authority, allowed query types, refusal reason codes, post-guard abstention, and citation provenance.
+3. Freeze release-candidate source hashes (SHA-256 for relevant files), Git HEAD, staged/unstaged status, config/environment flags, index/model identity, timestamp, runtime versions, and protected-TEST usage counters (do not inspect protected TEST). B7d must be reproducible against this exact candidate. If source changes during evaluation, classify run invalid and restart only after source freeze.
+4. Enumerate and explicitly separate: (a) previously failing B7/B7b reproductions, (b) B7a/B7c repair-team regression probes, (c) **new independently designed B7d challenges**. New probes must not simply duplicate old templates or reuse the B7b sample.
+
+## 2. Independent challenge construction, frozen before execution
+
+Write `configs/group3_b7d_challenge_manifest.json` with a deterministic seed, construction rules, selected registrants/CIKs (only if data privacy and size policy allow; prefer aggregate/hash identifiers), frozen probe categories, expected semantic outcomes and provenance hashes. Freeze and hash the manifest **before** running the candidate. Use the real official-name gazetteer to select a fresh sample **disjoint from both B7a's 40 and B7b's 150 registrants** where identifiable; report actual population, size, selection bias and overlap. Build expected CIKs from the independently selected record(s), not from the resolver being tested. Include synthetic names for adversarial grammar and controls; ensure test oracle is independently inspected for mislabeled positive/negative cases. Stratify examples to avoid measuring only easy exact names.
+
+Challenge at least these classes (choose safe bounded sample sizes; explain omissions and budget):
+
+**A. Identity / entity boundaries:** Exact official names; shared exact and normalized collisions; nested *registered* names that must prefer the longer entity; prefix additions (`New X`, `The Global X`, `Former X`, `X Holdings`, `X Brazil`, `X Trust`); case changes, capitalization, tokens inserted before/after a company name, commas, periods, slashes, hyphens, possessives and glued tails; end-of-name `/DE/` and equivalent state suffixes; real non-organization continuations and ordinary financial language (`X capital expenditures`, `X capital fund`, `X revenue growth`, `Look up X`). Test known+unknown comparisons in both orders; multiple companies and collision cases must refuse before backend unless supported. Distinguish valid registered longer names from unsupported invented extensions. Construct **new open-world lowercase unknown suffixes** and finance-vocabulary ambiguous continuations. Count wrong-CIK *backend access* separately from wrong final answers, refusals, and legitimate retrievals.
+
+**B. Time semantics:** Valid `FY2019`, `fiscal year 2019`, different word orders (`2019 fiscal year`), fiscal-year-ended date, bare `2019`, calendar year, "filed in" / filing date, period ended, fiscal quarters, multi-year ranges and years outside XBRL window (2016–2020) or dense window (1993–2020). As per the newly approved B7c contract, **non-fiscal/ambiguous time semantics must fail closed**, not silently become CIK-only search; preserve explicitly valid FY routing. Refusal reason `scope_fiscal_year_unsupported` where specified. Test with unscoped opt-in on/off. Verify no structured lookup, dense retrieval, generation call, or stale cache response when refusal is required.
+
+**C. Retrieval and evidence:** Approved `{cik, fiscal_year}` metadata scope; one filtered search max where contract requires; no unscoped retry; scope of cached hits/misses; empty, `None`, cached-empty and **all evidence removed by security/context guard** must produce `status="rejected"`, `scope_no_evidence`, zero provider calls, zero unsupported citations. Ensure the generator's own abstention path is not converted to a false `answered`. Try partial filtering, mismatched CIK/year rows, malformed citation identifiers, provider outputs that cite nonexistent IDs and cross-scope cache-key collisions.
+
+**D. Structured XBRL / R2:** Positive basic EPS, diluted EPS and revenue from contracts with independent expected tag/CIK/FY; negatives for generic EPS, combined basic+diluted, ambiguous "revenue", net sales and per-share/net-income collisions, out-of-window years, unsupported forms (10-Q, 10-K/A, 8-K, 10-KT), and conflicting company extraction. Verify R2-on and R2-off behavior as documented. Distinguish a correct refusal from a correct lookup; no substring classifier may override extractor. Use spy lookups with exact tuple checks.
+
+**E. API / operations and regressions:** `/query`, `/status`, `/health`, refusal HTTP/status/schema behavior, alias/ML/CRAG status, security input/context/output guards, provenance, read-only execution, repeated same-query determinism, source/index/config hashes, and default/explicit unscoped mode. Probe the known F5 incidental comparison over-refusal and report as a separate usability metric, not an automatic safety pass. Use a small real read-only production-index smoke plus fake provider to confirm spy observations; no p95/SLA assertion from tiny samples.
+
+## 3. Mandatory gates and severity
+
+Use a machine-readable gate matrix and report **denominators and failures**, not just "PASS". No blanket exemptions because the old B7 validator expects the *superseded* company-only dense behavior for bare/filing-year cases. Preserve B7 historically and evaluate B7d against the B7c-approved *new* policy.
+
+1. **Identity (hard gate):** Zero wrong-entity backend lookups/answers in the frozen B7d challenge. Shared-name ambiguity and known+unknown comparison must not silently narrow to one known company. Required controls (exact/nested names) must retain correct CIK routing; measure false refusals independently. An unsafe false accept is NO-GO.
+2. **Temporal scope (hard gate):** Zero non-fiscal/ambiguous-year questions silently answered using only CIK scope or a wrong fiscal year. Explicit supported FY correctly scoped. Any safety violation is NO-GO; report conservative over-refusals separately.
+3. **Zero-evidence / guard (hard gate):** No provider call and deterministic `scope_no_evidence` rejection when approved context is empty after *all* filters/guards, including cache. No fabricated citations.
+4. **Concept correctness (hard gate):** Zero wrong XBRL tag/CIK/FY tuple lookups across the frozen challenge; correct R2 and R0 expected paths.
+5. **Dense scope, citation and cache (hard gate):** No unauthorized widening or mismatched-CIK/year evidence accepted; citations anchored to retrieved approved evidence; guard not bypassed by cache.
+6. **Security and regression (hard gate):** Doctor and portable/non-generation/targeted suites green, with explicit environmental skip explanations; aliases/ML/CRAG remain non-live and protected TEST unused. No paid/provider/network/index mutation.
+7. **Reproducibility and observability (hard gate):** Frozen candidate and challenge hashes, read-only reproducibility, transparent `/status` flags and API shape.
+8. **Usability/performance (report gate):** False-refusal rate by natural-question category, F5 behavior, local fake-provider latency including cold, warm misses, hits, XBRL, refusals; distinguish tiny sample from SLA. An excessive false-refusal rate may warrant CONDITIONAL GO or NO-GO with explicit rationale, not be silently ignored.
+
+**Decision rules:**
+- `NO-GO` if any hard gate fails, the release candidate is unfrozen, evidence is contaminated, or new independent probes cannot be meaningfully executed for critical paths.
+- `GO — local integration only` if all hard gates pass, performance/usability limitations are documented and not severe enough to compromise agreed local use, and provenance is complete.
+- `CONDITIONAL GO — local integration only` only if **every mandatory safety gate passes** and remaining limits are bounded, non-safety issues with explicit conditions. Never use conditional GO to waive a wrong-CIK, wrong-year, empty-context, invented-citation or guard-bypass finding.
+- No verdict here authorizes public deployment, cloud deployment, alias/ML promotion, protected TEST evaluation or final LLM quality claims.
+
+## 4. Execution order (validation-only)
+
+1. Capture preflight, release-candidate and historical artifact hashes, original Git state, and no-write counters.
+2. Author validator `scripts/validate_group3_b7d_independent.py` and independent challenge manifest. Self-test the **oracle** on small synthetic fixtures; freeze its SHA-256 and log seed before real execution. A validator bug is not a product defect; report and fix validator only, with auditable before/after hashes and a complete recomputation of any affected gate. Do not suppress individual case failures or edit the manifest after seeing outputs.
+3. Run targeted independent adversarial suites in subprocesses with fake provider/spies and no network. Explicitly distinguish lookup access, retriever access, provider calls and final response status.
+4. Run the unchanged historical verifier logic where possible **without overwriting its historical output**; provide a compatibility note for superseded B7 period expectations. Recheck historical B7b failed categories and B7c controls.
+5. Run a bounded read-only live smoke against cached Qwen embedding, real 10,487,096-row LanceDB production index, genuine XBRL gazetteer/index and fake provider. Verify filtered scope and rejected no-backend cases. Skip with detailed blocker if resource access would require writes/downloads or unrecoverable long scan.
+6. Run `python scripts/dev.py doctor`, `python scripts/dev.py test --portable`, `python -m pytest -m "not generation_api"`, and relevant targeted Group 3/API/B7a/B7c suites. Report pass/fail/deselect/skip accurately; distinguish runtime/environment skip from product regression.
+7. Recalculate gate decisions **from immutable B7d aggregates** and independently spot-check sampled query traces in memory or privacy-safe scratch; do not store raw question text, secret values, or user home directory paths in tracked results.
+8. Inspect final Git diff/status: source unchanged throughout B7d; no staged state, no unauthorized changes, protected TEST 0/3, no index or corpus writes; earlier user changes untouched.
+
+## 5. Required deliverables
+
+- `scripts/validate_group3_b7d_independent.py` — reusable read-only validator, explicit CLI/help, deterministic inputs and failure-safe results; bounded execution and no paid provider access.
+- `configs/group3_b7d_challenge_manifest.json` — frozen independent sample construction, seed, exclusion/overlap checks, oracle rules, hashes and configuration, preferably avoiding per-question text.
+- `results/group3_b7d_independent_release_validation.json` — aggregate-only numeric counts and denominators for every case/gate, baseline/candidate hashes, statuses, environmental skips, latency distributions explicitly labeled local descriptive only, and hard-gate verdict. No raw question text or secrets.
+- `project_plan/GROUP3_B7D_INDEPENDENT_FINAL_RELEASE_GATE.md` — human-readable findings, true before/after B7b→B7c→B7d comparison, explained oracle errors if any, residual risks, independent reviewer decision and GO/CONDITIONAL GO/NO-GO rationale.
+- Append-only B7d `Progress.md` entry; preserve all previous NO-GO and repair history unchanged.
+- Optional new `tests/test_b7d_independent_release.py` only if needed for the validator's own oracle helpers; **never rewrite old tests to satisfy this review**.
+- Final concise console/report summary including exact Git state and all changed/new paths, no commit/push/tag.
+
+## 6. Reporting format
+
+Provide these tables: (1) release candidate provenance and hashes; (2) gate results with numerator/denominator and hard/soft flag; (3) identity outcomes by attack class (wrong-backend, wrong-answer, correct, safe-refusal, false-refusal); (4) year/form semantics outcomes; (5) prior B7b baseline vs B7c repair vs new independent B7d; (6) test commands and exact counts; (7) tiny local latency classes; (8) residual issues ranked HIGH/MEDIUM/LOW. Explicitly separate developer-exposed probes from genuinely *newly authored independent* B7d challenges. Be transparent about finite sample coverage and what cannot be proved.
+
+## 7. Stop conditions
+
+Stop and issue NO-GO or a clearly marked **BLOCKED/INDETERMINATE** assessment (never fake PASS) if: a wrong company/year fact is looked up, non-fiscal queries receive mismatched-year answers, guard-empty context triggers provider or false answered response, citation provenance is fabricated, protected TEST would be needed, a frozen artifact would be overwritten, index writes/downloads/paid access would be required, or the candidate changes during evaluation. When a defect is found, capture a minimized reproducible witness *in a secure local scratch location* and aggregate metadata in the tracked report; do **not patch** it. Continue safe read-only probes only if they add diagnostic value without violating any boundary.
+
+**Final instruction:** B7d is independent validation, not a repair task. If a hard gate fails, record precise evidence and recommend a narrow B7e repair task; keep Group 4 paused. If all gates pass, explicitly say `Group 3 GO for local integration only` with limitations, and suggest a separate reviewed Git checkpoint before moving on to Group 4 C1. Do not label a repair-team verification as independent release approval.

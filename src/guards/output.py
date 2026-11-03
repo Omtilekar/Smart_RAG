@@ -65,6 +65,8 @@ AST-based static-safety test.
 from __future__ import annotations
 
 import logging
+import re
+import unicodedata
 from dataclasses import dataclass
 
 from src.eval.citation_integrity import detect_citation_attempts
@@ -137,7 +139,35 @@ def check_dense_output(answer_text: str, citations: list[str], *, supplied_chunk
     return _decision(True, None, None, citation_count=len(citations), unknown_citation_count=0)
 
 
+# B7u4 (approved B7u1a decision 7.3, prospective, opt-in `workbench_v1` only; `check_dense_output` above is unchanged and still used by every mode).
+# A dense answer is releasable as `answered` only if it has useful content (at least one Unicode letter or number OUTSIDE citation markers) AND at least one
+# citation. Whether a citation id is valid/in-scope is already decided by `check_dense_output`; neither check establishes factual entailment.
+WORKBENCH_OUTCOME_ANSWERED = "answered"
+WORKBENCH_OUTCOME_GENERATION_FAILED = "generation_failed"
+WORKBENCH_OUTCOME_ABSTAINED = "abstained"
+_CITATION_MARKER = re.compile(r"\[[^\[\]\s]*::[^\[\]\s]*\]")
+
+
+def has_useful_content(text) -> bool:
+    """True iff `text` has a letter or number (Unicode categories L*, N*) once citation markers are removed. Punctuation, symbols, emoji, whitespace and
+    invisible/format/control characters never count, so `[[ ]]`, `...!?`, a lone emoji and a bare citation marker are all unusable; `42` is useful."""
+    if not isinstance(text, str):
+        return False
+    return any(unicodedata.category(ch)[0] in ("L", "N") for ch in _CITATION_MARKER.sub(" ", text))
+
+
+def classify_workbench_dense_answer(answer_text, citations) -> str:
+    """`generation_failed` (no useful content) > `abstained` (useful but uncited; never presented as a sourced answer) > `answered`."""
+    if not has_useful_content(answer_text):
+        return WORKBENCH_OUTCOME_GENERATION_FAILED
+    if not citations:
+        return WORKBENCH_OUTCOME_ABSTAINED
+    return WORKBENCH_OUTCOME_ANSWERED
+
+
 __all__ = [
     "OutputGuardDecision", "REASON_CODES",
     "check_dense_output", "check_structured_numeric_output",
+    "has_useful_content", "classify_workbench_dense_answer",
+    "WORKBENCH_OUTCOME_ANSWERED", "WORKBENCH_OUTCOME_GENERATION_FAILED", "WORKBENCH_OUTCOME_ABSTAINED",
 ]

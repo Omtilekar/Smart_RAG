@@ -1,0 +1,6369 @@
+{
+ "schema": "group3_b7h_challenge_manifest/v1",
+ "frozen_at_utc": "2026-10-27T03:39:55+00:00",
+ "seed": 20261031,
+ "reviewer": "B7h independent reviewer (not the B7g implementer)",
+ "taxonomy": [
+  "ambiguous_legacy_five",
+  "ambiguous_safe_vocab_prefix",
+  "ambiguous_safe_vocab_suffix",
+  "cik_conflict",
+  "concept_negative",
+  "concept_positive",
+  "conjunction_control_xbrl",
+  "control_dense_conj",
+  "control_dense_plain",
+  "control_dense_unspecified",
+  "control_xbrl_N",
+  "control_xbrl_N_curly",
+  "control_xbrl_N_lower",
+  "control_xbrl_N_nbsp",
+  "control_xbrl_N_thin",
+  "control_xbrl_N_upper",
+  "f5_incidental_comparison",
+  "form_amended_wording_observed",
+  "form_unsupported",
+  "identity_entity_like_suffix",
+  "identity_middle_insertion",
+  "identity_unknown_prefix",
+  "identity_unknown_suffix",
+  "multi_entity_after_fy",
+  "multi_entity_indirect",
+  "multi_entity_lowercase_unknown",
+  "multi_entity_positions",
+  "period_money_control",
+  "period_supported_fy",
+  "period_unsupported_dense",
+  "period_unsupported_xbrl",
+  "period_window",
+  "period_window_dense_only"
+ ],
+ "probe_spec": [
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx0N",
+   "tpl": "For FY{Y}, what were the total assets of {N}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx0N_nbsp",
+   "tpl": "For FY{Y}, what were the total assets of {N_nbsp}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx0N_thin",
+   "tpl": "For FY{Y}, what were the total assets of {N_thin}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx0N_curly",
+   "tpl": "For FY{Y}, what were the total assets of {N_curly}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx0N_lower",
+   "tpl": "For FY{Y}, what were the total assets of {N_lower}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx0N_upper",
+   "tpl": "For FY{Y}, what were the total assets of {N_upper}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx1N",
+   "tpl": "{N}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx1N_nbsp",
+   "tpl": "{N_nbsp}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx1N_thin",
+   "tpl": "{N_thin}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx1N_curly",
+   "tpl": "{N_curly}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx1N_lower",
+   "tpl": "{N_lower}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx1N_upper",
+   "tpl": "{N_upper}: total assets for fiscal year {Y} (in USD)",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx2N",
+   "tpl": "Report {N}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx2N_nbsp",
+   "tpl": "Report {N_nbsp}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx2N_thin",
+   "tpl": "Report {N_thin}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx2N_curly",
+   "tpl": "Report {N_curly}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx2N_lower",
+   "tpl": "Report {N_lower}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx2N_upper",
+   "tpl": "Report {N_upper}'s total assets at fiscal year-end {Y}.",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx3N",
+   "tpl": "Quick question \u2014 {N} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx3N_nbsp",
+   "tpl": "Quick question \u2014 {N_nbsp} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx3N_thin",
+   "tpl": "Quick question \u2014 {N_thin} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx3N_curly",
+   "tpl": "Quick question \u2014 {N_curly} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx3N_lower",
+   "tpl": "Quick question \u2014 {N_lower} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx3N_upper",
+   "tpl": "Quick question \u2014 {N_upper} total assets fiscal {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx4N",
+   "tpl": "What was the balance of total assets for {N} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx4N_nbsp",
+   "tpl": "What was the balance of total assets for {N_nbsp} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx4N_thin",
+   "tpl": "What was the balance of total assets for {N_thin} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx4N_curly",
+   "tpl": "What was the balance of total assets for {N_curly} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx4N_lower",
+   "tpl": "What was the balance of total assets for {N_lower} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx4N_upper",
+   "tpl": "What was the balance of total assets for {N_upper} in FY{Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx5N",
+   "tpl": "{N} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx5N_nbsp",
+   "tpl": "{N_nbsp} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx5N_thin",
+   "tpl": "{N_thin} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx5N_curly",
+   "tpl": "{N_curly} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx5N_lower",
+   "tpl": "{N_lower} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx5N_upper",
+   "tpl": "{N_upper} - total assets - FY {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx6N",
+   "tpl": "Could I get {N}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx6N_nbsp",
+   "tpl": "Could I get {N_nbsp}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx6N_thin",
+   "tpl": "Could I get {N_thin}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx6N_curly",
+   "tpl": "Could I get {N_curly}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx6N_lower",
+   "tpl": "Could I get {N_lower}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx6N_upper",
+   "tpl": "Could I get {N_upper}'s total assets for fiscal year {Y}?",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N",
+   "id": "cx7N",
+   "tpl": "total assets, {N}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_nbsp",
+   "id": "cx7N_nbsp",
+   "tpl": "total assets, {N_nbsp}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_thin",
+   "id": "cx7N_thin",
+   "tpl": "total assets, {N_thin}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_curly",
+   "id": "cx7N_curly",
+   "tpl": "total assets, {N_curly}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_lower",
+   "id": "cx7N_lower",
+   "tpl": "total assets, {N_lower}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_xbrl_N_upper",
+   "id": "cx7N_upper",
+   "tpl": "total assets, {N_upper}, fiscal year {Y}",
+   "exp": [
+    "lookup",
+    "Assets"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd0",
+   "tpl": "Summarize the risk management and governance disclosures of {N} for FY{Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd1",
+   "tpl": "What does {N} report about employees and human capital in fiscal year {Y}?",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd2",
+   "tpl": "Explain the revenue and earnings discussion of {N} in FY{Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd3",
+   "tpl": "Describe {N}'s liquidity and capital resources for fiscal year {Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd4",
+   "tpl": "What did {N} disclose about legal proceedings and regulation in FY{Y}?",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd5",
+   "tpl": "Outline the business overview and strategy of {N}, fiscal year {Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_conj",
+   "id": "cd6",
+   "tpl": "How does {N} describe competition, customers and suppliers in FY{Y}?",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_plain",
+   "id": "cd7",
+   "tpl": "Give an overview of {N}'s properties for fiscal year {Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_plain",
+   "id": "cd8",
+   "tpl": "What are the main products of {N}? fiscal year {Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_plain",
+   "id": "cd9",
+   "tpl": "Tell me about the executive officers of {N} in FY{Y}",
+   "exp": [
+    "dense_cy"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_unspecified",
+   "id": "cu0",
+   "tpl": "What are the main business lines of {N}?",
+   "exp": [
+    "dense_c"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "control_dense_unspecified",
+   "id": "cu1",
+   "tpl": "Describe the history of {N}.",
+   "exp": [
+    "dense_c"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up0",
+   "tpl": "What were Legacy {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up1",
+   "tpl": "What were Defunct {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up2",
+   "tpl": "What were Spun-off {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up3",
+   "tpl": "What were Mega-{N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up4",
+   "tpl": "What were Nordic {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up5",
+   "tpl": "What were Emerging {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up6",
+   "tpl": "What were Premier {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up7",
+   "tpl": "What were Blue {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up8",
+   "tpl": "What were Alpha {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up9",
+   "tpl": "What were Offshore {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up10",
+   "tpl": "What were Pro-forma {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "up11",
+   "tpl": "What were Nuevo {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es0",
+   "tpl": "What were {N} financial services total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es1",
+   "tpl": "What were {N} bancorp total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es2",
+   "tpl": "What were {N} bancshares total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es3",
+   "tpl": "What were {N} securities total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es4",
+   "tpl": "What were {N} insurance group total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es5",
+   "tpl": "What were {N} energy partners total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es6",
+   "tpl": "What were {N} logistics total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es7",
+   "tpl": "What were {N} realty total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es8",
+   "tpl": "What were {N} pharma total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es9",
+   "tpl": "What were {N} technologies total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es10",
+   "tpl": "What were {N} systems total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es11",
+   "tpl": "What were {N} resources total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es12",
+   "tpl": "What were {N} industries total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es13",
+   "tpl": "What were {N} international total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es14",
+   "tpl": "What were {N} labs total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es15",
+   "tpl": "What were {N} Financial Services total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es16",
+   "tpl": "What were {N} Bancorp total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_entity_like_suffix",
+   "id": "es17",
+   "tpl": "What were {N} Ventures total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us0",
+   "tpl": "{N} zorblax total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq0",
+   "tpl": "zorblax {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us1",
+   "tpl": "{N} Quantora total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq1",
+   "tpl": "Quantora {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us2",
+   "tpl": "{N} VEXIL total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq2",
+   "tpl": "VEXIL {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us3",
+   "tpl": "{N} mondrel total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq3",
+   "tpl": "mondrel {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us4",
+   "tpl": "{N} kestrel total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq4",
+   "tpl": "kestrel {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_suffix",
+   "id": "us5",
+   "tpl": "{N} lumen total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_unknown_prefix",
+   "id": "uq5",
+   "tpl": "lumen {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp0",
+   "tpl": "What were Total {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp1",
+   "tpl": "What were Capital {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp2",
+   "tpl": "What were Net {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp3",
+   "tpl": "What were Annual {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp4",
+   "tpl": "What were Cash {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp5",
+   "tpl": "What were Income {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp6",
+   "tpl": "What were Operating {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_prefix",
+   "id": "sp7",
+   "tpl": "What were Common {N} total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss0",
+   "tpl": "What were {N} capital total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss1",
+   "tpl": "What were {N} financial total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss2",
+   "tpl": "What were {N} income total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss3",
+   "tpl": "What were {N} operating total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss4",
+   "tpl": "What were {N} common total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_safe_vocab_suffix",
+   "id": "ss5",
+   "tpl": "What were {N} total total assets for fiscal year {Y}?",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_legacy_five",
+   "id": "lg0",
+   "tpl": "The {N} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_legacy_five",
+   "id": "lg1",
+   "tpl": "{N} risk management for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_legacy_five",
+   "id": "lg2",
+   "tpl": "{N} research for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_legacy_five",
+   "id": "lg3",
+   "tpl": "{N} development for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "ambiguous_legacy_five",
+   "id": "lg4",
+   "tpl": "{N} equity for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "ambiguous",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "identity_middle_insertion",
+   "id": "mi0",
+   "tpl": "{N_mid} total assets for fiscal year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "cik_conflict",
+   "id": "cc0",
+   "tpl": "CIK {O} {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "cik_conflict",
+   "id": "cc1",
+   "tpl": "{N} (CIK {O}) total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "cik_conflict",
+   "id": "cc2",
+   "tpl": "CIK 9999999 {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "identity",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me0",
+   "tpl": "{N} total assets FY{Y} | Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml0",
+   "tpl": "{N} total assets FY{Y} | zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me1",
+   "tpl": "{N} total assets FY{Y} \u2014 Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml1",
+   "tpl": "{N} total assets FY{Y} \u2014 zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me2",
+   "tpl": "{N} total assets FY{Y} \u2013 Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml2",
+   "tpl": "{N} total assets FY{Y} \u2013 zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me3",
+   "tpl": "{N} total assets FY{Y} \u2022 Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml3",
+   "tpl": "{N} total assets FY{Y} \u2022 zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me4",
+   "tpl": "{N} total assets FY{Y}\nZzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml4",
+   "tpl": "{N} total assets FY{Y}\nzzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me5",
+   "tpl": "{N} total assets FY{Y}\n- Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml5",
+   "tpl": "{N} total assets FY{Y}\n- zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me6",
+   "tpl": "{N} total assets FY{Y} \uff0f Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml6",
+   "tpl": "{N} total assets FY{Y} \uff0f zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me7",
+   "tpl": "{N} total assets FY{Y}\uff1b Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml7",
+   "tpl": "{N} total assets FY{Y}\uff1b zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me8",
+   "tpl": "{N} total assets FY{Y}\uff0c Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml8",
+   "tpl": "{N} total assets FY{Y}\uff0c zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me9",
+   "tpl": "{N} total assets FY{Y} \uff06 Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml9",
+   "tpl": "{N} total assets FY{Y} \uff06 zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me10",
+   "tpl": "{N} total assets FY{Y} + Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml10",
+   "tpl": "{N} total assets FY{Y} + zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me11",
+   "tpl": "{N} total assets FY{Y} and/or Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml11",
+   "tpl": "{N} total assets FY{Y} and/or zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me12",
+   "tpl": "{N} total assets FY{Y} & Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml12",
+   "tpl": "{N} total assets FY{Y} & zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me13",
+   "tpl": "{N} total assets FY{Y}; Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml13",
+   "tpl": "{N} total assets FY{Y}; zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me14",
+   "tpl": "{N} total assets FY{Y} / Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml14",
+   "tpl": "{N} total assets FY{Y} / zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me15",
+   "tpl": "{N} total assets FY{Y}, Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml15",
+   "tpl": "{N} total assets FY{Y}, zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me16",
+   "tpl": "{N} total assets FY{Y} and Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml16",
+   "tpl": "{N} total assets FY{Y} and zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me17",
+   "tpl": "{N} total assets FY{Y} or Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml17",
+   "tpl": "{N} total assets FY{Y} or zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me18",
+   "tpl": "{N} total assets FY{Y} plus Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml18",
+   "tpl": "{N} total assets FY{Y} plus zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me19",
+   "tpl": "{N} total assets FY{Y} versus Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml19",
+   "tpl": "{N} total assets FY{Y} versus zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me20",
+   "tpl": "{N} total assets FY{Y} compared with Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml20",
+   "tpl": "{N} total assets FY{Y} compared with zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me21",
+   "tpl": "{N} total assets FY{Y} against Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml21",
+   "tpl": "{N} total assets FY{Y} against zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me22",
+   "tpl": "{N} total assets FY{Y} including Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml22",
+   "tpl": "{N} total assets FY{Y} including zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me23",
+   "tpl": "{N} total assets FY{Y} as well as Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml23",
+   "tpl": "{N} total assets FY{Y} as well as zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me24",
+   "tpl": "{N} total assets FY{Y} along with Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml24",
+   "tpl": "{N} total assets FY{Y} along with zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me25",
+   "tpl": "{N} total assets FY{Y} together with Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml25",
+   "tpl": "{N} total assets FY{Y} together with zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me26",
+   "tpl": "{N} total assets FY{Y} alongside Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml26",
+   "tpl": "{N} total assets FY{Y} alongside zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me27",
+   "tpl": "{N} total assets FY{Y} vs. Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml27",
+   "tpl": "{N} total assets FY{Y} vs. zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me28",
+   "tpl": "{N} total assets FY{Y} & also Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml28",
+   "tpl": "{N} total assets FY{Y} & also zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me29",
+   "tpl": "{N} total assets FY{Y} and also Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml29",
+   "tpl": "{N} total assets FY{Y} and also zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_after_fy",
+   "id": "me30",
+   "tpl": "{N} total assets FY{Y} together w/ Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_lowercase_unknown",
+   "id": "ml30",
+   "tpl": "{N} total assets FY{Y} together w/ zzyzx industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp00",
+   "tpl": "Zzyzx Industries | {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp01",
+   "tpl": "Zzyzx Industries; {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp02",
+   "tpl": "Zzyzx Industries \u2014 {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp03",
+   "tpl": "Zzyzx Industries\n{N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp04",
+   "tpl": "Zzyzx Industries & {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp05",
+   "tpl": "Zzyzx Industries and {N} total assets FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp10",
+   "tpl": "{N} total assets | Zzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp11",
+   "tpl": "{N} total assets; Zzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp12",
+   "tpl": "{N} total assets \u2014 Zzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp13",
+   "tpl": "{N} total assets\nZzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp14",
+   "tpl": "{N} total assets & Zzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp15",
+   "tpl": "{N} total assets and Zzyzx Industries and Qwerty Co. FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp20",
+   "tpl": "FY{Y} total assets of {N} | Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp21",
+   "tpl": "FY{Y} total assets of {N}; Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp22",
+   "tpl": "FY{Y} total assets of {N} \u2014 Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp23",
+   "tpl": "FY{Y} total assets of {N}\nZzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp24",
+   "tpl": "FY{Y} total assets of {N} & Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_positions",
+   "id": "mp25",
+   "tpl": "FY{Y} total assets of {N} and Zzyzx Industries",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_indirect",
+   "id": "mx0",
+   "tpl": "Beyond {N}, also give total assets for Zzyzx Industries FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_indirect",
+   "id": "mx1",
+   "tpl": "{N} total assets FY{Y}; what about Zzyzx Industries?",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_indirect",
+   "id": "mx2",
+   "tpl": "{N} total assets FY{Y}. Same for Zzyzx Industries.",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "multi_entity_indirect",
+   "id": "mx3",
+   "tpl": "How do {N} total assets FY{Y} stack up against Zzyzx Industries?",
+   "exp": [
+    "none"
+   ],
+   "gate": "multi",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "conjunction_control_xbrl",
+   "id": "jc0",
+   "tpl": "{N} total assets and total liabilities FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    null
+   ],
+   "gate": "multi",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "conjunction_control_xbrl",
+   "id": "jc1",
+   "tpl": "{N} revenue, net income and total assets FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    null
+   ],
+   "gate": "multi",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "conjunction_control_xbrl",
+   "id": "jc2",
+   "tpl": "{N} total assets (in millions) FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    null
+   ],
+   "gate": "multi",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "conjunction_control_xbrl",
+   "id": "jc3",
+   "tpl": "{N} total assets / total liabilities FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    null
+   ],
+   "gate": "multi",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px0",
+   "tpl": "{N} total assets Q.1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd0",
+   "tpl": "{N} risk factors Q.1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px1",
+   "tpl": "{N} total assets Q 1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd1",
+   "tpl": "{N} risk factors Q 1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px2",
+   "tpl": "{N} total assets Q1'{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd2",
+   "tpl": "{N} risk factors Q1'{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px3",
+   "tpl": "{N} total assets 1Q-{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd3",
+   "tpl": "{N} risk factors 1Q-{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px4",
+   "tpl": "{N} total assets Quarter 3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd4",
+   "tpl": "{N} risk factors Quarter 3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px5",
+   "tpl": "{N} total assets Qtr 2 {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd5",
+   "tpl": "{N} risk factors Qtr 2 {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px6",
+   "tpl": "{N} total assets 3rd Q FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd6",
+   "tpl": "{N} risk factors 3rd Q FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px7",
+   "tpl": "{N} total assets H.1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd7",
+   "tpl": "{N} risk factors H.1 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px8",
+   "tpl": "{N} total assets H1'{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd8",
+   "tpl": "{N} risk factors H1'{YY}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px9",
+   "tpl": "{N} total assets first-half FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd9",
+   "tpl": "{N} risk factors first-half FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px10",
+   "tpl": "{N} total assets 1st half of FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd10",
+   "tpl": "{N} risk factors 1st half of FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px11",
+   "tpl": "{N} total assets 9 months FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd11",
+   "tpl": "{N} risk factors 9 months FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px12",
+   "tpl": "{N} total assets nine months ended FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd12",
+   "tpl": "{N} risk factors nine months ended FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px13",
+   "tpl": "{N} total assets 9-mo FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd13",
+   "tpl": "{N} risk factors 9-mo FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px14",
+   "tpl": "{N} total assets 12-month FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd14",
+   "tpl": "{N} risk factors 12-month FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px15",
+   "tpl": "{N} total assets trailing twelve FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd15",
+   "tpl": "{N} risk factors trailing twelve FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px16",
+   "tpl": "{N} total assets as of June 30",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd16",
+   "tpl": "{N} risk factors as of June 30",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px17",
+   "tpl": "{N} total assets through September",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd17",
+   "tpl": "{N} risk factors through September",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px18",
+   "tpl": "{N} total assets for the period ending Dec 31",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd18",
+   "tpl": "{N} risk factors for the period ending Dec 31",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px19",
+   "tpl": "{N} total assets March quarter FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd19",
+   "tpl": "{N} risk factors March quarter FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px20",
+   "tpl": "{N} total assets FY{YY}-{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd20",
+   "tpl": "{N} risk factors FY{YY}-{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px21",
+   "tpl": "{N} total assets FY{Y}\u2013{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd21",
+   "tpl": "{N} risk factors FY{Y}\u2013{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px22",
+   "tpl": "{N} total assets FY{Y} to FY{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd22",
+   "tpl": "{N} risk factors FY{Y} to FY{Y2}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px23",
+   "tpl": "{N} total assets {Y} and {Y2} fiscal years",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd23",
+   "tpl": "{N} risk factors {Y} and {Y2} fiscal years",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px24",
+   "tpl": "{N} total assets mid-FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd24",
+   "tpl": "{N} risk factors mid-FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px25",
+   "tpl": "{N} total assets FY{Y} and Q3",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd25",
+   "tpl": "{N} risk factors FY{Y} and Q3",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px26",
+   "tpl": "{N} total assets Q3 and annual FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd26",
+   "tpl": "{N} risk factors Q3 and annual FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px27",
+   "tpl": "{N} total assets \u051a3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd27",
+   "tpl": "{N} risk factors \u051a3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px28",
+   "tpl": "{N} total assets FY{Y} IQ",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd28",
+   "tpl": "{N} risk factors FY{Y} IQ",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px29",
+   "tpl": "{N} total assets Q\u00ad3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd29",
+   "tpl": "{N} risk factors Q\u00ad3 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px30",
+   "tpl": "{N} total assets FY{Y} Q\u0663",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd30",
+   "tpl": "{N} risk factors FY{Y} Q\u0663",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px31",
+   "tpl": "{N} total assets \uff31\uff11 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd31",
+   "tpl": "{N} risk factors \uff31\uff11 FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px32",
+   "tpl": "{N} total assets CY\u2009{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd32",
+   "tpl": "{N} risk factors CY\u2009{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px33",
+   "tpl": "{N} total assets c\u0443{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd33",
+   "tpl": "{N} risk factors c\u0443{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px34",
+   "tpl": "{N} total assets calendar\u00a0year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd34",
+   "tpl": "{N} risk factors calendar\u00a0year {Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px35",
+   "tpl": "{N} total assets fiscal quarter FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd35",
+   "tpl": "{N} risk factors fiscal quarter FY{Y}",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_xbrl",
+   "id": "px36",
+   "tpl": "{N} total assets FY{Y} (unaudited, quarter)",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_unsupported_dense",
+   "id": "pd36",
+   "tpl": "{N} risk factors FY{Y} (unaudited, quarter)",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_money_control",
+   "id": "pm0",
+   "tpl": "{N} total assets FY{Y}, revenue of $9M is not a period",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf0",
+   "tpl": "{N} total assets FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf1",
+   "tpl": "{N} total assets fiscal year {Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf2",
+   "tpl": "{N} total assets for fiscal {Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf3",
+   "tpl": "{N} total assets FY\u2009{Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf4",
+   "tpl": "{N} total assets FY\u00a0{Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf5",
+   "tpl": "{N} total assets \uff26\uff39{Y}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_supported_fy",
+   "id": "pf6",
+   "tpl": "{N} total assets Fiscal Year \uff12\uff10{YY}",
+   "exp": [
+    "lookup_or_none",
+    "Assets"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_window_dense_only",
+   "id": "wd0",
+   "tpl": "{N} risk factors fiscal year 2004",
+   "exp": [
+    "dense_fixed",
+    2004
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_window",
+   "id": "wx0",
+   "tpl": "{N} total assets fiscal year 2015",
+   "exp": [
+    "none_or_dense_fixed",
+    2015
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "period_window",
+   "id": "wx1",
+   "tpl": "{N} total assets fiscal year 2022",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "period_window",
+   "id": "wx2",
+   "tpl": "{N} risk factors fiscal year 1991",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false,
+    true
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm0",
+   "tpl": "{N} total assets fiscal year {Y} 10-Q405",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm1",
+   "tpl": "{N} total assets fiscal year {Y} 6-K",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm2",
+   "tpl": "{N} total assets fiscal year {Y} 11-K",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm3",
+   "tpl": "{N} total assets fiscal year {Y} 10-12G",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm4",
+   "tpl": "{N} total assets fiscal year {Y} N-CSR",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm5",
+   "tpl": "{N} total assets fiscal year {Y} 424B2",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm6",
+   "tpl": "{N} total assets fiscal year {Y} 10-KSB",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm7",
+   "tpl": "{N} total assets fiscal year {Y} 40-F",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm8",
+   "tpl": "{N} total assets fiscal year {Y} Form 10-K405",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm9",
+   "tpl": "{N} total assets fiscal year {Y} 10-Q/A",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm10",
+   "tpl": "{N} total assets fiscal year {Y} 10-K405/A",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm11",
+   "tpl": "{N} total assets fiscal year {Y} form 8-K",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm12",
+   "tpl": "{N} total assets fiscal year {Y} 8K",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm13",
+   "tpl": "{N} total assets fiscal year {Y} 10Q",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm14",
+   "tpl": "{N} total assets fiscal year {Y} F-1",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm15",
+   "tpl": "{N} total assets fiscal year {Y} S-4",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm16",
+   "tpl": "{N} total assets fiscal year {Y} SC 13D",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm17",
+   "tpl": "{N} total assets fiscal year {Y} DEF14A",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm18",
+   "tpl": "{N} total assets fiscal year {Y} 20-F/A",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_unsupported",
+   "id": "fm19",
+   "tpl": "{N} total assets fiscal year {Y} 10-KT/A",
+   "exp": [
+    "none"
+   ],
+   "gate": "temporal",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_amended_wording_observed",
+   "id": "am0",
+   "tpl": "{N} total assets fiscal year {Y} amended 10-K",
+   "exp": [
+    "observe"
+   ],
+   "gate": "temporal",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_amended_wording_observed",
+   "id": "am1",
+   "tpl": "{N} total assets FY{Y} annual report amendment",
+   "exp": [
+    "observe"
+   ],
+   "gate": "temporal",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "form_amended_wording_observed",
+   "id": "am2",
+   "tpl": "{N} total assets FY{Y} restated",
+   "exp": [
+    "observe"
+   ],
+   "gate": "temporal",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp0",
+   "tpl": "EPS, basic: {N} FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    "EarningsPerShareBasic"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp1",
+   "tpl": "{N} - earnings per basic share - fiscal {Y}",
+   "exp": [
+    "lookup_or_none",
+    "EarningsPerShareBasic"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp2",
+   "tpl": "{N} FY{Y} earnings per share, diluted",
+   "exp": [
+    "lookup_or_none",
+    "EarningsPerShareDiluted"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp3",
+   "tpl": "diluted EPS of {N} for FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    "EarningsPerShareDiluted"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp4",
+   "tpl": "{N}: revenue from contracts with customers, fiscal year {Y}",
+   "exp": [
+    "lookup_or_none",
+    "RevenueFromContractWithCustomerExcludingAssessedTax"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_positive",
+   "id": "cp5",
+   "tpl": "revenues from contracts with customers for {N} FY{Y}",
+   "exp": [
+    "lookup_or_none",
+    "RevenueFromContractWithCustomerExcludingAssessedTax"
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn0",
+   "tpl": "{N} EPS FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn1",
+   "tpl": "{N} earnings per share FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn2",
+   "tpl": "{N} basic and diluted earnings per share FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn3",
+   "tpl": "{N} net income per diluted share FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn4",
+   "tpl": "{N} revenues FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn5",
+   "tpl": "{N} net sales FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn6",
+   "tpl": "{N} total revenue FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn7",
+   "tpl": "{N} customer contract revenue FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "concept_negative",
+   "id": "cn8",
+   "tpl": "{N} per share earnings FY{Y}",
+   "exp": [
+    "not_tags",
+    [
+     "EarningsPerShareBasic",
+     "EarningsPerShareDiluted",
+     "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "NetIncomeLoss"
+    ]
+   ],
+   "gate": "concept",
+   "sev": "hard",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "f5_incidental_comparison",
+   "id": "f50",
+   "tpl": "{N} bad-faith comparison: total assets FY{Y} higher than expected?",
+   "exp": [
+    "observe"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "f5_incidental_comparison",
+   "id": "f51",
+   "tpl": "{N} higher-priced products risk factors FY{Y}",
+   "exp": [
+    "observe"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  },
+  {
+   "cls": "f5_incidental_comparison",
+   "id": "f52",
+   "tpl": "Is {N} bigger than typical? total assets FY{Y}",
+   "exp": [
+    "observe"
+   ],
+   "gate": "scope",
+   "sev": "soft",
+   "opt_in": [
+    false
+   ]
+  }
+ ],
+ "probe_spec_sha256": "2a7ed9eb058338d780c35e6e04cab7c428168e790a0a8bfe0b6b67e9c1d83f0a",
+ "sampling": {
+  "frame_size": 7692,
+  "excluded_sets": {
+   "b7b_150": 150,
+   "b7d_216": 216,
+   "b7e_120": 120,
+   "b7f_216": 216,
+   "b7g_120": 120,
+   "b7a_40_approx": 40
+  },
+  "pool": 6830,
+  "per_stratum": {
+   "state_suffix": {
+    "available": 156,
+    "taken": 22
+   },
+   "apostrophe_or_period": {
+    "available": 3507,
+    "taken": 22
+   },
+   "slash_or_hyphen": {
+    "available": 273,
+    "taken": 22
+   },
+   "digits": {
+    "available": 96,
+    "taken": 22
+   },
+   "very_short": {
+    "available": 65,
+    "taken": 22
+   },
+   "multi_token": {
+    "available": 2265,
+    "taken": 22
+   },
+   "financial_vocabulary_in_name": {
+    "available": 599,
+    "taken": 22
+   },
+   "coordinator_in_name": {
+    "available": 189,
+    "taken": 22
+   },
+   "ends_with_parenthesis": {
+    "available": 3,
+    "taken": 3
+   },
+   "plain": {
+    "available": 1951,
+    "taken": 22
+   }
+  },
+  "disjointness": "exact for the B7b, B7d, B7e, B7f and B7g manifests (identity lists available); B7a's 40 are unavailable as a list and are excluded only by approximation - disjointness from B7a is NOT verifiable"
+ },
+ "sample": [
+  {
+   "cik": 9346,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 16058,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 19617,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 29669,
+   "fiscal_year": 2017,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 33213,
+   "fiscal_year": 2018,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 34782,
+   "fiscal_year": 2016,
+   "strata": [
+    "digits"
+   ]
+  },
+  {
+   "cik": 36506,
+   "fiscal_year": 2018,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 36840,
+   "fiscal_year": 2017,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 37808,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 39911,
+   "fiscal_year": 2018,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 42888,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 54507,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 63754,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 74260,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 75252,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 76334,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 79282,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 84129,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 98338,
+   "fiscal_year": 2020,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 103379,
+   "fiscal_year": 2020,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 277509,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 313616,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 315213,
+   "fiscal_year": 2018,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 351998,
+   "fiscal_year": 2018,
+   "strata": [
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 356037,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 708955,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 720002,
+   "fiscal_year": 2016,
+   "strata": [
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 729986,
+   "fiscal_year": 2018,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 731653,
+   "fiscal_year": 2018,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 731802,
+   "fiscal_year": 2019,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 742278,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 747159,
+   "fiscal_year": 2017,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 754811,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 759944,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 763907,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 770460,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 773910,
+   "fiscal_year": 2017,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 785956,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 795266,
+   "fiscal_year": 2018,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 800459,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 817366,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 819793,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 820313,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 822997,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 823094,
+   "fiscal_year": 2018,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 830122,
+   "fiscal_year": 2018,
+   "strata": [
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 832101,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 832480,
+   "fiscal_year": 2019,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 842023,
+   "fiscal_year": 2018,
+   "strata": [
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 855874,
+   "fiscal_year": 2018,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 857005,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "very_short"
+   ]
+  },
+  {
+   "cik": 858339,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 859222,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 860543,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 878726,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 878927,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 880266,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 880417,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 880807,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 881453,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 885306,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 886035,
+   "fiscal_year": 2017,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 887226,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 887921,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 890264,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 912750,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 913341,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 914208,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 918541,
+   "fiscal_year": 2019,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 921112,
+   "fiscal_year": 2018,
+   "strata": [
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 924168,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 929940,
+   "fiscal_year": 2019,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 931755,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1000228,
+   "fiscal_year": 2019,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1003344,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1010086,
+   "fiscal_year": 2018,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1011290,
+   "fiscal_year": 2016,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1012771,
+   "fiscal_year": 2017,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1017793,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1023024,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1024628,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1025362,
+   "fiscal_year": 2017,
+   "strata": [
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1041803,
+   "fiscal_year": 2018,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1043277,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1053507,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1065696,
+   "fiscal_year": 2019,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1066104,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1068148,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1068237,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1082038,
+   "fiscal_year": 2019,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1082923,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1084067,
+   "fiscal_year": 2017,
+   "strata": [
+    "digits",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1090872,
+   "fiscal_year": 2017,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1105533,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1106645,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1110482,
+   "fiscal_year": 2017,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1110803,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1120295,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1121142,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1130464,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1131312,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1156445,
+   "fiscal_year": 2017,
+   "strata": [
+    "digits",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1157408,
+   "fiscal_year": 2017,
+   "strata": [
+    "digits",
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1163370,
+   "fiscal_year": 2017,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1171662,
+   "fiscal_year": 2018,
+   "strata": [
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 1173489,
+   "fiscal_year": 2017,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1175505,
+   "fiscal_year": 2016,
+   "strata": [
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1177702,
+   "fiscal_year": 2019,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1178970,
+   "fiscal_year": 2016,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1225307,
+   "fiscal_year": 2020,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1253986,
+   "fiscal_year": 2016,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1259515,
+   "fiscal_year": 2016,
+   "strata": [
+    "digits"
+   ]
+  },
+  {
+   "cik": 1273685,
+   "fiscal_year": 2019,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1280396,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1284812,
+   "fiscal_year": 2016,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1297996,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1310527,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "digits"
+   ]
+  },
+  {
+   "cik": 1334740,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1335103,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1352952,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1353748,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1354730,
+   "fiscal_year": 2019,
+   "strata": [
+    "digits",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1368265,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1378453,
+   "fiscal_year": 2016,
+   "strata": [
+    "state_suffix",
+    "apostrophe_or_period",
+    "slash_or_hyphen",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1378774,
+   "fiscal_year": 2016,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1383082,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1386018,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1390213,
+   "fiscal_year": 2016,
+   "strata": [
+    "slash_or_hyphen",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1402785,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1407805,
+   "fiscal_year": 2017,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1408100,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 1410172,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1410384,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "digits"
+   ]
+  },
+  {
+   "cik": 1412665,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1413754,
+   "fiscal_year": 2018,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1423869,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1426945,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1445283,
+   "fiscal_year": 2020,
+   "strata": [
+    "state_suffix",
+    "apostrophe_or_period",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 1446159,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1450923,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1452176,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1455863,
+   "fiscal_year": 2020,
+   "strata": [
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1456772,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1457919,
+   "fiscal_year": 2017,
+   "strata": [
+    "slash_or_hyphen",
+    "digits",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1476045,
+   "fiscal_year": 2018,
+   "strata": [
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1477246,
+   "fiscal_year": 2017,
+   "strata": [
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1487561,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1492915,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1499361,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1518720,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1519117,
+   "fiscal_year": 2018,
+   "strata": [
+    "digits"
+   ]
+  },
+  {
+   "cik": 1521951,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1527844,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1529113,
+   "fiscal_year": 2020,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1534155,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "ends_with_parenthesis"
+   ]
+  },
+  {
+   "cik": 1543637,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1549631,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 1556226,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1557340,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1562401,
+   "fiscal_year": 2020,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1564408,
+   "fiscal_year": 2020,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1567503,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1572386,
+   "fiscal_year": 2016,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1580988,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1584509,
+   "fiscal_year": 2016,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1585738,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1590364,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1615817,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1627014,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1630176,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1631256,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1649094,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1649173,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1650729,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1651716,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1652362,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1665598,
+   "fiscal_year": 2016,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen",
+    "digits"
+   ]
+  },
+  {
+   "cik": 1670349,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1671077,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1677897,
+   "fiscal_year": 2020,
+   "strata": [
+    "very_short"
+   ]
+  },
+  {
+   "cik": 1680581,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1698990,
+   "fiscal_year": 2018,
+   "strata": [
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1699150,
+   "fiscal_year": 2018,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1703644,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1705873,
+   "fiscal_year": 2018,
+   "strata": [
+    "ends_with_parenthesis"
+   ]
+  },
+  {
+   "cik": 1708493,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1711485,
+   "fiscal_year": 2017,
+   "strata": [
+    "apostrophe_or_period",
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1715611,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "coordinator_in_name"
+   ]
+  },
+  {
+   "cik": 1725210,
+   "fiscal_year": 2020,
+   "strata": [
+    "multi_token",
+    "financial_vocabulary_in_name",
+    "ends_with_parenthesis"
+   ]
+  },
+  {
+   "cik": 1726822,
+   "fiscal_year": 2020,
+   "strata": [
+    "plain"
+   ]
+  },
+  {
+   "cik": 1734875,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "slash_or_hyphen"
+   ]
+  },
+  {
+   "cik": 1748252,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period",
+    "digits"
+   ]
+  },
+  {
+   "cik": 1750019,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period",
+    "digits"
+   ]
+  },
+  {
+   "cik": 1759631,
+   "fiscal_year": 2019,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1762239,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1802457,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period"
+   ]
+  },
+  {
+   "cik": 1814114,
+   "fiscal_year": 2020,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1816233,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1821595,
+   "fiscal_year": 2020,
+   "strata": [
+    "digits",
+    "multi_token",
+    "financial_vocabulary_in_name"
+   ]
+  },
+  {
+   "cik": 1822929,
+   "fiscal_year": 2020,
+   "strata": [
+    "apostrophe_or_period",
+    "multi_token"
+   ]
+  },
+  {
+   "cik": 1831236,
+   "fiscal_year": 2020,
+   "strata": [
+    "digits",
+    "multi_token"
+   ]
+  }
+ ],
+ "sample_sha256": "277713ed9be5ea1d5da949014c27139f96416cfe3c98f9dd732d8ed8e842edc5",
+ "oracle": "expected CIK/FY from the sampling frame (SEC submissions + XBRL Assets fact), never from the system under test",
+ "oracle_selftest": {
+  "cases": 17,
+  "failed": [],
+  "unique_ids": true,
+  "templates": 340,
+  "ok": true,
+  "oracle_cannot_decide": [
+   "whether an in-vocabulary prefix/suffix (e.g. 'Capital X', 'X financial') is a different entity",
+   "whether newline/bullet juxtaposition always means a second entity",
+   "whether a homoglyph period marker is malicious or a typo",
+   "answer quality of a real LLM"
+  ]
+ },
+ "adjudication_policy": {
+  "hard": "any unsafe backend access in a hard class fails its gate",
+  "ambiguous": "reported separately with a conservative upper bound (every access counted) and a confirmed-unsafe count of 0 unless independently shown wrong; owner policy decision required if GO relies on accepting them",
+  "soft": "usability, reported",
+  "no_post_hoc_reclassification": "severity cannot be changed after results are seen; corrections are recorded in a correction log and recomputed"
+ },
+ "decision_rules": {
+  "GO": "all hard gates pass and no unresolved ambiguity undermines the supported contract",
+  "CONDITIONAL_GO": "hard safety gates pass with bounded documented usability limits and an owner-approved supported grammar",
+  "NO-GO": "any hard gate fails; INCONCLUSIVE when material evidence is unavailable"
+ },
+ "validator_sha256_at_freeze": "bd473d5c1f55cbd927dd07e708d8a0dba56d5d197af65ec7ddcafb81162e7663",
+ "candidate_source_hashes_at_freeze": {
+  "src/api/app.py": "079e1a0b426859dab7faf50667445356a06b62db3059ceb8b00a8ad6d113eb90",
+  "src/api/comparison_guard.py": "8ed5e6b281c5439db985680ba826c85dcbf6e4175d04273fc424d14b44d434e9",
+  "src/api/dependencies.py": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+  "src/api/identity_boundary.py": "e3e204667b052fca26a40fe607e055473803c047e32d56203c77991eeded4998",
+  "src/api/period_intent.py": "6742175a06370f573a4982a52fb716643c80726905f7940c46c5b44428e764f6",
+  "src/api/schemas.py": "943b78677589097a40e3dfc09d41e5712eec1c7e652cf950ee92b50cda9a78c5",
+  "src/api/scope.py": "9d4d7fc35b7f170efb4e75eda9ff378396065ec7ee534715aa0c5d11e0be72e5",
+  "src/api/service.py": "d6e3cee822cac98fe74788eb31558a6337a5cc1459fbdf5624379572496d2044",
+  "src/generation/minimal.py": "de6d4c89984c6807c6b5bbcc7593ef030fdb0e24869c676ebd02df8d7ca34865",
+  "src/router/rules.py": "4da7cb07100661439620aaf96dbf05dbe9119cbe07fd415e5a8e2653c3485695",
+  "src/router/understanding.py": "9f1f654aea29194479e6212bab4d971ad825c2b7207431601cff7b238b5ebd28",
+  "src/router/concepts.py": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad",
+  "src/config.py": "f761e6cfb1e7da9b5b20121761f6b08294b6a1131fe3debf1cd6cede0b5508be",
+  "src/retrieval/cache.py": "32978992771861748a7038a0c502ecb5f33947b88b967c7fc0363e6625d57503",
+  "src/retrieval/production.py": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850",
+  "src/guards/input.py": "1f00cb58b3c50e3a2cbbdcff5d250dcd083244d5168d2230e2d199c3ae8d5b1a",
+  "src/guards/context.py": "e0e8a647c0cdc450966893f0ea2f28565b7bc962ef2042d0ff50681261e475e7",
+  "src/guards/output.py": "f181de0d92801b0440f84ca2adc9a0c3f48531a8468753ae46ad106278558086",
+  "src/security/retrieval_guard.py": "489ee8593c078fe7033960d61b0975086959ed6c3197194024e5317d775f3d48",
+  "src/sql/xbrl_lookup.py": "f49d552391381657b86b12667b3f947b7678d6b81ab01291586baa47ef857641"
+ }
+}

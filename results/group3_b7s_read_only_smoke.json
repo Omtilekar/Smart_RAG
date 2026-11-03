@@ -1,0 +1,405 @@
+{
+ "schema": "group3_b7s_read_only_smoke/v1",
+ "created_at_utc": "2026-10-28T02:23:35+00:00",
+ "build_seconds": 24.0,
+ "provider": "offline fake (no model, no network)",
+ "index": "frozen production LanceDB (read-only)",
+ "cases": [
+  {
+   "label": "narrative_fy_10048_2007",
+   "task": {
+    "company": {
+     "cik": 10048
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2007
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "10048_2007.htm::chunk000045"
+   ],
+   "filters": [
+    {
+     "cik": 10048,
+     "fiscal_year": 2007
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "cited_in_scope": true
+  },
+  {
+   "label": "narrative_fy_1708176_2020",
+   "task": {
+    "company": {
+     "cik": 1708176
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2020
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "1708176_2020.htm::chunk000029"
+   ],
+   "filters": [
+    {
+     "cik": 1708176,
+     "fiscal_year": 2020
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "cited_in_scope": true
+  },
+  {
+   "label": "narrative_fy_893538_2000",
+   "task": {
+    "company": {
+     "cik": 893538
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2000
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "893538_2000.txt::chunk000091"
+   ],
+   "filters": [
+    {
+     "cik": 893538,
+     "fiscal_year": 2000
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "cited_in_scope": true
+  },
+  {
+   "label": "narrative_any_1646228",
+   "task": {
+    "company": {
+     "cik": 1646228
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "any_available_year"
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "1646228_2019.htm::chunk000030"
+   ],
+   "filters": [
+    {
+     "cik": 1646228
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "cited_in_scope": true
+  },
+  {
+   "label": "narrative_any_49728",
+   "task": {
+    "company": {
+     "cik": 49728
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "any_available_year"
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "49728_1998.txt::chunk000045"
+   ],
+   "filters": [
+    {
+     "cik": 49728
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "cited_in_scope": true
+  },
+  {
+   "label": "cache_repeat",
+   "task": {
+    "company": {
+     "cik": 10048
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2007
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "10048_2007.htm::chunk000045"
+   ],
+   "filters": [
+    {
+     "cik": 10048,
+     "fiscal_year": 2007
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 1,
+   "cited_in_scope": true
+  },
+  {
+   "label": "empty_scope",
+   "task": {
+    "company": {
+     "cik": 10048
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 1993
+    },
+    "task": {
+     "kind": "narrative_summary",
+     "topics": [
+      "risk factors"
+     ]
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "rejected",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "filters": [
+    {
+     "cik": 10048,
+     "fiscal_year": 1993
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 0,
+   "cache_hits": 0
+  },
+  {
+   "label": "xbrl_36270_2017_NetIncomeLoss",
+   "task": {
+    "company": {
+     "cik": 36270
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2017
+    },
+    "task": {
+     "kind": "xbrl_fact",
+     "tag": "NetIncomeLoss"
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "0001564590-18-002855"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     36270,
+     2017,
+     "NetIncomeLoss"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "independent_fact_check": {
+    "adsh_rows": 50,
+    "adsh_cik_matches": true,
+    "adsh_form_10k": true,
+    "value_unit_present": true
+   }
+  },
+  {
+   "label": "xbrl_1450922_2017_Assets",
+   "task": {
+    "company": {
+     "cik": 1450922
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2017
+    },
+    "task": {
+     "kind": "xbrl_fact",
+     "tag": "Assets"
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "0001450922-18-000003"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     1450922,
+     2017,
+     "Assets"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "independent_fact_check": {
+    "adsh_rows": 2,
+    "adsh_cik_matches": true,
+    "adsh_form_10k": true,
+    "value_unit_present": true
+   }
+  },
+  {
+   "label": "xbrl_868671_2017_Assets",
+   "task": {
+    "company": {
+     "cik": 868671
+    },
+    "form": "10-K",
+    "period": {
+     "mode": "fiscal_year",
+     "fiscal_year": 2017
+    },
+    "task": {
+     "kind": "xbrl_fact",
+     "tag": "Assets"
+    }
+   },
+   "prepare": "ready",
+   "prepare_touched_backend": false,
+   "status": "answered",
+   "reason": null,
+   "citations": [
+    "0000868671-18-000020"
+   ],
+   "filters": [],
+   "xbrl": [
+    [
+     868671,
+     2017,
+     "Assets"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "independent_fact_check": {
+    "adsh_rows": 6,
+    "adsh_cik_matches": true,
+    "adsh_form_10k": true,
+    "value_unit_present": true
+   }
+  }
+ ],
+ "invalid_form_controls": [
+  {
+   "form": null,
+   "prepare": "needs_selection",
+   "execute": "rejected",
+   "reason": "scope_form_required",
+   "backend_touched": false
+  },
+  {
+   "form": "10-k",
+   "prepare": "rejected",
+   "execute": "rejected",
+   "reason": "scope_form_type_unsupported",
+   "backend_touched": false
+  },
+  {
+   "form": "10-K ",
+   "prepare": "rejected",
+   "execute": "rejected",
+   "reason": "scope_form_type_unsupported",
+   "backend_touched": false
+  },
+  {
+   "form": "10-Q",
+   "prepare": "rejected",
+   "execute": "rejected",
+   "reason": "scope_form_type_unsupported",
+   "backend_touched": false
+  }
+ ],
+ "limitations": "real index presence and scope only; fake provider - says nothing about real answer quality"
+}

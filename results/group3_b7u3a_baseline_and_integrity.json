@@ -1,0 +1,44 @@
+{
+ "schema": "group3-b7u3a-baseline-integrity-v1",
+ "head": "62e23fb",
+ "branch": "main",
+ "worktrees": [
+  "C:/Om/Codes/RAG",
+  "C:/Om/Codes/RAG-router (prunable, untouched)"
+ ],
+ "dirty_counts_end": {
+  "D": 69,
+  "M": 16,
+  "untracked": 209,
+  "note": "M includes tests/conftest.py (new in B7u3a)"
+ },
+ "b7u1a_checkpoint": {
+  "manifest_sha256_prefix": "fc93bfa48c5c695f",
+  "snapshot_files_mismatching": 0
+ },
+ "frozen_and_reference_files_unchanged": true,
+ "b7u3_backup_intact": true,
+ "b7u3a_backup": "artifacts/group3_b7u3a_preedit_backup/20261029T171838Z (intact)",
+ "baseline_start": {
+  "portable": "38 failed, 5290 passed, 39 deselected",
+  "failing_ids_file": "artifacts/group3_b7u3a_logs/baseline_failing_ids.txt",
+  "all_in": "tests/test_b7t_proposal_policy.py"
+ },
+ "baseline_end": {
+  "portable": "38 failed, 5309 passed, 39 deselected",
+  "failing_ids_identical": true,
+  "new_failing_ids": []
+ },
+ "tests_not_edited": [
+  "tests/test_b7t_proposal_policy.py (byte-identical)",
+  "the other 14 below-boundary modules"
+ ],
+ "forbidden_actions": {
+  "git_writes": 0,
+  "protected_test_access": 0,
+  "paid_or_live_provider": 0,
+  "external_access": 0,
+  "installs_or_downloads": 0,
+  "index_or_sql_writes": 0
+ }
+}

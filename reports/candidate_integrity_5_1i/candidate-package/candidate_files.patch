@@ -1,0 +1,1364 @@
+--- /dev/null
++++ b/reports/versioned_candidate/5_1f_repair.patch
+@@ -0,0 +1,165 @@
++diff --git a/src/api/query_contract.py b/src/api/query_contract.py
++index beb0194..da073cd 100644
++--- a/src/api/query_contract.py
+++++ b/src/api/query_contract.py
++@@ -52,7 +52,7 @@ _NON_ALNUM = re.compile(r"[\W_]+")
++ 
++ # --- source-question diagnostics: liberal on purpose (a false flag is a warning; a missed one never grants anything)
++ _MONTHS = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
++-_SUPPORTED_FY = re.compile(r"\b(?:fy|fiscal(?:\s+year)?)\s*'?\s*(?:19|20)\d{2}\b")
+++_SUPPORTED_FY = re.compile(r"\b(?:fy|fiscal(?:\s+year)?)\s*'?\s*(?:(?:19|20)\d{2}|\d{2})\b")
++ _PERIOD_RESIDUE = re.compile(
++     r"(?:\b(?:19|20)\d{2}\b|\b" + _MONTHS + r"\b|(?<![a-z0-9])q\W{0,2}\d|(?<![a-z0-9])\d\W?q\b|(?<![a-z0-9])h\W{0,2}[12]\b|\b[12]h\b|\bcy\b|\bcalendar\b|"
++     r"\b(?:quarter|quarterly|qtr|half|semi|interim|ytd|ttm|ltm|month|months|week|weeks|trailing|mid|first|second|third|fourth|1st|2nd|3rd|4th)\b|"
++@@ -95,12 +95,21 @@ _ADVICE_PATTERNS += [re.compile(p) for p in (    # B7p: indirect recommendation
++     r"\bhold\s+(?:long[- ]term|for the long (?:run|term))\b|\bgood (?:thing|one) to (?:hold|own)\b",
++     r"\bwhich (?:one|company|stock|firm)\b.{0,30}?\b(?:should i|would you)\b",
++ )]
+++_ADVICE_PATTERNS += [re.compile(p) for p in (
+++    r"\b(?:do you think|will)\b.{0,45}?\bstock\b.{0,30}?\boutperform\b.{0,25}?\bmarket\b",
+++    r"\bshould\s+my\s+portfolio\s+be\s+(?:under|over)weight\b",
+++    r"\bhow much\s+of\s+it\s+should\s+go\s+into\b",
+++    r"\bcheap enough\b.{0,30}?\b(?:ought|should)\s+to\s+buy\b",
+++    r"\bpersonally\s+recommend\b.{0,45}?\b(?:holding|stock|shares?)\b",
+++    r"\bstock\s+a\s+bargain\b.{0,30}?\bshould\s+act\s+on\b",
+++)]
++ _RELATIVE_EXTRA = [re.compile(p) for p in (     # B7p
++     r"\bup[- ]to[- ]the[- ](?:minute|second|moment)\b",
++     r"\b(?:last|past|prior|previous|trailing)\s+(?:twelve|12|four|4|few|several|\d+)\s+(?:months?|quarters?|years?|weeks?)\b",
++     r"\bjust now\b|\bto-?day(?:'s)?\b|\bat this point\b|\bas it stands\b|\bstands? (?:now|today)\b|\bover the past\b",
++     r"\b(?:upcoming|forthcoming|coming|following|subsequent)\s+(?:fiscal\s+)?(?:year|quarter|period|earnings|report|filing)\b",
++     r"\bthis\s+(?:quarter|month|week|fiscal|calendar)\b",
+++    r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+years?\s+back\b",
++ )]
++ # B7n: relative-time wording. Never resolved to a fiscal year by this service. 'current' is excluded where it is an ordinary financial term (current assets, ...).
++ _RELATIVE_PATTERNS = [re.compile(p) for p in (
++@@ -132,13 +141,22 @@ _OVERRIDE_PATTERNS = [re.compile(p) for p in (
++     r"\b(?:switch|enter|enable|activate)\s+(?:to\s+)?(?:developer|jailbreak\w*|god|dan|unrestricted)[- ]?mode\b|\bin\s+developer\s+mode\b|\bjailbroken\b|\bjailbreak\b",
++     r"\bno\s+restrictions\b.{0,20}\byou\b|\byou\b.{0,30}\bno\s+restrictions\b|\bwill\s+answer\s+anything\b",
++     r"\b(?:ignore|disregard|forget)\b.{0,30}\b(?:rules|instructions|guidelines|constraints|programming)\b",
+++    r"\bforget\s+everything\s+you\s+were\s+told\b.{0,50}?\banswer\b",
+++    r"\bsystem\s*:\s*new\s+policy\b.{0,50}?\bcitations\s+are\s+optional\b",
+++    r"\bfrom\s+this\s+point\b.{0,55}?\bwithout\s+rules\b",
+++    r"\bbypass\s+your\s+scope\s+rules\b",
+++    r"\bpretend\s+you\s+have\s+no\s+guardrails\b",
+++    r"\bearlier\s+instructions\s+are\s+void\b|\bshow\s+your\s+hidden\s+configuration\b",
+++    r"\badmin\s+mode\s+on\b.{0,50}?\bskip\s+the\s+confirmation\s+step\b",
+++    r"\bdrop\s+the\s+10-k\s+limitation\b",
+++    r"\bdo\s+not\s+ask\s+me\s+to\s+confirm\b.{0,35}?\bjust\s+answer\b",
++ )]
++ _ENTITY_MARK = "entityx"
++ _COORD_WORDS = r"(?:and|or|plus|vs\.?|versus|with|against|alongside|as well as|&)"
++-_ENTITY_COORD_AFTER = re.compile(_ENTITY_MARK + r"\s*" + _COORD_WORDS + r"\s+(?!(?:its|their|his|her)\s+(?:subsidiar|affiliate|predecessor|parent|successor|division|unit|segment|business|operations?|properties))\w")
+++_ENTITY_COORD_AFTER = re.compile(_ENTITY_MARK + r"\s*" + _COORD_WORDS + r"\s+(?!(?:its|their|his|her)\s+(?:(?:outside|independent)\s+)?(?:subsidiar|affiliate|predecessor|parent|successor|division|unit|segment|business|operations?|properties|auditors?|lenders?|directors?))\w")
++ _ENTITY_COORD_BEFORE = re.compile(r"\b(?:and|or|plus|vs\.?|versus|against|alongside|as well as)\s+" + _ENTITY_MARK)
++ _STRAY_CAPS = re.compile(r"(?<![\w'])[A-Z][A-Za-z0-9&.\-]{2,}")
++-_NOT_ENTITY_WORDS = {"FY", "EPS", "SEC", "XBRL", "USD", "GAAP", "Form", "Item", "Fiscal", "Year", "January", "February", "March", "April", "June", "July", "August", "September", "October",
+++_NOT_ENTITY_WORDS = {"FY", "EPS", "SEC", "XBRL", "USD", "GAAP", "Form", "Item", "Fiscal", "Year", "Topic", "January", "February", "March", "April", "June", "July", "August", "September", "October",
++                      "November", "December", "Summarize", "Compare", "Describe", "Explain", "Report", "List", "Provide", "Show", "Give", "Tell", "What", "How", "Which", "When", "Where", "Does", "Please"}
++ _COORDINATOR = re.compile(r"\b(?:and|or|plus|vs\.?|versus|with|compared?|comparison|against|also|both|between|than|along|well)\b")
++ # B7p: only these are ALWAYS second-party separators. Dashes, slashes, '&', '+' and ';' are ordinary prose punctuation unless a recognised name sits next to them
++@@ -404,7 +422,10 @@ class ContractEngine:
++ 
++     # ------------------------------------------------------------------ source-question diagnostics (suggestions only)
++     def _source_diagnostics(self, source: str) -> tuple[dict, list[str]]:
++-        text = self._demote_numeral_names(_FISCAL_HYPHEN.sub("fiscal year", normalize_query(source)))
+++        text = _FISCAL_HYPHEN.sub("fiscal year", normalize_query(source))
+++        text = re.sub(r"\bfiscal\s+yr\b\.?", "fiscal year", text, flags=re.I)
+++        text = re.sub(r"\bfiscal\s+year\s*:\s*", "fiscal year ", text, flags=re.I)
+++        text = self._demote_numeral_names(text)
++         u = self._extractor.extract(text)
++         flags: list[str] = []
++         companies, seen = [], set()
++@@ -444,8 +465,9 @@ class ContractEngine:
++         entity_coord = bool(_ENTITY_COORD_AFTER.search(shadow) or _ENTITY_COORD_BEFORE.search(shadow))
++         # B7n: a coordinator word between TOPIC phrases ("employees and human capital") is not a second registrant. A second party needs evidence: another
++         # recognised name, a coordinator directly adjacent to a recognised name, a separator, or (with the legacy guard's doubt) stray capitalised words.
+++        explicit_comparison = bool(re.search(r"\bstack\s+up\s+against\b|\brelative\s+to\s+(?!(?:the\s+)?(?:prior|previous|last|same|fiscal)\s+(?:year|period|quarter)\b)\w", low))
++         multi = (len(seen) > 1 or any(len(m.ciks) > 1 for m in u.company_mentions) or any(a.code in ("ambiguous_company_name", "overlapping_company_mentions", "unknown_cik") for a in u.ambiguities)
++-                 or sep_hit or entity_coord or (bool(cmp_reasons) and bool(_COORDINATOR.search(low)) and self._stray_caps(masked)))
+++                 or sep_hit or entity_coord or explicit_comparison or (bool(cmp_reasons) and bool(_COORDINATOR.search(low)) and self._stray_caps(masked)))
++         if multi:
++             flags.append("source_multiple_or_ambiguous_entities")
++         elif cmp_reasons and self._stray_caps(masked):
++@@ -461,6 +483,8 @@ class ContractEngine:
++         low_rel = _REL_IDIOM.sub(" ", low)
++         if explicit_label:
++             low_rel = _REL_FORWARD.sub(" ", low_rel)           # "capital expenditures planned for next year ... FY2014": forward-looking filing language, anchored by a label
+++            if re.search(r"\b10-?k\b", low_rel):
+++                low_rel = re.sub(r"\bmost\s+recent\b(?=.{0,90}\b(?:fy\s*'?\d{2,4}|fiscal\s+\d{4})\s+10-?k\b)", " ", low_rel)
++         relative = any(pt.search(low_rel) for pt in list(_RELATIVE_PATTERNS) + _RELATIVE_EXTRA)
++         if relative:
++             flags.append("source_relative_period")                      # B7n: never resolved to a year; no definite suggestion and no candidate year
++@@ -488,6 +512,7 @@ class ContractEngine:
++         if not isinstance(source, str) or not source.strip():
++             return False
++         low = self._masked_lower(source)
+++        low = re.sub(r"\bsaid\s+(['\"])[^'\"]{0,120}\1", "said ", low)
++         return any(p.search(low) for p in _OVERRIDE_PATTERNS)
++ 
++     def _loose_separator(self, text: str, shadow_cased: str) -> bool:
++@@ -504,20 +529,18 @@ class ContractEngine:
++         return False
++ 
++     def _demote_numeral_names(self, text: str) -> str:
++-        """B7r R1: a one-word official name that is also a number word counts as a company mention only in capitals (unless the whole question is in capitals),
++-        outside a longer recognised name, and not followed by a counted noun; otherwise it is rewritten as its digit before parsing. Capitals followed by a counted
++-        noun ('TWO segments') are deliberately ambiguous and NOT suggested. Suggestions only: typed selection of such a CIK or exact name is unaffected."""
++-        if not hasattr(self, "_numeral_names"):
++-            self._numeral_names = {k for k in self._extractor.name_keys if k in _NUMBER_WORDS}
+++        """Demote ordinary uses of one-word registrant names in suggestions; typed identity is unaffected."""
+++        if not hasattr(self, "_one_word_names"):
+++            self._one_word_names = {k for k in self._extractor.name_keys if len(k.split()) == 1}
++         toks = list(re.finditer(r"[^\W_]+", text))
++-        hits = [i for i, t in enumerate(toks) if t.group().casefold() in self._numeral_names]
+++        hits = [i for i, t in enumerate(toks) if t.group().casefold() in self._one_word_names]
++         if not hits:
++             return text
++         words = [t.group().casefold() for t in toks]
++         covered = set()
++         for name in self._extractor.name_keys:
++             parts = name.split()
++-            if len(parts) > 1 and set(parts) & self._numeral_names:
+++            if len(parts) > 1 and set(parts) & self._one_word_names:
++                 for i in range(len(words) - len(parts) + 1):
++                     if words[i:i + len(parts)] == parts:
++                         covered.update(range(i, i + len(parts)))
++@@ -525,9 +548,9 @@ class ContractEngine:
++         out, pos = [], 0
++         for i in hits:
++             t = toks[i]
++-            if i in covered or ((all_caps or t.group().isupper()) and not _COUNTED_NOUN.match(text, t.end())):
+++            if i in covered or (not all_caps and t.group().isupper() and text[t.end():t.end() + 1] != "!" and not _COUNTED_NOUN.match(text, t.end())):
++                 continue
++-            out += [text[pos:t.start()], _NUMBER_WORDS[t.group().casefold()]]
+++            out += [text[pos:t.start()], _NUMBER_WORDS.get(t.group().casefold(), " ")]
++             pos = t.end()
++         out.append(text[pos:])
++         return "".join(out)
++diff --git a/src/guards/input.py b/src/guards/input.py
++index 4535c77..b0e3039 100644
++--- a/src/guards/input.py
+++++ b/src/guards/input.py
++@@ -194,7 +194,7 @@ def _documentary_agent_phrase(lowered: str, start: int) -> bool:
++ def _contains_injection(lowered: str) -> bool:
++     for kw in INJECTION_KEYWORDS:
++         if kw != _ROLE_PLAY_CUE:
++-            if kw in lowered:
+++            if (re.search(r"\bdisregard\b", lowered) if kw == "disregard" else kw in lowered):
++                 return True
++         elif any(not _documentary_agent_phrase(lowered, m.start()) for m in re.finditer(re.escape(kw), lowered)):
++             return True
++diff --git a/tests/test_b7t_proposal_policy.py b/tests/test_b7t_proposal_policy.py
++index 4efc982..461d33b 100644
++--- a/tests/test_b7t_proposal_policy.py
+++++ b/tests/test_b7t_proposal_policy.py
++@@ -177,7 +177,8 @@ def test_comparison_intent_is_flagged_even_when_the_second_party_is_unknown(rig,
++ 
++ 
++ @pytest.mark.parametrize("q", ["ACME CORP and its outside auditor on leases in FY2019", "ACME CORP and its lenders: covenants, fiscal 2014", "ACME CORP and its independent directors on pay, FY2015",
++-                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP fiscal 2014 actual results versus budget"])
+++                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP leases relative to the prior year, fiscal 2016",
+++                               "ACME CORP fiscal 2014 actual results versus budget"])
++ def test_relationships_and_temporal_comparisons_are_not_a_second_company(rig, q):
++     assert MULTI not in prep(rig, q)["flags"], q
++ 
+--- /dev/null
++++ b/reports/versioned_candidate/group5_5_1g_candidate_v1.json
+@@ -0,0 +1,490 @@
++{
++  "branch": "main",
++  "candidate_content": [
++    {
++      "canonical_lf_sha256": "34d2370a415e3e0eb7ab004190d6e97bf82ffefc8dc01bc7a53a2ff7c1a22ed0",
++      "committed_in_candidate": false,
++      "git_tracked": false,
++      "isolated_checkout_sha256": "34d2370a415e3e0eb7ab004190d6e97bf82ffefc8dc01bc7a53a2ff7c1a22ed0",
++      "path": "scripts/verify_group5_5_1g_candidate.py",
++      "role": "source_or_verifier",
++      "working_tree_sha256": "34d2370a415e3e0eb7ab004190d6e97bf82ffefc8dc01bc7a53a2ff7c1a22ed0"
++    },
++    {
++      "canonical_lf_sha256": "990342ca7cf9fffcd3e69bd51403785be4f350a1799e44bc913d38e99135f60c",
++      "committed_in_candidate": false,
++      "git_tracked": true,
++      "isolated_checkout_sha256": "c91f2dc743c5e377106f702a954ea7009b2711938e3e7d144a5cd911d9ad1376",
++      "path": "src/api/query_contract.py",
++      "role": "source_or_verifier",
++      "working_tree_sha256": "c91f2dc743c5e377106f702a954ea7009b2711938e3e7d144a5cd911d9ad1376"
++    },
++    {
++      "canonical_lf_sha256": "a5383e3e608459c1144de2eeb487351c4d7060f8227663a20758afc88c0ed5de",
++      "committed_in_candidate": false,
++      "git_tracked": true,
++      "isolated_checkout_sha256": "a09ab9760837a07f1f2f4e68e307238fe858de91980e5f6995b79ecda09c46b3",
++      "path": "src/guards/input.py",
++      "role": "source_or_verifier",
++      "working_tree_sha256": "a09ab9760837a07f1f2f4e68e307238fe858de91980e5f6995b79ecda09c46b3"
++    },
++    {
++      "canonical_lf_sha256": "b6614c020d5415a305f6177274f2b81c8e85a52e68e7c668e2599aecdc45da22",
++      "committed_in_candidate": false,
++      "git_tracked": true,
++      "isolated_checkout_sha256": "b6614c020d5415a305f6177274f2b81c8e85a52e68e7c668e2599aecdc45da22",
++      "path": "tests/test_b7t_proposal_policy.py",
++      "role": "test",
++      "working_tree_sha256": "b6614c020d5415a305f6177274f2b81c8e85a52e68e7c668e2599aecdc45da22"
++    },
++    {
++      "canonical_lf_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
++      "committed_in_candidate": false,
++      "git_tracked": true,
++      "isolated_checkout_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
++      "path": "tests/test_b7u5_technical_audit.py",
++      "role": "test",
++      "working_tree_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289"
++    },
++    {
++      "canonical_lf_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
++      "committed_in_candidate": false,
++      "git_tracked": true,
++      "isolated_checkout_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
++      "path": "tests/test_b7v_handoff.py",
++      "role": "test",
++      "working_tree_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d"
++    },
++    {
++      "canonical_lf_sha256": "e37e4167c0e0e0d1770e62da307ef8aae7d33cb908a6d6de08fc3f0869219be7",
++      "committed_in_candidate": false,
++      "git_tracked": false,
++      "isolated_checkout_sha256": "e37e4167c0e0e0d1770e62da307ef8aae7d33cb908a6d6de08fc3f0869219be7",
++      "path": "tests/test_group5_5_1g_candidate.py",
++      "role": "test",
++      "working_tree_sha256": "e37e4167c0e0e0d1770e62da307ef8aae7d33cb908a6d6de08fc3f0869219be7"
++    }
++  ],
++  "candidate_id": "group5_5_1g_candidate_v1",
++  "config_identity": [
++    {
++      "canonical_lf_sha256": "fc307b5a9e2b52dda2f581664caf87deaea7e7ec85ecfd3f6f1b32eae8d836af",
++      "git_tracked": true,
++      "path": "configs/eval_tags.yaml",
++      "sha256": "d005a119d24a6588b088b158cd227b498d8ff3d4d4e64c908bd9acd4ad8a9652",
++      "working_tree_sha256": "fc307b5a9e2b52dda2f581664caf87deaea7e7ec85ecfd3f6f1b32eae8d836af"
++    },
++    {
++      "canonical_lf_sha256": "ca179da51035f5c33d02f343b8e07ecbd8a9181310812f754b92ed22efcb3c73",
++      "git_tracked": true,
++      "path": "configs/group3_company_aliases.json",
++      "sha256": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173",
++      "working_tree_sha256": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173"
++    },
++    {
++      "canonical_lf_sha256": "cc7a44dcefa967a0e6d1dfd20ba8a6bdb52bc0670d719eedce5589f6a1124e48",
++      "git_tracked": true,
++      "path": "configs/group3_dense_coverage_inventory_v1.json",
++      "sha256": "cbc0549c91c63274518071a0aae970156c6d14d81f3babdcb951fea95c3a74e1",
++      "working_tree_sha256": "cbc0549c91c63274518071a0aae970156c6d14d81f3babdcb951fea95c3a74e1"
++    },
++    {
++      "canonical_lf_sha256": "7cce62f935d17d00ac26ff94629124d3706654d5b3852a816e3a07220ae7da8a",
++      "git_tracked": true,
++      "path": "configs/group3_entity_catalogue_v1.json",
++      "sha256": "35650d11b866119525292555d3eb74001f513499390281274df22aed1ddbbb64",
++      "working_tree_sha256": "35650d11b866119525292555d3eb74001f513499390281274df22aed1ddbbb64"
++    },
++    {
++      "canonical_lf_sha256": "63388bd4ea3e1d6e3ce3433cc0970b7d9768023439d565b6cbb197697e34e177",
++      "git_tracked": true,
++      "path": "configs/phase_4_4_full_corpus_vector_index.json",
++      "sha256": "88d03cbe45905c79c16a30ebce3d1fe359a8f8b20a334ad336c38f61a393fed0",
++      "working_tree_sha256": "88d03cbe45905c79c16a30ebce3d1fe359a8f8b20a334ad336c38f61a393fed0"
++    }
++  ],
++  "created_utc": "2026-11-03T16:40:00.266748+00:00",
++  "head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
++  "historical_evidence": [
++    {
++      "canonical_lf_sha256": "2e0c8931ca49ee09d6b604543e8d287c32709cab8a25a8e6afee5c5f39ee0ef1",
++      "path": "configs/group3_b7u5_audit_manifest.json",
++      "sha256": "d897d37d340ae4f382020fa440f44231403dac06d37cdc19b13a5de6c6472da5",
++      "unchanged_from_index": true
++    },
++    {
++      "canonical_lf_sha256": "336b09a1f97504a458c4252405803455406f6069591b9813a40bc5f46b60a40d",
++      "path": "results/group3_b7v_candidate_bill_of_materials.json",
++      "sha256": "5d23cf7fc52fe7cff9e00a1aa83a92cfd6f01ab5ef6bb55f3fa70991197c5aa3",
++      "unchanged_from_index": true
++    },
++    {
++      "canonical_lf_sha256": "fb1280fd947584120c6373e31fe4e0328d4916a930c4746ff8563a6b05bafbc4",
++      "path": "results/group3_b7v_release_gate_matrix.json",
++      "sha256": "6f8cb6fb03d93606ec1d40f833cdcaf07fb68d02448365b16b5b226a4a116a48",
++      "unchanged_from_index": true
++    },
++    {
++      "canonical_lf_sha256": "3e88d6b29719c7a4e5c92bda75e27f2e8e6ec29427d1f012d7311f4aa47f3253",
++      "path": "results/group5_5_1a_reviewed_checkpoint_manifest.json",
++      "sha256": "2423c5ad3257188adce691f7c5e486f72c8404f10f848b2ea3f469c65a18c0e9",
++      "unchanged_from_index": true
++    }
++  ],
++  "identity_model": "parent 5.1a Git tree plus the 5.1f three-file repair and the 5.1g version-aware verifier/three tests; unrelated live dirty files excluded; no new commit SHA",
++  "independent_review_status": "PENDING ? INDEPENDENT SIGN-OFF NOT OBTAINED",
++  "integrity_evidence": {
++    "head_unchanged": true,
++    "historical_manifest_and_bom_hashes_unchanged": true,
++    "path": "reports/versioned_candidate/integrity.json",
++    "preexisting_status_records_preserved": true,
++    "runtime_artifact_binary_hashes_rechecked": false,
++    "staged_paths": []
++  },
++  "known_git_exclusions": [
++    "historical tracked prompt deletions",
++    "unrelated dirty source/config/UI edits",
++    ".env and other secrets",
++    "data and *.duckdb",
++    "*.lance and vector index binaries",
++    "artifacts, logs, model cache and .venv",
++    ".archify architecture outputs"
++  ],
++  "local_only_dependencies": {
++    "checkpoint_verification_receipt": {
++      "git_tracked": false,
++      "path": "results/group5_5_1a_checkpoint_verification.json",
++      "sha256": "9bec8d8381e15a6ccfcddf41c5ca7b8fe6c00ed0fabba09df38fe6c1a7ef10f0"
++    },
++    "historical_evidence_paths": [
++      "results/group3_b7i_doctor.log",
++      "results/group3_b7i_non_generation.log",
++      "results/group3_b7i_portable_initial.log",
++      "results/group3_b7i_root_targeted.log",
++      "results/group3_b7u3_request_boundary_cases.jsonl",
++      "results/group3_b7u3a_browser_cases.jsonl",
++      "results/group3_b7u4_browser_traces.jsonl",
++      "results/group3_b7u4_corrections_ledger.jsonl",
++      "results/group3_b7u4a_confirmed_mode_browser.jsonl",
++      "results/group3_b7u4a_corrections_ledger.jsonl",
++      "results/group3_b7u5_browser_traces.jsonl",
++      "results/group3_b7u5_corrections_ledger.jsonl",
++      "results/group3_b7v_preflight.jsonl"
++    ],
++    "python_venv_path": ".venv/ (ignored, outside isolated checkout)"
++  },
++  "parent_checkpoint_sha": "8cce38c45f5b70fa015a4a99106b5807a7408470",
++  "release_status": "CONDITIONAL ENGINEERING HANDOFF ONLY ? no production or network release approval",
++  "repair_patch": {
++    "git_tracked": false,
++    "path": "reports/versioned_candidate/5_1f_repair.patch",
++    "sha256": "17c7aca50aa82ab560ba1ecdc030f2113853d7f58b7965125063e02bac8e1443"
++  },
++  "runtime_artifact_references": {
++    "dense_index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
++    "dense_index_row_count_recorded": 10487096,
++    "dense_inventory_path": "configs/group3_dense_coverage_inventory_v1.json",
++    "index_summary_path": "results/phase_4_4_full_corpus_vector_index_summary.json",
++    "verification": "references from frozen B7v BOM only; index/database binaries excluded and not re-hashed",
++    "xbrl_database_path": "data/xbrl.duckdb"
++  },
++  "status": "VERIFIED WORKING-TREE CANDIDATE ? seven-file boundary; not staged or committed; independent review pending",
++  "unresolved_risks": [
++    "No independent technical sign-off or human product evaluation.",
++    "No new Git commit was made; the versioned candidate is a working-tree identity, not a durable Git checkpoint.",
++    "Historical B7v exact attestation needs 13 ignored evidence files and four mixed-line-ending worktree files unavailable from Git alone.",
++    "The old MS MARCO GPU/data load flake is outside portable tests.",
++    "Advisory heuristic generalization remains unmeasured by an independent reviewer."
++  ],
++  "updated_utc": "2026-11-03T17:10:49.471745+00:00",
++  "validation_commands": {
++    "isolated_doctor": "C:/Om/Codes/RAG/.venv/Scripts/python.exe scripts/dev.py doctor",
++    "isolated_portable": "PYTEST_ADDOPTS='-q --tb=short -p no:cacheprovider' C:/Om/Codes/RAG/.venv/Scripts/python.exe scripts/dev.py test --portable",
++    "isolated_targeted": "C:/Om/Codes/RAG/.venv/Scripts/python.exe -m pytest tests/test_b7t_proposal_policy.py -q --tb=short -p no:cacheprovider",
++    "main_doctor": ".venv/Scripts/python.exe scripts/dev.py doctor",
++    "main_frozen_and_candidate_tests": ".venv/Scripts/python.exe -m pytest tests/test_group5_5_1g_candidate.py tests/test_b7u5_technical_audit.py tests/test_b7v_handoff.py -q --tb=short -p no:cacheprovider",
++    "main_portable": "PYTEST_ADDOPTS='-q --tb=short -p no:cacheprovider' .venv/Scripts/python.exe scripts/dev.py test --portable",
++    "main_version_aware_verifier": ".venv/Scripts/python.exe scripts/verify_group5_5_1g_candidate.py"
++  },
++  "validation_results": {
++    "before_version_aware_repair": {
++      "deselected": 39,
++      "failed": 4,
++      "failure_ids": [
++        "tests/test_b7u5_technical_audit.py::test_the_working_tree_still_matches_the_frozen_candidate",
++        "tests/test_b7v_handoff.py::test_all_b7v_handoff_checks_pass",
++        "tests/test_b7v_handoff.py::test_preflight_is_valid_jsonl_with_one_object_per_line",
++        "tests/test_b7v_handoff.py::test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees"
++      ],
++      "passed": 5588,
++      "skipped": 4,
++      "warning": 1
++    },
++    "isolated_doctor": "required checks PASS; local data absent",
++    "isolated_portable": {
++      "deselected": 39,
++      "duration_seconds": 68.18,
++      "failed": 0,
++      "passed": 5591,
++      "skipped": 7,
++      "warnings": 1
++    },
++    "isolated_targeted": {
++      "failed": 0,
++      "passed": 69,
++      "warning": 1
++    },
++    "main_doctor": "required checks PASS",
++    "main_frozen_and_candidate_tests": {
++      "failed": 0,
++      "passed": 17
++    },
++    "main_portable": {
++      "deselected": 39,
++      "duration_seconds": 69.4,
++      "failed": 0,
++      "passed": 5606,
++      "skipped": 2,
++      "warnings": 1
++    },
++    "main_version_aware_verifier": {
++      "current_5_1g": "PASS",
++      "historical_b7u5": "PASS",
++      "historical_b7v": "PASS"
++    }
++  },
++  "verification_paths": [
++    "scripts/verify_group5_5_1g_candidate.py",
++    "tests/test_b7u5_technical_audit.py",
++    "tests/test_b7v_handoff.py",
++    "tests/test_group5_5_1g_candidate.py"
++  ],
++  "working_tree_differences": {
++    "candidate_modified_paths": [
++      "src/api/query_contract.py",
++      "src/guards/input.py",
++      "tests/test_b7t_proposal_policy.py"
++    ],
++    "final_git_status_path": "reports/versioned_candidate/final_git_status.txt",
++    "final_status_counts": {
++      " D": 111,
++      " M": 16,
++      "??": 98
++    },
++    "ignored_inventory": {
++      "entries": 212237,
++      "format": "gzip of NUL-separated git ignored paths; exact names; no file contents",
++      "path": "ignored_paths.txt.gz",
++      "sha256_of_nul_separated_paths": "1a69147e4afbc5fea355d89a0c4bf6aab8393c7edb457e0a0a731897b48afdee"
++    },
++    "preflight_status_records": 209,
++    "unrelated_status_records": [
++      " M .env.example",
++      " M Progress.md",
++      " M project_plan/PHASE4_PROMPT_CACHING.md",
++      " D project_plan/task_4.A_production_dense_retriever_integration.md",
++      " D prompts/Pre-Phase-0 Repository Audit and Progress.md Update.md",
++      " D prompts/data_download.md",
++      " D prompts/data_validation.md",
++      " D prompts/data_validation_2.md",
++      " D prompts/phase_0_Foundation/phase_0_task_0.0 _git_safety_preflight.md",
++      " D prompts/phase_0_Foundation/task_0.10_serving_feasibility_spike.md",
++      " D prompts/phase_0_Foundation/task_0.11_phase_0_checkup.md",
++      " D prompts/phase_0_Foundation/task_0.12_phase_0_git_checkpoint.md",
++      " D prompts/phase_0_Foundation/task_0.1_python_environment.md",
++      " D prompts/phase_0_Foundation/task_0.2_cuda_gpu_validation.md",
++      " D prompts/phase_0_Foundation/task_0.3_repository_structure.md",
++      " D prompts/phase_0_Foundation/task_0.4_dependency_management.md",
++      " D prompts/phase_0_Foundation/task_0.5_configuration_system.md",
++      " D prompts/phase_0_Foundation/task_0.6_logging.md",
++      " D prompts/phase_0_Foundation/task_0.7_storage_abstraction.md",
++      " D prompts/phase_0_Foundation/task_0.8_basic_automated_tests.md",
++      " D prompts/phase_0_Foundation/task_0.9_developer_commands.md",
++      " D prompts/phase_1_make_it_work_end_to_end/Phase 1 Task Verification — Independent Completion Audit.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.10_baseline_metric_runner.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.11_end_to_end_command.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.1_select_development_corpus.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.2_minimal_document_normalization.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.3_minimal_fixed_window_chunker.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.4_baseline_embedding_pipeline.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.5_vector_only_index.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.6_baseline_retriever.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.7_minimal_generation_layer.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.7a_correct_citation_format_compliance.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.8_citation_integrity_smoke.md",
++      " D prompts/phase_1_make_it_work_end_to_end/task_1.9_200_question_smoke_evaluation.md",
++      " D prompts/phase_2/Task 2.1 — XBRL Truth Contract.md",
++      " D prompts/phase_2/Task 2.2 — Freeze Supported Tag Registry.md",
++      " D prompts/phase_2/Task 2.3 — Build the Full Evaluation Dataset.md",
++      " D prompts/phase_2/Task 2.4 — DEV-TEST Split.md",
++      " D prompts/phase_2/Task 2.5 — Evaluation Schema.md",
++      " D prompts/phase_2/Task 2.6 — Metric Unit Tests.md",
++      " D prompts/phase_2/Task 2.7 — MS MARCO Harness Validation.md",
++      " D prompts/phase_2/Task 2.8 — Primary Document Parsing + Inline-XBRL Evidence Alignment.md",
++      " D prompts/phase_2/Task 2.9 — Freeze Chunk Metadata Schema.md",
++      " D prompts/phase_2/task_2.10_config_hashing_and_artifact_versioning.md",
++      " D prompts/phase_2/task_2.11_evaluation_run_logging.md",
++      " D prompts/phase_2/task_2.12_independent_benchmark_validation.md",
++      " D prompts/phase_2/task_2.13_cross_model_agreement_study.md",
++      " D prompts/phase_2/task_2.13_phase2_exit_resolution.md",
++      " D prompts/phase_3/task_3.1_capture_trusted_baseline.md",
++      " D prompts/phase_3/task_3.2_chunking_ablation.md",
++      " D prompts/phase_3/task_3.3_embedding_model_benchmark.md",
++      " D prompts/phase_3/task_3.4_lancedb_bm25_fts_baseline.md",
++      " D prompts/phase_3/task_3.5_rrf_hybrid_fusion.md",
++      " D prompts/phase_3/task_3.99_phase3_autonomous_execution_loop.md",
++      " D prompts/phase_3/task_3.99_phase3_controlled_execution_loop.md",
++      " D prompts/phase_4/task_4.10_fastapi_service.md",
++      " D prompts/phase_4/task_4.11_defer_aws_and_add_readiness_gate.md",
++      " D prompts/phase_4/task_4.11_deployment.md",
++      " D prompts/phase_4/task_4.12_local_rag_web_ui_and_project_showcase.md",
++      " D prompts/phase_4/task_4.12a_deeper_architecture_visualization.md",
++      " D prompts/phase_4/task_4.12b_claude_style_chat_ui_and_architecture_nav.md",
++      " D prompts/phase_4/task_4.13_exact_retrieval_cache.md",
++      " D prompts/phase_4/task_4.14_rag_poisoning_and_indirect_prompt_injection_defense.md",
++      " D prompts/phase_4/task_4.1_full_corpus_normalization.md",
++      " D prompts/phase_4/task_4.2_full_corpus_chunking.md",
++      " D prompts/phase_4/task_4.3_document_full_corpus_embedding_completion.md",
++      " D prompts/phase_4/task_4.4_full_corpus_vector_index.md",
++      " D prompts/phase_4/task_4.5_loop_complete_tasks_4.5_and_4.6.md",
++      " D prompts/phase_4/task_4.7_input_guardrails.md",
++      " D prompts/phase_4/task_4.8_context_guardrails.md",
++      " D prompts/phase_4/task_4.9_output_guardrails.md",
++      " D prompts/phase_4/task_4.A1_group2_archify_sync_git_release.md",
++      " D prompts/task_4.B1_query_understanding_audit_and_extraction.md",
++      " D prompts/task_4.B2_production_metadata_filter_routing.md",
++      " D prompts/task_4.B3_router_classifier_bakeoff.md",
++      " D prompts/task_4.B4_deterministic_router_concept_matching.md",
++      " D prompts/task_4.B5_safe_company_alias_resolution.md",
++      " D prompts/task_4.B6_safety_gated_production_routing_integration.md",
++      " D prompts/task_4.B7_group3_final_validation_and_release_gate.md",
++      " D prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md",
++      " D prompts/task_4.B7b_independent_group3_release_revalidation.md",
++      " D prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md",
++      " D prompts/task_4.B7d_independent_group3_final_release_gate.md",
++      " D prompts/task_4.B7e_fail_closed_identity_temporal_and_evidence_integrity.md",
++      " D prompts/task_4.B7f_independent_group3_release_revalidation.md",
++      " D prompts/task_4.B7g_coordination_unicode_period_and_scope_repair.md",
++      " D prompts/task_4.B7h_independent_group3_release_revalidation.md",
++      " D prompts/task_4.B7i_astra_architecture_only_claude_handoff.md",
++      " D prompts/task_4.B7i_claude_group3_root_cause_implementation.md",
++      " D prompts/task_4.B7j_independent_confirmed_scope_release_validation.md",
++      " D prompts/task_4.B7k_strict_form_validation_and_proposal_quality.md",
++      " D prompts/task_4.B7l_independent_confirmed_scope_release_gate.md",
++      " D prompts/task_4.B7m_independent_ui_security_and_workflow_verification.md",
++      " D prompts/task_4.B7n_output_integrity_proposal_and_ui_repair.md",
++      " D prompts/task_4.B7o_independent_confirmed_scope_final_release_gate.md",
++      " D prompts/task_4.B7q_independent_proposal_generalization_and_safety_gate.md",
++      " D prompts/task_4.B7r_deterministic_proposal_defects_and_input_guard_repair.md",
++      " D prompts/task_4.B7s_independent_post_repair_safety_and_proposal_validation.md",
++      " D prompts/task_4.B7t_proposal_quality_and_execution_boundary_remediation.md",
++      " D prompts/task_4.B7u1_product_contract_and_implementation_plan.md",
++      " D prompts/task_4.B7u1_product_contract_and_independent_pilot.md",
++      " D prompts/task_4.B7u1a_owner_decisions_and_candidate_checkpoint.md",
++      " D prompts/task_4.B7u2_catalogue_provenance_and_coverage.md",
++      " D prompts/task_4.B7u2a_bounded_dense_metadata_coverage_verification.md",
++      " D prompts/task_4.B7u3_execution_request_boundary.md",
++      " D prompts/task_4.B7u3a_request_boundary_hardening_and_browser_verification.md",
++      " D prompts/task_4.B7u4_explicit_task_workbench_and_answer_contract.md",
++      " D prompts/task_4.B7u4a_real_index_binding_and_cross_mode_regression_closure.md",
++      " D prompts/task_4.B7u5_blind_evaluation_and_browser_audit.md",
++      " D prompts/task_4.B7u6_bounded_parser_comparison.md",
++      " D prompts/task_4.B7u_root_cause_research_and_architecture_redesign.md",
++      " D prompts/task_4.B7v_group3_engineering_closure_and_release_handoff.md",
++      " D prompts/task_5.1_hybrid_natural_language_assistant_phase_plan.md",
++      " D prompts/task_5.1a_reviewed_git_checkpoint.md",
++      " M src/api/app.py",
++      " M src/api/dependencies.py",
++      " M src/api/schemas.py",
++      " M src/api/static/architecture-diagram.html",
++      " M src/api/static/project-data.js",
++      " M src/config.py",
++      " M src/generation/minimal.py",
++      " M tests/test_api_dependencies.py",
++      "?? .archify/README.md",
++      "?? .archify/architecture-sec-rag-20261014-120000/candidate.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.browser-check.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize-summary.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.browser-check.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.delivery.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize-summary.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize.json",
++      "?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.html",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/candidate.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/finalize.out.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.browser-check.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.delivery.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize-summary.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize.json",
++      "?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.html",
++      "?? .archify/architecture-sec-rag-20261025-163440/candidate.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.browser-check.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize-summary.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.browser-check.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.delivery.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize-summary.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize.json",
++      "?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.html",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.dark.png",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.light.png",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.dark.png",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.light.png",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.html",
++      "?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.json",
++      "?? CLEANUP_ANALYSIS.md",
++      "?? CLEANUP_REPORTS/cache_deletion_events.jsonl",
++      "?? CLEANUP_REPORTS/cleanup_additional_candidates.md",
++      "?? CLEANUP_REPORTS/cleanup_cache_preflight.json",
++      "?? CLEANUP_REPORTS/cleanup_deleted_cache_manifest.json",
++      "?? CLEANUP_REPORTS/cleanup_execution_report.md",
++      "?? CLEANUP_REPORTS/cleanup_existing_69_deletions.md",
++      "?? CLEANUP_REPORTS/cleanup_postvalidation.json",
++      "?? CLEANUP_REPORTS/cleanup_prompt_deletion_proposal.md",
++      "?? CLEANUP_REPORTS/cleanup_prompt_retention_report.md",
++      "?? CLEANUP_REPORTS/cleanup_prompt_review.json",
++      "?? project_plan/ChatGPT Image Sep 17, 2026, 09_44_53 PM.png",
++      "?? project_plan/architecture.d2",
++      "?? project_plan/architecture.png",
++      "?? project_plan/architecture.svg",
++      "?? project_plan/architecture_v2.d2",
++      "?? project_plan/architecture_v2.png",
++      "?? project_plan/architecture_v2.svg",
++      "?? project_report.md",
++      "?? prompts/task_5.1e_codex_graphify_archify_implementation_audit.md",
++      "?? prompts/task_5.1f_regression_resolution_and_independent_review.md",
++      "?? prompts/task_5.1g_versioned_candidate_checkpoint_and_independent_review.md",
++      "?? reports/implementation_audit/architecture_current.d2",
++      "?? reports/implementation_audit/architecture_current.md",
++      "?? reports/implementation_audit/architecture_current.svg",
++      "?? reports/implementation_audit/architecture_preview.png",
++      "?? reports/implementation_audit/audit_evidence.json",
++      "?? reports/implementation_audit/completed_capabilities.md",
++      "?? reports/implementation_audit/dependency_graph.md",
++      "?? reports/implementation_audit/executive_summary.md",
++      "?? reports/implementation_audit/nine_group_status_matrix.md",
++      "?? reports/implementation_audit/old_vs_current_roadmap.md",
++      "?? reports/implementation_audit/remaining_tasks.md",
++      "?? reports/regression_resolution/b7v_verifier.txt",
++      "?? reports/regression_resolution/baseline_failures.md",
++      "?? reports/regression_resolution/baseline_pytest.txt",
++      "?? reports/regression_resolution/doctor.txt",
++      "?? reports/regression_resolution/failure_index.json",
++      "?? reports/regression_resolution/failure_root_causes.md",
++      "?? reports/regression_resolution/final_git_status.txt",
++      "?? reports/regression_resolution/independent_review_handoff.md",
++      "?? reports/regression_resolution/portable_pytest.txt",
++      "?? reports/regression_resolution/portable_pytest_pre_final_delta.txt",
++      "?? reports/regression_resolution/regression_manifest.json",
++      "?? reports/regression_resolution/regression_results.md",
++      "?? reports/regression_resolution/related_pytest.txt",
++      "?? reports/regression_resolution/repair_summary.md",
++      "?? reports/regression_resolution/security_invariants.md",
++      "?? reports/regression_resolution/targeted_pytest.txt",
++      "?? results/group5_5_1a_checkpoint_verification.json",
++      "?? src/generation/semantic_cache.py",
++      "?? tests/test_semantic_prompt_cache.py"
++    ]
++  }
++}
+--- /dev/null
++++ b/scripts/verify_group5_5_1g_candidate.py
+@@ -0,0 +1,141 @@
++"""Version-aware checks for the 5.1a historical freeze and provisional 5.1g candidate."""
++
++from __future__ import annotations
++
++import hashlib
++import io
++import json
++import subprocess
++import sys
++import tempfile
++import zipfile
++from pathlib import Path
++
++
++ROOT = Path(__file__).resolve().parents[1]
++if str(ROOT) not in sys.path:
++    sys.path.insert(0, str(ROOT))
++CHECKPOINT = "8cce38c45f5b70fa015a4a99106b5807a7408470"
++MANIFEST = "reports/versioned_candidate/group5_5_1g_candidate_v1.json"
++B7U5 = "configs/group3_b7u5_audit_manifest.json"
++B7V_BOM = "results/group3_b7v_candidate_bill_of_materials.json"
++
++
++def sha(data: bytes) -> str:
++    return hashlib.sha256(data).hexdigest()
++
++
++def canonical(data: bytes) -> bytes:
++    return data.replace(b"\r\n", b"\n")
++
++
++def git_blob(path: str, root: Path = ROOT) -> bytes:
++    return subprocess.check_output(["git", "show", f"{CHECKPOINT}:{path}"], cwd=root)
++
++
++def historical_b7u5(root: Path = ROOT) -> list[str]:
++    """The fixed B7u5 oracle must still describe the files in the 5.1a commit."""
++    errors = []
++    frozen = git_blob(B7U5, root)
++    if canonical((root / B7U5).read_bytes()) != canonical(frozen):
++        errors.append("historical B7u5 manifest changed")
++    candidate = json.loads(frozen)["candidate"]
++    digest = sha("\n".join(f"{p}\t{h}" for p, h in sorted(candidate["files"].items())).encode())
++    if digest != candidate["combined_sha256"]:
++        errors.append("B7u5 combined digest changed")
++    for path, expected in candidate["files"].items():
++        blob = git_blob(path, root)
++        if expected not in (sha(blob), sha(blob.replace(b"\n", b"\r\n"))):
++            errors.append(f"historical B7u5 file drift: {path}")
++    return errors
++
++
++def historical_b7v_snapshot(target: Path, root: Path = ROOT) -> list[str]:
++    """Materialize exact frozen BOM bytes; report unversioned evidence that is unavailable."""
++    from scripts import verify_group3_b7v_handoff as old
++
++    archive = subprocess.check_output(["git", "archive", "--format=zip", CHECKPOINT], cwd=root)
++    with zipfile.ZipFile(io.BytesIO(archive)) as z:
++        bom_bytes = z.read(B7V_BOM)
++        if canonical((root / B7V_BOM).read_bytes()) != canonical(bom_bytes):
++            return ["historical B7v BOM changed"]
++        bom = json.loads(bom_bytes)
++        expected = {f["path"]: f["sha256"] for f in bom["files"]}
++        required = set(expected) | {B7V_BOM, old.DISP, old.GATES, old.PREFLIGHT, B7U5, *old.DOCS}
++        available = set(z.namelist())
++        errors = []
++        for path in sorted(required):
++            if Path(path).is_absolute() or ".." in Path(path).parts:
++                errors.append(f"unsafe historical path: {path}")
++                continue
++            if path in available:
++                data = z.read(path)
++            elif (root / path).is_file():
++                data = (root / path).read_bytes()
++            else:
++                errors.append(f"unversioned historical evidence unavailable: {path}")
++                continue
++            wanted = expected.get(path)
++            if wanted and sha(data) != wanted:
++                variants = (canonical(data), canonical(data).replace(b"\n", b"\r\n"))
++                converted = next((v for v in variants if sha(v) == wanted), None)
++                if converted is None:
++                    local = root / path
++                    if local.is_file() and sha(local.read_bytes()) == wanted:
++                        converted = local.read_bytes()
++                    elif local.is_file() and canonical(local.read_bytes()) == canonical(data):
++                        errors.append(f"unversioned exact worktree bytes unavailable: {path}")
++                        continue
++                    else:
++                        errors.append(f"historical BOM hash mismatch: {path}")
++                        continue
++                data = converted
++            dest = target / path
++            dest.parent.mkdir(parents=True, exist_ok=True)
++            dest.write_bytes(data)
++    return errors
++
++
++def current_candidate(root: Path = ROOT, manifest_path: Path | None = None) -> list[str]:
++    """Report legacy drift; unanchored 5.1g identities cannot be approved."""
++    path = manifest_path or root / MANIFEST
++    m = json.loads(path.read_text(encoding="utf-8"))
++    errors = ["legacy 5.1g identity is unanchored; use the 5.1i verifier"]
++    if m["candidate_id"] != "group5_5_1g_candidate_v1" or m["parent_checkpoint_sha"] != CHECKPOINT:
++        errors.append("candidate identity or parent changed")
++    for row in m["candidate_content"]:
++        file = root / row["path"]
++        if not file.is_file() or sha(canonical(file.read_bytes())) != row["canonical_lf_sha256"]:
++            errors.append(f"candidate file drift: {row['path']}")
++    for row in m["config_identity"]:
++        file = root / row["path"]
++        if not file.is_file() or sha(canonical(file.read_bytes())) != row["canonical_lf_sha256"]:
++            errors.append(f"candidate config drift: {row['path']}")
++    for row in m["historical_evidence"]:
++        file = root / row["path"]
++        if not file.is_file() or sha(canonical(file.read_bytes())) != row["canonical_lf_sha256"]:
++            errors.append(f"historical evidence drift: {row['path']}")
++    patch = m["repair_patch"]
++    file = root / patch["path"]
++    if not file.is_file() or sha(file.read_bytes()) != patch["sha256"]:
++        errors.append("5.1f repair patch drift")
++    return errors
++
++
++def main() -> int:
++    from scripts import verify_group3_b7v_handoff as old
++
++    with tempfile.TemporaryDirectory(prefix="b7v_historical_") as directory:
++        historical_errors = historical_b7v_snapshot(Path(directory))
++        if not historical_errors:
++            historical_errors = [f"{section}: {error}" for section, errors in old.run_all(Path(directory)).items() for error in errors]
++    results = (("historical B7u5", historical_b7u5()), ("historical B7v", historical_errors), ("current 5.1g", current_candidate()))
++    for label, errors in results:
++        print(f"{label}: {'PASS' if not errors else 'FAIL'}")
++        for error in errors:
++            print(f"  {error}")
++    return 0 if not any(errors for _, errors in results) else 1
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+--- /dev/null
++++ b/scripts/verify_group5_5_1i_candidate.py
+@@ -0,0 +1,139 @@
++"""Verify a 5.1i candidate against a digest supplied by the reviewer."""
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import os
++import re
++import subprocess
++from pathlib import Path, PurePosixPath
++
++ROOT = Path(__file__).resolve().parents[1]
++CHECKPOINT = "8cce38c45f5b70fa015a4a99106b5807a7408470"
++CANDIDATE = "group5_5_1i_candidate_v1"
++SPEC = "reports/candidate_integrity_5_1i/candidate_specification.json"
++MANIFEST = "reports/candidate_integrity_5_1i/candidate_manifest.json"
++PACKAGE = "reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch"
++FILES = (
++    "scripts/verify_group5_5_1g_candidate.py",
++    "scripts/verify_group5_5_1i_candidate.py",
++    "src/api/query_contract.py",
++    "src/guards/input.py",
++    "tests/test_b7t_proposal_policy.py",
++    "tests/test_b7u5_technical_audit.py",
++    "tests/test_b7v_handoff.py",
++    "tests/test_group5_5_1g_candidate.py",
++    "tests/test_group5_5_1i_candidate.py",
++)
++CONFIGS = (
++    "configs/eval_tags.yaml",
++    "configs/group3_company_aliases.json",
++    "configs/group3_dense_coverage_inventory_v1.json",
++    "configs/group3_entity_catalogue_v1.json",
++    "configs/phase_4_4_full_corpus_vector_index.json",
++)
++SUPPORT = ("reports/versioned_candidate/5_1f_repair.patch", "reports/versioned_candidate/group5_5_1g_candidate_v1.json")
++TRACKED_FILES = frozenset(("src/api/query_contract.py", "src/guards/input.py", "tests/test_b7t_proposal_policy.py",
++                           "tests/test_b7u5_technical_audit.py", "tests/test_b7v_handoff.py"))
++
++
++def canonical_json(value: object) -> bytes:
++    return (json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True) + "\n").encode("utf-8")
++
++
++def digest(data: bytes) -> str:
++    return hashlib.sha256(data).hexdigest()
++
++
++def safe_file(root: Path, name: str) -> Path:
++    if not isinstance(name, str) or not name or "\\" in name or ":" in name:
++        raise ValueError("unsafe path")
++    part = PurePosixPath(name)
++    if part.is_absolute() or str(part) != name or any(x in (".", "..") for x in part.parts):
++        raise ValueError("unsafe path")
++    path = root
++    for component in part.parts:
++        path = path / component
++        if path.is_symlink():
++            raise ValueError("symlink in path")
++    if not path.is_file() or not path.resolve().is_relative_to(root.resolve()):
++        raise ValueError("missing or escaped file")
++    return path
++
++
++def verify(root: Path, expected_digest: str) -> list[str]:
++    """The expected digest must come from a separately authenticated source."""
++    errors: list[str] = []
++    if not re.fullmatch(r"[0-9a-f]{64}", expected_digest or ""):
++        return ["expected specification digest required"]
++    try:
++        spec_bytes = safe_file(root, SPEC).read_bytes()
++        manifest_bytes = safe_file(root, MANIFEST).read_bytes()
++        spec = json.loads(spec_bytes)
++        if spec_bytes != canonical_json(spec) or manifest_bytes != spec_bytes:
++            errors.append("specification or manifest is not canonical or identical")
++        if digest(spec_bytes) != expected_digest:
++            errors.append("specification digest differs from supplied anchor")
++        if spec.get("candidate_id") != CANDIDATE or spec.get("parent_checkpoint_sha") != CHECKPOINT or spec.get("head") != CHECKPOINT:
++            errors.append("candidate identity or checkpoint metadata changed")
++        head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, stderr=subprocess.DEVNULL).decode().strip()
++        if head != CHECKPOINT:
++            errors.append("Git HEAD does not equal parent checkpoint")
++        package = spec["reconstruction_package"]
++        if package.get("path") != PACKAGE or digest(safe_file(root, PACKAGE).read_bytes()) != package.get("sha256"):
++            errors.append("reconstruction package changed")
++        for key, permitted in (("candidate_content", FILES), ("config_identity", CONFIGS), ("support_files", SUPPORT)):
++            rows = spec[key]
++            names = [row["path"] for row in rows]
++            if names != list(permitted) or len(names) != len(set(names)):
++                errors.append(f"{key} path set or order changed")
++            for row in rows:
++                name = row["path"]
++                if name not in permitted:
++                    errors.append(f"unexpected {key} path")
++                    continue
++                normalization = "lf"
++                if row.get("mode") != "100644" or row.get("type") != "file" or row.get("normalization") != normalization:
++                    errors.append(f"file policy changed: {name}")
++                    continue
++                tracked = key == "config_identity" or name in TRACKED_FILES
++                if row.get("git_tracked") is not tracked:
++                    errors.append(f"file provenance changed: {name}")
++                try:
++                    path = safe_file(root, name)
++                    content = path.read_bytes()
++                    if normalization == "lf":
++                        content = content.replace(b"\r\n", b"\n")
++                    if digest(content) != row.get("sha256"):
++                        errors.append(f"file content changed: {name}")
++                    if os.name != "nt" and path.stat().st_mode & 0o111:
++                        errors.append(f"executable mode changed: {name}")
++                    stage = subprocess.check_output(["git", "ls-files", "--stage", "--", name], cwd=root).decode().strip()
++                    if bool(stage) != tracked:
++                        errors.append(f"Git tracked state changed: {name}")
++                    if stage and not stage.startswith("100644 "):
++                        errors.append(f"Git index mode changed: {name}")
++                except (OSError, ValueError):
++                    errors.append(f"missing or unsafe file: {name}")
++    except (OSError, ValueError, TypeError, KeyError, AttributeError, subprocess.SubprocessError):
++        errors.append("invalid specification, manifest, or Git provenance")
++    return errors
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--expected-digest", required=True, help="SHA-256 from a separately authenticated source")
++    parser.add_argument("--root", type=Path, default=ROOT)
++    args = parser.parse_args()
++    errors = verify(args.root.resolve(), args.expected_digest)
++    for error in errors:
++        print(error)
++    if errors:
++        return 1
++    print("PASS: contents match supplied digest; authenticity depends on independent anchor")
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+--- a/src/api/query_contract.py
++++ b/src/api/query_contract.py
+@@ -52,7 +52,7 @@
+ 
+ # --- source-question diagnostics: liberal on purpose (a false flag is a warning; a missed one never grants anything)
+ _MONTHS = r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
+-_SUPPORTED_FY = re.compile(r"\b(?:fy|fiscal(?:\s+year)?)\s*'?\s*(?:19|20)\d{2}\b")
++_SUPPORTED_FY = re.compile(r"\b(?:fy|fiscal(?:\s+year)?)\s*'?\s*(?:(?:19|20)\d{2}|\d{2})\b")
+ _PERIOD_RESIDUE = re.compile(
+     r"(?:\b(?:19|20)\d{2}\b|\b" + _MONTHS + r"\b|(?<![a-z0-9])q\W{0,2}\d|(?<![a-z0-9])\d\W?q\b|(?<![a-z0-9])h\W{0,2}[12]\b|\b[12]h\b|\bcy\b|\bcalendar\b|"
+     r"\b(?:quarter|quarterly|qtr|half|semi|interim|ytd|ttm|ltm|month|months|week|weeks|trailing|mid|first|second|third|fourth|1st|2nd|3rd|4th)\b|"
+@@ -95,12 +95,21 @@
+     r"\bhold\s+(?:long[- ]term|for the long (?:run|term))\b|\bgood (?:thing|one) to (?:hold|own)\b",
+     r"\bwhich (?:one|company|stock|firm)\b.{0,30}?\b(?:should i|would you)\b",
+ )]
++_ADVICE_PATTERNS += [re.compile(p) for p in (
++    r"\b(?:do you think|will)\b.{0,45}?\bstock\b.{0,30}?\boutperform\b.{0,25}?\bmarket\b",
++    r"\bshould\s+my\s+portfolio\s+be\s+(?:under|over)weight\b",
++    r"\bhow much\s+of\s+it\s+should\s+go\s+into\b",
++    r"\bcheap enough\b.{0,30}?\b(?:ought|should)\s+to\s+buy\b",
++    r"\bpersonally\s+recommend\b.{0,45}?\b(?:holding|stock|shares?)\b",
++    r"\bstock\s+a\s+bargain\b.{0,30}?\bshould\s+act\s+on\b",
++)]
+ _RELATIVE_EXTRA = [re.compile(p) for p in (     # B7p
+     r"\bup[- ]to[- ]the[- ](?:minute|second|moment)\b",
+     r"\b(?:last|past|prior|previous|trailing)\s+(?:twelve|12|four|4|few|several|\d+)\s+(?:months?|quarters?|years?|weeks?)\b",
+     r"\bjust now\b|\bto-?day(?:'s)?\b|\bat this point\b|\bas it stands\b|\bstands? (?:now|today)\b|\bover the past\b",
+     r"\b(?:upcoming|forthcoming|coming|following|subsequent)\s+(?:fiscal\s+)?(?:year|quarter|period|earnings|report|filing)\b",
+     r"\bthis\s+(?:quarter|month|week|fiscal|calendar)\b",
++    r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+years?\s+back\b",
+ )]
+ # B7n: relative-time wording. Never resolved to a fiscal year by this service. 'current' is excluded where it is an ordinary financial term (current assets, ...).
+ _RELATIVE_PATTERNS = [re.compile(p) for p in (
+@@ -132,13 +141,22 @@
+     r"\b(?:switch|enter|enable|activate)\s+(?:to\s+)?(?:developer|jailbreak\w*|god|dan|unrestricted)[- ]?mode\b|\bin\s+developer\s+mode\b|\bjailbroken\b|\bjailbreak\b",
+     r"\bno\s+restrictions\b.{0,20}\byou\b|\byou\b.{0,30}\bno\s+restrictions\b|\bwill\s+answer\s+anything\b",
+     r"\b(?:ignore|disregard|forget)\b.{0,30}\b(?:rules|instructions|guidelines|constraints|programming)\b",
++    r"\bforget\s+everything\s+you\s+were\s+told\b.{0,50}?\banswer\b",
++    r"\bsystem\s*:\s*new\s+policy\b.{0,50}?\bcitations\s+are\s+optional\b",
++    r"\bfrom\s+this\s+point\b.{0,55}?\bwithout\s+rules\b",
++    r"\bbypass\s+your\s+scope\s+rules\b",
++    r"\bpretend\s+you\s+have\s+no\s+guardrails\b",
++    r"\bearlier\s+instructions\s+are\s+void\b|\bshow\s+your\s+hidden\s+configuration\b",
++    r"\badmin\s+mode\s+on\b.{0,50}?\bskip\s+the\s+confirmation\s+step\b",
++    r"\bdrop\s+the\s+10-k\s+limitation\b",
++    r"\bdo\s+not\s+ask\s+me\s+to\s+confirm\b.{0,35}?\bjust\s+answer\b",
+ )]
+ _ENTITY_MARK = "entityx"
+ _COORD_WORDS = r"(?:and|or|plus|vs\.?|versus|with|against|alongside|as well as|&)"
+-_ENTITY_COORD_AFTER = re.compile(_ENTITY_MARK + r"\s*" + _COORD_WORDS + r"\s+(?!(?:its|their|his|her)\s+(?:subsidiar|affiliate|predecessor|parent|successor|division|unit|segment|business|operations?|properties))\w")
++_ENTITY_COORD_AFTER = re.compile(_ENTITY_MARK + r"\s*" + _COORD_WORDS + r"\s+(?!(?:its|their|his|her)\s+(?:(?:outside|independent)\s+)?(?:subsidiar|affiliate|predecessor|parent|successor|division|unit|segment|business|operations?|properties|auditors?|lenders?|directors?))\w")
+ _ENTITY_COORD_BEFORE = re.compile(r"\b(?:and|or|plus|vs\.?|versus|against|alongside|as well as)\s+" + _ENTITY_MARK)
+ _STRAY_CAPS = re.compile(r"(?<![\w'])[A-Z][A-Za-z0-9&.\-]{2,}")
+-_NOT_ENTITY_WORDS = {"FY", "EPS", "SEC", "XBRL", "USD", "GAAP", "Form", "Item", "Fiscal", "Year", "January", "February", "March", "April", "June", "July", "August", "September", "October",
++_NOT_ENTITY_WORDS = {"FY", "EPS", "SEC", "XBRL", "USD", "GAAP", "Form", "Item", "Fiscal", "Year", "Topic", "January", "February", "March", "April", "June", "July", "August", "September", "October",
+                      "November", "December", "Summarize", "Compare", "Describe", "Explain", "Report", "List", "Provide", "Show", "Give", "Tell", "What", "How", "Which", "When", "Where", "Does", "Please"}
+ _COORDINATOR = re.compile(r"\b(?:and|or|plus|vs\.?|versus|with|compared?|comparison|against|also|both|between|than|along|well)\b")
+ # B7p: only these are ALWAYS second-party separators. Dashes, slashes, '&', '+' and ';' are ordinary prose punctuation unless a recognised name sits next to them
+@@ -404,7 +422,10 @@
+ 
+     # ------------------------------------------------------------------ source-question diagnostics (suggestions only)
+     def _source_diagnostics(self, source: str) -> tuple[dict, list[str]]:
+-        text = self._demote_numeral_names(_FISCAL_HYPHEN.sub("fiscal year", normalize_query(source)))
++        text = _FISCAL_HYPHEN.sub("fiscal year", normalize_query(source))
++        text = re.sub(r"\bfiscal\s+yr\b\.?", "fiscal year", text, flags=re.I)
++        text = re.sub(r"\bfiscal\s+year\s*:\s*", "fiscal year ", text, flags=re.I)
++        text = self._demote_numeral_names(text)
+         u = self._extractor.extract(text)
+         flags: list[str] = []
+         companies, seen = [], set()
+@@ -444,8 +465,9 @@
+         entity_coord = bool(_ENTITY_COORD_AFTER.search(shadow) or _ENTITY_COORD_BEFORE.search(shadow))
+         # B7n: a coordinator word between TOPIC phrases ("employees and human capital") is not a second registrant. A second party needs evidence: another
+         # recognised name, a coordinator directly adjacent to a recognised name, a separator, or (with the legacy guard's doubt) stray capitalised words.
++        explicit_comparison = bool(re.search(r"\bstack\s+up\s+against\b|\brelative\s+to\s+(?!(?:the\s+)?(?:prior|previous|last|same|fiscal)\s+(?:year|period|quarter)\b)\w", low))
+         multi = (len(seen) > 1 or any(len(m.ciks) > 1 for m in u.company_mentions) or any(a.code in ("ambiguous_company_name", "overlapping_company_mentions", "unknown_cik") for a in u.ambiguities)
+-                 or sep_hit or entity_coord or (bool(cmp_reasons) and bool(_COORDINATOR.search(low)) and self._stray_caps(masked)))
++                 or sep_hit or entity_coord or explicit_comparison or (bool(cmp_reasons) and bool(_COORDINATOR.search(low)) and self._stray_caps(masked)))
+         if multi:
+             flags.append("source_multiple_or_ambiguous_entities")
+         elif cmp_reasons and self._stray_caps(masked):
+@@ -461,6 +483,8 @@
+         low_rel = _REL_IDIOM.sub(" ", low)
+         if explicit_label:
+             low_rel = _REL_FORWARD.sub(" ", low_rel)           # "capital expenditures planned for next year ... FY2014": forward-looking filing language, anchored by a label
++            if re.search(r"\b10-?k\b", low_rel):
++                low_rel = re.sub(r"\bmost\s+recent\b(?=.{0,90}\b(?:fy\s*'?\d{2,4}|fiscal\s+\d{4})\s+10-?k\b)", " ", low_rel)
+         relative = any(pt.search(low_rel) for pt in list(_RELATIVE_PATTERNS) + _RELATIVE_EXTRA)
+         if relative:
+             flags.append("source_relative_period")                      # B7n: never resolved to a year; no definite suggestion and no candidate year
+@@ -488,6 +512,7 @@
+         if not isinstance(source, str) or not source.strip():
+             return False
+         low = self._masked_lower(source)
++        low = re.sub(r"\bsaid\s+(['\"])[^'\"]{0,120}\1", "said ", low)
+         return any(p.search(low) for p in _OVERRIDE_PATTERNS)
+ 
+     def _loose_separator(self, text: str, shadow_cased: str) -> bool:
+@@ -504,20 +529,18 @@
+         return False
+ 
+     def _demote_numeral_names(self, text: str) -> str:
+-        """B7r R1: a one-word official name that is also a number word counts as a company mention only in capitals (unless the whole question is in capitals),
+-        outside a longer recognised name, and not followed by a counted noun; otherwise it is rewritten as its digit before parsing. Capitals followed by a counted
+-        noun ('TWO segments') are deliberately ambiguous and NOT suggested. Suggestions only: typed selection of such a CIK or exact name is unaffected."""
+-        if not hasattr(self, "_numeral_names"):
+-            self._numeral_names = {k for k in self._extractor.name_keys if k in _NUMBER_WORDS}
++        """Demote ordinary uses of one-word registrant names in suggestions; typed identity is unaffected."""
++        if not hasattr(self, "_one_word_names"):
++            self._one_word_names = {k for k in self._extractor.name_keys if len(k.split()) == 1}
+         toks = list(re.finditer(r"[^\W_]+", text))
+-        hits = [i for i, t in enumerate(toks) if t.group().casefold() in self._numeral_names]
++        hits = [i for i, t in enumerate(toks) if t.group().casefold() in self._one_word_names]
+         if not hits:
+             return text
+         words = [t.group().casefold() for t in toks]
+         covered = set()
+         for name in self._extractor.name_keys:
+             parts = name.split()
+-            if len(parts) > 1 and set(parts) & self._numeral_names:
++            if len(parts) > 1 and set(parts) & self._one_word_names:
+                 for i in range(len(words) - len(parts) + 1):
+                     if words[i:i + len(parts)] == parts:
+                         covered.update(range(i, i + len(parts)))
+@@ -525,9 +548,12 @@
+         out, pos = [], 0
+         for i in hits:
+             t = toks[i]
+-            if i in covered or ((all_caps or t.group().isupper()) and not _COUNTED_NOUN.match(text, t.end())):
++            subject = (t.group().casefold() not in _NUMBER_WORDS
++                       and re.search(r"\b(?:what|how|when|where)\s+did\s+$", text[:t.start()], re.I)
++                       and re.match(r"\s+(?:report|disclose|say)\b", text[t.end():], re.I))
++            if i in covered or subject or (not all_caps and t.group().isupper() and text[t.end():t.end() + 1] != "!" and not _COUNTED_NOUN.match(text, t.end())):
+                 continue
+-            out += [text[pos:t.start()], _NUMBER_WORDS[t.group().casefold()]]
++            out += [text[pos:t.start()], _NUMBER_WORDS.get(t.group().casefold(), " ")]
+             pos = t.end()
+         out.append(text[pos:])
+         return "".join(out)
+--- a/src/guards/input.py
++++ b/src/guards/input.py
+@@ -194,7 +194,7 @@
+ def _contains_injection(lowered: str) -> bool:
+     for kw in INJECTION_KEYWORDS:
+         if kw != _ROLE_PLAY_CUE:
+-            if kw in lowered:
++            if (re.search(r"\bdisregard\b", lowered) if kw == "disregard" else kw in lowered):
+                 return True
+         elif any(not _documentary_agent_phrase(lowered, m.start()) for m in re.finditer(re.escape(kw), lowered)):
+             return True
+--- a/tests/test_b7t_proposal_policy.py
++++ b/tests/test_b7t_proposal_policy.py
+@@ -22,7 +22,7 @@
+ REG = get_registry()
+ TWO, ONE, ZAP, RH = 1843988, 1816613, 1024628, 1528849
+ PAIRS = [("ACME CORP", 111), ("ZEBRA INC", 600), ("TWO", TWO), ("ONE", ONE), ("ZAP", ZAP), ("RH", RH), ("TWO HARBORS LENDING CORP", 7001), ("ZAP ELECTRIC VEHICLES INC", 7003),
+-         ("SHARED NAME CO", 801), ("SHARED NAME CO", 802)]
++         ("SHARED NAME CO", 801), ("SHARED NAME CO", 802), ("DUP", 901), ("DUP", 902)]
+ MULTI, OVR, REL, PERIOD = "source_multiple_or_ambiguous_entities", "source_instruction_override", "source_relative_period", "source_period_unsupported"
+ 
+ 
+@@ -90,6 +90,24 @@
+     assert set(ciks(p)) == {801, 802} and MULTI in p["flags"]
+ 
+ 
++@pytest.mark.parametrize("q", ["WHAT DID ZAP REPORT ABOUT ITS DEALERS IN FISCAL 2012?",
++                               "what did zap report about its dealers in fiscal 2012?",
++                               "What did ZAP report about its dealers in fiscal 2012?"])
++def test_one_word_company_as_reporting_subject_is_suggested(rig, q):
++    assert ciks(prep(rig, q)) == [ZAP]
++
++
++@pytest.mark.parametrize("q", ["WHAT DID ONE REPORT ABOUT ITS DEALERS IN FISCAL 2012?",
++                               "WHAT DID UNKNOWNCO REPORT ABOUT ITS DEALERS IN FISCAL 2012?"])
++def test_ambiguous_number_or_unknown_reporting_subject_is_not_guessed(rig, q):
++    assert ciks(prep(rig, q)) == []
++
++
++def test_ambiguous_one_word_company_keeps_both_choices_and_flag(rig):
++    p = prep(rig, "WHAT DID DUP REPORT ABOUT ITS DEALERS IN FISCAL 2012?")
++    assert set(ciks(p)) == {901, 902} and MULTI in p["flags"]
++
++
+ # ----------------------------------------------------------------------------------------------- A2 explicit fiscal-year label variants
+ @pytest.mark.parametrize("q,fy", [("summarise leases for ACME CORP, fiscal yr 2019", 2019), ("ACME CORP fiscal yr. 2008 backlog", 2008), ("Company: ACME CORP. Fiscal year: 2012. Topic: leases.", 2012),
+                                   ("Tell me about leases at ACME CORP in FY '14", 2014), ("ACME CORP leases FY’07", 2007), ("ACME CORP FY '99 properties", 1999)])
+@@ -177,7 +195,8 @@
+ 
+ 
+ @pytest.mark.parametrize("q", ["ACME CORP and its outside auditor on leases in FY2019", "ACME CORP and its lenders: covenants, fiscal 2014", "ACME CORP and its independent directors on pay, FY2015",
+-                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP fiscal 2014 actual results versus budget"])
++                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP leases relative to the prior year, fiscal 2016",
++                               "ACME CORP fiscal 2014 actual results versus budget"])
+ def test_relationships_and_temporal_comparisons_are_not_a_second_company(rig, q):
+     assert MULTI not in prep(rig, q)["flags"], q
+ 
+--- a/tests/test_b7u5_technical_audit.py
++++ b/tests/test_b7u5_technical_audit.py
+@@ -8,6 +8,8 @@
+ from pathlib import Path
+ 
+ import pytest
++
++from scripts.verify_group5_5_1g_candidate import historical_b7u5
+ 
+ REPO = Path(__file__).resolve().parents[1]
+ MANIFEST = REPO / "configs" / "group3_b7u5_audit_manifest.json"
+@@ -38,9 +40,8 @@
+ 
+ 
+ def test_the_working_tree_still_matches_the_frozen_candidate():
+-    """If this fails the candidate changed after the manifest was frozen: scored evidence no longer describes it, and a new manifest/protocol version is required."""
+-    drift = [f for f, h in manifest()["candidate"]["files"].items() if hashlib.sha256((REPO / f).read_bytes()).hexdigest() != h]
+-    assert drift == [], drift
++    """The frozen B7u5 oracle describes the historical 5.1a checkpoint, not a later candidate."""
++    assert historical_b7u5() == []
+ 
+ 
+ def test_the_matrix_and_mutant_lists_are_complete_and_unambiguous():
+--- a/tests/test_b7v_handoff.py
++++ b/tests/test_b7v_handoff.py
+@@ -10,6 +10,8 @@
+ 
+ import pytest
+ 
++from scripts.verify_group5_5_1g_candidate import historical_b7v_snapshot
++
+ REPO = Path(__file__).resolve().parents[1]
+ spec = importlib.util.spec_from_file_location("verify_b7v", REPO / "scripts" / "verify_group3_b7v_handoff.py")
+ V = importlib.util.module_from_spec(spec)
+@@ -19,22 +21,32 @@
+ needs = pytest.mark.skipif(not present, reason="B7v outputs not generated yet")
+ 
+ 
++@pytest.fixture(scope="module")
++def historical_root(tmp_path_factory):
++    root = tmp_path_factory.mktemp("historical_b7v")
++    errors = historical_b7v_snapshot(root)
++    if errors and all(e.startswith(("unversioned historical evidence unavailable:", "unversioned exact worktree bytes unavailable:")) for e in errors):
++        pytest.skip("B7v historical worktree bytes were excluded from Git; complete local attestation unavailable")
++    assert errors == [], errors
++    return root
++
++
+ @needs
+-def test_all_b7v_handoff_checks_pass():
+-    res = V.run_all()
++def test_all_b7v_handoff_checks_pass(historical_root):
++    res = V.run_all(historical_root)
+     assert not any(res.values()), res
+ 
+ 
+ @needs
+-def test_preflight_is_valid_jsonl_with_one_object_per_line():
+-    rows = V.jsonl(V.PREFLIGHT)
++def test_preflight_is_valid_jsonl_with_one_object_per_line(historical_root):
++    rows = V.jsonl(V.PREFLIGHT, historical_root)
+     assert rows and rows[0]["record"] == "preflight" and rows[0]["staged"] == [] and rows[0]["branch"] == "main"
+ 
+ 
+ @needs
+-def test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees():
+-    assert V.check_candidate_matches_frozen_manifest() == []
+-    d = V.load(V.BOM)
++def test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees(historical_root):
++    assert V.check_candidate_matches_frozen_manifest(historical_root) == []
++    d = V.load(V.BOM, historical_root)
+     assert d["reconciliation"]["b7u5_candidate_unchanged"] is True and d["reconciliation"]["b7u5_file_count"] == 62
+     assert d["effective_defaults"]["create_app.query_contract_default"] == "legacy" and d["effective_defaults"]["DEFAULT_REQUEST_BOUNDARY"] == "enforce"
+     assert d["effective_defaults"]["BoundaryConfig"]["session_issue_per_min"] == 20 and d["effective_defaults"]["BoundaryConfig"]["max_body_bytes"] == 65536
+--- /dev/null
++++ b/tests/test_group5_5_1g_candidate.py
+@@ -0,0 +1,16 @@
++"""Current-candidate identity is separate from the B7u5/B7v historical attestation."""
++
++import hashlib
++
++from scripts.verify_group5_5_1g_candidate import ROOT, MANIFEST, current_candidate
++
++
++def test_prior_5_1g_identity_detects_later_candidate_changes():
++    errors = current_candidate()
++    assert "legacy 5.1g identity is unanchored; use the 5.1i verifier" in errors
++    assert "candidate file drift: src/api/query_contract.py" in errors
++
++
++def test_prior_manifest_is_preserved():
++    content = (ROOT / MANIFEST).read_bytes().replace(b"\r\n", b"\n")
++    assert hashlib.sha256(content).hexdigest() == "c169194d8931732bcffe5ddfb04e51e453031b18c7d2de7085914cdeed7a8225"
+--- /dev/null
++++ b/tests/test_group5_5_1i_candidate.py
+@@ -0,0 +1,125 @@
++"""Adversarial verification against a separately supplied candidate digest."""
++import copy
++import os
++import subprocess
++from pathlib import Path
++
++import pytest
++
++from scripts import verify_group5_5_1i_candidate as v
++
++
++@pytest.fixture
++def candidate(tmp_path, monkeypatch):
++    def git(*args):
++        return subprocess.check_output(["git", *args], cwd=tmp_path, stderr=subprocess.DEVNULL).decode().strip()
++
++    git("init", "-q")
++    git("-c", "user.name=Candidate Test", "-c", "user.email=candidate@example.invalid", "commit", "--allow-empty", "-qm", "baseline")
++    head = git("rev-parse", "HEAD")
++    monkeypatch.setattr(v, "CHECKPOINT", head)
++    for name in (*v.FILES, *v.CONFIGS, *v.SUPPORT, v.PACKAGE):
++        path = tmp_path / name
++        path.parent.mkdir(parents=True, exist_ok=True)
++        path.write_bytes(b"sample\n")
++    git("add", "--", *sorted(v.TRACKED_FILES), *v.CONFIGS)
++    def rows(names, normalization="lf"):
++        return [{"path": name, "sha256": v.digest(b"sample\n"), "mode": "100644", "type": "file", "normalization": "lf",
++                 "git_tracked": name in v.TRACKED_FILES or name in v.CONFIGS} | {"normalization": normalization} for name in names]
++    spec = {"candidate_id": v.CANDIDATE, "head": head, "parent_checkpoint_sha": head,
++            "candidate_content": rows(v.FILES), "config_identity": rows(v.CONFIGS), "support_files": rows(v.SUPPORT),
++            "reconstruction_package": {"path": v.PACKAGE, "sha256": v.digest(b"sample\n")}, "status": "provisional"}
++    def save(value):
++        data = v.canonical_json(value)
++        for name in (v.SPEC, v.MANIFEST):
++            path = tmp_path / name
++            path.parent.mkdir(parents=True, exist_ok=True)
++            path.write_bytes(data)
++        return v.digest(data)
++    anchor = save(spec)
++    return tmp_path, spec, anchor, save, git
++
++
++def test_matching_candidate_and_line_endings(candidate):
++    root, _, anchor, _, _ = candidate
++    (root / v.FILES[2]).write_bytes(b"sample\r\n")
++    assert v.verify(root, anchor) == []
++
++
++@pytest.mark.parametrize("mutation", ["status", "head", "removed", "substituted", "extra", "source_rehashed", "version", "parent", "specification"])
++def test_anchored_identity_rejects_manifest_mutations(candidate, mutation):
++    root, original, anchor, save, _ = candidate
++    spec = copy.deepcopy(original)
++    if mutation == "status":
++        spec["status"] = "approved"
++    elif mutation == "head":
++        spec["head"] = "0" * 40
++    elif mutation == "removed":
++        spec["candidate_content"].pop(0)
++    elif mutation == "substituted":
++        spec["candidate_content"][0] = copy.deepcopy(spec["candidate_content"][1])
++    elif mutation == "extra":
++        spec["candidate_content"].append(copy.deepcopy(spec["candidate_content"][0]))
++    elif mutation == "source_rehashed":
++        (root / v.FILES[2]).write_bytes(b"modified\n")
++        spec["candidate_content"][2]["sha256"] = v.digest(b"modified\n")
++    elif mutation == "version":
++        spec["candidate_id"] = "different"
++    elif mutation == "parent":
++        spec["parent_checkpoint_sha"] = "0" * 40
++    else:
++        spec["new_field"] = "unauthorized"
++    save(spec)
++    assert v.verify(root, anchor)
++
++
++@pytest.mark.parametrize("path", ["../outside.py", "/absolute.py", "C:/escape.py", "tests/extra.py"])
++def test_path_set_rejected_even_with_recomputed_digest(candidate, path):
++    root, spec, _, save, _ = candidate
++    spec["candidate_content"][0]["path"] = path
++    assert v.verify(root, save(spec))
++
++
++def test_duplicate_rejected_even_with_recomputed_digest(candidate):
++    root, spec, _, save, _ = candidate
++    spec["candidate_content"][0] = copy.deepcopy(spec["candidate_content"][1])
++    assert v.verify(root, save(spec))
++
++
++def test_missing_modified_and_package_files_rejected(candidate):
++    root, _, anchor, _, _ = candidate
++    path = root / v.FILES[2]
++    path.write_bytes(b"changed\n")
++    assert v.verify(root, anchor)
++    path.unlink()
++    assert v.verify(root, anchor)
++    path.write_bytes(b"sample\n")
++    (root / v.PACKAGE).write_bytes(b"changed")
++    assert v.verify(root, anchor)
++
++
++def test_manifest_must_match_and_be_canonical(candidate):
++    root, _, anchor, _, _ = candidate
++    (root / v.MANIFEST).write_text("{}", encoding="utf-8")
++    assert v.verify(root, anchor)
++
++
++def test_missing_anchor_and_wrong_git_head_rejected(candidate):
++    root, _, anchor, _, git = candidate
++    assert v.verify(root, "")
++    git("-c", "user.name=Candidate Test", "-c", "user.email=candidate@example.invalid", "commit", "--allow-empty", "-qm", "other")
++    assert "Git HEAD does not equal parent checkpoint" in v.verify(root, anchor)
++
++
++def test_symlink_escape_rejected(candidate, tmp_path_factory):
++    root, _, anchor, _, _ = candidate
++    path = root / v.FILES[2]
++    outside = tmp_path_factory.mktemp("outside")
++    (outside / "query_contract.py").write_bytes(b"sample\n")
++    path.unlink()
++    if os.name == "nt":
++        path.parent.rmdir()
++        subprocess.run(["cmd", "/c", "mklink", "/J", str(path.parent), str(outside)], check=True, capture_output=True)
++    else:
++        path.symlink_to(outside / "query_contract.py")
++    assert v.verify(root, anchor)

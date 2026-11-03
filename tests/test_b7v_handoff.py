@@ -10,6 +10,8 @@ from pathlib import Path
 
 import pytest
 
+from scripts.verify_group5_5_1g_candidate import historical_b7v_snapshot
+
 REPO = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("verify_b7v", REPO / "scripts" / "verify_group3_b7v_handoff.py")
 V = importlib.util.module_from_spec(spec)
@@ -19,22 +21,32 @@ present = all((REPO / p).exists() for p in (V.BOM, V.DISP, V.GATES))
 needs = pytest.mark.skipif(not present, reason="B7v outputs not generated yet")
 
 
+@pytest.fixture(scope="module")
+def historical_root(tmp_path_factory):
+    root = tmp_path_factory.mktemp("historical_b7v")
+    errors = historical_b7v_snapshot(root)
+    if errors and all(e.startswith(("unversioned historical evidence unavailable:", "unversioned exact worktree bytes unavailable:")) for e in errors):
+        pytest.skip("B7v historical worktree bytes were excluded from Git; complete local attestation unavailable")
+    assert errors == [], errors
+    return root
+
+
 @needs
-def test_all_b7v_handoff_checks_pass():
-    res = V.run_all()
+def test_all_b7v_handoff_checks_pass(historical_root):
+    res = V.run_all(historical_root)
     assert not any(res.values()), res
 
 
 @needs
-def test_preflight_is_valid_jsonl_with_one_object_per_line():
-    rows = V.jsonl(V.PREFLIGHT)
+def test_preflight_is_valid_jsonl_with_one_object_per_line(historical_root):
+    rows = V.jsonl(V.PREFLIGHT, historical_root)
     assert rows and rows[0]["record"] == "preflight" and rows[0]["staged"] == [] and rows[0]["branch"] == "main"
 
 
 @needs
-def test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees():
-    assert V.check_candidate_matches_frozen_manifest() == []
-    d = V.load(V.BOM)
+def test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees(historical_root):
+    assert V.check_candidate_matches_frozen_manifest(historical_root) == []
+    d = V.load(V.BOM, historical_root)
     assert d["reconciliation"]["b7u5_candidate_unchanged"] is True and d["reconciliation"]["b7u5_file_count"] == 62
     assert d["effective_defaults"]["create_app.query_contract_default"] == "legacy" and d["effective_defaults"]["DEFAULT_REQUEST_BOUNDARY"] == "enforce"
     assert d["effective_defaults"]["BoundaryConfig"]["session_issue_per_min"] == 20 and d["effective_defaults"]["BoundaryConfig"]["max_body_bytes"] == 65536

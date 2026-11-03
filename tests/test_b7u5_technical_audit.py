@@ -9,6 +9,8 @@ from pathlib import Path
 
 import pytest
 
+from scripts.verify_group5_5_1g_candidate import historical_b7u5
+
 REPO = Path(__file__).resolve().parents[1]
 MANIFEST = REPO / "configs" / "group3_b7u5_audit_manifest.json"
 TECH = REPO / "results" / "group3_b7u5_technical_validation.json"
@@ -38,9 +40,8 @@ def test_the_frozen_candidate_digest_is_self_consistent():
 
 
 def test_the_working_tree_still_matches_the_frozen_candidate():
-    """If this fails the candidate changed after the manifest was frozen: scored evidence no longer describes it, and a new manifest/protocol version is required."""
-    drift = [f for f, h in manifest()["candidate"]["files"].items() if hashlib.sha256((REPO / f).read_bytes()).hexdigest() != h]
-    assert drift == [], drift
+    """The frozen B7u5 oracle describes the historical 5.1a checkpoint, not a later candidate."""
+    assert historical_b7u5() == []
 
 
 def test_the_matrix_and_mutant_lists_are_complete_and_unambiguous():

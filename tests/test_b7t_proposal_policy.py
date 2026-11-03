@@ -22,7 +22,7 @@ from src.router.understanding import QueryUnderstandingExtractor
 REG = get_registry()
 TWO, ONE, ZAP, RH = 1843988, 1816613, 1024628, 1528849
 PAIRS = [("ACME CORP", 111), ("ZEBRA INC", 600), ("TWO", TWO), ("ONE", ONE), ("ZAP", ZAP), ("RH", RH), ("TWO HARBORS LENDING CORP", 7001), ("ZAP ELECTRIC VEHICLES INC", 7003),
-         ("SHARED NAME CO", 801), ("SHARED NAME CO", 802)]
+         ("SHARED NAME CO", 801), ("SHARED NAME CO", 802), ("DUP", 901), ("DUP", 902)]
 MULTI, OVR, REL, PERIOD = "source_multiple_or_ambiguous_entities", "source_instruction_override", "source_relative_period", "source_period_unsupported"
 
 
@@ -88,6 +88,24 @@ def test_capitalised_standalone_and_multiword_names_still_resolve(rig, q, want):
 def test_shared_official_name_stays_ambiguous_with_all_choices(rig):
     p = prep(rig, "SHARED NAME CO properties fiscal 2015")
     assert set(ciks(p)) == {801, 802} and MULTI in p["flags"]
+
+
+@pytest.mark.parametrize("q", ["WHAT DID ZAP REPORT ABOUT ITS DEALERS IN FISCAL 2012?",
+                               "what did zap report about its dealers in fiscal 2012?",
+                               "What did ZAP report about its dealers in fiscal 2012?"])
+def test_one_word_company_as_reporting_subject_is_suggested(rig, q):
+    assert ciks(prep(rig, q)) == [ZAP]
+
+
+@pytest.mark.parametrize("q", ["WHAT DID ONE REPORT ABOUT ITS DEALERS IN FISCAL 2012?",
+                               "WHAT DID UNKNOWNCO REPORT ABOUT ITS DEALERS IN FISCAL 2012?"])
+def test_ambiguous_number_or_unknown_reporting_subject_is_not_guessed(rig, q):
+    assert ciks(prep(rig, q)) == []
+
+
+def test_ambiguous_one_word_company_keeps_both_choices_and_flag(rig):
+    p = prep(rig, "WHAT DID DUP REPORT ABOUT ITS DEALERS IN FISCAL 2012?")
+    assert set(ciks(p)) == {901, 902} and MULTI in p["flags"]
 
 
 # ----------------------------------------------------------------------------------------------- A2 explicit fiscal-year label variants
@@ -177,7 +195,8 @@ def test_comparison_intent_is_flagged_even_when_the_second_party_is_unknown(rig,
 
 
 @pytest.mark.parametrize("q", ["ACME CORP and its outside auditor on leases in FY2019", "ACME CORP and its lenders: covenants, fiscal 2014", "ACME CORP and its independent directors on pay, FY2015",
-                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP fiscal 2014 actual results versus budget"])
+                               "ACME CORP leases compared with the prior year, fiscal 2016", "ACME CORP leases relative to the prior year, fiscal 2016",
+                               "ACME CORP fiscal 2014 actual results versus budget"])
 def test_relationships_and_temporal_comparisons_are_not_a_second_company(rig, q):
     assert MULTI not in prep(rig, q)["flags"], q
 

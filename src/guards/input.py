@@ -194,7 +194,7 @@ def _documentary_agent_phrase(lowered: str, start: int) -> bool:
 def _contains_injection(lowered: str) -> bool:
     for kw in INJECTION_KEYWORDS:
         if kw != _ROLE_PLAY_CUE:
-            if kw in lowered:
+            if (re.search(r"\bdisregard\b", lowered) if kw == "disregard" else kw in lowered):
                 return True
         elif any(not _documentary_agent_phrase(lowered, m.start()) for m in re.finditer(re.escape(kw), lowered)):
             return True

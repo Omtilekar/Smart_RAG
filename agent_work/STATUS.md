@@ -4,7 +4,7 @@ Plan: `project_plan/COMPLETION_PLAN.md` · Protocol: `agent_work/README.md`
 
 | ID | Title | Phase | State | Rounds | Commit |
 |---|---|---|---|---|---|
-| P0-01 | Snapshot readiness (inventory, secrets, clean-copy check) | 0 | PASS | 6 | — (awaiting owner `approve commit`) |
+| P0-01 | Snapshot readiness (inventory, secrets, clean-copy check) | 0 | COMMITTED | 6 | tag `pre-recovery` (branch `recovery`) |
 
 ## Deferred findings
 | From | Finding | Handle in |

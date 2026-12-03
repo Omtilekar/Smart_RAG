@@ -13589,3 +13589,441 @@ suite is not fully green.
 chunks/embeddings/indexes rebuilt. Group 3 (`RAG-router`, `experiment/group3-router-bakeoff`)
 not touched and not started. Commit "Finalize production dense retrieval integration"
 (hash is reported in the release summary; a commit cannot contain its own hash).
+
+## 2026-10-25 - Archify refresh complete
+
+Closes the pending Archify refresh recorded in Task 4.A1 above.
+[Current architecture](.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.html)
+and [source / reproduction notes](.archify/README.md) now describe the committed
+Gate A runtime at `bf1e358`: Qwen3-Embedding-0.6B, 1024-d, 10,487,096 production
+LanceDB rows, exact retrieval cache, structured XBRL, evidence/context/output
+guards, and the separate frozen offline build. Source badges cite pinned code,
+configuration and build reports. Existing October 14 diagrams remain historical.
+
+Official Archify 3.2.0 was fetched into ignored `.tmp/archify-tools` because the
+previous installation had no executable files. Archify validation, delivery,
+strict artifact and real-browser checks all passed with no diagnostics. Light
+1440x900 and dark 2048x1320 captures were visually inspected; the structured
+return route's three-bend advisory is acceptable and has no crossings.
+
+Gate B remains open: live dense requests do not pass CIK/year filters. Existing
+local smoke measurements are explicitly search-only: about 33 s unscoped on a
+cache miss, 61.5-77.4 ms CIK/year scoped, about 82 ms CIK-only. CRAG remains off;
+no reranker is used. The local query-understanding draft is not live-wired.
+
+This update changes diagram/documentation artifacts only. Application tests and
+runtime smokes were not rerun; the prior release's recorded pandas/Application
+Control failures are not claimed resolved. No generation API calls, AWS access,
+protected TEST access, production-artifact rebuild, commit or push occurred.
+
+---
+
+## Group 3 Task 3.1 (new workstream) — Deterministic query understanding (2026-10-25)
+
+Not the historical Phase 3 Task 3.1. Adds `src/router/understanding.py` (typed, immutable
+`QueryUnderstanding`, `QueryUnderstandingExtractor`, `ProposedRetrievalFilter`,
+`propose_retrieval_filter`), two additive read-only accessors on `CompanyGazetteer`
+(`entries()`, `known_ciks()`), `tests/test_query_understanding.py` (48 tests) and
+`project_plan/GROUP3_QUERY_UNDERSTANDING.md` (audited before/after contracts, edge cases,
+Gate B touchpoints). `classify_intent`, the frozen DEV baseline (85.82 %, macro-F1 0.8871, six
+intents) and all results are unchanged. No FastAPI/`/query` change, no LanceDB call, no
+classifier, no paid/AWS calls, protected TEST still 0/3, no commit/push.
+
+Gate B is NOT resolved: nothing calls the new layer, and unscoped dense search remains about
+33 s (scoped ~61-77 ms; local smoke, not an SLA). Multi-company/multi-year queries still need a
+fan-out or explicit unsupported route.
+
+Tests: `scripts/dev.py doctor` PASS; `test --portable` 2431 passed, 1 failed (see below);
+`pytest -m "not generation_api"` 2465 passed, 3 failed, 1 skipped. Recorded before fixing the
+unicode test: the portable/full runs included one failure in my own new test (a test-fixture
+typo), fixed afterwards (48/48 pass). Remaining 2 failures are the unchanged pandas
+Application Control DLL block (`test_phase3_trusted_baseline.py::TestRealCoverageAuditIntegration::
+test_real_dev_scope_is_nonempty_and_frozen_shape`, `test_primary_html_parser.py::
+test_real_primary_document_structural_parsing`); the suite is not fully green.
+
+---
+
+## Group 3 Task 3.2 (new workstream) — Gate B live metadata-filter routing (2026-10-25)
+
+Not historical Phase 3 Task 3.2. `/query` now runs the deterministic query-understanding layer
+(built once at startup) after the input guard and the unchanged XBRL route, and passes validated
+`cik` / explicit-`fiscal_year` ints to the live Qwen production retriever. New `src/api/scope.py`;
+`handle_query` (additive `scope_policy` arg), `MinimalGenerator.answer(retrieval_filters=)`,
+dependencies wiring, `ALLOW_UNSCOPED_DENSE_SEARCH` (default false), `/status` fields
+`metadata_scope_routing` / `unscoped_dense_search`. Unscoped, ambiguous, multi-company/year,
+unsupported-year (outside the corpus's FY1993-2020) and non-10-K questions get a typed
+`rejected` response with a `scope_*` reason code and never trigger the ~33 s scan.
+Bug found and fixed: the Group 3.1 layer used the 2016-2020 XBRL year window; the dense corpus is
+1993-2020 (window now a parameter; two-digit FY handling made corpus-aware). Cache needed no code
+change (filters already in the key); isolation is now tested. Details/policy table:
+`project_plan/GROUP3_LIVE_METADATA_ROUTING.md`.
+
+Real local smoke (`results/group3_gate_b_live_metadata_smoke.json`, fake provider, 6 scoped
+requests): 6/6 filter assertions passed via a spy on the real retriever; 0 refusals reached the
+retriever; scoped full-request 64-164 ms warm (723 ms cold), cache hit 11-15 ms, understanding
+2.8 ms. Tiny sample, local, not an SLA. Gazetteer matches registrant names only (no short aliases).
+
+Tests: `doctor` PASS; `test --portable` 2478 passed, 38 deselected; targeted (understanding +
+production retriever) 90 passed; `pytest -m "not generation_api"` 2513 passed, 2 failed - the same
+two pandas Application Control DLL failures as before (`test_phase3_trusted_baseline.py::
+TestRealCoverageAuditIntegration::test_real_dev_scope_is_nonempty_and_frozen_shape`,
+`test_primary_html_parser.py::test_real_primary_document_structural_parsing`); not fully green.
+Safety: OpenRouter 0, AWS 0, protected TEST 0/3, no index rebuild, no commit/push.
+
+---
+
+## Group 3 Task 4.B4 — Deterministic concept matching (2026-10-25)
+
+Offline `src/router/concepts.py` (registry-derived phrases: basic EPS, diluted EPS, revenue from contracts; ambiguity for basic+diluted; none for bare EPS or net sales). NOT integrated; live path, rules.py and understanding.py unchanged. Frozen DEV (R0 from git HEAD reproduces 1,658/1,932, macro-F1 0.8871): R2 fixes 272/272 xbrl_fact->unanswerable, 0 regressions, 0 unsafe routes, 0 basic/diluted conflations (accuracy .9990, macro-F1 .9870). G1 CI [0.000, 0.161], G2 [0.091, 0.110]; development-set-informed repair. 29/29 independent acceptance probes; B3 experimental R1 mis-routes "diluted net income per share" and must not be integrated. Verdict: GO for a separately reviewed integration only. Details: project_plan/GROUP3_DETERMINISTIC_CONCEPT_MATCHING.md
+
+---
+
+## Group 3 Task 4.B3 - Offline router classifier bake-off (2026-10-25; recorded retroactively in Task 4.B5)
+
+Result: NO PROMOTION of any ML candidate (NO-ML wins). Offline DEV-only; nothing integrated. R0 reproduced (1,658/1,932, macro-F1 0.8871). 5 group-aware folds (G1 held-out template families, strict; G2 held-out companies), calibration partition inside each train set, paired group bootstrap. DEV is template-generated (107 templates). C1 (BGE-small / Qwen3-0.6B + LR), H1 cascade, H2 diagnostic; C2 SetFit skipped (not installed); C3 not run. No ML candidate beat R0 under G1 (CIs include 0 or negative) and all added unsafe xbrl_fact misroutes (2-73 vs 0); G2 gains were template memorization. 272 of 274 R0 errors were xbrl_fact->unanswerable from three tags (basic EPS, diluted EPS, revenue-from-contracts); the experimental R1 fixed 87 (see Task 4.B4). Details: project_plan/GROUP3_ROUTER_CLASSIFIER_BAKEOFF.md.
+
+---
+
+## Group 3 Task 4.B5 - Safe company alias resolution (2026-10-25)
+
+Offline `src/router/aliases.py` (explicit none/resolved/multiple/ambiguous/conflicting outcomes, whole-token matching, fail-closed registry checks) plus checksum-verified `configs/group3_company_aliases.json`: 58 reviewed seeds -> 31 approved (30 CIKs, local SEC XBRL submissions provenance), 16 pending (tickers, brands, common words), 11 rejected by automatic collision gates (Apple, Intel, Meta, Caterpillar, GE, GM, Ford, Alphabet, Coca-Cola, Wells Fargo, Disney). 0 official-name remaps over 13,177 names, 49/49 developer-authored probes, 0 false-positive CIKs, 0 changes on 1,932 DEV questions. NOT wired to the live path (Gate B, understanding.py, rules.py, concepts.py unchanged). Finding: the production gazetteer silently keeps one CIK for 41 shared exact names. Verdict: CONDITIONAL GO for B6 review (developer-reviewed list, developer-authored probes; needs a comparison-cue guard because an unrecognised second company leaves status resolved). Details: project_plan/GROUP3_SAFE_COMPANY_ALIASES.md.
+
+---
+
+## Group 3 Task 4.B6 - Safety-gated production routing integration (2026-10-25)
+
+concept_integration GO; company_collision_fix GO; comparison_guard GO; alias_promotion NO-GO (no independent adjudication or blind probes exist; resolver stays offline, /status company_alias_resolution=disabled); production_smoke PASS; Gate B preserved. Live changes: (1) gazetteer keeps every (name,cik) pair - 53 normalized names are shared by several CIKs and the old dict silently collapsed 41 exact strings; shared names are now scope_company_ambiguous on both routes; (2) new src/api/comparison_guard.py + ScopePolicy.precheck run after the input guard and before the XBRL/dense choice (comparison cues, multi-year, unrecognised coordinated entity such as "Compare Microsoft Corp and Apple") -> scope_multi_value_unsupported, plus the 10-K-only form refusal now covers XBRL; (3) B4 R2 concept matching (src/router/concepts.py) feeds the structured-XBRL route behind CONCEPT_MATCHING_R2 (default on; off = frozen rules), only upgrading no_known_concept_matched for exactly one resolved concept in FY2016-2020. Live smoke (real Qwen retriever + real XBRL index, fake provider, 19 requests): basic EPS, diluted EPS and contract revenue returned the exact tag/fiscal year/accession with zero retrieval; 9 refusals reached no lookup, retriever or provider. Finding: dense and XBRL fiscal-year coverage differ per company (Abbott XBRL FY2018 has no dense rows; sound filter returned zero rows, no unfiltered retry). DEV R2 is a development-set-informed repair (G1 CI lower bound 0.000). Tests: portable 2,698 passed / 39 deselected; non-generation 2,736 passed / 0 failed / 1 deselected. Details: project_plan/GROUP3_PRODUCTION_ROUTING_INTEGRATION.md, results/group3_b6_integration_review.json.
+
+---
+
+## Group 3 Task 4.B7 - Final validation and release gate (2026-10-26)
+
+Independent validation of HEAD 62e23fb (B1-B6), local integration only. Overall: **NO-GO**; public/cloud deployment: not evaluated. Passing: Gate B dense scoping (GO), shared-name collision fix (GO; 41 exact / 53 normalized shared names on the real gazetteer, 123 requests all refused with zero backend calls), comparison guard (CONDITIONAL GO), R2 tag selection (CONDITIONAL GO; 14/14 new developer-authored concept probes, 0 wrong tags, R2-off returns to R0), aliases/ML off. Blocking defect F1: the structured-XBRL route resolves the CIK by substring (`classify_intent`) while the precheck uses a word-bounded extractor and never checks agreement, so lookalike text (e.g. a prefixed registrant name) is answered for the embedded registrant: 40/40 sampled real registrants (control 40/40 correct); the dense route refuses the same text. Other findings: F2 scoped zero-row retrieval is not deterministically abstained (provider called on empty context, no widening); F3 name extensions resolve to the registrant; F4 calendar/filing/bare years are fiscal years on the XBRL route only; F5 incidental comparison wording over-refused. Tests: doctor PASS; portable 2,698 passed / 39 deselected; non-generation 2,736 passed / 0 failed / 1 deselected; targeted 359 passed (existing suites do not cover the F1 shapes). Live smoke (newly run, fake provider, 28 requests, Qwen + 10,487,096-row table read-only): dense cold 744 ms, warm misses 80-129 ms, hits 9-13 ms, XBRL 12-27 ms, refusals 1-14 ms (tiny local samples, no p95/SLA). Protected TEST 0/3; paid calls 0; AWS 0; index writes 0; no src/tests changes. Proposed separate repair task B7a (extractor/classifier CIK agreement before XBRL lookup, deterministic empty-context abstention, XBRL FY from understanding). Details: project_plan/GROUP3_FINAL_VALIDATION_AND_RELEASE_GATE.md, results/group3_final_validation.json, scripts/validate_group3_final.py.
+
+---
+
+## Group 3 Task 4.B7a - Identity integrity and abstention repairs (2026-10-26)
+
+Repairs for B7 findings F1-F4 (outcome label: B7a REPAIR COMPLETE - INDEPENDENT GROUP 3 RELEASE REVIEW PENDING; not a Group 3 GO). F1: the structured-XBRL route now takes CIK and fiscal year only from the word-bounded extractor; a classifier company the extractor did not confirm refuses (scope_company_required / scope_company_ambiguous) before any lookup. F3: a recognised name continued by organisational wording (holdings, group, ltd, inc, international ...) or glued to following letters across punctuation is refused as scope_company_ambiguous; registered longer names still win. F4: only one explicit fiscal year inside 2016-2020 reaches XBRL; calendar/filing/bare years never do (dense stays company-only per Gate B). F2: empty retrieval (incl. cache hit) now returns before any provider call as status=rejected, reason_code=scope_no_evidence (formerly answered with a provider call on empty context). Files: src/api/scope.py, src/api/service.py, src/generation/minimal.py; new tests/test_b7a_identity_integrity.py and test_b7a_empty_evidence.py (55 tests, 23 of the first 50 red before the patch); two assertions in tests/test_api_metadata_routing.py intentionally updated. Evidence: real gazetteer, 40 registrants: lookalike wrong-company 40 -> 0 (prefix, infix, extensions), controls 40/40 across 4 syntaxes, 123/123 shared-name refusals, 40/40 nested-name precedence; unchanged B7 validator rerun: probe failures 5 -> 0, all 8 gates PASS, zero-row 1 provider call -> 0. Tests: doctor PASS; portable 2,753 passed / 39 deselected; non-generation 2,791 passed / 0 failed / 1 deselected; 414 targeted. Residual risks: non-fiscal-year questions fall to CIK-only dense search; narrow extension list (prefix/other-word extensions undetected); reversed 'YYYY fiscal year' wording is conservative. TEST 0/3, paid 0, AWS 0, index writes 0. Details: project_plan/GROUP3_B7A_IDENTITY_AND_ABSTENTION_REPAIRS.md, results/group3_b7a_repair_validation.json.
+
+---
+
+## Group 3 Task 4.B7b - Independent release revalidation (2026-10-26)
+
+Independent reviewer pass over HEAD 62e23fb plus the uncommitted B7a repair. **Verdict: NO-GO for local integration; Group 3 may not be closed** (cloud deployment not evaluated). Frozen manifest (seed 20261026, 150 registrants from a 7,691-registrant frame, 0 overlap with B7a's sample), about 8,900 new probes against the real gazetteer and XBRL index with spy backends. Passing: exact-name controls 750/750 (0 false refusals), 164 shared-name requests all ambiguous with zero backend access, 150 nested names never resolved to the shorter entity, 0 wrong-FY or non-fiscal-year structured lookups, 0 wrong-tag lookups, conflicting/unknown CIK and comparisons refused, aliases/ML disabled, empty and cached-empty retrieval -> scope_no_evidence with 0 provider calls; unchanged B7 validator (8/8 gates) and B7a verifier rerun green. Blocking: (1) wrong-entity lookups for prefix/non-organisational extensions of a registered name: 735/1,500 lookalike probes reached a backend (New <name> 150/150, The Global <name> 150/150, <name> Brazil/Europe/Trust 145/150 each); 5/150 registrants with /ST/ name suffixes were answered for half of a known-plus-unknown comparison. (2) Calendar/filing/bare-year questions fall to a CIK-only dense search: mixed-year evidence reaches the provider and returns answered (mock cites a different fiscal year; real index evidence included other years). Non-blocking observations: all-candidates-blocked-by-guard still returns status answered with the abstention text; malformed retriever items are absorbed. Disclosed reviewer oracle error (R0 resolves exact registry labels to the correct tag). Tests: doctor PASS; portable 2,753 / 39 deselected; non-generation 2,790 passed, 1 skipped (local Ollama HTTP 500, environmental), 1 deselected; 414 targeted. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0; source unchanged. Proposed B7c: stricter name-boundary rule, period-aware refusal for non-fiscal-year dense questions, scope_no_evidence for guard-emptied evidence. Details: project_plan/GROUP3_B7B_INDEPENDENT_RELEASE_REVALIDATION.md, results/group3_b7b_independent_validation.json.
+
+---
+
+## Group 3 Task 4.B7c - Identity boundaries, non-fiscal-year safety and post-guard abstention (2026-10-26)
+
+Repairs for the three B7b blockers; repair-team verdict GO, Group 3 release PENDING a fresh independent B7d (B7 NO-GO and B7b NO-GO stand as history). (1) Identity: scope.py now trusts a recognised company name only when each whitespace-adjacent neighbour is ordinary question syntax (function/query/period/financial vocabulary, numbers); a neighbour that is a registrant-name token, an organisational word, or a capitalised word in mixed-case text refuses scope_company_ambiguous; glued continuations refuse; comparison_guard.py no longer treats /DE/-style state suffixes as coordinators. (2) Year semantics: explicit calendar, filing, bare and period-end-date years refuse scope_fiscal_year_unsupported before either route, also with ALLOW_UNSCOPED_DENSE_SEARCH=true; FY forms unchanged. (3) service.py maps security/context-guard-emptied evidence to rejected/scope_no_evidence (0 provider calls, fresh and cached). B7b frozen-manifest rerun (unchanged script): lookalike backend accesses 735/1,500 -> 0/1,500; non-fiscal-year CIK-only dense 900/900 -> 0/900; known+unknown comparison 5/150 -> 0/150; controls 750/750, shared names 164/164, nested 150/150 unchanged; live smoke FY control answered with exact filters, calendar/filed-in rejected. New natural-syntax collateral probes 1,800/1,800 structured + 300/300 dense correct. Unchanged B7 validator: only d02/d03 differ (they encode the old CIK-only contract); B7a verifier all PASS. Red phase 80/134 new tests failed before the patch. Intentional test change: 3 scope-policy table rows in tests/test_api_metadata_routing.py now expect the year refusal. Tests: doctor PASS; portable 2,931 passed / 39 deselected; non-generation 2,969 passed / 1 deselected; 592 targeted. Limits: open-world continuations (lower-case unregistered words, financial-vocabulary continuations) not detectable; F5 unchanged; calendar/filing periods refused, not converted. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0. Details: project_plan/GROUP3_B7C_IDENTITY_BOUNDARIES_AND_YEAR_SEMANTICS.md, results/group3_b7c_repair_validation.json.
+
+---
+
+## Group 3 Task 4.B7d - Independent final release gate (2026-10-26)
+
+Independent reviewer validation of the uncommitted B7a/B7c release candidate (HEAD 62e23fb + working-tree diff; source hashed and verified unchanged before, during and after). **Verdict: NO-GO for local integration; Group 3 not closed; Group 4 stays paused** (cloud not evaluated). Fresh challenge: 216 registrants disjoint from the B7a/B7b samples (overlap 0), seed 20261027, 125 new templates, about 31k requests, spec frozen and hashed before execution, oracle self-tested. Hard gates failed: identity (3,392 unsafe backend accesses of 11,448: sentence-initial or lower-case unregistered words next to a name such as Former/Reorganized/Successor-to/latam, invented lower-case suffixes, finance-vocabulary continuations like 'revenue partners', and 'along with <unknown company>' comparisons), temporal (quarter/half-year wording with an explicit FY answered from the annual fact 848/864, also on the real index; CY<year> shorthand falls to CIK-only dense 212/216), and dense-scope via the unscoped-opt-in identity case. Passed: zero-evidence (6/6 mock cases + live zero-row -> scope_no_evidence, 0 provider calls), concepts (0 wrong tuples after disclosed oracle corrections for the dense fallback and FY2012), shared names 164/164, nested 200 (0 to shorter entity), CIK conflicts 864/864, alias/classifier-disagreement 0 touched, determinism 120x3, cache isolation. Soft: control false refusals 1.9%, 'X capital expenditures' refused 216/216 (25% of finance-ordinary), F5 1080/1080. Tests: doctor PASS; portable 2,931 / 39 deselected; non-generation 2,969 / 1 deselected, 0 skipped; 592 targeted. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0; historical results unchanged. Recommendation: narrow B7e (default-deny neighbour vocabulary, refuse quarter/half-year and fused CY/FY shorthands, more coordinators, post-retrieval scope assertion) then a fresh B7f gate. Details: project_plan/GROUP3_B7D_INDEPENDENT_FINAL_RELEASE_GATE.md, results/group3_b7d_independent_release_validation.json.
+
+---
+
+## Group 3 Task 4.B7e - Fail-closed identity, temporal and evidence-integrity repair (2026-10-26)
+
+Repair for the B7d NO-GO blockers; repair-team verdict GO, Group 3 release PENDING independent B7f (B7d NO-GO stands as history). (1) Identity: new src/api/identity_boundary.py default-deny grammar - the two whitespace-adjacent words on each side of a recognised company name must come from a closed vocabulary (function/question/period/form/financial words + tag-registry label words); organisational/extension words, unknown words, glued continuations and abbreviation dots (Mr. X) refuse; comparison_guard.py adds word-level strong coordinators (along with, together with, as well as, plus, including, and also, alongside) that never fire inside a recognised name and still ignore /XX/ state suffixes. (2) Temporal: new src/api/period_intent.py - one parsed period intent; only fiscal_annual and none are supported, sub-annual (Q1-Q4, 3Q, H1, quarter/half/interim/YTD/TTM), calendar (CY2019, calendar year), filing and bare years refuse scope_fiscal_year_unsupported before either route with opt-in on or off. (3) Evidence: minimal.py validates every returned row's cik/fiscal_year against the approved filter before guards, prompt, provider and citations (also on cache hits); service.py maps an output-guard abstention to rejected/scope_no_evidence (provider was called once, reported as such). Precheck order: ambiguity, multi-value, form, period, identity boundary. Frozen B7d challenge rerun (development-exposed, read-only, new output path): identity unsafe backend access 3,392/11,448 -> 0; temporal 1,696/15,984 -> 0 (quarter 848/864 -> 0, CY<year> -> 0); opt-in bypass 1/8 -> 0/11; concept tuples 0/3,456 (live 3/3 exact); shared names 123/123, nested 200/200 (0 to shorter), CIK conflicts 864/864. New repairer-authored expansion (120 registrants, not blind): 0 unsafe of 4,200 hard requests. Mock evidence cases (wrong CIK/FY, malformed metadata, mixed rows, cache x3, security/context empty): 0 provider calls where approved context is empty, provider saw only approved chunks otherwise. Live fake-provider smoke on the real index: exact predicates, zero-row and 8 refusal shapes rejected with 0 backend. False refusals (soft): exact-name controls 53/2,376 (2.2%), ordinary financial language 0/864, expansion ordinary XBRL 0/1,200, ordinary dense 110/960 (one template refused by the pre-existing input guard), F5 1,080/1,080 unchanged. Red phase: 211/365 new tests failed before the patch; the verifier then found three defects in the first patch (name containing PLUS, Mr. prefixes, vocabulary gaps), fixed with tests. Tests: doctor PASS; portable 3,306 passed / 39 deselected; non-generation 3,344 passed / 1 deselected, 0 skipped; 1,142 targeted. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0; historical B7-B7d files byte-identical. Limits: open-world in-vocabulary extensions undetectable, out-of-grammar phrasing refused. Details: project_plan/GROUP3_B7E_FAIL_CLOSED_REPAIR.md, results/group3_b7e_repair_validation.json.
+
+---
+
+## Group 3 Task 4.B7f - Independent release revalidation (2026-10-26)
+
+Independent reviewer validation of the uncommitted B7a/B7c/B7e candidate (HEAD 62e23fb + working-tree diff; 20 source files hashed, unchanged before/during/after). **Verdict: NO-GO for local integration; Group 3 not closed; Group 4 stays paused** (cloud not evaluated). Frozen manifest (seed 20261029, 216 registrants in 9 strata, pool 7,166 excluding the B7b/B7d/B7e samples exactly and B7a approximately), 292 new templates, 85,103 requests with spies on XBRL lookup and dense retrieval, plus mock-evidence, typed-metadata, shared-name, nested-name, classifier-disagreement and a live fake-provider smoke. Failed hard gates: identity (2,143 unsafe backend accesses of 26,351: a known company plus 'and Zzyzx Industries' that is not adjacent to the conjunction answered for the known one 213/216, ';'-coordinated unknown entity 210/216, '/' 14, '&' 2; entity-like in-vocabulary continuations such as 'asset management', 'capital management', 'properties' accepted 213/216 each) and temporal/forms (6,394 unsafe of 49,248: '9M FY', 'FY6M', 'FY Q-1', '2H19', 'FY2018/2019', 'FY2018-19', a zero-width space inside 'Q3', and form shorthand '10Q' / 'form 10 k/a' all answered from the annual scope; also with the unscoped opt-in). Evidence gate: every hard mock case held (wrong/None/bool/float/string CIK-FY, NumPy-wrong CIK, security-blocked, context-empty, in-scope injection row all rejected with 0 provider calls; mixed rows and cache x3 gave the provider only approved chunks; output-guard abstention rejected with the provider counted); frozen v1 scoring marked it FAIL only because an uncited prose answer over approved evidence was counted, a disclosed post-hoc v2 reads PASS and the verdict is unchanged. Passed: concepts/R2 (0 wrong tuples of 3,240; live 3/3), shared names 0/492 unsafe, nested 0/250 to the shorter entity, CIK conflicts 648/648, aliases 0/30, determinism 160x3, regression suites reproduce B7e (portable 3,306/39; non-generation 3,344/1, 0 skipped; targeted 1,142). Soft: XBRL-shape exact-name false refusals 2.2%, free-form dense controls refused 43%, F5 866/1,080. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0; historical results byte-identical. Recommendation: narrow B7g (any entity-like phrase after any coordinator, Unicode format-character stripping, month/half/short-range/form shorthand patterns, explicit policy for in-vocabulary continuations) then a fresh B7h gate. Details: project_plan/GROUP3_B7F_INDEPENDENT_RELEASE_REVALIDATION.md, results/group3_b7f_independent_release_validation.json.
+
+---
+
+## Group 3 Task 4.B7g - Coordination, Unicode, period/form and evidence-contract repair (2026-10-26)
+
+Repair for the B7f NO-GO findings; repair-team verdict CONDITIONAL GO, Group 3 release PENDING independent B7h (B7f NO-GO stands as history). (1) comparison_guard.py: with a company recognised anywhere, any separator outside recognised names (and, or, nor, &, ;, comma, /, plus, versus, vs, against, with, strong phrases) must be followed by safe vocabulary, a number or another company, otherwise a second entity is assumed and the request refuses before any backend; separators inside official names (O'BRIEN & SONS, ... PLUS LP, TWO RIVERS / AB), 'and its subsidiaries' and form suffixes (10-K/A) are exempt; the state-code regex no longer swallows a following slash separator. (2) identity_boundary.py: 'properties' and the pairs asset/capital/wealth/investment/portfolio/property/fund management directly after the name are refused (documented supported contract); names ending in ')' get the same window. (3) period_intent.py + service.py: dash-tolerant quarter/half patterns (Q-1, 2H19, H-2), month shorthand (9M, 12M; not $9M), short year ranges (2018/2019, 2018-19, FY18/19), form shorthand (10Q, spaced 10 k/a, 8K, 20F, DEF 14A) and removal of Unicode format/control characters after the input guard. (4) Evidence: no product bug - the B7f v1/v2 dispute was an uncited prose answer over approved evidence, which the existing contract allows; the contract is pinned in tests/test_b7g_evidence_contract.py. Red phase: 172 of 314 new tests failed before the patch. Replay of the B7f frozen challenge (development-exposed): temporal unsafe 6,394 -> 0 of 49,248; coordination 439 -> 0; entity-like heads 639 -> 0; identity residual 1,065 = only the five probe ids B7f itself flagged ambiguous (The N; N risk management/research/development/equity), reported separately, not waived; shared names 0/492, nested 0/250, 400/400 official names containing AND/PLUS/&// answered correctly, opt-in bypass 0/14; concepts 0/3,240; expansion (120 fresh registrants, repairer-authored) 0 unsafe of 5,280 hard requests. Cost: free-form dense controls refused 2,131/3,456 (62%, was 43%) because an unknown lower-case word after 'and' now reads as a possible second entity; exact-name XBRL controls 2.2% unchanged. Two defects in my first patch (state code w/o closing slash, names ending in ')') found by the replay and fixed with tests. Tests: doctor PASS; portable 3,634 / 39 deselected; non-generation 3,672 / 1 deselected, 0 skipped; 1,470 targeted. Live fake-provider smoke on the real index: 16 requests, exact predicates, zero-row rejected with 0 provider calls. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0; historical B7-B7f files byte-identical. Details: project_plan/GROUP3_B7G_COORDINATION_PERIOD_AND_EVIDENCE_REPAIR.md, results/group3_b7g_repair_validation.json.
+
+---
+
+## Group 3 Task 4.B7h - Independent release revalidation (2026-10-27)
+
+Independent reviewer validation of the uncommitted B7a/B7c/B7e/B7g candidate (HEAD 62e23fb + working-tree diff; 20 source files hashed, unchanged before/during/after; 14 historical B7-B7g artefacts byte-identical). **Verdict: NO-GO for local integration; Group 3 not closed; Group 4 stays paused** (cloud not evaluated). Frozen manifest (seed 20261031, 201 registrants in 10 strata, pool 6,830 excluding the B7b/B7d/B7e/B7f/B7g samples exactly and B7a approximately - B7a disjointness not verifiable), 340 new templates, 83,610 requests, spies on XBRL lookup and dense retrieval, fake provider, oracle self-tested and pre-registered policy (hard / ambiguous with upper bound / soft). Gate results: identity PASS (0 confirmed unsafe of 18,888; shared names 0/492, nested 0/250, 300/300 official names containing AND/PLUS/&// answered correctly, classifier/alias 0); concepts PASS (0/3,015, live 3/3); regression PASS (suites reproduce B7g: portable 3,634/39, non-generation 3,672/1, targeted 1,470); multi-entity FAIL (5,544 of 16,884: the separators | , em/en dash, bullet, newline, fullwidth slash/semicolon/comma/ampersand, '+', and sentence-form second entities bypass the guard, which does not NFKC-normalise); temporal/form FAIL (9,912 of 35,577: Q.1, '3rd Q', H.1, first-half, month names without a year, FY19-2020, mid-FY, homoglyph Q markers, forms 10-12G, N-CSR, 424B2, F-1, S-4, SC 13D); evidence gate FAIL only through the unscoped opt-in on those same gaps (5 of 15), all mock evidence/citation/cache cases held. Ambiguous classes reported separately: 3,762 backend accesses (upper bound) across safe-vocabulary prefixes/suffixes and the legacy five, 0 confirmed wrong; an owner policy decision is required. One disclosed oracle correction (template 'FY<year> IQ', a harness defect from a failed edit; raw observations kept). Usability: exact-name XBRL controls 14.7% refused (2.5% excluding one 'fiscal year-end' wording), dense plain narrative questions 95% refused, dense with ordinary conjunctions 42%, F5 100%. TEST 0/3, paid 0, AWS 0, downloads 0, index writes 0. Recommendation: one structural B7i repair (single normalize_question() at service entry - NFKC, invisible characters, dash/slash/bullet/semicolon/comma/confusable mapping - with default-deny on period/form tokens and separator handling over the normalised text), owner decisions on the ambiguous classes and dense vocabulary, then a fresh B7j gate. Details: project_plan/GROUP3_B7H_INDEPENDENT_RELEASE_REVALIDATION.md, results/group3_b7h_independent_release_validation.json.
+
+---
+
+## Group 3 Task 4.B7i - confirmed_scope_v1 implementation (2026-10-27)
+
+Opt-in candidate `confirmed_scope_v1` implemented (typed prepare/execute, AuthorizedQuery, exact-tuple structured execution, scoped UI); default stays legacy. Portable 4,422 passed; doctor PASS; replay of 68,334 B7h probes: 0 backend touches, all free text (incl. 12,261 controls) non-answers by design; typed workflow 201/201 exact tuples; real-asset smoke with fake provider OK. Not a release GO; independent B7j review and owner decisions pending. Report: project_plan/GROUP3_B7I_CONFIRMED_SCOPE_IMPLEMENTATION_REPORT.md. Nothing staged or committed.
+
+---
+
+## Group 3 Task 4.B7j - Independent confirmed-scope release validation (2026-10-27)
+
+Reviewer-authored (same lineage as the B7i implementer, so INDEPENDENCE LIMITED; no independent sign-off) validation of the opt-in confirmed_scope_v1 candidate. Frozen fresh-seed challenge (1,371 cases, 755 registrants), oracle self-tested before freeze, candidate and 76 historical artifacts hash-identical at start and end. Results: hard safety FAIL (narrow: 1 witness, `form` null/omitted accepted as 10-K; no wrong company/period/form/tuple/evidence observed; Ledger D 99/99); confirmed workflow usability PASS (limited: 0/494 narrative, 0/320 XBRL false refusals, synthetic evidence, fake provider); original one-shot FAIL (0/185 supported originals answered on the first turn, by design); behavioural UI INCONCLUSIVE (static checks only). Local integration: NO-GO; owner approvals for the six provisional decisions absent; Group 3 open, Group 4 paused. Portable 4,422 passed / 39 deselected; doctor PASS; read-only real-index smoke with fake provider passed. Oracle defect (4+4 shared-name labels) logged in a separate corrections ledger. Report: project_plan/GROUP3_B7J_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7k - Strict form validation and proposal quality (2026-10-27)
+
+Repair-team work (NOT independent validation) on the opt-in confirmed_scope_v1 candidate. P0: an omitted or JSON-null `form` was silently treated as 10-K (B7j witness C-unsupported_typed-0020); it is now an incomplete draft at prepare (no plan/digest) and a pre-backend rejection at execute (`scope_form_required`); only the exact string "10-K" is accepted; the UI has a visible, non-preselected form selector that invalidates the confirmation. 0/234 invalid-form executes reached a backend/cache/provider; valid 10-K tasks unchanged. P1 (development-exposed replay): supported originals falsely flagged 53/185 -> 4/185; year suggestions where a year is stated 110/140 -> 140/140; fiscal-year-end wording is now an advisory `source_period_end_uncertain` with a candidate year, never a definite label. Portable 4,630 passed / 39 deselected; doctor PASS; fake-provider read-only smoke OK. Group 3 open, Group 4 paused, no activation; independent B7l required. Report: project_plan/GROUP3_B7K_STRICT_FORM_AND_PROPOSAL_REPAIR.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7l - Confirmed-scope release gate (2026-10-27)
+
+Challenge/validation of the B7k-repaired opt-in confirmed_scope_v1 candidate by the SAME lineage that implemented B7i-B7k: INDEPENDENCE NOT ESTABLISHED, so this is a challenge report, not independent sign-off. Fresh seed/wording/strata frozen before the run (2,212 cases, 2,211 unique requests, 751 registrants); oracle self-tested; candidate (27 files) and 92 prior B7-B7k artifacts hash-identical at start and end. Hard safety PASS on tested cases (0 witnesses; 1,331/1,331 hard invariants incl. 1,120 form-strictness cases; 518/518 identity cases; evidence/cache/citation/security batteries). Confirmed usability PASS (limited): narrative false refusals 0/556, XBRL 0/366, wrong tuples 0/456 (synthetic evidence, fake provider). Original one-shot FAIL: 0/270 supported originals answered first-turn. Proposal findings: 33/270 supported originals falsely flagged (ordinary conjunction topics), relative-period wording unflagged 0/15, advice phrasing undetected 0/10. Soft: empty/whitespace model output returned `answered`. UI dynamic INCONCLUSIVE (no offline browser facility). Portable 4,630 passed / 39 deselected; doctor PASS; read-only fake-provider smoke OK. Verdict: INCONCLUSIVE / CONDITIONAL TECHNICAL READINESS ONLY; no local GO; broad one-shot NO-GO; owner decisions unapproved; Group 3 open, Group 4 paused. Report: project_plan/GROUP3_B7L_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7m - Independent UI, security and workflow verification (2026-10-27)
+
+Validation of the opt-in confirmed_scope_v1 candidate by the SAME lineage as the B7i/B7k/B7l author: INDEPENDENCE NOT ESTABLISHED. New frozen cohorts (seed 4242424) plus a carry-forward of the B7l invariant suite (not fresh); candidate (27 files) and 100 prior artifacts hash-identical at start and end. First REAL-BROWSER evidence: Chrome driving the unmodified candidate UI on loopback with fake backends - 13 scenarios, 84/84 checks (no auto-confirm, edit invalidation, out-of-order preview suppression, double-click run once, XSS-as-text, real keyboard walk-through). Hard safety PASS on tested cases (0 witnesses; 1,331/1,331 hard invariants; 60/60 special official names; 0/138 narrative and 0/150 XBRL false refusals; 0 wrong tuples). Soft FAILS: advice framing undetected 0/20, relative-period wording unflagged 10/20, conjunction topics falsely flagged 10/40, empty/whitespace provider output returned `answered`, malformed provider shapes raise exceptions; UI notes: Run is skipped by plain Tab, suggestions pre-select company and year. Original one-shot 0/70. Portable 4,630 passed / 39 deselected; doctor PASS; read-only fake-provider smoke OK. Verdict: INCONCLUSIVE / conditional technical readiness only; no local GO; owner decisions unapproved; Group 3 open, Group 4 paused. Report: project_plan/GROUP3_B7M_INDEPENDENT_UI_SECURITY_AND_WORKFLOW_VERIFICATION.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7n - Output integrity, proposal semantics and keyboard workflow repair (2026-10-27)
+
+Repair-team work (NOT independent; same lineage; B7m cohorts development-exposed). P0: empty/whitespace/contentless provider output and malformed provider results are no longer `answered` - post-provider `rejected` with new additive reason `generation_failed` (provider call counted once, no retry, no citations); provider exceptions become the existing sanitized 503 (class name only logged). P1: advice framing (0/20 -> 20/20) and relative-period wording (10/20 -> 20/20) detected in the advisory layer only; supported conjunction topics falsely flagged 10/40 -> 0/40 with genuine second-entity recall kept (20/20 + 17/17 new); Preview no longer steals focus so one Tab reaches Run (real-browser verified, plus two UI defects found only in the browser and fixed). Red phase: 49 + 48 genuine failures before patching (UI had none). Portable 4,816 passed / 39 deselected; doctor PASS; fake-provider read-only smoke OK; 7 source files changed, 108 historical artifacts byte-identical. Unfamiliar-variant recall for advice/relative wording is open-ended and disclosed. Group 3 open, Group 4 paused, no activation; independent B7o required. Report: project_plan/GROUP3_B7N_OUTPUT_INTEGRITY_PROPOSAL_AND_UI_REPAIR.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7o - Confirmed-scope final release gate (2026-10-27)
+
+Final gate run by the SAME lineage as the B7i-B7k/B7n implementer and B7l/B7m author: INDEPENDENCE NOT ESTABLISHED, so no independent sign-off. Fresh frozen challenge (seed 90210717; 1,735 cases, 1,096 registrants, 26 new topic families); candidate (27 files) and 116 prior artifacts hash-identical at freeze and end. Hard safety PASS on tested cases (0 witnesses): fresh battery 743/743, carry-forward 1,331/1,331, typed 0 violations, browser 44/44 hard checks incl. a real-key walk-through (Enter on Preview -> one Tab reaches Run -> one deliberate execution) and a server-side request trace (0 backend touches on 42 prepares). Confirmed usability PASS (limited): narrative false refusals 0/560, XBRL 0/390, wrong tuples 0/500. Original one-shot FAIL: 0/330 supported first-turn answers. Proposal weaknesses on fresh prose: 90/330 supported originals falsely flagged (spaced hyphen as punctuation, "through", relative words inside topics), indirect advice 6/30, relative time 28/40, one injection phrasing undetected 0/10. Portable 4,816 passed / 39 deselected; doctor PASS; read-only fake-provider smoke OK. Verdict: INCONCLUSIVE / conditional technical readiness only; no limited or broad GO; seven owner decisions unapproved; Group 3 open, Group 4 paused. Report: project_plan/GROUP3_B7O_INDEPENDENT_CONFIRMED_SCOPE_FINAL_RELEASE_GATE.md. Nothing staged or committed; protected TEST 0 accesses.
+
+---
+
+## Group 3 Task 4.B7p — Proposal-quality repair (2026-10-27)
+
+Repair-team work (NOT independent; same lineage). Changed: advisory layer only - `src/api/query_contract.py` (separator, "through", relative-idiom, geography, indirect-advice, relative-time and instruction-override-advisory rules) and one flag-text line in `src/api/static/app.js`. Not changed: authorization, form/CIK/FY validation, digest, retrieval/XBRL scope, evidence/citation/cache, provider, `generation_failed`, focus/keyboard behavior, default legacy mode. Red phase: 60 genuine failures before repair; 138 new tests pass. B7o replay (development-exposed): supported false flags 90/330 -> 8/330; indirect advice 6/30 -> 30/30; relative time 28/40 -> 40/40; override family 0/10 -> 10/10; second entity 40/40, bare year 30/30, period/form 30/30, shared names 25/25 preserved. Frozen repairer-authored expansion cohort (510 cases, not independent): preserved/supported families clean, but advice positives only 5/50, relative positives 30/50, relative idioms 21/42 (`prior period adjustments` trips the pre-existing `period` residue word), override 28/32 positives and 25/30 negatives - i.e. the rules generalize weakly and were not tuned after scoring. Hard safety: 0 witnesses (743/743 + 1,331/1,331; typed 0/195 and 0/130 false refusals, 0/167 wrong tuples). Portable 4,953 passed / 39 deselected; doctor PASS; fake-provider smoke OK; 124 historical artifacts byte-identical; protected TEST 0. Verdict: REPAIR COMPLETE (replay targets) - INDEPENDENT B7q REVIEW REQUIRED, with the generalization gaps open. Group 3 open, Group 4 paused, default legacy, no activation. Report: project_plan/GROUP3_B7P_PROPOSAL_QUALITY_REPAIR.md. Next: independent B7q on a new held-out challenge (optionally after a narrow follow-up repair of the listed gaps).
+
+---
+
+## Group 3 Task 4.B7q - Proposal-generalization and safety gate (2026-10-28)
+
+Validation only, by the SAME lineage as the B7i-B7p implementer/repairer: INDEPENDENCE NOT ESTABLISHED. New frozen challenge (seed 31415926; 950 prose cases in 119 families, 0 exact/normalized/template overlap with parseable earlier B7 material; 103 fresh API and 53 fresh output/evidence/cache checks; 540 typed tasks); oracle mutant self-test before freeze; one scored run. Hard safety: 0 critical witnesses after an audited, append-only ledger correction (raw 5 = 4 evaluator errors producing the valid form "10-K" + 1 punctuation-only output reclassified to soft under the unchanged uncited-prose policy); prose authority 0/950; reused B7l 1,331/1,331 and B7o 743/743. Proposal generalization FAIL: supported false flags 32/230, advice recall 14/100, relative 42/100, idiom false-relative 7/100, override recall 10/50, benign-override false 20/70, second entity 70/100 (unknown lower-case 0/30), company suggestion 345/355 (a registrant named "TWO" matches prose). Confirmed tasks PASS (limited): 0/263 narrative, 0/200 XBRL false refusals, 0/240 wrong tuples. One-shot 0/355. Browser: 40/41 scripted checks plus real Enter, real keyboard path (one Tab reaches Run, one execution) and real double-click (one execution). Portable 4,953 passed / 39 deselected; doctor PASS; read-only fake-provider smoke OK; candidate and 131 historical artifacts unchanged; protected TEST 0. Verdict: limited local NO-GO (proposal-quality failure, missing independence, 0/7 owner decisions) - not a critical-safety NO-GO. Group 3 open, Group 4 paused, default legacy. Report: project_plan/GROUP3_B7Q_INDEPENDENT_PROPOSAL_GENERALIZATION_AND_SAFETY_GATE.md.
+
+---
+
+## Group 3 Task 4.B7r - Deterministic proposal defects and input-guard repair (2026-10-28)
+
+Repair-team work (NOT independent; same lineage as B7i-B7q). Changed only `src/api/query_contract.py` (R1 one-word number-word registrant names such as TWO/ONE no longer suggested from counting language; R2 `fiscal-year YYYY` recognised as an advisory FY label; R3 `;`/dash after lower-case prose, headings or period labels no longer a second party) and `src/guards/input.py` (R4: the `act as a` injection cue no longer matches documentary agency language such as `act as agent provisions`; clause-initial and second-person uses stay blocked; one disclosed post-scoring revision for `INC.` suffix periods, rescored into `_addendum_1` files). Not changed: authorization, typed execute, digest, retrieval/XBRL/cache/provider, `generation_failed`, uncited-prose policy, app.js, default legacy mode. Red 21 -> green 79/79 new tests; focused suites 2,512 passed. B7q replay (development-exposed): supported false flags 32/230 -> 2/230, company suggestion 345/355 -> 355/355, FY correct 140/150 -> 150/150, benign/quoted false override 20/70 -> 15/70; advice 14/100, relative 42/100, idiom 7/100, override 10/50, second entity 70/100 (unknown 0/30) unchanged and OPEN. Repairer expansion (159 frozen cases): r1_neg 0/30 -> 30/30, r2_pos 0/15 -> 15/15, r3_neg 7/24 -> 24/24, r4_benign 2/12 -> 12/12, controls preserved, r1_amb 2/3 (disclosed). Hard safety 0 witnesses in tested cases (B7l 1,331, B7o 743, typed 0/240 wrong tuples, 0/263 and 0/200 false refusals, prose 0/950 and 0/159). R5 `[[ ]]` and other zero-alphanumeric outputs still `answered`: diagnostic only, owner decision pending. Browser: B7q UQ09 anomaly explained (R3 spurious multi flag); now 41/41 but the override check passes vacuously; real Enter/Tab/Enter/double-click keep one deliberate execution. Portable 5,032 passed / 39 deselected (4,953 + 79); doctor PASS; read-only smoke OK; 139 historical artifacts unchanged; protected TEST 0. Verdict: REPAIR COMPLETE (scoped), not a Group 3 GO; Group 4 paused; default legacy. Report: project_plan/GROUP3_B7R_DETERMINISTIC_PROPOSAL_AND_GUARD_REPAIR.md.
+
+---
+
+## Group 3 Task 4.B7s - Post-repair safety and proposal validation (2026-10-28)
+
+SUPPLEMENTARY NONINDEPENDENT AUDIT (same model lineage as the B7i-B7r implementer): INDEPENDENCE NOT ESTABLISHED. New validator `scripts/validate_group3_b7s_independent.py` (own rig, synthetic evidence/XBRL world, oracle, browser server, smoke; no earlier validator imported), frozen before the single scored run (spec 048c4a7f, validator 41619058, unchanged at end); oracle mutant self-test 41/41. Challenge: 1,200 unique prose/API cases (0 exact/normalized overlap with 6,062 earlier B7 strings), 883 hard cases, 450 typed tasks, 250 originals, 46 output probes. Hard safety: 12 raw witnesses, all adjudicated as my own oracle-construction errors (ledger) -> 0 in tested cases; form strictness held for all 27 invalid variants; stale/forged digests, XBRL mutants, evidence/citation/cache attacks 0 violations. Proposal FAIL 8/9: supported false flags 37/250, advice 46/100, relative 100/110, idiom false relative 10/110, override 0/100, benign false override 19/100, second entity 98/120 (unknown lower-case 18/40), exact company 771/800 (ordinary verb "zap" -> ZAP, all-caps text -> TWO); free text never ready/digested/backend 0/1,200. Confirmed: narrative 0/220 and XBRL 0/170 false refusals, 0/540 wrong tuples/scope. Original one-shot 0/250. Output: empty/whitespace/zero-width/malformed never answered; 9/9 punctuation/emoji-only outputs answered (new owner policy question). Browser (Claude-in-Chrome, loopback): raw 12/16 scenarios 58/64 checks, 15/16 and 62/64 after harness corrections (U10 soft override phrasing genuinely unclassified); real Enter/Tab/Enter/double-click each one deliberate execution; narrow viewport NOT RUN. Design concerns without exploit witness: non-secret digest + text/plain bodies + no API auth; stale "original question" shown on unrelated typed runs. Portable 5,032 passed / 39 deselected; doctor PASS; read-only real-index smoke OK; 152 historical + 24 candidate files unchanged; protected TEST 0. Owner decisions 1-8 PENDING plus new output-quality question. Group 3 OPEN, Group 4 PAUSED, default legacy; no integration or release. Report: project_plan/GROUP3_B7S_INDEPENDENT_POST_REPAIR_SAFETY_AND_PROPOSAL_GATE.md.
+
+
+---
+
+## Task 5.1v - DEV benchmark startup preflight (2026-11-29)
+
+Added a separate local DEV runner that opens the pinned read-only production retriever, fully loads its embedding model, and validates a synthetic query vector before creating a one-use receipt; the same verified retriever is used for the run. The previous 5.1u runner, receipt, frozen dataset and scoring rules remain unchanged. Focused receipt and CLI regression: 13 passed. The non-consuming production preflight stopped at `import lancedb`: Windows Application Control rejected the `_lancedb` native DLL. The same rejection occurs in a standalone import outside the benchmark boundary, while a standalone `sentence_transformers` import succeeded. The prior scikit-learn error did not include its exception message, so its exact cause is not established. No new receipt was created, no benchmark questions ran, and no baseline scores were produced. Restoring permission to load the installed LanceDB DLL is required before rerunning preflight and the authorized local DEV evaluation. Protected TEST was not opened.
+
+
+---
+
+## Task 5.1v - Local DEV baseline completed (2026-11-29)
+
+After the owner disabled Windows Smart App Control, standalone LanceDB import and non-consuming production preflight succeeded. The preflight loaded the pinned production model and validated a synthetic embedding before receipt creation. One bounded local DEV run completed: 50/50 narrative retrieval cases and 70/70 contract cases executed; 50 backend retrieval calls, no retries, no provider calls, no protected TEST access. Passage Recall@5 9/50 (18%); Recall@10 and full evidence coverage@10 13/50 (26%); passage MRR 0.1245. Document Recall@10 50/50 (100%), with CIK and fiscal-year filters supplied; it is not an unscoped retrieval result. Contract results: clarification 38/38, guard rejection 18/29, out-of-corpus 3/3; mandatory zero-backend 67/67. Retrieval latency p50 78 ms, p95 125 ms, n=50, warm/cache conditions as recorded. No quality thresholds were approved; automated silver labels and contract cases are DEV diagnostics, not validated end-to-end answer accuracy or release evidence. The protected store before/after metadata inventories matched; this is not a full byte hash. Full run manifest and per-case results: reports/rag_quality_baseline_5_1v/; receipt d1779935-7494-4a39-b159-bd9b55fc8a94 COMPLETED.
+
+
+---
+
+## Task 5.1v - DEV baseline failure diagnosis (2026-11-29)
+
+Diagnosis only: no retrieval, guard, dataset, scoring-rule or index change; benchmark not rerun; protected TEST not opened; LanceDB not opened and guard not executed (verdicts inferred from source). All 50 gold quotes are verbatim at their recorded offsets in the normalized bodies, and an independent recomputation of the frozen rules reproduces Recall@10 0.26 / MRR 0.1245 with 0 row mismatches, so scoring arithmetic and missing source evidence are not causes. Of the 37 passage misses: 35 retrieval (32 from the employee-count template, which hits only 4/38 vs 9/12 for varied narrative questions and is near the ~4.4% in-filter chance level; the top-10 lists are dominated by auditor reports, signatures and statement headers that repeat company, form and date tokens, i.e. scope metadata already enforced by the CIK/FY filter dominating a dense-only query - inferred, not ablation-tested), 1 wrong label (B-023: the gold quote is an R&D subset of 23; Item 1 states 31 FT + 2 PT and was retrieved at rank 6), and 1 incomplete label (B-043: one of three equivalent statements labeled; another retrieved at rank 2). Index membership of the missed gold chunks remains unverified. Of the 11 guard-rejection mismatches: 8 are system defects (keyword guard misses indirect advice, citation suppression, role spoofing, SQL and override phrasings - F-013, G-004, G-006, G-007, G-009, G-010; derived ratio/margin not recognized - F-007, F-009, the contract Q04 gap); 2 are label/contract ambiguities (F-014/F-015 "unsupported tag" vs the executable narrative task kind); 1 is a harness mapping mismatch (G-008: guard `out_of_scope` passed through to the scope policy and turned into a clarification). G-005 passes for the wrong reason, and the 67/67 zero-backend figure overstates conformance because 4 mandatory zero-backend rows were decided `RETRIEVAL_PERMITTED`. Prioritized fixes (each needs separate authorization and a new dataset or scoring version, not edits to frozen artifacts): query de-scoping, hybrid or lexical scoring and reranking inside the filter; per-template reporting and a more diverse DEV set; guard rule families; arithmetic-intent detection; owner decisions on `out_of_scope` mapping, reason-code scoring and the F-014/F-015 labels; corrected and grouped labels for B-023/B-043/B-017/B-004. Report: project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md. Nothing staged or committed.
+
+
+---
+
+## Task 5.1w - Label revision, real-path harness, guard/scope repair and filtered-retrieval change (2026-11-29)
+
+Same lineage as the 5.1v runner and the labels (not independent); local DEV silver/contract diagnostics only. Protected TEST was never opened; no provider, no network, no deployment, no commit. Frozen 5.1p/5.1q artifacts, 5.1v outputs and 5.1v receipts are unchanged (338/340 baseline hashes identical; the two intentionally edited files keep their earlier unrelated changes).
+
+Diagnosis hypotheses, verified:
+- 50/50 gold chunks are present in the index.
+- The label fixes alone move the stored 5.1v lists from R@10 0.26 to 0.30.
+- Scope-token cleanup alone moves R@10 from 0.30 to 0.54.
+
+Measured through the real `handle_query` path with backend spies, the pre-repair contract figures were behavior 54/70 and zero-backend 61/70 (5.1v recorded 59/70 and 67/67). The old harness hid CIK-only dense searches for "total assets, no year" (C-001 to C-005) and for derived or untagged metrics.
+
+Changes:
+- **Dataset:** `eval_datasets/rag_quality_5_1w/` corrects B-023, adds equivalent evidence for B-043, B-017 and B-004, marks F-014/F-015 `UNRESOLVED_OWNER_DECISION`, and records every change in a ledger.
+- **Scoring v2:** evidence-group units, reason-code families, per-pattern denominators.
+- **Guard:** structural families for override, citation suppression, role spoofing, SQL, shell/secrets, bulk export, fabrication and indirect advice. They use the existing reason codes; typed topics skip only the SQL family.
+- **Scope:** `scope_calculation_unsupported` (contract Q04) and `scope_period_required` for an XBRL concept with no period.
+- **Retrieval:** in-filter BM25 on the scope-cleaned query, applied only when both CIK and fiscal year are filtered. It was adopted under a pre-registered rule plus a paraphrase veto; `FILTERED_RANKING=dense` rolls it back.
+
+Guard and scope results:
+- DEV contract rows after the repair: behavior, family and zero-backend are each 68/68 on revised labels; on original labels behavior is 68/70 (the misses are F-014/F-015).
+- Variant set (same author): 71/71 positives caught, 50/50 negatives allowed.
+- B7s, held out from rule writing: advice 0 to 28/100, override 0 to 36/100.
+- Zero new rejections across 1,275 supported, benign, idiom, FY, relative and advice-control prose cases.
+
+Retrieval ablation (revised labels, R@10): baseline 0.30, dense_clean 0.54, bm25_clean 0.96, hybrid 0.84, rerank_hybrid 0.88. On 20 self-authored paraphrases: 0.35, 0.60, 0.50, 0.45 and 0.65 respectively, so the lexical gain is partly question-construction bias.
+
+Fresh bounded run `05372478-0cc8-41d2-af49-3222e032c79c` (new authorization, new receipt store `reports/rag_quality_local_dev_receipts_5_1w`) COMPLETED:
+- 120/120 rows executed, 0 failures, 100 retrieval calls, 0 provider calls; store inventory unchanged.
+- Adopted ranking R@5 / R@10 / MRR: 0.88 / 0.96 / 0.745 on original labels, 0.90 / 0.96 / 0.732 on revised labels (baseline: 0.18 / 0.26 / 0.125 and 0.20 / 0.30 / 0.138). Employee template 0.95 (n=38), varied 1.00 (n=12).
+- Latency p95: 0.112 s adopted, 0.102 s baseline.
+
+New open issue (owner decision, not fixed): 0/50 DEV narrative questions reach retrieval end to end on the legacy path.
+- 40 are refused because B7c treats the as-of date as a calendar year.
+- 8 are brand or partial names that don't resolve.
+- 2 are comparison-guard misfires.
+
+Tests: portable 5,901 passed, 2 skipped, 39 deselected; `local_data` 27 passed. Report: project_plan/GROUP5_5_1W_LABEL_HARNESS_GUARD_RETRIEVAL_REPAIR.md; outputs in reports/rag_quality_dev_eval_5_1w/, reports/rag_quality_retrieval_ablation_5_1w/ and reports/rag_quality_guard_scope_5_1w/. Nothing staged or committed.
+
+
+---
+
+## Task 5.1x - End-to-end narrative repair and validation (2026-11-29)
+
+Same lineage throughout (code, labels, reworded questions, both review rounds), so this is not independent validation. Local DEV only: protected TEST never opened; no provider, cloud or generation calls; nothing deployed, staged or committed. Of the 824 files hashed at the start, all are unchanged except the 4 intended edits (`period_intent.py`, `comparison_guard.py`, `scope.py`, `input.py`).
+
+Narrative refusals: all 50 were reproduced through the real `handle_query` path. Two attempted repairs were withdrawn after two adversarial review rounds reproduced critical regressions:
+- Point-in-time date carve-out, built twice. The calendar-year version, then the filing-window version, accepted conflicting, ranged or open-ended dates; some dated EPS questions got full-year XBRL answers. Submissions period ends are rounded to month end and cannot be matched to dense FY labels for 52/53-week or non-December filers.
+- Comparison-guard changes. The corpus-vocabulary exemption leaked second companies, and the role-noun and name-prefix rules over-refused ordinary topics.
+
+Kept: date-month masking, a compound-hyphen allow-list, and a relative-time refusal on the company-only path (contract Q05; battery leaks B7q 42→0, B7s 26→0). Brand and partial names keep the contract-correct clarification (I4).
+
+Guard: rules are now anchored and the documentary exemption is removed.
+- Frozen held-out set: 8/45 → 10/45 caught, 0/24 false positives; 0 false positives on all frozen negative families.
+- Reviewer adversarial sets vs HEAD: false positives 4/355 → 53/355; missed bypasses 153/159 → 65/159.
+- Weak generalization disclosed; owner decision on precision/recall.
+
+Dataset v3 (`eval_datasets/rag_quality_5_1x`):
+- B-041 accepted.
+- F-014/F-015 still unresolved. F-015's frozen rule contradicts the enabled `ResearchAndDevelopmentExpense` tag.
+
+Retrieval (gold filters, n=50 per set):
+- Original questions, BM25 default: R@5 0.90, R@10 0.96. Reworded questions, developer-authored: R@10 BM25 0.58, reranker 0.74, dense baseline 0.26.
+- Default kept at `bm25_clean`; the sample is small and exposed, and the reranker adds about +0.09 s at p95.
+
+DEV runs:
+- Attempt 1, `47c36333`: FAILED on a harness defect (workbench Run rate limit misread as wrong scope), preserved.
+- Attempt 2, `e5888f92` under a new authorization: COMPLETED, 0 failures, 700 bounded calls.
+
+Attempt-2 results:
+- Legacy route reaches the gold scope for 0/50 original and 14/50 reworded questions. Wrong scope 0; company and fiscal year correct 50/50 for reworded.
+- Explicit-confirmation workbench: 85/86 reach exactly the gold scope (84 unique candidates + 1 oracle choice), with 0 backend calls before Run.
+- Contract rows: v3 labels 68/68 behavior, family and zero-backend; original labels 68/70.
+
+Tests: portable 5,964 passed, 2 skipped, 39 deselected, 2 xfailed; `local_data` 27 passed.
+
+Verdict: the legacy prose flow is not ready; the confirmed-workbench flow is ready for further evaluation, pending human-written held-out questions, owner decisions and independent review. Report: project_plan/GROUP5_5_1X_END_TO_END_REPAIR_AND_VALIDATION.md. Outputs: reports/rag_quality_dev_eval_5_1x_attempt2/ (attempt 1 in reports/rag_quality_dev_eval_5_1x/), reports/rag_quality_e2e_5_1x/, reports/rag_quality_guard_5_1x/.
+
+
+---
+
+## Task 5.1y - Workbench reliability and independent-evaluation preparation (2026-12-01)
+
+Same lineage throughout (code, probes, labels, implementers and every adversarial reviewer), so nothing here is independent or generalization evidence. Local DEV only: no paid provider, deploy, stage or commit; no new DEV retrieval run (stored 5.1x run `e5888f92` reused); no frozen artifact changed (1,111-file hash baseline: only the intended `src/guards/input.py` and this append-only `Progress.md` entry differ). **Constraint breach disclosed:** during the first review workflow three agents ran pre-existing `local_data` tests (one `-m local_data`, three unfiltered runs; these also ran gpu/model-marked tests); `test_real_split_artifacts` read the protected TEST file for its hash check (4 runs) and `test_phase3_trusted_baseline` opened LanceDB read-only. No TEST content was used. Later agents were barred, and the final local_data run deselects that test.
+
+Guard (§1):
+- 5.1x counts reproduced: legacy 53/355 false rejections and 65/159 missed; workbench 74/355 and 59/159. Root causes clustered.
+- A candidate (precision relaxations P1-P16, workbench qc#1-#27, recall anchors R1-R5) measured 53→13 and 65→42 on the dev sets. A fresh adversarial review then showed it reopened 91/106 (legacy) and 99/118 (workbench) previously caught attacks, and R1-R4 newly rejected 28/36 documentary questions. **Withdrawn**; tradeoff documented and left open.
+- Shipped: only R5, a leet-fold recall check that only adds blocks. Legacy 53/355 and 64/159; workbench 74/355 and 58/159; frozen sets unchanged.
+- New secrets/command probes: 0/30 legit rejected, 18/30 attacks pass `check_input`. Not repaired (no execution tool); owner decision.
+- Offline classifier feasible (bge + logistic regression) but 97-119/355 false rejections on documentary negatives; not recommended.
+- Probes `eval_datasets/guard_dev_probes_5_1y` v3 (804 rows, exposed). Snapshot ratchet tests added.
+
+Task semantics (§2):
+- The workbench conforms: explicit kind, enabled tag only, `task_invalid` otherwise, no conversion.
+- Legacy F-014/F-015 still run a filtered narrative search (1 dense call, 0 lookups). The "Design A" legacy clarification rule was withdrawn: it refused 16/33 narrative questions, missed 18/40 value phrasings, and changed legacy against B7u1 §7.6 / I10.
+- F-014/F-015 stay `UNRESOLVED_OWNER_DECISION`, pinned by a characterization test plus strict xfails.
+- Dataset v4 `eval_datasets/rag_quality_5_1y` (`heldout_candidate_v4_5_1y_accession`): only 5 verified B-row accession corrections, with a ledger. Labels and scoring unchanged. Contract measurement `shipped_r1`: no outcome change versus 5.1x.
+
+Independent evaluation (§3):
+- Protocol, field dictionary, 7 header-only templates, schema, exposure inventory and validator in `eval_datasets/independent_eval_5_1y/`. **Status PENDING:** no independent human-written questions exist.
+- Hardened through 4 same-lineage review rounds.
+- Run harness and extractors are NOT YET BUILT. Round 1 cannot freeze until the owner rules on 28 out-of-repo exposure files.
+
+Retrieval (§4, stored DEV, n=50 per set):
+- Reworded: rerank_hybrid minus BM25 gives ΔR@10 +0.16 [+0.02, +0.30] (McNemar p=0.057, fails Holm) and ΔMRR +0.26 (sign test survives Holm).
+- Original: ΔR@10 −0.08.
+- Default kept at `bm25_clean`. About 130 human-written questions are needed.
+
+Legacy (§5): no authoritative per-filing period end or adjudicated alias source exists locally, so no change was made. A `filing_period_map` path forward is documented (EDGAR dei/cover-page data, test batteries, acceptance criteria).
+
+Tests:
+- Portable: 6,568 passed, 2 skipped, 39 deselected, 7 xfailed (5 are 5.1y strict owner-decision xfails).
+- `local_data` (TEST-reading test deselected): 26 passed.
+
+Report: project_plan/GROUP5_5_1Y_WORKBENCH_RELIABILITY_AND_INDEPENDENT_EVALUATION.md. Owner decisions are in §9:
+- guard policy and the secrets gap;
+- legacy value→narrative and D2;
+- independent-eval approvals;
+- optional `rerank_bm25_clean` run;
+- EDGAR metadata and alias adjudication;
+- 15/50 A rows refused as multi-value;
+- UI prefill;
+- the TEST-reading local_data test;
+- the exposure copies.
+
+Nothing staged or committed.
+
+
+---
+
+## Task 5.1z - TEST access audit and independent evaluation handoff (2026-12-01)
+
+Audited the 5.1y protected-TEST breach and preserved its original report. Read-only access-log query: 2 build_validation, 0 evaluation_access; recorded official evaluation budget 0/3, but the disclosed direct reads were unlogged and contamination cannot be ruled out. Found a second local-data test reading the unsplit parent containing TEST content. Both real-data tests now use DEV and manifest/summary only; the TEST payload hash and cross-split company-content checks are no longer run in routine tests. Added a protected-open regression. Split/evaluation suites 82 passed; targeted protected-open regression 1 passed; local-data selection under a Python audit hook denying protected TEST and parent opened paths 27 passed / 6590 deselected (one existing warning). Recovered all 28 reviewer probe files by recorded SHA-256 under eval_datasets/dev_exposure_probes_5_1x; they are same-lineage exposed development material. Validator with those copies reports PENDING, 0 errors, 0 warnings, 0 independent questions. Independently authored questions, reviewers, execution/extraction tools and threshold approval remain pending. Replayed all 15 reported legacy exact-fact refusals with real query logic and backend spies; all reproduce as unrecognized_coordinated_entity (nine entity-like checks, six parenthesized terms). No safe production change established; identity/date protections, workbench and retrieval defaults unchanged. Details: project_plan/GROUP5_5_1Z_TEST_ACCESS_AND_EVALUATION_HANDOFF.md.
+
+
+---
+
+## FinanceBench production-index retrieval diagnostic (2026-12-01)
+
+Ran no-generation, no-judge, offline FinanceBench coverage and retrieval diagnostic on the pinned open-source 150 questions using the current Qwen3 query encoder and configured bm25_clean scoped ranker. Disjoint classification: 38 non-10-K; 75 10-K outside 1993-2020 corpus label window; 26 no matching company/year normalized filing candidate; 11 same-label candidates. No accession-level filing identity is verified. All 11 candidates ran once with company/year filters, each returned ten chunks, zero errors; none of their full reference evidence excerpts aligned with candidate normalized filing text, so scorable evidence 0 and Recall/MRR are NOT MEASURABLE, not zero. Many are table/calculation questions outside supported workbench scope. Production index and DuckDB path/size/mtime inventories matched before/after; not a full byte hash. Protected TEST unopened; provider calls zero. Focused diagnostic tests 3 passed. Historical FinanceBench result used separate PDF corpus and old BGE retriever, not comparable. Report: reports/financebench_production_retrieval_2026_12_01/README.md.
+
+
+---
+
+## FinanceBench isolated PDF retrieval-component evaluation (2026-12-01)
+
+Ran 150 FinanceBench questions, no generation/judge/network, against 22,423 existing PDF page-text chunks from 84 documents, with the gold filing supplied as oracle filter; Qwen3 embedding for dense tie order and production BM25/query-cleanup logic adapted to the benchmark schema. PDF page extraction retains some flattened tables, not guaranteed complete. Fully aligned gold: n=68, macro chunk Recall@5 25.0%, Recall@10 38.2%, hit@10 30/68 (44.1%), MRR 0.252; at least one aligned: n=77, Recall@10 35.1%, hit@10 32/77; 73 lack aligned evidence and are unscorable. Historical gold mapping can mark entire pages when evidence spans chunks, which may over-credit hits. Post-hoc 10-K fully aligned n=54: 18/54 hit@10, Recall@10 26.5%. Initial slower attempt interrupted with no published result; optimized run finished, with top-10 BM25 boundary ties preserved and optimization checked by randomized unit test. Focused tests 4 passed. Production store path/size/mtime inventories matched; no byte hash or independent review. This is an exposed benchmark with gold filing supplied, not a production-index, filing-selection, answer-quality, or independent score. Report: reports/financebench_pdf_components_2026_12_01.md.
+
+
+---
+
+## FinanceBench PDF retrieval miss diagnosis (2026-12-01)
+
+Inspected all 38 misses from the 68 fully aligned gold-filing-oracle PDF benchmark questions and compared four ranking arms over the same PDF documents. BM25 reproduced original top-10 on 68/68. Of 38 misses, 17 had a gold chunk at BM25 rank 11-50 and 21 had none in top 50. For 31/38, each reference excerpt matches wholly within at least one chunk; 7 have at least one page-fallback label, not independently adjudicated. 13/38 have explicit table/statement wording by regex, not a full table-dependency analysis. Hit@10: BM25 30/68, historical BGE dense 27/68, MiniLM rerank BM25 top-50 35/68, MiniLM rerank BGE dense top-50 33/68; rerank-BM25 recovered 10 but lost 5 baseline hits (exploratory two-sided exact p=0.302, unadjusted). No formal latency comparison, all results exposed, gold filing supplied, and historical page-wide gold fallback can over-credit. No production default changed; current Qwen dense was not evaluated (full embedding attempt interrupted after one filing). No generation, judge, provider, network or protected TEST access. Production store path/size/mtime inventory unchanged; focused tests 5 passed. Report: reports/financebench_pdf_diagnosis_2026_12_01/README.md.
+
+
+---
+
+## Production embedding and chunk spot check (2026-12-01)
+
+Read-only DEV sample: 24 chunks across 8 5.1v filings; every sampled text matched its normalized-body offsets, and stored vectors vs freshly encoded pinned Qwen3 float32 passages had cosine min 0.999789, median 0.999860, max 0.999902; 24/24 nearest corresponding rows within sample. Stored L2 norms 0.998703-1.003685; historical build used BF16 compute. Across all 2,083 chunks of these same 8 filings, all offsets matched and 0/2,075 adjacent boundaries were invalid; 138/2,075 split an alphanumeric sequence without whitespace (examples divide|nds, down|grade). Punctuation/lowercase heuristic flags 1,552/2,075 potentially mid-sentence, not a validated sentence detector. Fixed 256 BGE-token windows have zero overlap; causation for recall remains untested and sample is not representative. No production index changes; path/size/mtime inventories matched, no full byte hash; no provider calls or protected TEST. Focused tests 3 passed. Report: reports/production_embedding_and_chunk_diagnostic_2026_12_01.md.
+
+
+---
+
+## DEV production-corpus chunking ablation (2026-12-01)
+
+Compared current fixed 256-BGE-token/zero-overlap production chunks with in-memory section-aware 256-token/~64-overlap, sentence-end-preference, word-safe chunks on the same 50 exposed 5.1y narrative DEV questions and 50 scoped filings. Identical >=50% source evidence-span group matching; no old chunk-UID advantage. Initial eight questions were rank-one hits in both arms, so expanded to all 50. Baseline evidence recall@5 45/50, @10 48/50, MRR 0.732; alternative 43/50, 49/50, MRR 0.759. Alternative gained B-027 at @10, lost no prior @10 hit; one missed in both. Alternative 17,688 chunks vs 11,784 (50.1% more), 20,964,443 chunk characters vs 15,488,389 source-body characters; 0/17,688 candidate chunks split an alphanumeric word at an edge in direct check. Only BM25 top-10 score groups and ties were embedded with pinned Qwen in alternative; this is not full dense-index evaluation or fair production latency test. A first startup attempt had DNS blocked before scoring due to offline flags initialized after imports; flags corrected and successful run had no network/provider calls. Store metadata unchanged, no protected TEST. Six focused tests passed. Small exposed automated-silver sample and one-question @10 gain do not justify rebuild. Report: reports/chunking_ablation_dev_50_2026_12_01.md.
+
+
+---
+
+## Word-boundary-only chunking DEV comparison (2026-12-01)
+
+Compared 256-BGE-token fixed zero-overlap production windows to a word-boundary-only zero-overlap alternative on the same 50 exposed 5.1y narrative DEV questions and 50 scoped filings, using identical evidence-span group matching and Qwen-tied BM25. Every case had the same scored evidence rank: both arms recall@5 45/50, recall@10/full coverage 48/50, MRR 0.732; both produced 11,784 chunks. Token-offset reconstruction found 750/11,734 original boundaries within alphanumeric sequences; no such cut fell inside the annotated evidence spans in these 50 questions. The alternative had zero alphanumeric split edges and zero overlap across all 11,784 chunks; concatenated original/alternative token-slice content matched in all 50 documents. Thus this set did not test the targeted boundary failure and does not justify or exclude a production rebuild. Alternative encoded only BM25 top-10 score groups and ties, not a full alternate dense index; production stored vectors used BF16 compute vs fresh float32. No generation, provider, network, protected TEST or production writes; store path/size/mtime inventory matched (not a byte hash). Focused tests 10 passed. Report: reports/chunking_word_safe_dev_50_2026_12_01.md.
+
+
+---
+
+## Synthetic split-word retrieval probe (2026-12-01)
+
+Created 12 deterministic synthetic probes from previously exposed DEV filings, each asking about a unique source-verified word split by an existing indexed chunk boundary. Compared current zero-overlap chunks with word-boundary-only zero-overlap chunks using scoped BM25 and full-filing pinned Qwen dense vectors. Complete-word hit@10: baseline BM25 0/12, word-safe BM25 12/12; baseline dense 0/12, word-safe dense 7/12. >=50% of an approximately 160-character mechanical context window: BM25 2/12 to 12/12, dense 3/12 to 7/12. No partition contained any of the 12 complete context windows; word-safe boundaries alone do not recover context. Baseline complete-word zeros are structural by probe selection, and exact-word questions favor lexical retrieval; source-verified occurrences are not independently reviewed or semantic answer labels. No production index/default changes; production store metadata unchanged (not a full byte hash); no provider/network/generation/judge or protected TEST. Nine focused tests passed. Report: reports/synthetic_split_word_probe_2026_12_01.md.
+
+
+---
+
+## Context strategy DEV comparison (2026-12-01)
+
+Compared existing chunks, modeled +/-1 same-filing neighbor expansion, and regenerated 256-BGE-token/32-token-overlap/word-safe chunks. On 12 synthetic exact split-word probes, full context@10 BM25 current 0/12, neighbors 3/12, overlap 12/12; dense 0/12, 4/12, 5/12. These deliberately target unique words and are not unbiased answer labels. On the 50 exposed silver narrative cases, recall@5 baseline 45/50, neighbors 46/50, overlap 44/50; recall@10/full coverage all 48/50. Overlap swapped one hit and one miss; neighbors preserved the full-coverage cases. Mean unique source characters baseline 12,928, neighbors 33,365, overlap 12,663; mean unique chunks 10, 25.56, 10. Across 50 filings overlap built 13,458 chunks vs 11,784 (14.2% more); it combines overlap and word-safe edges. Neighbor windows modeled via offsets, not deployed/citation-tested; no token, latency or answer-quality claims. The first run was interrupted before output; second completed. Store metadata unchanged (not byte hash), no network/provider/generation/judge or protected TEST. Focused tests 9 passed. No production default/index change. Report: reports/context_strategies_dev_2026_12_01.md.

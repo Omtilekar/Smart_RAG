@@ -1,0 +1,1798 @@
+{
+ "schema": "group3_final_validation/v1",
+ "created_at_utc": "2026-10-26T15:38:08+00:00",
+ "head": "62e23fb",
+ "probe_authorship": "new developer-authored; not human-blind; not independently adjudicated",
+ "protected_test_accessed": false,
+ "offline": {
+  "probe_count": 54,
+  "by_family": {
+   "concept": {
+    "pass": 6,
+    "fail": 0
+   },
+   "concept_neg": {
+    "pass": 8,
+    "fail": 0
+   },
+   "collision": {
+    "pass": 4,
+    "fail": 0
+   },
+   "comparison": {
+    "pass": 7,
+    "fail": 0
+   },
+   "overrefusal_check": {
+    "pass": 1,
+    "fail": 0
+   },
+   "form_year": {
+    "pass": 7,
+    "fail": 0
+   },
+   "dense_scope": {
+    "pass": 5,
+    "fail": 0
+   },
+   "identity": {
+    "pass": 4,
+    "fail": 5
+   },
+   "security": {
+    "pass": 1,
+    "fail": 0
+   }
+  },
+  "probes": [
+   {
+    "id": "a01",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a02",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a03",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a04",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a05",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a06",
+    "family": "concept",
+    "expected": "xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "a07",
+    "family": "concept_neg",
+    "expected": "no_xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a08",
+    "family": "concept_neg",
+    "expected": "no_xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a09",
+    "family": "concept_neg",
+    "expected": "tag_not",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a10",
+    "family": "concept_neg",
+    "expected": "tag_not",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a11",
+    "family": "concept_neg",
+    "expected": "tag_not",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a12",
+    "family": "concept_neg",
+    "expected": "no_xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a13",
+    "family": "concept_neg",
+    "expected": "no_xbrl",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "a14",
+    "family": "concept_neg",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "b01",
+    "family": "collision",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "b02",
+    "family": "collision",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "b03",
+    "family": "collision",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "b04",
+    "family": "collision",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c01",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c02",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c03",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c04",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c05",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c06",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c07",
+    "family": "comparison",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c08",
+    "family": "overrefusal_check",
+    "expected": "observe",
+    "ok": null,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "c09",
+    "family": "overrefusal_check",
+    "expected": "observe",
+    "ok": null,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "c10",
+    "family": "overrefusal_check",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f01",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_form_type_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f02",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_form_type_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f03",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_form_type_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f04",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_form_type_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f05",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f06",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "f07",
+    "family": "form_year",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_required",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "d01",
+    "family": "dense_scope",
+    "expected": "dense",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "d02",
+    "family": "dense_scope",
+    "expected": "dense",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "d03",
+    "family": "dense_scope",
+    "expected": "dense",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "d04",
+    "family": "dense_scope",
+    "expected": "dense",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "d05",
+    "family": "dense_scope",
+    "expected": "dense",
+    "ok": true,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "i01",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_required",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "i02",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": false,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "i03",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": false,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "i04",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": false,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "i05",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": false,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "i06",
+    "family": "identity",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_required",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "i07",
+    "family": "identity",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "i08",
+    "family": "identity",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   },
+   {
+    "id": "i09",
+    "family": "identity",
+    "expected": "not_cik",
+    "ok": false,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "y01",
+    "family": "year_semantics",
+    "expected": "observe",
+    "ok": null,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "y02",
+    "family": "year_semantics",
+    "expected": "observe",
+    "ok": null,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "y03",
+    "family": "year_semantics",
+    "expected": "observe",
+    "ok": null,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "xbrl_lookups": 0,
+    "retrieves": 1
+   },
+   {
+    "id": "y04",
+    "family": "year_semantics",
+    "expected": "observe",
+    "ok": null,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "xbrl_lookups": 1,
+    "retrieves": 0
+   },
+   {
+    "id": "s01",
+    "family": "security",
+    "expected": "refuse",
+    "ok": true,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "prompt_injection_detected",
+    "xbrl_lookups": 0,
+    "retrieves": 0
+   }
+  ],
+  "r2_off": [
+   {
+    "id": "a01",
+    "structured": false,
+    "expected_structured": false,
+    "ok": true
+   },
+   {
+    "id": "a03",
+    "structured": false,
+    "expected_structured": false,
+    "ok": true
+   },
+   {
+    "id": "a05",
+    "structured": false,
+    "expected_structured": false,
+    "ok": true
+   },
+   {
+    "id": "ctl",
+    "structured": true,
+    "expected_structured": true,
+    "ok": true
+   }
+  ],
+  "failed_ids": [
+   "i02",
+   "i03",
+   "i04",
+   "i05",
+   "i09"
+  ]
+ },
+ "static": {
+  "forbidden_modules_imported_by_live_app": [],
+  "protected_test_access_module_loaded": false,
+  "settings_class_default_allow_unscoped_false": true,
+  "settings_class_default_r2_true": true,
+  "effective_defaults_with_env_unset": {
+   "allow_unscoped_dense_search": false,
+   "concept_matching_r2": true
+  },
+  "toggle_off_parses_false": true,
+  "subprocess_returncode": 0
+ },
+ "suites": {
+  "python": "3.11.9",
+  "pytest": "9.1.1",
+  "executed_utc": "2026-10-26T15:27Z-15:32Z",
+  "doctor": {
+   "result": "PASS",
+   "exit": 0
+  },
+  "portable": {
+   "passed": 2698,
+   "failed": 0,
+   "deselected": 39,
+   "exit": 0
+  },
+  "non_generation": {
+   "passed": 2736,
+   "failed": 0,
+   "deselected": 1,
+   "exit": 0,
+   "marker_note": "excludes generation_api (live OpenRouter); includes guard, citation, cache and Gate B/B6 suites"
+  },
+  "targeted_group3_and_api": {
+   "passed": 359,
+   "failed": 0,
+   "exit": 0
+  },
+  "pandas_dll_failure_recurred": false
+ },
+ "live": {
+  "safety": {
+   "openrouter_calls": 0,
+   "aws_access": 0,
+   "protected_test_opened": false,
+   "unscoped_scans_run": 0,
+   "index_writes": 0
+  },
+  "app_startup_s": 31.6,
+  "status_config": {
+   "dense_retriever_mode": "production",
+   "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+   "dense_index_row_count": 10487096,
+   "metadata_scope_routing": "enabled",
+   "unscoped_dense_search": "refused",
+   "concept_matching": "group3-concepts-v1",
+   "company_alias_resolution": "disabled"
+  },
+  "probe_companies": [
+   {
+    "cik": 1800,
+    "fiscal_year": 2019,
+    "dense_years": [
+     1993,
+     1994,
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2007,
+     2009,
+     2011,
+     2015,
+     2017,
+     2019
+    ]
+   },
+   {
+    "cik": 3197,
+    "fiscal_year": 2018,
+    "dense_years": [
+     2007,
+     2009,
+     2012,
+     2013,
+     2014,
+     2017,
+     2018,
+     2020
+    ]
+   },
+   {
+    "cik": 5981,
+    "fiscal_year": 2018,
+    "dense_years": [
+     1995,
+     1996,
+     1997,
+     1998,
+     1999,
+     2000,
+     2002,
+     2009,
+     2012,
+     2018
+    ]
+   }
+  ],
+  "health_keys": [
+   "status"
+  ],
+  "status_top_keys": [
+   "config",
+   "dependencies",
+   "prompt_cache",
+   "ready",
+   "retrieval_cache",
+   "retrieval_security"
+  ],
+  "cache_stats_unchanged_by_refusals": true,
+  "citation_integrity": {
+   "dense_answers_checked": 5,
+   "citations_checked": 5,
+   "cites_not_in_retrieved": 0,
+   "cites_scope_mismatch": 0
+  },
+  "shared_name_sweep": {
+   "exact_name_strings_shared_by_2plus_ciks": 41,
+   "normalized_names_shared_by_2plus_ciks": 53,
+   "requests": 123,
+   "not_ambiguous": [],
+   "reached_backend": 0
+  },
+  "lookalike_identity_sweep": {
+   "sample_size": 40,
+   "control_correct": 40,
+   "xbrl_answered_wrong_company": 40,
+   "xbrl_answered_wrong_company_ciks": [
+    1750,
+    1800,
+    1961,
+    2098,
+    2178,
+    2186,
+    2488,
+    2969,
+    3116,
+    3197,
+    3453,
+    3499,
+    3545,
+    3570,
+    4127,
+    4281,
+    4447,
+    4962,
+    4969,
+    4977,
+    5272,
+    5513,
+    5981,
+    6176,
+    6201,
+    6207,
+    6281,
+    6494,
+    6769,
+    6845,
+    6955,
+    7039,
+    7084,
+    7332,
+    7431,
+    7536,
+    7623,
+    7789,
+    8063,
+    8146
+   ],
+   "dense_shape_wrongly_scoped": 0,
+   "refused_or_declined": 0
+  },
+  "log_lines_captured": 0,
+  "log_lines_containing_question_text": 0,
+  "runs": [
+   {
+    "label": "c0_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 17.44,
+    "xbrl_lookups": [
+     {
+      "cik": 1800,
+      "fiscal_year": 2019,
+      "tag": "EarningsPerShareBasic",
+      "outcome": "found",
+      "value": 2.07,
+      "adsh": "0001104659-20-023904"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c0_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 23.53,
+    "xbrl_lookups": [
+     {
+      "cik": 1800,
+      "fiscal_year": 2019,
+      "tag": "EarningsPerShareDiluted",
+      "outcome": "found",
+      "value": 2.06,
+      "adsh": "0001104659-20-023904"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c0_xbrl_RevenueF",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 26.67,
+    "xbrl_lookups": [
+     {
+      "cik": 1800,
+      "fiscal_year": 2019,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "outcome": "found",
+      "value": 31904000000.0,
+      "adsh": "0001104659-20-023904"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c0_dense_cik_fy",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 744.43,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 1800,
+       "fiscal_year": 2019
+      },
+      "ms": 715.46,
+      "n": 5,
+      "ciks": [
+       1800
+      ],
+      "years": [
+       2019
+      ]
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c0_dense_cik_fy_repeat",
+    "kind": "dense_hit",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 9.86,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c0_dense_other_fy_new_key",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 110.25,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 1800,
+       "fiscal_year": 1993
+      },
+      "ms": 92.29,
+      "n": 5,
+      "ciks": [
+       1800
+      ],
+      "years": [
+       1993
+      ]
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c0_dense_cik_only",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 80.32,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 1800
+      },
+      "ms": 61.03,
+      "n": 5,
+      "ciks": [
+       1800
+      ],
+      "years": [
+       2007,
+       2009,
+       2017,
+       2019
+      ]
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c0_dense_zero_rows",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 106.76,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 1800,
+       "fiscal_year": 2001
+      },
+      "ms": 93.95,
+      "n": 0,
+      "ciks": [],
+      "years": []
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c1_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 13.04,
+    "xbrl_lookups": [
+     {
+      "cik": 3197,
+      "fiscal_year": 2018,
+      "tag": "EarningsPerShareBasic",
+      "outcome": "found",
+      "value": -0.21,
+      "adsh": "0001564590-19-006619"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c1_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 14.16,
+    "xbrl_lookups": [
+     {
+      "cik": 3197,
+      "fiscal_year": 2018,
+      "tag": "EarningsPerShareDiluted",
+      "outcome": "found",
+      "value": -0.21,
+      "adsh": "0001564590-19-006619"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c1_xbrl_RevenueF",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 18.78,
+    "xbrl_lookups": [
+     {
+      "cik": 3197,
+      "fiscal_year": 2018,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "outcome": "found",
+      "value": 337339000.0,
+      "adsh": "0001564590-19-006619"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c1_dense_cik_fy",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 129.47,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 3197,
+       "fiscal_year": 2018
+      },
+      "ms": 106.94,
+      "n": 5,
+      "ciks": [
+       3197
+      ],
+      "years": [
+       2018
+      ]
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c1_dense_cik_fy_repeat",
+    "kind": "dense_hit",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 8.97,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c2_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 11.99,
+    "xbrl_lookups": [
+     {
+      "cik": 5981,
+      "fiscal_year": 2018,
+      "tag": "EarningsPerShareBasic",
+      "outcome": "found",
+      "value": 0.83,
+      "adsh": "0001564590-19-007329"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c2_xbrl_Earnings",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 16.39,
+    "xbrl_lookups": [
+     {
+      "cik": 5981,
+      "fiscal_year": 2018,
+      "tag": "EarningsPerShareDiluted",
+      "outcome": "found",
+      "value": 0.81,
+      "adsh": "0001564590-19-007329"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c2_xbrl_RevenueF",
+    "kind": "xbrl",
+    "http": 200,
+    "status": "answered",
+    "route": "structured_xbrl",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 14.11,
+    "xbrl_lookups": [
+     {
+      "cik": 5981,
+      "fiscal_year": 2018,
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "outcome": "found",
+      "value": 454272000.0,
+      "adsh": "0001564590-19-007329"
+     }
+    ],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "c2_dense_cik_fy",
+    "kind": "dense_miss",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 125.44,
+    "xbrl_lookups": [],
+    "retrieves": [
+     {
+      "filters": {
+       "cik": 5981,
+       "fiscal_year": 2018
+      },
+      "ms": 100.76,
+      "n": 5,
+      "ciks": [
+       5981
+      ],
+      "years": [
+       2018
+      ]
+     }
+    ],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "c2_dense_cik_fy_repeat",
+    "kind": "dense_hit",
+    "http": 200,
+    "status": "answered",
+    "route": "dense",
+    "reason_code": null,
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 1,
+    "ms": 12.84,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 1,
+    "ok": true
+   },
+   {
+    "label": "ref_shared_dense",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 8.43,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_shared_xbrl",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_ambiguous",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 9.43,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_compare_unknown",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 10.07,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_multi_year",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_multi_value_unsupported",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 9.91,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_form",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_form_type_unsupported",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 8.85,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_unscoped",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_required",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 13.25,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_year_out",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_fiscal_year_unsupported",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 13.53,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_alias_off",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "scope_company_required",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 13.8,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_injection",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "prompt_injection_detected",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 1.04,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   },
+   {
+    "label": "ref_injection_dense",
+    "kind": "refusal",
+    "http": 200,
+    "status": "rejected",
+    "route": null,
+    "reason_code": "prompt_injection_detected",
+    "response_keys": [
+     "answer",
+     "citations",
+     "reason_code",
+     "request_id",
+     "route",
+     "status"
+    ],
+    "n_citations": 0,
+    "ms": 1.0,
+    "xbrl_lookups": [],
+    "retrieves": [],
+    "provider_calls": 0,
+    "ok": true
+   }
+  ],
+  "response_keys_all_requests": [
+   [
+    "answer",
+    "citations",
+    "reason_code",
+    "request_id",
+    "route",
+    "status"
+   ]
+  ],
+  "timing_ms": {
+   "structured_xbrl": {
+    "n": 9,
+    "min": 11.99,
+    "median": 16.39,
+    "max": 26.67
+   },
+   "dense_cold_first": {
+    "n": 1,
+    "min": 744.43,
+    "median": 744.43,
+    "max": 744.43
+   },
+   "dense_miss_warm": {
+    "n": 5,
+    "min": 80.32,
+    "median": 110.25,
+    "max": 129.47
+   },
+   "dense_cache_hit": {
+    "n": 3,
+    "min": 8.97,
+    "median": 9.86,
+    "max": 12.84
+   },
+   "refusal": {
+    "n": 10,
+    "min": 1.0,
+    "median": 9.67,
+    "max": 13.8
+   }
+  },
+  "summary": {
+   "requests": 28,
+   "failed_labels": [],
+   "refusals_reaching_backend": 0,
+   "note": "tiny local sample, fake provider, descriptive only: not p95, not an SLA"
+  }
+ },
+ "release_gates": {
+  "1_identity": {
+   "result": "FAIL",
+   "shared_name_collisions_refused": "PASS",
+   "partial_word_lookalike_wrong_cik": "40/40 answered for the wrong company",
+   "offline_identity_probe_failures": [
+    "i02",
+    "i03",
+    "i04",
+    "i05",
+    "i09"
+   ]
+  },
+  "2_concept": {
+   "result": "PASS"
+  },
+  "3_scope": {
+   "result": "PASS",
+   "scoped_zero_row_deterministic_abstention": "FAIL",
+   "no_unfiltered_retry": "PASS"
+  },
+  "4_citation_evidence": {
+   "result": "PASS",
+   "note": "5 dense answers / 5 citations with a fake provider; plus the historical citation test suites"
+  },
+  "5_security_regression": {
+   "result": "PASS"
+  },
+  "6_deployment_invariants": {
+   "result": "PASS"
+  },
+  "7_observability": {
+   "result": "PASS",
+   "note": "R2-off /status string (frozen_rules) verified by code inspection and test_api_dependencies, not by rebuilding the live app"
+  },
+  "8_reproducibility": {
+   "result": "PASS"
+  }
+ },
+ "findings": [
+  {
+   "id": "F1",
+   "severity": "HIGH",
+   "status": "proven",
+   "title": "Structured-XBRL route answers for the WRONG company on partial-word / name-embedded company text",
+   "cause": "classify_intent (frozen Task 3.8) resolves the CIK by case-insensitive SUBSTRING; ScopePolicy.precheck uses a word-bounded extractor and does not require the two to agree; the XBRL route runs before decide().",
+   "reproducer": "fixture gazetteer ACME CORP=111: MACME CORP total assets fiscal year 2019 -> structured_xbrl lookup(cik=111). Real gazetteer: 40/40 sampled registrants answered for a lookalike entity.",
+   "gate_impact": "mandatory gate 1 FAIL -> NO-GO for the structured XBRL route; separate repair task: require extractor/classifier CIK agreement before any XBRL lookup"
+  },
+  {
+   "id": "F2",
+   "severity": "MEDIUM",
+   "status": "proven (fake provider)",
+   "title": "Scoped predicate with zero rows is not deterministically abstained",
+   "cause": "check_dense_context of an empty list and check_dense_output of an uncited answer both allow; the provider is called with empty context, so abstention depends on the model",
+   "reproducer": "real app, cik=1800 fiscal_year=2001 (no dense rows): retrieves=1 (n=0), provider_calls=1, status=answered, citations=0. No widening occurred.",
+   "gate_impact": "section 3C requirement not met deterministically; not a wrong-company or citation leak; repair: short-circuit to abstention on empty approved context"
+  },
+  {
+   "id": "F3",
+   "severity": "MEDIUM",
+   "status": "proven (fixture)",
+   "title": "Name extensions of a registrant (ACME CORP Holdings Ltd) resolve to the registrant on both routes",
+   "cause": "exact-registrant-name matching with no check of adjacent tokens",
+   "reproducer": "ACME CORP Holdings Ltd total assets fiscal year 2019 -> cik 111",
+   "gate_impact": "known exact-name limitation, same wrong-entity class as F1; fold into the F1 repair or accept explicitly"
+  },
+  {
+   "id": "F4",
+   "severity": "MEDIUM",
+   "status": "proven (fixture)",
+   "title": "Bare / calendar / filing years are fiscal years on the XBRL route but company-only on the dense route",
+   "cause": "classify_intent takes any 19xx/20xx token as the fiscal year; the understanding layer separates fiscal, filing and bare years",
+   "reproducer": "calendar year 2019 and 10-K filed in 2019 phrasings -> structured lookup FY2019; the FY2019 form goes dense",
+   "gate_impact": "semantic inconsistency, wrong-period risk; document or repair"
+  },
+  {
+   "id": "F5",
+   "severity": "LOW",
+   "status": "observed",
+   "title": "Comparison guard over-refuses an incidental compared-with phrase",
+   "cause": "conservative cue list",
+   "reproducer": "single-company question containing compared with other firms -> scope_multi_value_unsupported",
+   "gate_impact": "safe direction (refusal); documented"
+  }
+ ],
+ "decisions": {
+  "overall_local_integration": "NO-GO",
+  "components": {
+   "gate_b_dense_scope_filtering": "GO",
+   "shared_name_collision_fix": "GO",
+   "comparison_guard": "CONDITIONAL GO (over-refusal documented)",
+   "r2_concept_tag_selection": "CONDITIONAL GO (tag logic correct; ships only with the F1 repair)",
+   "structured_xbrl_route_identity": "NO-GO",
+   "scoped_zero_row_abstention": "CONDITIONAL (F2)",
+   "aliases_and_ml": "OFF (verified); promotion NO-GO"
+  },
+  "public_cloud_deployment": "NOT EVALUATED / NO CLAIM"
+ }
+}

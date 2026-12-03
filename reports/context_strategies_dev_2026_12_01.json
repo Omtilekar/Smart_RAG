@@ -1,0 +1,3457 @@
+{
+  "classification": "EXPOSED DEV, synthetic boundary probes and silver narrative labels; not independent",
+  "source_registry_sha256": "3811b99d3411abe77c4765fc33e8fca8eb96b379b64ae393b3d6e33773541e82",
+  "synthetic_dataset_sha256": "8eea09833bd11895a532e22c67a84a7912aea0f1b3d7434721747b1135fbb0c8",
+  "synthetic_summary": {
+    "bm25": {
+      "word_rank": 0,
+      "context_half_rank": 2,
+      "context_full_rank": 0
+    },
+    "bm25_neighbors": {
+      "word_rank": 3,
+      "context_half_rank": 3,
+      "context_full_rank": 3
+    },
+    "bm25_overlap": {
+      "word_rank": 12,
+      "context_half_rank": 12,
+      "context_full_rank": 12
+    },
+    "dense": {
+      "word_rank": 0,
+      "context_half_rank": 3,
+      "context_full_rank": 0
+    },
+    "dense_neighbors": {
+      "word_rank": 4,
+      "context_half_rank": 5,
+      "context_full_rank": 4
+    },
+    "dense_overlap": {
+      "word_rank": 5,
+      "context_half_rank": 5,
+      "context_full_rank": 5
+    }
+  },
+  "narrative_summary": {
+    "baseline": {
+      "n": 50,
+      "recall_at_5": 0.9,
+      "recall_at_10": 0.96,
+      "full_coverage_at_10": 48,
+      "mrr_at_10": 0.7321666666666666,
+      "mean_unique_source_chars": 12928.02,
+      "mean_returned_chunks": 10.0
+    },
+    "neighbors": {
+      "n": 50,
+      "recall_at_5": 0.92,
+      "recall_at_10": 0.96,
+      "full_coverage_at_10": 48,
+      "mrr_at_10": 0.7505,
+      "mean_unique_source_chars": 33365.34,
+      "mean_returned_chunks": 25.56
+    },
+    "overlap": {
+      "n": 50,
+      "recall_at_5": 0.88,
+      "recall_at_10": 0.96,
+      "full_coverage_at_10": 48,
+      "mrr_at_10": 0.7445555555555556,
+      "mean_unique_source_chars": 12662.64,
+      "mean_returned_chunks": 10.0
+    }
+  },
+  "synthetic_results": [
+    {
+      "id": "split-word-001",
+      "word": "unscheduled",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 4,
+          "context_half_rank": 4,
+          "context_full_rank": 4
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 12856,
+          "unique_source_chars": 12856,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 29,
+          "total_window_chars": 37252,
+          "unique_source_chars": 37252,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 12851,
+          "unique_source_chars": 12658,
+          "repeated_window_chars": 193
+        }
+      }
+    },
+    {
+      "id": "split-word-002",
+      "word": "obligated",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 3,
+          "context_half_rank": 3,
+          "context_full_rank": 4
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": 9,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": 9,
+          "context_half_rank": 9,
+          "context_full_rank": 9
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13540,
+          "unique_source_chars": 13540,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 28,
+          "total_window_chars": 38419,
+          "unique_source_chars": 38419,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13520,
+          "unique_source_chars": 13361,
+          "repeated_window_chars": 159
+        }
+      }
+    },
+    {
+      "id": "split-word-003",
+      "word": "malware",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": 8,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": 3,
+          "context_half_rank": 3,
+          "context_full_rank": 3
+        },
+        "dense_overlap": {
+          "word_rank": 3,
+          "context_half_rank": 3,
+          "context_full_rank": 3
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13868,
+          "unique_source_chars": 13868,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 29,
+          "total_window_chars": 39427,
+          "unique_source_chars": 39427,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 14131,
+          "unique_source_chars": 13943,
+          "repeated_window_chars": 188
+        }
+      }
+    },
+    {
+      "id": "split-word-004",
+      "word": "custodied",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": 2
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": 6,
+          "context_half_rank": 6,
+          "context_full_rank": 6
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 12445,
+          "unique_source_chars": 12445,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 26,
+          "total_window_chars": 32739,
+          "unique_source_chars": 32739,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 12877,
+          "unique_source_chars": 12584,
+          "repeated_window_chars": 293
+        }
+      }
+    },
+    {
+      "id": "split-word-005",
+      "word": "phishing",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": 10,
+          "context_half_rank": 10,
+          "context_full_rank": 10
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 14252,
+          "unique_source_chars": 14252,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 28,
+          "total_window_chars": 39681,
+          "unique_source_chars": 39681,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 14176,
+          "unique_source_chars": 14176,
+          "repeated_window_chars": 0
+        }
+      }
+    },
+    {
+      "id": "split-word-006",
+      "word": "allotment",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": 5,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": 5,
+          "context_half_rank": 5,
+          "context_full_rank": 5
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13312,
+          "unique_source_chars": 13312,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 25,
+          "total_window_chars": 33488,
+          "unique_source_chars": 33488,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13421,
+          "unique_source_chars": 12747,
+          "repeated_window_chars": 674
+        }
+      }
+    },
+    {
+      "id": "split-word-007",
+      "word": "deferrals",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13574,
+          "unique_source_chars": 13574,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 29,
+          "total_window_chars": 39359,
+          "unique_source_chars": 39359,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13160,
+          "unique_source_chars": 12854,
+          "repeated_window_chars": 306
+        }
+      }
+    },
+    {
+      "id": "split-word-008",
+      "word": "restructure",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 2
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 12886,
+          "unique_source_chars": 12886,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 24,
+          "total_window_chars": 29774,
+          "unique_source_chars": 29774,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13062,
+          "unique_source_chars": 12544,
+          "repeated_window_chars": 518
+        }
+      }
+    },
+    {
+      "id": "split-word-009",
+      "word": "accrual",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 3,
+          "context_half_rank": 3,
+          "context_full_rank": 3
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13474,
+          "unique_source_chars": 13474,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 27,
+          "total_window_chars": 36800,
+          "unique_source_chars": 36800,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13618,
+          "unique_source_chars": 13618,
+          "repeated_window_chars": 0
+        }
+      }
+    },
+    {
+      "id": "split-word-010",
+      "word": "rollermill",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 2
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": 4,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 2
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 13078,
+          "unique_source_chars": 13078,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 27,
+          "total_window_chars": 35025,
+          "unique_source_chars": 35025,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13045,
+          "unique_source_chars": 12406,
+          "repeated_window_chars": 639
+        }
+      }
+    },
+    {
+      "id": "split-word-011",
+      "word": "plywood",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": 8,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": 8,
+          "context_half_rank": 8,
+          "context_full_rank": 8
+        },
+        "bm25_overlap": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": 1
+        },
+        "dense_overlap": {
+          "word_rank": 3,
+          "context_half_rank": 3,
+          "context_full_rank": 3
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 14100,
+          "unique_source_chars": 14100,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 27,
+          "total_window_chars": 36364,
+          "unique_source_chars": 36364,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13975,
+          "unique_source_chars": 13608,
+          "repeated_window_chars": 367
+        }
+      }
+    },
+    {
+      "id": "split-word-012",
+      "word": "foreclosure",
+      "scores": {
+        "bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "bm25_overlap": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": 2
+        },
+        "dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_neighbors": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "dense_overlap": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      },
+      "context_possible": {
+        "baseline": false,
+        "overlap": true
+      },
+      "cost": {
+        "bm25": {
+          "returned_chunks": 10,
+          "total_window_chars": 12941,
+          "unique_source_chars": 12941,
+          "repeated_window_chars": 0
+        },
+        "bm25_neighbors": {
+          "returned_chunks": 29,
+          "total_window_chars": 38040,
+          "unique_source_chars": 38040,
+          "repeated_window_chars": 0
+        },
+        "bm25_overlap": {
+          "returned_chunks": 10,
+          "total_window_chars": 13098,
+          "unique_source_chars": 13098,
+          "repeated_window_chars": 0
+        }
+      }
+    }
+  ],
+  "narrative_results": [
+    {
+      "id": "cand-B-001",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12426,
+        "unique_source_chars": 12426,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 35544,
+        "unique_source_chars": 35544,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12264,
+        "unique_source_chars": 12140,
+        "repeated_window_chars": 124
+      },
+      "baseline_index_chunks": 454,
+      "overlap_index_chunks": 518
+    },
+    {
+      "id": "cand-B-002",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13957,
+        "unique_source_chars": 13957,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 36167,
+        "unique_source_chars": 36167,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 14230,
+        "unique_source_chars": 13790,
+        "repeated_window_chars": 440
+      },
+      "baseline_index_chunks": 270,
+      "overlap_index_chunks": 309
+    },
+    {
+      "id": "cand-B-003",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12725,
+        "unique_source_chars": 12725,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 19,
+        "total_window_chars": 24575,
+        "unique_source_chars": 24575,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12698,
+        "unique_source_chars": 11966,
+        "repeated_window_chars": 732
+      },
+      "baseline_index_chunks": 123,
+      "overlap_index_chunks": 140
+    },
+    {
+      "id": "cand-B-004",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12888,
+        "unique_source_chars": 12888,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 23,
+        "total_window_chars": 30160,
+        "unique_source_chars": 30160,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13026,
+        "unique_source_chars": 12592,
+        "repeated_window_chars": 434
+      },
+      "baseline_index_chunks": 192,
+      "overlap_index_chunks": 219
+    },
+    {
+      "id": "cand-B-005",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13975,
+        "unique_source_chars": 13975,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 21,
+        "total_window_chars": 28934,
+        "unique_source_chars": 28934,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13587,
+        "unique_source_chars": 12922,
+        "repeated_window_chars": 665
+      },
+      "baseline_index_chunks": 158,
+      "overlap_index_chunks": 180
+    },
+    {
+      "id": "cand-B-006",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12953,
+        "unique_source_chars": 12953,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 33822,
+        "unique_source_chars": 33822,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12824,
+        "unique_source_chars": 12824,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 324,
+      "overlap_index_chunks": 370
+    },
+    {
+      "id": "cand-B-007",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12738,
+        "unique_source_chars": 12738,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 30603,
+        "unique_source_chars": 30603,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12671,
+        "unique_source_chars": 12363,
+        "repeated_window_chars": 308
+      },
+      "baseline_index_chunks": 285,
+      "overlap_index_chunks": 326
+    },
+    {
+      "id": "cand-B-008",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 14700,
+        "unique_source_chars": 14700,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 41316,
+        "unique_source_chars": 41316,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 14751,
+        "unique_source_chars": 14382,
+        "repeated_window_chars": 369
+      },
+      "baseline_index_chunks": 277,
+      "overlap_index_chunks": 317
+    },
+    {
+      "id": "cand-B-009",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13972,
+        "unique_source_chars": 13972,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 29,
+        "total_window_chars": 40682,
+        "unique_source_chars": 40682,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 14172,
+        "unique_source_chars": 14172,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 232,
+      "overlap_index_chunks": 265
+    },
+    {
+      "id": "cand-B-010",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13297,
+        "unique_source_chars": 13297,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 22,
+        "total_window_chars": 28212,
+        "unique_source_chars": 28212,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13662,
+        "unique_source_chars": 13475,
+        "repeated_window_chars": 187
+      },
+      "baseline_index_chunks": 133,
+      "overlap_index_chunks": 152
+    },
+    {
+      "id": "cand-B-011",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12515,
+        "unique_source_chars": 12515,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 21,
+        "total_window_chars": 26866,
+        "unique_source_chars": 26866,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12190,
+        "unique_source_chars": 11658,
+        "repeated_window_chars": 532
+      },
+      "baseline_index_chunks": 205,
+      "overlap_index_chunks": 234
+    },
+    {
+      "id": "cand-B-012",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12780,
+        "unique_source_chars": 12780,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 22,
+        "total_window_chars": 27687,
+        "unique_source_chars": 27687,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12901,
+        "unique_source_chars": 12009,
+        "repeated_window_chars": 892
+      },
+      "baseline_index_chunks": 328,
+      "overlap_index_chunks": 374
+    },
+    {
+      "id": "cand-B-013",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12428,
+        "unique_source_chars": 12428,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 22,
+        "total_window_chars": 28475,
+        "unique_source_chars": 28475,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12705,
+        "unique_source_chars": 12258,
+        "repeated_window_chars": 447
+      },
+      "baseline_index_chunks": 198,
+      "overlap_index_chunks": 226
+    },
+    {
+      "id": "cand-B-014",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12867,
+        "unique_source_chars": 12867,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 33678,
+        "unique_source_chars": 33678,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12775,
+        "unique_source_chars": 12615,
+        "repeated_window_chars": 160
+      },
+      "baseline_index_chunks": 223,
+      "overlap_index_chunks": 254
+    },
+    {
+      "id": "cand-B-015",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12537,
+        "unique_source_chars": 12537,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 19,
+        "total_window_chars": 24211,
+        "unique_source_chars": 24211,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12791,
+        "unique_source_chars": 12159,
+        "repeated_window_chars": 632
+      },
+      "baseline_index_chunks": 95,
+      "overlap_index_chunks": 108
+    },
+    {
+      "id": "cand-B-016",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          8
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.125
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13384,
+        "unique_source_chars": 13384,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 22,
+        "total_window_chars": 28834,
+        "unique_source_chars": 28834,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13557,
+        "unique_source_chars": 13182,
+        "repeated_window_chars": 375
+      },
+      "baseline_index_chunks": 356,
+      "overlap_index_chunks": 407
+    },
+    {
+      "id": "cand-B-017",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12471,
+        "unique_source_chars": 12471,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 27,
+        "total_window_chars": 35212,
+        "unique_source_chars": 35212,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12203,
+        "unique_source_chars": 12086,
+        "repeated_window_chars": 117
+      },
+      "baseline_index_chunks": 183,
+      "overlap_index_chunks": 209
+    },
+    {
+      "id": "cand-B-018",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          8
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.125
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12666,
+        "unique_source_chars": 12666,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 27,
+        "total_window_chars": 35073,
+        "unique_source_chars": 35073,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12529,
+        "unique_source_chars": 12300,
+        "repeated_window_chars": 229
+      },
+      "baseline_index_chunks": 173,
+      "overlap_index_chunks": 197
+    },
+    {
+      "id": "cand-B-019",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12603,
+        "unique_source_chars": 12603,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 36256,
+        "unique_source_chars": 36256,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12633,
+        "unique_source_chars": 12503,
+        "repeated_window_chars": 130
+      },
+      "baseline_index_chunks": 216,
+      "overlap_index_chunks": 247
+    },
+    {
+      "id": "cand-B-020",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13199,
+        "unique_source_chars": 13199,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 29,
+        "total_window_chars": 38027,
+        "unique_source_chars": 38027,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12971,
+        "unique_source_chars": 12818,
+        "repeated_window_chars": 153
+      },
+      "baseline_index_chunks": 367,
+      "overlap_index_chunks": 420
+    },
+    {
+      "id": "cand-B-021",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13178,
+        "unique_source_chars": 13178,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 37903,
+        "unique_source_chars": 37903,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13264,
+        "unique_source_chars": 12871,
+        "repeated_window_chars": 393
+      },
+      "baseline_index_chunks": 205,
+      "overlap_index_chunks": 234
+    },
+    {
+      "id": "cand-B-022",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12805,
+        "unique_source_chars": 12805,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 30798,
+        "unique_source_chars": 30798,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12635,
+        "unique_source_chars": 12147,
+        "repeated_window_chars": 488
+      },
+      "baseline_index_chunks": 415,
+      "overlap_index_chunks": 474
+    },
+    {
+      "id": "cand-B-023",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12622,
+        "unique_source_chars": 12622,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 23,
+        "total_window_chars": 29763,
+        "unique_source_chars": 29763,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12697,
+        "unique_source_chars": 12386,
+        "repeated_window_chars": 311
+      },
+      "baseline_index_chunks": 209,
+      "overlap_index_chunks": 239
+    },
+    {
+      "id": "cand-B-024",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13391,
+        "unique_source_chars": 13391,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 30,
+        "total_window_chars": 38914,
+        "unique_source_chars": 38914,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13235,
+        "unique_source_chars": 13235,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 313,
+      "overlap_index_chunks": 358
+    },
+    {
+      "id": "cand-B-025",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12955,
+        "unique_source_chars": 12955,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 35751,
+        "unique_source_chars": 35751,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13097,
+        "unique_source_chars": 12769,
+        "repeated_window_chars": 328
+      },
+      "baseline_index_chunks": 292,
+      "overlap_index_chunks": 334
+    },
+    {
+      "id": "cand-B-026",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13062,
+        "unique_source_chars": 13062,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 31353,
+        "unique_source_chars": 31353,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12611,
+        "unique_source_chars": 12174,
+        "repeated_window_chars": 437
+      },
+      "baseline_index_chunks": 188,
+      "overlap_index_chunks": 215
+    },
+    {
+      "id": "cand-B-027",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 11772,
+        "unique_source_chars": 11772,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 30583,
+        "unique_source_chars": 30583,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 11689,
+        "unique_source_chars": 11362,
+        "repeated_window_chars": 327
+      },
+      "baseline_index_chunks": 167,
+      "overlap_index_chunks": 190
+    },
+    {
+      "id": "cand-B-028",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12410,
+        "unique_source_chars": 12410,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 25,
+        "total_window_chars": 31791,
+        "unique_source_chars": 31791,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12483,
+        "unique_source_chars": 12100,
+        "repeated_window_chars": 383
+      },
+      "baseline_index_chunks": 200,
+      "overlap_index_chunks": 229
+    },
+    {
+      "id": "cand-B-029",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12506,
+        "unique_source_chars": 12506,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 32354,
+        "unique_source_chars": 32354,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12957,
+        "unique_source_chars": 12820,
+        "repeated_window_chars": 137
+      },
+      "baseline_index_chunks": 332,
+      "overlap_index_chunks": 380
+    },
+    {
+      "id": "cand-B-030",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13268,
+        "unique_source_chars": 13268,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 23,
+        "total_window_chars": 30804,
+        "unique_source_chars": 30804,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13515,
+        "unique_source_chars": 13211,
+        "repeated_window_chars": 304
+      },
+      "baseline_index_chunks": 181,
+      "overlap_index_chunks": 207
+    },
+    {
+      "id": "cand-B-031",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13287,
+        "unique_source_chars": 13287,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 32300,
+        "unique_source_chars": 32300,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13110,
+        "unique_source_chars": 12963,
+        "repeated_window_chars": 147
+      },
+      "baseline_index_chunks": 365,
+      "overlap_index_chunks": 417
+    },
+    {
+      "id": "cand-B-032",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12365,
+        "unique_source_chars": 12365,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 32935,
+        "unique_source_chars": 32935,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12820,
+        "unique_source_chars": 12508,
+        "repeated_window_chars": 312
+      },
+      "baseline_index_chunks": 217,
+      "overlap_index_chunks": 248
+    },
+    {
+      "id": "cand-B-033",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13040,
+        "unique_source_chars": 13040,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 30,
+        "total_window_chars": 39487,
+        "unique_source_chars": 39487,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13423,
+        "unique_source_chars": 13252,
+        "repeated_window_chars": 171
+      },
+      "baseline_index_chunks": 268,
+      "overlap_index_chunks": 306
+    },
+    {
+      "id": "cand-B-034",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13123,
+        "unique_source_chars": 13123,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 27,
+        "total_window_chars": 35424,
+        "unique_source_chars": 35424,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12796,
+        "unique_source_chars": 12487,
+        "repeated_window_chars": 309
+      },
+      "baseline_index_chunks": 163,
+      "overlap_index_chunks": 186
+    },
+    {
+      "id": "cand-B-035",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13282,
+        "unique_source_chars": 13282,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 25,
+        "total_window_chars": 33817,
+        "unique_source_chars": 33817,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13706,
+        "unique_source_chars": 13220,
+        "repeated_window_chars": 486
+      },
+      "baseline_index_chunks": 156,
+      "overlap_index_chunks": 178
+    },
+    {
+      "id": "cand-B-036",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12586,
+        "unique_source_chars": 12586,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 35799,
+        "unique_source_chars": 35799,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12897,
+        "unique_source_chars": 12586,
+        "repeated_window_chars": 311
+      },
+      "baseline_index_chunks": 344,
+      "overlap_index_chunks": 393
+    },
+    {
+      "id": "cand-B-037",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13648,
+        "unique_source_chars": 13648,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 37828,
+        "unique_source_chars": 37828,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13528,
+        "unique_source_chars": 13153,
+        "repeated_window_chars": 375
+      },
+      "baseline_index_chunks": 259,
+      "overlap_index_chunks": 295
+    },
+    {
+      "id": "cand-B-038",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13296,
+        "unique_source_chars": 13296,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 31255,
+        "unique_source_chars": 31255,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12894,
+        "unique_source_chars": 12099,
+        "repeated_window_chars": 795
+      },
+      "baseline_index_chunks": 53,
+      "overlap_index_chunks": 61
+    },
+    {
+      "id": "cand-B-039",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13156,
+        "unique_source_chars": 13156,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 27,
+        "total_window_chars": 35512,
+        "unique_source_chars": 35512,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13374,
+        "unique_source_chars": 13009,
+        "repeated_window_chars": 365
+      },
+      "baseline_index_chunks": 306,
+      "overlap_index_chunks": 349
+    },
+    {
+      "id": "cand-B-040",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12747,
+        "unique_source_chars": 12747,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 30,
+        "total_window_chars": 38679,
+        "unique_source_chars": 38679,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13153,
+        "unique_source_chars": 13153,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 469,
+      "overlap_index_chunks": 536
+    },
+    {
+      "id": "cand-B-041",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12784,
+        "unique_source_chars": 12784,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 22,
+        "total_window_chars": 28661,
+        "unique_source_chars": 28661,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12899,
+        "unique_source_chars": 12212,
+        "repeated_window_chars": 687
+      },
+      "baseline_index_chunks": 163,
+      "overlap_index_chunks": 186
+    },
+    {
+      "id": "cand-B-042",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12891,
+        "unique_source_chars": 12891,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 25,
+        "total_window_chars": 32841,
+        "unique_source_chars": 32841,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13173,
+        "unique_source_chars": 13059,
+        "repeated_window_chars": 114
+      },
+      "baseline_index_chunks": 218,
+      "overlap_index_chunks": 249
+    },
+    {
+      "id": "cand-B-043",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          9
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.1111111111111111
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12559,
+        "unique_source_chars": 12559,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 30,
+        "total_window_chars": 38547,
+        "unique_source_chars": 38547,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12411,
+        "unique_source_chars": 12114,
+        "repeated_window_chars": 297
+      },
+      "baseline_index_chunks": 286,
+      "overlap_index_chunks": 326
+    },
+    {
+      "id": "cand-B-044",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12896,
+        "unique_source_chars": 12896,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 25,
+        "total_window_chars": 32929,
+        "unique_source_chars": 32929,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13184,
+        "unique_source_chars": 13016,
+        "repeated_window_chars": 168
+      },
+      "baseline_index_chunks": 225,
+      "overlap_index_chunks": 257
+    },
+    {
+      "id": "cand-B-045",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 11732,
+        "unique_source_chars": 11732,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 24,
+        "total_window_chars": 28870,
+        "unique_source_chars": 28870,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12184,
+        "unique_source_chars": 11689,
+        "repeated_window_chars": 495
+      },
+      "baseline_index_chunks": 205,
+      "overlap_index_chunks": 234
+    },
+    {
+      "id": "cand-B-046",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12840,
+        "unique_source_chars": 12840,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 37258,
+        "unique_source_chars": 37258,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12941,
+        "unique_source_chars": 12484,
+        "repeated_window_chars": 457
+      },
+      "baseline_index_chunks": 142,
+      "overlap_index_chunks": 162
+    },
+    {
+      "id": "cand-B-047",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13259,
+        "unique_source_chars": 13259,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 27,
+        "total_window_chars": 35793,
+        "unique_source_chars": 35793,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12916,
+        "unique_source_chars": 12583,
+        "repeated_window_chars": 333
+      },
+      "baseline_index_chunks": 215,
+      "overlap_index_chunks": 245
+    },
+    {
+      "id": "cand-B-048",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          8
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.125
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          8
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.125
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12360,
+        "unique_source_chars": 12360,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 26,
+        "total_window_chars": 32840,
+        "unique_source_chars": 32840,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12768,
+        "unique_source_chars": 12043,
+        "repeated_window_chars": 725
+      },
+      "baseline_index_chunks": 155,
+      "overlap_index_chunks": 177
+    },
+    {
+      "id": "cand-B-049",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13113,
+        "unique_source_chars": 13113,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 37297,
+        "unique_source_chars": 37297,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 13467,
+        "unique_source_chars": 13467,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 148,
+      "overlap_index_chunks": 169
+    },
+    {
+      "id": "cand-B-050",
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "neighbors": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "overlap": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12387,
+        "unique_source_chars": 12387,
+        "repeated_window_chars": 0
+      },
+      "neighbors_cost": {
+        "returned_chunks": 28,
+        "total_window_chars": 35847,
+        "unique_source_chars": 35847,
+        "repeated_window_chars": 0
+      },
+      "overlap_cost": {
+        "returned_chunks": 10,
+        "total_window_chars": 12746,
+        "unique_source_chars": 12746,
+        "repeated_window_chars": 0
+      },
+      "baseline_index_chunks": 133,
+      "overlap_index_chunks": 152
+    }
+  ],
+  "index_chunks_baseline": 11784,
+  "index_chunks_overlap": 13458,
+  "production_store_metadata_unchanged": true,
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "elapsed_seconds": 751.4529999999795,
+  "limitations": [
+    "synthetic questions use unique boundary words by construction; results are not unbiased accuracy",
+    "context windows are mechanical; 50 narrative labels are automated silver and development-exposed",
+    "neighbor expansion modeled by source offsets; not implemented or tested in live output guard or generation",
+    "context size is source character coverage, not model tokens, real prompt size or latency",
+    "overlap combines 32 BGE-token overlap with word-safe edges; effects not separately attributable",
+    "Qwen dense full overlap only tested on 12 synthetic questions",
+    "baseline stored vectors BF16-compute vs fresh float32 overlap vectors",
+    "index supplied exact CIK/year scope; no company selection or end-to-end answer",
+    "metadata inventory is not a full-byte hash"
+  ]
+}

@@ -1,0 +1,1 @@
+question_id,question_revision,annotator_id,span_no,evidence_group_id,cik,document_id,document_text_sha256,offset_basis,char_start,char_end,quote,quote_sha256,quote_length,span_unique_in_document,section_label,claim_tested,chunk_uid,xbrl_fact_ref

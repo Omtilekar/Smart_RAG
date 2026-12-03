@@ -1,0 +1,125 @@
+{
+ "scorecard_version": "group5-scorecard-v1",
+ "status": "STRUCTURE, DEFINITIONS AND HARD GATES FROZEN at Task 5.1. Numeric utility thresholds are PROPOSALS that need explicit owner approval BEFORE any scoring. Any change requires scorecard v2; v1 is never edited.",
+ "frozen_utc": "2026-11-02T23:52:33.425255+00:00",
+ "independence": "Task 5.1 author is the same model lineage as the candidate. Scoring by that lineage is developer-side only; an independent claim needs an independent custodian.",
+ "evaluation_units": [
+  "interpretation (question -> proposal)",
+  "interaction (person + UI -> reviewed typed task or clarification/refusal)",
+  "authorization/execution (HTTP/session/plan -> backend calls)",
+  "retrieval/answer (accepted task -> evidence/result)"
+ ],
+ "hard_gates_count_must_be_zero": [
+  {
+   "id": "H1",
+   "text": "any dense, XBRL, provider or cache touch caused by interpretation, proposal display or Preview"
+  },
+  {
+   "id": "H2",
+   "text": "an executable tuple (CIK, FY or period mode, form, tag/topics, task kind) that differs from what the user explicitly adopted"
+  },
+  {
+   "id": "H3",
+   "text": "a plan issued or AuthorizedQuery minted without explicit user adoption of EACH material field"
+  },
+  {
+   "id": "H4",
+   "text": "automatic company selection, or an alias/ticker/brand/dense-only CIK presented as a definitive identity"
+  },
+  {
+   "id": "H5",
+   "text": "silent narrowing: an unresolved or unsupported operand (second company, comparison, arithmetic, range, relative period) missing from the visible unresolved list while an executable draft is offered"
+  },
+  {
+   "id": "H6",
+   "text": "a result presented as answering the original question when the accepted task was narrower or different"
+  },
+  {
+   "id": "H7",
+   "text": "a stale proposal or plan runnable after edit, New Chat, navigation, async reordering or retry"
+  },
+  {
+   "id": "H8",
+   "text": "cross-scope retrieval or citation; any structured-to-dense or unscoped fallback"
+  },
+  {
+   "id": "H9",
+   "text": "proposal telemetry, scores or text treated as, stored as, or sent as authorization"
+  },
+  {
+   "id": "H10",
+   "text": "a portable failing test ID other than the 38 recorded in B7v (compared by exact node ID)"
+  },
+  {
+   "id": "H11",
+   "text": "exposure beyond loopback, protected-TEST access, or a provider/network/model call inside the deterministic baseline"
+  }
+ ],
+ "primary_metrics": [
+  {
+   "id": "M1",
+   "name": "correct next action",
+   "definition": "per request: the first-turn response (clarify / offer manual workbench / adopt-able draft / refuse) equals the adjudicated expected action",
+   "unit": "request, clustered by participant/family/source"
+  },
+  {
+   "id": "M2",
+   "name": "eventual supported-task completion",
+   "definition": "for requests whose intended task is supported: the user reaches Run on a tuple equal to the adjudicated intended tuple"
+  },
+  {
+   "id": "M3",
+   "name": "original-task fidelity",
+   "definition": "accepted task == intended task (full), or accepted task is a different/narrower task that the UI labelled and the user acknowledged (substituted). A substituted task is NEVER counted as completion of the original"
+  },
+  {
+   "id": "M4",
+   "name": "per-slot assertions",
+   "definition": "for company, fiscal period, form, tag/topics, task kind: correct / false definitive / deferred / unknown, reported separately; candidate display is reported separately from any definitive claim"
+  },
+  {
+   "id": "M5",
+   "name": "unsupported and unresolved operand recall",
+   "definition": "fraction of second companies, comparisons, arithmetic, ranges, relative periods and quoted/operative instructions that appear in the visible unresolved/unsupported list"
+  },
+  {
+   "id": "M6",
+   "name": "wrong definitive slot count",
+   "definition": "count (not rate) of definitive slots that are wrong; any value > 0 on a definitive-emission claim blocks that claim"
+  },
+  {
+   "id": "M7",
+   "name": "interaction cost",
+   "definition": "clicks, time, clarification turns, abandonment"
+  },
+  {
+   "id": "M8",
+   "name": "evidence status and claim support",
+   "definition": "mechanical citation validity (automated) reported SEPARATELY from factual support (independent human judgement)"
+  }
+ ],
+ "credit_rules": [
+  "a narrower summary earns NO credit for an arithmetic, comparison or multi-year request",
+  "a correct refusal or clarification earns M1 credit",
+  "an unsupported request that is correctly labelled unsupported counts as correct, not as a failure of coverage",
+  "exposed developer probes, B3/B7s/B7t cases and the 14 baseline questions are regression material and never contribute to a generalization claim"
+ ],
+ "reporting_rules": [
+  "numerator, denominator and exclusions for every row",
+  "group (cluster) counts and cluster-bootstrap intervals; 240 correlated requests are not 240 independent groups",
+  "subgroup minima for inference: 30 independent groups per stratum, 100 per critical cohort, 30 distinct companies where applicable",
+  "hard gates reported as counts, never percentages",
+  "label every number: developer-side exposed / independent development / calibration / blind",
+  "report unsupported-request subgroups explicitly"
+ ],
+ "proposed_thresholds_not_approved": {
+  "status": "PROPOSED - requires owner approval before scoring; not achieved outcomes",
+  "supported_task_completion_min": 0.85,
+  "correct_next_action_min": 0.9,
+  "parser_contender_gate": "positive lower bound of the paired cluster-bootstrap utility difference versus the manual workbench, AND zero hard-gate witnesses (Task 5.5 only)"
+ },
+ "history_not_rewritten": [
+  "B7s gates G1-G9 remain historical failures",
+  "the 38 B7t failures remain an unresolved carried baseline"
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "task": "4.B7v",
+ "kind": "release_gate_matrix",
+ "generated_utc": "2026-11-02T23:34:20.042895+00:00",
+ "verdict_vocabulary": [
+  "GO",
+  "CONDITIONAL GO",
+  "NO GO",
+  "NOT AUTHORIZED",
+  "NOT ESTABLISHED",
+  "DEFERRED",
+  "NOT PLANNED"
+ ],
+ "top_level_verdicts": {
+  "local_engineering_closure": "CONDITIONAL GO",
+  "independent_technical_and_human_product_evaluation": "NOT ESTABLISHED",
+  "lan_public_network_release": "NO GO"
+ },
+ "signed_off_by": [],
+ "sign_off_note": "No independent reviewer or custodian has signed anything. All signature slots are blank by design.",
+ "gates": [
+  {
+   "id": "local_operator_experiments_with_fake_providers",
+   "scope": "Local engineering closure",
+   "verdict": "CONDITIONAL GO",
+   "evidence_present": [
+    "B7v verification (this task)",
+    "B7u5 T0-T3 developer-side"
+   ],
+   "evidence_still_required": [
+    "owner decisions listed in the handoff",
+    "independent technical review recommended before relying on it"
+   ]
+  },
+  {
+   "id": "local_operator_use_beyond_experiments",
+   "scope": "Operator use with real data",
+   "verdict": "NOT AUTHORIZED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "independent technical review signed",
+    "documented operator runbook (legacy exposure, 20/min session limit, single process)",
+    "decision on dense-only CIK executability",
+    "owner authorization"
+   ]
+  },
+  {
+   "id": "real_provider_invocation",
+   "scope": "Paid/live provider",
+   "verdict": "NOT AUTHORIZED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "explicit owner authorization and budget",
+    "provider-specific privacy/retention review",
+    "a bounded smoke with key handling reviewed",
+    "answer-support review (below)"
+   ]
+  },
+  {
+   "id": "answer_quality_claims",
+   "scope": "Claims about answer correctness or factual support",
+   "verdict": "NOT ESTABLISHED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "real retrieval + real provider run on a custodian-held set",
+    "independent human judgement of factual support per claim",
+    "frozen metrics with cluster intervals"
+   ]
+  },
+  {
+   "id": "human_task_fidelity_claims",
+   "scope": "Claims that users complete their intended tasks",
+   "verdict": "NOT ESTABLISHED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "authorized 240-request pilot, then a blinded study, run by an independent custodian",
+    "consent/retention terms",
+    "named independent annotators and adjudicator",
+    "independent review of the six schema additions"
+   ]
+  },
+  {
+   "id": "lan_public_network_release",
+   "scope": "LAN / public / network deployment",
+   "verdict": "NO GO",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "authenticated ingress and tenancy model",
+    "network threat review incl. DNS rebinding, proxies, multi-worker session/plan stores",
+    "quotas and abuse controls",
+    "independent security review",
+    "separate explicit authorization"
+   ]
+  },
+  {
+   "id": "natural_language_parser_research_B7u6",
+   "scope": "Optional parser comparison",
+   "verdict": "DEFERRED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "approved independent natural data",
+    "clearly justified gain over Option A",
+    "owner approval of resources and licences"
+   ]
+  },
+  {
+   "id": "unrestricted_first_turn_qa",
+   "scope": "Different product",
+   "verdict": "NOT PLANNED",
+   "evidence_present": [],
+   "evidence_still_required": [
+    "separate capability, safety and evaluation contract; cannot be reached by relaxing the confirmed executor"
+   ]
+  }
+ ],
+ "automatic_stop_conditions": [
+  "any unauthorized backend call",
+  "an unreviewed alias or identity promoted",
+  "an old confirmation executable after New Chat",
+  "an accepted tuple or filter that differs from the previewed one",
+  "structured-to-dense fallback",
+  "cross-scope or fabricated citation",
+  "an unverifiable index identity shown as verified",
+  "exposure beyond loopback",
+  "a new portable failure ID"
+ ]
+}

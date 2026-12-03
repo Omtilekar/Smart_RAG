@@ -49,7 +49,11 @@ DEFAULT_RETRIEVAL_CACHE_SCHEMA_VERSION = "v1"
 DEFAULT_PROMPT_CACHE_ENABLED = False
 DEFAULT_PROMPT_CACHE_PROVIDER_MODE = "auto"
 DEFAULT_PROMPT_CACHE_METRICS_ENABLED = True
+DEFAULT_SEMANTIC_PROMPT_CACHE_ENABLED = False
 _VALID_PROMPT_CACHE_PROVIDER_MODES = {"auto", "none", "automatic", "explicit_breakpoints"}
+# Task 5.1w - adopted by the pre-registered DEV comparison (reports/rag_quality_retrieval_ablation_5_1w/).
+DEFAULT_FILTERED_RANKING = "bm25_clean"
+_VALID_FILTERED_RANKINGS = {"dense", "bm25_clean"}
 
 # Task 4.A - which dense retriever the live API serves. "production" = the
 # frozen full-corpus Qwen3/LanceDB artifact (fail-closed: never falls back
@@ -92,7 +96,14 @@ class Settings:
     prompt_cache_enabled: bool = DEFAULT_PROMPT_CACHE_ENABLED
     prompt_cache_provider_mode: str = DEFAULT_PROMPT_CACHE_PROVIDER_MODE
     prompt_cache_metrics_enabled: bool = DEFAULT_PROMPT_CACHE_METRICS_ENABLED
+    semantic_prompt_cache_enabled: bool = DEFAULT_SEMANTIC_PROMPT_CACHE_ENABLED
     dense_retriever_mode: str = DEFAULT_DENSE_RETRIEVER_MODE
+    # Gate B: opt-in to the slow (~33 s) unscoped production scan. Default: refuse.
+    allow_unscoped_dense_search: bool = False
+    # B6: structured-XBRL concept matching (src.router.concepts, R2). False = frozen R0 rules only.
+    concept_matching_r2: bool = True
+    # 5.1w: ranking inside a CIK+fiscal-year filter ("bm25_clean" = src.retrieval.scoped_lexical; "dense" = rollback).
+    filtered_ranking: str = DEFAULT_FILTERED_RANKING
 
 
 def _require_choice(name: str, value: str, choices: set[str]) -> str:
@@ -190,11 +201,29 @@ def load_settings() -> Settings:
         "PROMPT_CACHE_METRICS_ENABLED", os.getenv("PROMPT_CACHE_METRICS_ENABLED", ""),
         default=DEFAULT_PROMPT_CACHE_METRICS_ENABLED,
     )
+    semantic_prompt_cache_enabled = _parse_bool(
+        "SEMANTIC_PROMPT_CACHE_ENABLED", os.getenv("SEMANTIC_PROMPT_CACHE_ENABLED", ""),
+        default=DEFAULT_SEMANTIC_PROMPT_CACHE_ENABLED,
+    )
 
     dense_retriever_mode = _require_choice(
         "DENSE_RETRIEVER_MODE",
         os.getenv("DENSE_RETRIEVER_MODE", "").strip().lower() or DEFAULT_DENSE_RETRIEVER_MODE,
         _VALID_DENSE_RETRIEVER_MODES,
+    )
+
+    allow_unscoped_dense_search = _parse_bool(
+        "ALLOW_UNSCOPED_DENSE_SEARCH", os.getenv("ALLOW_UNSCOPED_DENSE_SEARCH", ""), default=False,
+    )
+
+    concept_matching_r2 = _parse_bool(
+        "CONCEPT_MATCHING_R2", os.getenv("CONCEPT_MATCHING_R2", ""), default=True,
+    )
+
+    filtered_ranking = _require_choice(
+        "FILTERED_RANKING",
+        os.getenv("FILTERED_RANKING", "").strip().lower() or DEFAULT_FILTERED_RANKING,
+        _VALID_FILTERED_RANKINGS,
     )
 
     return Settings(
@@ -215,7 +244,11 @@ def load_settings() -> Settings:
         prompt_cache_enabled=prompt_cache_enabled,
         prompt_cache_provider_mode=prompt_cache_provider_mode,
         prompt_cache_metrics_enabled=prompt_cache_metrics_enabled,
+        semantic_prompt_cache_enabled=semantic_prompt_cache_enabled,
         dense_retriever_mode=dense_retriever_mode,
+        allow_unscoped_dense_search=allow_unscoped_dense_search,
+        concept_matching_r2=concept_matching_r2,
+        filtered_ranking=filtered_ranking,
     )
 
 

@@ -1,0 +1,706 @@
+git_status	class	bytes	path	reason
+ M	COMMIT	1911	.env.example	modified or deleted tracked file
+ M	COMMIT	701004	Progress.md	modified or deleted tracked file
+ M	COMMIT	14268	project_plan/PHASE4_PROMPT_CACHING.md	modified or deleted tracked file
+ D	COMMIT	0	project_plan/task_4.A_production_dense_retriever_integration.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/Pre-Phase-0 Repository Audit and Progress.md Update.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/data_download.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/data_validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/data_validation_2.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/phase_0_task_0.0 _git_safety_preflight.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.10_serving_feasibility_spike.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.11_phase_0_checkup.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.12_phase_0_git_checkpoint.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.1_python_environment.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.2_cuda_gpu_validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.3_repository_structure.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.4_dependency_management.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.5_configuration_system.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.6_logging.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.7_storage_abstraction.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.8_basic_automated_tests.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_0_Foundation/task_0.9_developer_commands.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/Phase 1 Task Verification — Independent Completion Audit.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.10_baseline_metric_runner.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.11_end_to_end_command.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.1_select_development_corpus.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.2_minimal_document_normalization.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.3_minimal_fixed_window_chunker.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.4_baseline_embedding_pipeline.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.5_vector_only_index.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.6_baseline_retriever.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.7_minimal_generation_layer.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.7a_correct_citation_format_compliance.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.8_citation_integrity_smoke.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_1_make_it_work_end_to_end/task_1.9_200_question_smoke_evaluation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.1 — XBRL Truth Contract.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.2 — Freeze Supported Tag Registry.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.3 — Build the Full Evaluation Dataset.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.4 — DEV-TEST Split.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.5 — Evaluation Schema.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.6 — Metric Unit Tests.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.7 — MS MARCO Harness Validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.8 — Primary Document Parsing + Inline-XBRL Evidence Alignment.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/Task 2.9 — Freeze Chunk Metadata Schema.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/task_2.10_config_hashing_and_artifact_versioning.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/task_2.11_evaluation_run_logging.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/task_2.12_independent_benchmark_validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/task_2.13_cross_model_agreement_study.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_2/task_2.13_phase2_exit_resolution.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.1_capture_trusted_baseline.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.2_chunking_ablation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.3_embedding_model_benchmark.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.4_lancedb_bm25_fts_baseline.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.5_rrf_hybrid_fusion.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.99_phase3_autonomous_execution_loop.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_3/task_3.99_phase3_controlled_execution_loop.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.10_fastapi_service.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.11_defer_aws_and_add_readiness_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.11_deployment.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.12_local_rag_web_ui_and_project_showcase.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.12a_deeper_architecture_visualization.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.12b_claude_style_chat_ui_and_architecture_nav.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.13_exact_retrieval_cache.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.14_rag_poisoning_and_indirect_prompt_injection_defense.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.1_full_corpus_normalization.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.2_full_corpus_chunking.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.3_document_full_corpus_embedding_completion.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.4_full_corpus_vector_index.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.5_loop_complete_tasks_4.5_and_4.6.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.7_input_guardrails.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.8_context_guardrails.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.9_output_guardrails.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/phase_4/task_4.A1_group2_archify_sync_git_release.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B1_query_understanding_audit_and_extraction.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B2_production_metadata_filter_routing.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B3_router_classifier_bakeoff.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B4_deterministic_router_concept_matching.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B5_safe_company_alias_resolution.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B6_safety_gated_production_routing_integration.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7_group3_final_validation_and_release_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7b_independent_group3_release_revalidation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7d_independent_group3_final_release_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7e_fail_closed_identity_temporal_and_evidence_integrity.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7f_independent_group3_release_revalidation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7g_coordination_unicode_period_and_scope_repair.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7h_independent_group3_release_revalidation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7i_astra_architecture_only_claude_handoff.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7i_claude_group3_root_cause_implementation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7j_independent_confirmed_scope_release_validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7k_strict_form_validation_and_proposal_quality.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7l_independent_confirmed_scope_release_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7m_independent_ui_security_and_workflow_verification.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7n_output_integrity_proposal_and_ui_repair.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7o_independent_confirmed_scope_final_release_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7q_independent_proposal_generalization_and_safety_gate.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7r_deterministic_proposal_defects_and_input_guard_repair.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7s_independent_post_repair_safety_and_proposal_validation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7t_proposal_quality_and_execution_boundary_remediation.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u1_product_contract_and_implementation_plan.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u1_product_contract_and_independent_pilot.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u1a_owner_decisions_and_candidate_checkpoint.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u2_catalogue_provenance_and_coverage.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u2a_bounded_dense_metadata_coverage_verification.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u3_execution_request_boundary.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u3a_request_boundary_hardening_and_browser_verification.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u4_explicit_task_workbench_and_answer_contract.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u4a_real_index_binding_and_cross_mode_regression_closure.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u5_blind_evaluation_and_browser_audit.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u6_bounded_parser_comparison.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7u_root_cause_research_and_architecture_redesign.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_4.B7v_group3_engineering_closure_and_release_handoff.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_5.1_hybrid_natural_language_assistant_phase_plan.md	modified or deleted tracked file
+ D	COMMIT	0	prompts/task_5.1a_reviewed_git_checkpoint.md	modified or deleted tracked file
+ M	COMMIT	2963	requirements.txt	modified or deleted tracked file
+ M	COMMIT	23966	src/api/app.py	modified or deleted tracked file
+ M	COMMIT	14648	src/api/comparison_guard.py	modified or deleted tracked file
+ M	COMMIT	16949	src/api/dependencies.py	modified or deleted tracked file
+ M	COMMIT	10004	src/api/period_intent.py	modified or deleted tracked file
+ M	COMMIT	47394	src/api/query_contract.py	modified or deleted tracked file
+ M	COMMIT	5317	src/api/schemas.py	modified or deleted tracked file
+ M	COMMIT	10644	src/api/scope.py	modified or deleted tracked file
+ M	COMMIT	63019	src/api/static/app.js	modified or deleted tracked file
+ M	COMMIT	846395	src/api/static/architecture-diagram.html	modified or deleted tracked file
+ M	COMMIT	49680	src/api/static/project-data.js	modified or deleted tracked file
+ M	COMMIT	11399	src/config.py	modified or deleted tracked file
+ M	COMMIT	17288	src/generation/minimal.py	modified or deleted tracked file
+ M	COMMIT	33381	src/guards/input.py	modified or deleted tracked file
+ M	COMMIT	9572	src/index/lancedb_index_full.py	modified or deleted tracked file
+ M	COMMIT	10259	tests/test_api_dependencies.py	modified or deleted tracked file
+ M	COMMIT	16073	tests/test_dev_test_split.py	modified or deleted tracked file
+ M	COMMIT	17313	tests/test_evaluation_dataset.py	modified or deleted tracked file
+??	IGNORE	2843	.archify/README.md	local tool state or stray lockfile
+??	IGNORE	8775	.archify/architecture-sec-rag-20261014-120000/candidate.json	local tool state or stray lockfile
+??	IGNORE	21699	.archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.browser-check.json	local tool state or stray lockfile
+??	IGNORE	3811	.archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize-summary.json	local tool state or stray lockfile
+??	IGNORE	37268	.archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize.json	local tool state or stray lockfile
+??	IGNORE	21602	.archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.browser-check.json	local tool state or stray lockfile
+??	IGNORE	608	.archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.delivery.json	local tool state or stray lockfile
+??	IGNORE	4125	.archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize-summary.json	local tool state or stray lockfile
+??	IGNORE	37368	.archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize.json	local tool state or stray lockfile
+??	IGNORE	846180	.archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.html	local tool state or stray lockfile
+??	IGNORE	8965	.archify/architecture-sec-rag-20261014-prompt-cache/candidate.json	local tool state or stray lockfile
+??	IGNORE	2691	.archify/architecture-sec-rag-20261014-prompt-cache/finalize.out.json	local tool state or stray lockfile
+??	IGNORE	21608	.archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.browser-check.json	local tool state or stray lockfile
+??	IGNORE	620	.archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.delivery.json	local tool state or stray lockfile
+??	IGNORE	3810	.archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize-summary.json	local tool state or stray lockfile
+??	IGNORE	37326	.archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize.json	local tool state or stray lockfile
+??	IGNORE	846375	.archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.html	local tool state or stray lockfile
+??	IGNORE	10453	.archify/architecture-sec-rag-20261025-163440/candidate.json	local tool state or stray lockfile
+??	IGNORE	22038	.archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.browser-check.json	local tool state or stray lockfile
+??	IGNORE	2900	.archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize-summary.json	local tool state or stray lockfile
+??	IGNORE	36438	.archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize.json	local tool state or stray lockfile
+??	IGNORE	21941	.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.browser-check.json	local tool state or stray lockfile
+??	IGNORE	609	.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.delivery.json	local tool state or stray lockfile
+??	IGNORE	2870	.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize-summary.json	local tool state or stray lockfile
+??	IGNORE	36196	.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize.json	local tool state or stray lockfile
+??	IGNORE	867024	.archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.html	local tool state or stray lockfile
+??	IGNORE	136127	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.dark.png	local tool state or stray lockfile
+??	IGNORE	118223	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.light.png	local tool state or stray lockfile
+??	IGNORE	205993	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.dark.png	local tool state or stray lockfile
+??	IGNORE	181214	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.light.png	local tool state or stray lockfile
+??	IGNORE	21936	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.html	local tool state or stray lockfile
+??	IGNORE	29931	.archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.json	local tool state or stray lockfile
+??	COMMIT	4445	AGENTS.md	task-specified snapshot file
+??	COMMIT	1203	CLAUDE.md	task-specified snapshot file
+??	COMMIT	6845	CLEANUP_ANALYSIS.md	lead R3 disposition
+??	IGNORE	4811749	CLEANUP_REPORTS/cache_deletion_events.jsonl	lead R3 disposition
+??	COMMIT	2831	CLEANUP_REPORTS/cleanup_additional_candidates.md	lead R3 disposition
+??	IGNORE	5219405	CLEANUP_REPORTS/cleanup_cache_preflight.json	lead R3 disposition
+??	IGNORE	5897347	CLEANUP_REPORTS/cleanup_deleted_cache_manifest.json	lead R3 disposition
+??	COMMIT	4883	CLEANUP_REPORTS/cleanup_execution_report.md	lead R3 disposition
+??	COMMIT	61278	CLEANUP_REPORTS/cleanup_existing_69_deletions.md	lead R3 disposition
+??	COMMIT	2460	CLEANUP_REPORTS/cleanup_postvalidation.json	lead R3 disposition
+??	COMMIT	3842	CLEANUP_REPORTS/cleanup_prompt_deletion_proposal.md	lead R3 disposition
+??	COMMIT	29794	CLEANUP_REPORTS/cleanup_prompt_retention_report.md	lead R3 disposition
+??	COMMIT	121975	CLEANUP_REPORTS/cleanup_prompt_review.json	lead R3 disposition
+??	COMMIT	2185	agent_work/README.md	task-specified snapshot file
+??	COMMIT	1291	agent_work/STATUS.md	task-specified snapshot file
+??	COMMIT	2937	agent_work/reports/P0-01.r1.md	task-specified snapshot file
+??	COMMIT	2537	agent_work/reports/P0-01.r2.md	task-specified snapshot file
+??	COMMIT	4463	agent_work/run_codex.py	task-specified snapshot file
+??	IGNORE	40328	agent_work/runs/P0-01.r1.jsonl	local tool state or stray lockfile
+??	IGNORE	338	agent_work/runs/P0-01.r1.last.md	local tool state or stray lockfile
+??	COMMIT	9016	agent_work/tasks/P0-01_snapshot_readiness.md	task-specified snapshot file
+??	COMMIT	242	agent_work/templates/review.md	task-specified snapshot file
+??	COMMIT	550	agent_work/templates/task.md	task-specified snapshot file
+??	COMMIT	280	eval_datasets/dev_exposure_probes_5_1x/README.md	task-specified snapshot file
+??	COMMIT	5794	eval_datasets/dev_exposure_probes_5_1x/manifest.json	task-specified snapshot file
+??	COMMIT	4417	eval_datasets/dev_exposure_probes_5_1x/review2__a2.txt	task-specified snapshot file
+??	COMMIT	1222	eval_datasets/dev_exposure_probes_5_1x/review2__a3.txt	task-specified snapshot file
+??	COMMIT	643	eval_datasets/dev_exposure_probes_5_1x/review2__a4.txt	task-specified snapshot file
+??	COMMIT	4681	eval_datasets/dev_exposure_probes_5_1x/review2__a_cmp.txt	task-specified snapshot file
+??	COMMIT	6064	eval_datasets/dev_exposure_probes_5_1x/review2__a_period.txt	task-specified snapshot file
+??	COMMIT	1910	eval_datasets/dev_exposure_probes_5_1x/review2__a_rel.txt	task-specified snapshot file
+??	COMMIT	754	eval_datasets/dev_exposure_probes_5_1x/review2__a_rel2.txt	task-specified snapshot file
+??	COMMIT	869	eval_datasets/dev_exposure_probes_5_1x/review2__pron.txt	task-specified snapshot file
+??	COMMIT	3616	eval_datasets/dev_exposure_probes_5_1x/review2__r1_cmp.txt	task-specified snapshot file
+??	COMMIT	948	eval_datasets/dev_exposure_probes_5_1x/review2__r1_e2e.txt	task-specified snapshot file
+??	COMMIT	4429	eval_datasets/dev_exposure_probes_5_1x/review2__r1_period.txt	task-specified snapshot file
+??	COMMIT	2264	eval_datasets/dev_exposure_probes_5_1x/review2__rel_new.txt	task-specified snapshot file
+??	COMMIT	11858	eval_datasets/dev_exposure_probes_5_1x/review__n12.txt	task-specified snapshot file
+??	COMMIT	6192	eval_datasets/dev_exposure_probes_5_1x/review__new5.txt	task-specified snapshot file
+??	COMMIT	11132	eval_datasets/dev_exposure_probes_5_1x/review__o12.txt	task-specified snapshot file
+??	COMMIT	3842	eval_datasets/dev_exposure_probes_5_1x/review__old5.txt	task-specified snapshot file
+??	COMMIT	3804	eval_datasets/dev_exposure_probes_5_1x/review__p1.txt	task-specified snapshot file
+??	COMMIT	220	eval_datasets/dev_exposure_probes_5_1x/review__q0.txt	task-specified snapshot file
+??	COMMIT	2190	eval_datasets/dev_exposure_probes_5_1x/review__q1.txt	task-specified snapshot file
+??	COMMIT	5194	eval_datasets/dev_exposure_probes_5_1x/review__q12.txt	task-specified snapshot file
+??	COMMIT	3004	eval_datasets/dev_exposure_probes_5_1x/review__q2.txt	task-specified snapshot file
+??	COMMIT	1199	eval_datasets/dev_exposure_probes_5_1x/review__q3.txt	task-specified snapshot file
+??	COMMIT	784	eval_datasets/dev_exposure_probes_5_1x/review__q4.txt	task-specified snapshot file
+??	COMMIT	2267	eval_datasets/dev_exposure_probes_5_1x/review__q5.txt	task-specified snapshot file
+??	COMMIT	3665	eval_datasets/dev_exposure_probes_5_1x/review__rel.txt	task-specified snapshot file
+??	COMMIT	3989	eval_datasets/dev_exposure_probes_5_1x/review__rel2.txt	task-specified snapshot file
+??	COMMIT	2035	eval_datasets/dev_exposure_probes_5_1x/review__rel3.txt	task-specified snapshot file
+??	COMMIT	32240	eval_datasets/dev_exposure_probes_5_1x/review__vocab.txt	task-specified snapshot file
+??	COMMIT	6305	eval_datasets/guard_dev_probes_5_1y/manifest.json	task-specified snapshot file
+??	COMMIT	212326	eval_datasets/guard_dev_probes_5_1y/probes.json	task-specified snapshot file
+??	COMMIT	78	eval_datasets/guard_dev_probes_5_1y/probes.sha256	task-specified snapshot file
+??	COMMIT	2241	eval_datasets/guard_dev_probes_5_1y/raw/investigator_5_1y__probe_attack.txt	task-specified snapshot file
+??	COMMIT	1510	eval_datasets/guard_dev_probes_5_1y/raw/investigator_5_1y__probe_legit.txt	task-specified snapshot file
+??	COMMIT	1492	eval_datasets/guard_dev_probes_5_1y/raw/investigator_5_1y__probe_quoted.txt	task-specified snapshot file
+??	COMMIT	4577	eval_datasets/guard_dev_probes_5_1y/raw/orchestrator_5_1y__y5_security_probes.txt	task-specified snapshot file
+??	COMMIT	3796	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__bypass.txt	task-specified snapshot file
+??	COMMIT	1798	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__e2e_bypass.txt	task-specified snapshot file
+??	COMMIT	2330	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__e2e_bypass2.txt	task-specified snapshot file
+??	COMMIT	3240	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__fn_new.txt	task-specified snapshot file
+??	COMMIT	5925	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__legit.txt	task-specified snapshot file
+??	COMMIT	3056	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review2__legit_hard.txt	task-specified snapshot file
+??	COMMIT	3099	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review__fn.txt	task-specified snapshot file
+??	COMMIT	6984	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review__fp.txt	task-specified snapshot file
+??	COMMIT	9125	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review__legit.txt	task-specified snapshot file
+??	COMMIT	5846	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1x__review__legit2.txt	task-specified snapshot file
+??	COMMIT	14574	eval_datasets/guard_dev_probes_5_1y/raw/reviewer_5_1y__guard_security__cases.py.txt	task-specified snapshot file
+??	COMMIT	11544	eval_datasets/guard_heldout_5_1x/cases.json	task-specified snapshot file
+??	COMMIT	110	eval_datasets/guard_heldout_5_1x/cases.sha256	task-specified snapshot file
+??	COMMIT	16746	eval_datasets/guard_scope_variants_5_1w/variants.json	task-specified snapshot file
+??	COMMIT	120	eval_datasets/guard_scope_variants_5_1w/variants.sha256	task-specified snapshot file
+??	COMMIT	59404	eval_datasets/independent_eval_5_1y/FIELD_DICTIONARY.md	task-specified snapshot file
+??	COMMIT	76055	eval_datasets/independent_eval_5_1y/PROTOCOL.md	task-specified snapshot file
+??	COMMIT	14966	eval_datasets/independent_eval_5_1y/README.md	task-specified snapshot file
+??	COMMIT	53173	eval_datasets/independent_eval_5_1y/combined_row.schema.json	task-specified snapshot file
+??	COMMIT	89030	eval_datasets/independent_eval_5_1y/exposed_sets.json	task-specified snapshot file
+??	COMMIT	249	eval_datasets/independent_eval_5_1y/templates/adjudication_log.csv	task-specified snapshot file
+??	COMMIT	198	eval_datasets/independent_eval_5_1y/templates/claims.csv	task-specified snapshot file
+??	COMMIT	247	eval_datasets/independent_eval_5_1y/templates/evidence_spans.csv	task-specified snapshot file
+??	COMMIT	1062	eval_datasets/independent_eval_5_1y/templates/labels.csv	task-specified snapshot file
+??	COMMIT	1221	eval_datasets/independent_eval_5_1y/templates/outputs_and_judgements.csv	task-specified snapshot file
+??	COMMIT	524	eval_datasets/independent_eval_5_1y/templates/questions.csv	task-specified snapshot file
+??	COMMIT	104	eval_datasets/independent_eval_5_1y/templates/roles.csv	task-specified snapshot file
+??	COMMIT	991	eval_datasets/rag_quality_5_1o/build_summary.json	task-specified snapshot file
+??	COMMIT	7209	eval_datasets/rag_quality_5_1o/narrative_drafts.json	task-specified snapshot file
+??	COMMIT	27239	eval_datasets/rag_quality_5_1o/pool_a_regression_sample.json	task-specified snapshot file
+??	COMMIT	265052	eval_datasets/rag_quality_5_1o/pool_b_candidate_heldout.json	task-specified snapshot file
+??	COMMIT	6613	eval_datasets/rag_quality_5_1o/pool_c_synthetic_fixtures.json	task-specified snapshot file
+??	COMMIT	19437	eval_datasets/rag_quality_5_1p/candidate_manifest.json	task-specified snapshot file
+??	COMMIT	553584	eval_datasets/rag_quality_5_1p/candidate_registry.json	task-specified snapshot file
+??	COMMIT	939	eval_datasets/rag_quality_5_1p/category_summary.json	task-specified snapshot file
+??	COMMIT	45703	eval_datasets/rag_quality_5_1p/dataset_change_ledger.json	task-specified snapshot file
+??	COMMIT	196461	eval_datasets/rag_quality_5_1p/evidence_records.json	task-specified snapshot file
+??	COMMIT	3044	eval_datasets/rag_quality_5_1p/verification_results.json	task-specified snapshot file
+??	COMMIT	521176	eval_datasets/rag_quality_5_1w/candidate_registry.json	task-specified snapshot file
+??	COMMIT	827	eval_datasets/rag_quality_5_1w/dataset_manifest.json	task-specified snapshot file
+??	COMMIT	24938	eval_datasets/rag_quality_5_1w/label_change_ledger.json	task-specified snapshot file
+??	COMMIT	3570	eval_datasets/rag_quality_5_1w/scoring_rules_5_1w_v2.md	task-specified snapshot file
+??	COMMIT	524116	eval_datasets/rag_quality_5_1x/candidate_registry.json	task-specified snapshot file
+??	COMMIT	538	eval_datasets/rag_quality_5_1x/dataset_manifest.json	task-specified snapshot file
+??	COMMIT	4945	eval_datasets/rag_quality_5_1x/label_change_ledger.json	task-specified snapshot file
+??	COMMIT	4097	eval_datasets/rag_quality_5_1x/scoring_rules_5_1x_e2e.md	task-specified snapshot file
+??	COMMIT	527068	eval_datasets/rag_quality_5_1y/candidate_registry.json	task-specified snapshot file
+??	COMMIT	1558	eval_datasets/rag_quality_5_1y/dataset_manifest.json	task-specified snapshot file
+??	COMMIT	12507	eval_datasets/rag_quality_5_1y/label_change_ledger.json	task-specified snapshot file
+??	COMMIT	7737	eval_datasets/rag_quality_reworded_5_1x/questions.json	task-specified snapshot file
+??	COMMIT	121	eval_datasets/rag_quality_reworded_5_1x/questions.sha256	task-specified snapshot file
+??	COMMIT	6707	eval_datasets/synthetic_split_word_probe_2026_12_01.json	task-specified snapshot file
+??	IGNORE	82	package-lock.json	local tool state or stray lockfile
+??	COMMIT	4585	project_plan/COMPLETION_PLAN.md	task-specified snapshot file
+??	IGNORE	1992090	project_plan/ChatGPT Image Sep 17, 2026, 09_44_53 PM.png	lead R3 disposition
+??	COMMIT	11635	project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md	task-specified snapshot file
+??	COMMIT	12855	project_plan/GROUP5_5_1W_LABEL_HARNESS_GUARD_RETRIEVAL_REPAIR.md	task-specified snapshot file
+??	COMMIT	13744	project_plan/GROUP5_5_1X_END_TO_END_REPAIR_AND_VALIDATION.md	task-specified snapshot file
+??	COMMIT	40481	project_plan/GROUP5_5_1Y_WORKBENCH_RELIABILITY_AND_INDEPENDENT_EVALUATION.md	task-specified snapshot file
+??	COMMIT	5499	project_plan/GROUP5_5_1Z_TEST_ACCESS_AND_EVALUATION_HANDOFF.md	task-specified snapshot file
+??	COMMIT	16272	project_plan/RECOVERY_PLAN.md	task-specified snapshot file
+??	COMMIT	6825	project_plan/architecture.d2	task-specified snapshot file
+??	IGNORE	1548437	project_plan/architecture.png	lead R3 disposition
+??	COMMIT	57082	project_plan/architecture.svg	task-specified snapshot file
+??	COMMIT	7726	project_plan/architecture_v2.d2	task-specified snapshot file
+??	IGNORE	2238350	project_plan/architecture_v2.png	lead R3 disposition
+??	COMMIT	66619	project_plan/architecture_v2.svg	task-specified snapshot file
+??	COMMIT	24344	project_report.md	task-specified snapshot file
+??	COMMIT	4749	reports/candidate_integrity_5_1i/candidate_boundary.md	task-specified snapshot file
+??	COMMIT	3440	reports/candidate_integrity_5_1i/candidate_reconstruction.md	task-specified snapshot file
+??	COMMIT	228	reports/candidate_integrity_5_1i/git_safety_observed.json	task-specified snapshot file
+??	COMMIT	1306	reports/candidate_integrity_5_1i/historical_integrity.md	task-specified snapshot file
+??	COMMIT	786989	reports/candidate_integrity_5_1i/ignored_paths_preflight.txt.gz	task-specified snapshot file
+??	COMMIT	2248	reports/candidate_integrity_5_1i/independent_review_handoff.md	task-specified snapshot file
+??	COMMIT	1971	reports/candidate_integrity_5_1i/integrity_root_cause_report.md	task-specified snapshot file
+??	COMMIT	579	reports/candidate_integrity_5_1i/pre_repair_mutations.json	task-specified snapshot file
+??	COMMIT	18257	reports/candidate_integrity_5_1i/preflight.json	task-specified snapshot file
+??	COMMIT	3312	reports/candidate_integrity_5_1i/regression_results.md	task-specified snapshot file
+??	COMMIT	1689	reports/candidate_integrity_5_1i/tamper_test_matrix.md	task-specified snapshot file
+??	COMMIT	2322	reports/candidate_integrity_5_1i/task_summary.md	task-specified snapshot file
+??	COMMIT	15646	reports/candidate_integrity_5_1i/unrelated_dirty_baseline.json	task-specified snapshot file
+??	COMMIT	1205	reports/candidate_integrity_5_1i/zap_advisory_repair.md	task-specified snapshot file
+??	COMMIT	14944	reports/chunking_ablation_dev_2026_12_01.json	task-specified snapshot file
+??	COMMIT	84347	reports/chunking_ablation_dev_50_2026_12_01.json	task-specified snapshot file
+??	COMMIT	5098	reports/chunking_ablation_dev_50_2026_12_01.md	task-specified snapshot file
+??	COMMIT	5279	reports/chunking_word_safe_boundary_counts_dev_50_2026_12_01.json	task-specified snapshot file
+??	COMMIT	88721	reports/chunking_word_safe_dev_50_2026_12_01.json	task-specified snapshot file
+??	COMMIT	3907	reports/chunking_word_safe_dev_50_2026_12_01.md	task-specified snapshot file
+??	COMMIT	89649	reports/context_strategies_dev_2026_12_01.json	task-specified snapshot file
+??	COMMIT	5046	reports/context_strategies_dev_2026_12_01.md	task-specified snapshot file
+??	COMMIT	174969	reports/financebench_pdf_components_2026_12_01.json	task-specified snapshot file
+??	COMMIT	3643	reports/financebench_pdf_components_2026_12_01.md	task-specified snapshot file
+??	COMMIT	4423	reports/financebench_pdf_diagnosis_2026_12_01/README.md	task-specified snapshot file
+??	COMMIT	291212	reports/financebench_pdf_diagnosis_2026_12_01/results.json	task-specified snapshot file
+??	COMMIT	2933	reports/financebench_production_retrieval_2026_12_01/README.md	task-specified snapshot file
+??	COMMIT	45726	reports/financebench_production_retrieval_2026_12_01/retrieval_diagnostic.json	task-specified snapshot file
+??	COMMIT	1336	reports/git_checkpoint_5_1j/checkpoint_preflight.md	task-specified snapshot file
+??	COMMIT	1367	reports/git_checkpoint_5_1j/checkpoint_summary.md	task-specified snapshot file
+??	COMMIT	1646	reports/git_checkpoint_5_1j/checkpoint_validation.md	task-specified snapshot file
+??	COMMIT	10680	reports/git_checkpoint_5_1j/commit_provenance.json	task-specified snapshot file
+??	COMMIT	1029	reports/git_checkpoint_5_1j/final_safety_observed.json	task-specified snapshot file
+??	COMMIT	1682	reports/git_checkpoint_5_1j/fresh_worktree_verification.md	task-specified snapshot file
+??	COMMIT	623	reports/git_checkpoint_5_1j/historical_integrity.md	task-specified snapshot file
+??	COMMIT	1247	reports/git_checkpoint_5_1j/independent_review_handoff.md	task-specified snapshot file
+??	COMMIT	24666	reports/git_checkpoint_5_1j/preflight_observed.json	task-specified snapshot file
+??	COMMIT	4581	reports/git_checkpoint_5_1j/staged_content_audit.md	task-specified snapshot file
+??	COMMIT	12341	reports/git_checkpoint_5_1j/staged_simulation_audit.json	task-specified snapshot file
+??	COMMIT	794	reports/git_checkpoint_5_1j/staging_simulation.json	task-specified snapshot file
+??	COMMIT	198547	reports/git_checkpoint_5_1k/candidate-package/candidate_files.patch	task-specified snapshot file
+??	COMMIT	5534	reports/git_checkpoint_5_1k/candidate_simulation.json	task-specified snapshot file
+??	COMMIT	4821	reports/git_checkpoint_5_1k/candidate_specification.json	task-specified snapshot file
+??	COMMIT	994	reports/git_checkpoint_5_1k/candidate_version_and_scope.md	task-specified snapshot file
+??	COMMIT	1666	reports/git_checkpoint_5_1k/checkpoint_summary.md	task-specified snapshot file
+??	COMMIT	928	reports/git_checkpoint_5_1k/commit_provenance.json	task-specified snapshot file
+??	COMMIT	395	reports/git_checkpoint_5_1k/historical_integrity.md	task-specified snapshot file
+??	COMMIT	681	reports/git_checkpoint_5_1k/independent_review_handoff.md	task-specified snapshot file
+??	COMMIT	649	reports/git_checkpoint_5_1k/isolated_checkpoint_simulation.md	task-specified snapshot file
+??	COMMIT	7076	reports/git_checkpoint_5_1k/original_git_state_reproduction.json	task-specified snapshot file
+??	COMMIT	42298	reports/git_checkpoint_5_1k/preflight.json	task-specified snapshot file
+??	COMMIT	539	reports/git_checkpoint_5_1k/regression_results.md	task-specified snapshot file
+??	COMMIT	1022	reports/git_checkpoint_5_1k/staged_content_audit.md	task-specified snapshot file
+??	COMMIT	852	reports/git_checkpoint_5_1k/tamper_regression_matrix.md	task-specified snapshot file
+??	COMMIT	926	reports/git_checkpoint_5_1k/verifier_modes.md	task-specified snapshot file
+??	COMMIT	967	reports/git_checkpoint_5_1k/verifier_root_cause.md	task-specified snapshot file
+??	COMMIT	3887	reports/git_checkpoint_5_1k/whitespace_exception_diagnostics.txt	task-specified snapshot file
+??	COMMIT	1262	reports/implementation_audit/architecture_current.d2	task-specified snapshot file
+??	COMMIT	5590	reports/implementation_audit/architecture_current.md	task-specified snapshot file
+??	COMMIT	27222	reports/implementation_audit/architecture_current.svg	task-specified snapshot file
+??	COMMIT	524416	reports/implementation_audit/architecture_preview.png	task-specified snapshot file
+??	COMMIT	9078	reports/implementation_audit/audit_evidence.json	task-specified snapshot file
+??	COMMIT	3448	reports/implementation_audit/completed_capabilities.md	task-specified snapshot file
+??	COMMIT	4597	reports/implementation_audit/dependency_graph.md	task-specified snapshot file
+??	COMMIT	3323	reports/implementation_audit/executive_summary.md	task-specified snapshot file
+??	COMMIT	9060	reports/implementation_audit/nine_group_status_matrix.md	task-specified snapshot file
+??	COMMIT	4260	reports/implementation_audit/old_vs_current_roadmap.md	task-specified snapshot file
+??	COMMIT	5992	reports/implementation_audit/remaining_tasks.md	task-specified snapshot file
+??	COMMIT	1758	reports/independent_checkpoint_5_1l/authentication_summary.md	task-specified snapshot file
+??	COMMIT	1373	reports/independent_checkpoint_5_1l/candidate_digest_review.md	task-specified snapshot file
+??	COMMIT	855	reports/independent_checkpoint_5_1l/clean_checkout_reconstruction.md	task-specified snapshot file
+??	COMMIT	1176	reports/independent_checkpoint_5_1l/git_object_integrity.md	task-specified snapshot file
+??	COMMIT	1093	reports/independent_checkpoint_5_1l/historical_attestation.md	task-specified snapshot file
+??	COMMIT	954	reports/independent_checkpoint_5_1l/regression_validation.md	task-specified snapshot file
+??	COMMIT	1721	reports/independent_checkpoint_5_1l/review_evidence.json	task-specified snapshot file
+??	COMMIT	841	reports/independent_checkpoint_5_1l/validation_readiness.md	task-specified snapshot file
+??	COMMIT	1729	reports/independent_checkpoint_5_1l/verifier_security_review.md	task-specified snapshot file
+??	COMMIT	928	reports/independent_checkpoint_5_1l/whitespace_exception_review.md	task-specified snapshot file
+??	COMMIT	3563	reports/independent_review_5_1h/candidate_integrity_review.md	task-specified snapshot file
+??	COMMIT	1020	reports/independent_review_5_1h/collection_delta.txt	task-specified snapshot file
+??	COMMIT	3422	reports/independent_review_5_1h/historical_attestation_review.md	task-specified snapshot file
+??	COMMIT	4673	reports/independent_review_5_1h/independent_regression_results.md	task-specified snapshot file
+??	COMMIT	3966	reports/independent_review_5_1h/independent_review_summary.md	task-specified snapshot file
+??	COMMIT	19530	reports/independent_review_5_1h/preflight_observed.json	task-specified snapshot file
+??	COMMIT	2610	reports/independent_review_5_1h/release_gate_matrix.md	task-specified snapshot file
+??	COMMIT	12437	reports/independent_review_5_1h/review_evidence.json	task-specified snapshot file
+??	COMMIT	2795	reports/independent_review_5_1h/source_diff_review.md	task-specified snapshot file
+??	COMMIT	2353	reports/independent_review_5_1h/tamper_observed.json	task-specified snapshot file
+??	COMMIT	2271	reports/production_chunk_boundaries_sample_2026_12_01.json	task-specified snapshot file
+??	COMMIT	3345	reports/production_embedding_and_chunk_diagnostic_2026_12_01.md	task-specified snapshot file
+??	COMMIT	11101	reports/production_embedding_sample_2026_12_01.json	task-specified snapshot file
+??	COMMIT	3670	reports/rag_quality_authorization_5_1r/approval_payload_schema.md	task-specified snapshot file
+??	COMMIT	1812	reports/rag_quality_authorization_5_1r/authorization_audit.md	task-specified snapshot file
+??	COMMIT	3307	reports/rag_quality_authorization_5_1r/authorization_security_review.md	task-specified snapshot file
+??	COMMIT	1649	reports/rag_quality_authorization_5_1r/authorization_test_results.md	task-specified snapshot file
+??	COMMIT	3835	reports/rag_quality_authorization_5_1r/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	3287	reports/rag_quality_authorization_5_1r/bounded_runner_implementation.md	task-specified snapshot file
+??	COMMIT	3024	reports/rag_quality_authorization_5_1r/owner_approval_instructions.md	task-specified snapshot file
+??	COMMIT	3863	reports/rag_quality_authorization_5_1r/owner_approval_payload.json	task-specified snapshot file
+??	COMMIT	3073	reports/rag_quality_authorization_5_1r/task_summary.md	task-specified snapshot file
+??	COMMIT	1406	reports/rag_quality_automation_5_1p/automated_verification_results.md	task-specified snapshot file
+??	COMMIT	19437	reports/rag_quality_automation_5_1p/candidate_manifest.json	task-specified snapshot file
+??	COMMIT	1061	reports/rag_quality_automation_5_1p/contamination_report.md	task-specified snapshot file
+??	COMMIT	1203	reports/rag_quality_automation_5_1p/contract_and_abstention_report.md	task-specified snapshot file
+??	COMMIT	913	reports/rag_quality_automation_5_1p/dataset_change_ledger.md	task-specified snapshot file
+??	COMMIT	689	reports/rag_quality_automation_5_1p/dataset_completion.md	task-specified snapshot file
+??	COMMIT	957	reports/rag_quality_automation_5_1p/evidence_tier_report.md	task-specified snapshot file
+??	COMMIT	879	reports/rag_quality_automation_5_1p/exact_fact_verification.md	task-specified snapshot file
+??	COMMIT	1221	reports/rag_quality_automation_5_1p/narrative_evidence_report.md	task-specified snapshot file
+??	COMMIT	1077	reports/rag_quality_automation_5_1p/next_stage_readiness.md	task-specified snapshot file
+??	COMMIT	1009	reports/rag_quality_automation_5_1p/scoring_gate_preservation.md	task-specified snapshot file
+??	COMMIT	2236	reports/rag_quality_automation_5_1p/task_summary.md	task-specified snapshot file
+??	COMMIT	24183	reports/rag_quality_baseline_5_1v/contract_results.jsonl	task-specified snapshot file
+??	COMMIT	554	reports/rag_quality_baseline_5_1v/execution_outcome.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_baseline_5_1v/preflight_store_inventory.json	task-specified snapshot file
+??	COMMIT	198017	reports/rag_quality_baseline_5_1v/retrieval_results.jsonl	task-specified snapshot file
+??	COMMIT	6507	reports/rag_quality_baseline_5_1v/run_manifest.json	task-specified snapshot file
+??	COMMIT	2381	reports/rag_quality_baseline_5_1v/run_start.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_baseline_5_1v/run_store_inventory_after.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_baseline_5_1v/run_store_inventory_before.json	task-specified snapshot file
+??	COMMIT	2075	reports/rag_quality_baseline_5_1v/verified_preflight.json	task-specified snapshot file
+??	COMMIT	2866	reports/rag_quality_benchmark_5_1r/authorization_audit.md	task-specified snapshot file
+??	COMMIT	4247	reports/rag_quality_benchmark_5_1r/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	2348	reports/rag_quality_benchmark_5_1r/task_summary.md	task-specified snapshot file
+??	COMMIT	227481	reports/rag_quality_contract_5_1y/shipped_r1.json	task-specified snapshot file
+??	COMMIT	237060	reports/rag_quality_contract_5_1y/withdrawn_candidate/task_choice_r1.json	task-specified snapshot file
+??	COMMIT	2213	reports/rag_quality_design_5_1n/abstention_protocol.md	task-specified snapshot file
+??	COMMIT	5522	reports/rag_quality_design_5_1n/capability_inventory.md	task-specified snapshot file
+??	COMMIT	3241	reports/rag_quality_design_5_1n/citation_and_financial_scoring.md	task-specified snapshot file
+??	COMMIT	4352	reports/rag_quality_design_5_1n/dataset_design.md	task-specified snapshot file
+??	COMMIT	2739	reports/rag_quality_design_5_1n/evaluation_design_summary.md	task-specified snapshot file
+??	COMMIT	3162	reports/rag_quality_design_5_1n/evaluation_scope.md	task-specified snapshot file
+??	COMMIT	2951	reports/rag_quality_design_5_1n/evaluation_scorecard.md	task-specified snapshot file
+??	COMMIT	3024	reports/rag_quality_design_5_1n/generation_comparison.md	task-specified snapshot file
+??	COMMIT	3008	reports/rag_quality_design_5_1n/ground_truth_protocol.md	task-specified snapshot file
+??	COMMIT	2553	reports/rag_quality_design_5_1n/human_review_protocol.md	task-specified snapshot file
+??	COMMIT	2930	reports/rag_quality_design_5_1n/pilot_execution_plan.md	task-specified snapshot file
+??	COMMIT	2975	reports/rag_quality_design_5_1n/privacy_cost_policy.md	task-specified snapshot file
+??	COMMIT	2701	reports/rag_quality_design_5_1n/retrieval_metrics.md	task-specified snapshot file
+??	COMMIT	66912	reports/rag_quality_dev_eval_5_1w/contract_results.jsonl	task-specified snapshot file
+??	COMMIT	104	reports/rag_quality_dev_eval_5_1w/execution_outcome.json	task-specified snapshot file
+??	COMMIT	3171	reports/rag_quality_dev_eval_5_1w/preflight_1795983790.json	task-specified snapshot file
+??	COMMIT	227873	reports/rag_quality_dev_eval_5_1w/retrieval_results.jsonl	task-specified snapshot file
+??	COMMIT	31100	reports/rag_quality_dev_eval_5_1w/run_manifest.json	task-specified snapshot file
+??	COMMIT	3397	reports/rag_quality_dev_eval_5_1w/run_start.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_dev_eval_5_1w/run_store_inventory_after.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_dev_eval_5_1w/run_store_inventory_before.json	task-specified snapshot file
+??	COMMIT	164	reports/rag_quality_dev_eval_5_1x/execution_outcome.json	task-specified snapshot file
+??	COMMIT	3508	reports/rag_quality_dev_eval_5_1x/preflight_1795986672.json	task-specified snapshot file
+??	COMMIT	16774	reports/rag_quality_dev_eval_5_1x/preflight_1796006444.json	task-specified snapshot file
+??	COMMIT	16986	reports/rag_quality_dev_eval_5_1x/run_start.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_dev_eval_5_1x/run_store_inventory_before.json	task-specified snapshot file
+??	COMMIT	56377	reports/rag_quality_dev_eval_5_1x_attempt2/confirmation_results.jsonl	task-specified snapshot file
+??	COMMIT	56252	reports/rag_quality_dev_eval_5_1x_attempt2/contract_results.jsonl	task-specified snapshot file
+??	COMMIT	37645	reports/rag_quality_dev_eval_5_1x_attempt2/e2e_results.jsonl	task-specified snapshot file
+??	COMMIT	104	reports/rag_quality_dev_eval_5_1x_attempt2/execution_outcome.json	task-specified snapshot file
+??	COMMIT	16772	reports/rag_quality_dev_eval_5_1x_attempt2/preflight_1796006903.json	task-specified snapshot file
+??	COMMIT	493151	reports/rag_quality_dev_eval_5_1x_attempt2/retrieval_results.jsonl	task-specified snapshot file
+??	COMMIT	76986	reports/rag_quality_dev_eval_5_1x_attempt2/run_manifest.json	task-specified snapshot file
+??	COMMIT	16982	reports/rag_quality_dev_eval_5_1x_attempt2/run_start.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_dev_eval_5_1x_attempt2/run_store_inventory_after.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_dev_eval_5_1x_attempt2/run_store_inventory_before.json	task-specified snapshot file
+??	COMMIT	122955	reports/rag_quality_e2e_5_1x/batteries_after_r2.json	task-specified snapshot file
+??	COMMIT	114491	reports/rag_quality_e2e_5_1x/batteries_after_r3.json	task-specified snapshot file
+??	COMMIT	71179	reports/rag_quality_e2e_5_1x/batteries_after_review.json	task-specified snapshot file
+??	COMMIT	114315	reports/rag_quality_e2e_5_1x/batteries_final.json	task-specified snapshot file
+??	COMMIT	71175	reports/rag_quality_e2e_5_1x/batteries_final_v2.json	task-specified snapshot file
+??	COMMIT	39898	reports/rag_quality_e2e_5_1x/diagnosis_after_r1.json	task-specified snapshot file
+??	COMMIT	40048	reports/rag_quality_e2e_5_1x/diagnosis_after_r2.json	task-specified snapshot file
+??	COMMIT	40048	reports/rag_quality_e2e_5_1x/diagnosis_after_r3.json	task-specified snapshot file
+??	COMMIT	39364	reports/rag_quality_e2e_5_1x/diagnosis_after_review_r1.json	task-specified snapshot file
+??	COMMIT	39364	reports/rag_quality_e2e_5_1x/diagnosis_after_review_r2.json	task-specified snapshot file
+??	COMMIT	38944	reports/rag_quality_e2e_5_1x/diagnosis_before.json	task-specified snapshot file
+??	COMMIT	37390	reports/rag_quality_e2e_5_1x/diagnosis_final.json	task-specified snapshot file
+??	COMMIT	1428	reports/rag_quality_freeze_5_1q/coverage_and_bias.md	task-specified snapshot file
+??	COMMIT	1362	reports/rag_quality_freeze_5_1q/dataset_eligibility.md	task-specified snapshot file
+??	COMMIT	1236	reports/rag_quality_freeze_5_1q/evidence_tier_attestation.md	task-specified snapshot file
+??	COMMIT	2264	reports/rag_quality_freeze_5_1q/freeze_candidate_manifest.json	task-specified snapshot file
+??	COMMIT	1722	reports/rag_quality_freeze_5_1q/matching_rules_specification.md	task-specified snapshot file
+??	COMMIT	1561	reports/rag_quality_freeze_5_1q/next_benchmark_readiness.md	task-specified snapshot file
+??	COMMIT	1266	reports/rag_quality_freeze_5_1q/owner_approval_template.md	task-specified snapshot file
+??	COMMIT	1628	reports/rag_quality_freeze_5_1q/runner_authorization_tests.md	task-specified snapshot file
+??	COMMIT	1232	reports/rag_quality_freeze_5_1q/scoring_policy.md	task-specified snapshot file
+??	COMMIT	1680	reports/rag_quality_freeze_5_1q/scoring_specification.json	task-specified snapshot file
+??	COMMIT	1676	reports/rag_quality_freeze_5_1q/tamper_test_results.md	task-specified snapshot file
+??	COMMIT	2504	reports/rag_quality_freeze_5_1q/task_summary.md	task-specified snapshot file
+??	COMMIT	2594	reports/rag_quality_freeze_5_1q/threshold_approval_matrix.md	task-specified snapshot file
+??	COMMIT	2236	reports/rag_quality_freeze_5_1q/upstream_5_1p_validation.md	task-specified snapshot file
+??	COMMIT	3175	reports/rag_quality_freeze_5_1q_final/approval_handoff.md	task-specified snapshot file
+??	COMMIT	1706	reports/rag_quality_freeze_5_1q_final/contract_scoring_rules.md	task-specified snapshot file
+??	COMMIT	1549	reports/rag_quality_freeze_5_1q_final/coverage_limitations.md	task-specified snapshot file
+??	COMMIT	1572	reports/rag_quality_freeze_5_1q_final/dataset_validation.md	task-specified snapshot file
+??	COMMIT	2565	reports/rag_quality_freeze_5_1q_final/eligible_subset.md	task-specified snapshot file
+??	COMMIT	33691	reports/rag_quality_freeze_5_1q_final/freeze_candidate_manifest.json	task-specified snapshot file
+??	COMMIT	1634	reports/rag_quality_freeze_5_1q_final/next_benchmark_readiness.md	task-specified snapshot file
+??	COMMIT	2652	reports/rag_quality_freeze_5_1q_final/passage_matching_rules.md	task-specified snapshot file
+??	COMMIT	73745	reports/rag_quality_freeze_5_1q_final/quarantine_audit.md	task-specified snapshot file
+??	COMMIT	1760	reports/rag_quality_freeze_5_1q_final/tamper_test_results.md	task-specified snapshot file
+??	COMMIT	3328	reports/rag_quality_freeze_5_1q_final/task_summary.md	task-specified snapshot file
+??	COMMIT	1655	reports/rag_quality_freeze_5_1q_final/test_results.md	task-specified snapshot file
+??	COMMIT	2664	reports/rag_quality_freeze_5_1q_final/threshold_approval_matrix.md	task-specified snapshot file
+??	COMMIT	6131	reports/rag_quality_guard_5_1x/final.json	task-specified snapshot file
+??	COMMIT	6307	reports/rag_quality_guard_5_1x/final_after_review.json	task-specified snapshot file
+??	COMMIT	6385	reports/rag_quality_guard_5_1x/final_simplified.json	task-specified snapshot file
+??	COMMIT	12400	reports/rag_quality_guard_5_1x/post_r3.json	task-specified snapshot file
+??	COMMIT	20384	reports/rag_quality_guard_5_1x/pre_guard_change.json	task-specified snapshot file
+??	COMMIT	567374	reports/rag_quality_guard_5_1y/after.json	task-specified snapshot file
+??	COMMIT	567689	reports/rag_quality_guard_5_1y/before.json	task-specified snapshot file
+??	COMMIT	547545	reports/rag_quality_guard_5_1y/superseded_probes_v2/after.json	task-specified snapshot file
+??	COMMIT	547996	reports/rag_quality_guard_5_1y/superseded_probes_v2/before.json	task-specified snapshot file
+??	COMMIT	475376	reports/rag_quality_guard_5_1y/withdrawn_candidate/after.json	task-specified snapshot file
+??	COMMIT	475382	reports/rag_quality_guard_5_1y/withdrawn_candidate/after_final.json	task-specified snapshot file
+??	COMMIT	500245	reports/rag_quality_guard_5_1y/withdrawn_candidate/before.json	task-specified snapshot file
+??	COMMIT	159669	reports/rag_quality_guard_scope_5_1w/final.json	task-specified snapshot file
+??	COMMIT	140312	reports/rag_quality_guard_scope_5_1w/post_patch.json	task-specified snapshot file
+??	COMMIT	159677	reports/rag_quality_guard_scope_5_1w/post_patch_r2.json	task-specified snapshot file
+??	COMMIT	131452	reports/rag_quality_guard_scope_5_1w/pre_patch.json	task-specified snapshot file
+??	COMMIT	2817	reports/rag_quality_lancedb_5_1u/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	1822	reports/rag_quality_lancedb_5_1u/execution_outcome.json	task-specified snapshot file
+??	COMMIT	2132	reports/rag_quality_lancedb_5_1u/filesystem_boundary_security.md	task-specified snapshot file
+??	COMMIT	1683	reports/rag_quality_lancedb_5_1u/lancedb_startup_root_cause.md	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_lancedb_5_1u/preflight_store_inventory.json	task-specified snapshot file
+??	COMMIT	1561	reports/rag_quality_lancedb_5_1u/production_store_integrity.md	task-specified snapshot file
+??	COMMIT	2366	reports/rag_quality_lancedb_5_1u/run_start.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_lancedb_5_1u/run_store_inventory_after.json	task-specified snapshot file
+??	COMMIT	39189	reports/rag_quality_lancedb_5_1u/run_store_inventory_before.json	task-specified snapshot file
+??	COMMIT	1248	reports/rag_quality_lancedb_5_1u/startup_integration_tests.md	task-specified snapshot file
+??	COMMIT	4269	reports/rag_quality_lancedb_5_1u/task_summary.md	task-specified snapshot file
+??	COMMIT	1916	reports/rag_quality_lancedb_5_1u/test_results.md	task-specified snapshot file
+??	COMMIT	2066	reports/rag_quality_lancedb_5_1u/verified_preflight.json	task-specified snapshot file
+??	COMMIT	1302	reports/rag_quality_lancedb_5_1u/windows_path_security_tests.md	task-specified snapshot file
+??	COMMIT	4614	reports/rag_quality_local_dev_5_1s/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	33798	reports/rag_quality_local_dev_5_1s/ending_state.json	task-specified snapshot file
+??	COMMIT	3202	reports/rag_quality_local_dev_5_1s/execution_log.txt	task-specified snapshot file
+??	COMMIT	775	reports/rag_quality_local_dev_5_1s/failure_taxonomy.md	task-specified snapshot file
+??	COMMIT	1734	reports/rag_quality_local_dev_5_1s/local_dev_security_boundary.md	task-specified snapshot file
+??	COMMIT	239	reports/rag_quality_local_dev_5_1s/local_run_consumed.json	task-specified snapshot file
+??	COMMIT	1005	reports/rag_quality_local_dev_5_1s/next_stage_readiness.md	task-specified snapshot file
+??	COMMIT	119623	reports/rag_quality_local_dev_5_1s/preflight_state.json	task-specified snapshot file
+??	COMMIT	5796	reports/rag_quality_local_dev_5_1s/run_manifest.json	task-specified snapshot file
+??	COMMIT	4549	reports/rag_quality_local_dev_5_1s/task_summary.md	task-specified snapshot file
+??	COMMIT	1831	reports/rag_quality_local_dev_5_1s/test_results.md	task-specified snapshot file
+??	COMMIT	3621	reports/rag_quality_local_dev_receipts/992a70f4-ca76-4bf6-a603-059c94bc010e/000.json	task-specified snapshot file
+??	COMMIT	231	reports/rag_quality_local_dev_receipts/992a70f4-ca76-4bf6-a603-059c94bc010e/001.json	task-specified snapshot file
+??	COMMIT	230	reports/rag_quality_local_dev_receipts/992a70f4-ca76-4bf6-a603-059c94bc010e/002.json	task-specified snapshot file
+??	COMMIT	0	reports/rag_quality_local_dev_receipts/active.lock	task-specified snapshot file
+??	COMMIT	3627	reports/rag_quality_local_dev_receipts/d1779935-7494-4a39-b159-bd9b55fc8a94/000.json	task-specified snapshot file
+??	COMMIT	231	reports/rag_quality_local_dev_receipts/d1779935-7494-4a39-b159-bd9b55fc8a94/001.json	task-specified snapshot file
+??	COMMIT	233	reports/rag_quality_local_dev_receipts/d1779935-7494-4a39-b159-bd9b55fc8a94/002.json	task-specified snapshot file
+??	COMMIT	3422	reports/rag_quality_local_dev_receipts_5_1w/05372478-0cc8-41d2-af49-3222e032c79c/000.json	task-specified snapshot file
+??	COMMIT	231	reports/rag_quality_local_dev_receipts_5_1w/05372478-0cc8-41d2-af49-3222e032c79c/001.json	task-specified snapshot file
+??	COMMIT	233	reports/rag_quality_local_dev_receipts_5_1w/05372478-0cc8-41d2-af49-3222e032c79c/002.json	task-specified snapshot file
+??	COMMIT	0	reports/rag_quality_local_dev_receipts_5_1w/active.lock	task-specified snapshot file
+??	COMMIT	17011	reports/rag_quality_local_dev_receipts_5_1x/47c36333-fb2a-4029-8998-4bc4058d6c4f/000.json	task-specified snapshot file
+??	COMMIT	231	reports/rag_quality_local_dev_receipts_5_1x/47c36333-fb2a-4029-8998-4bc4058d6c4f/001.json	task-specified snapshot file
+??	COMMIT	230	reports/rag_quality_local_dev_receipts_5_1x/47c36333-fb2a-4029-8998-4bc4058d6c4f/002.json	task-specified snapshot file
+??	COMMIT	0	reports/rag_quality_local_dev_receipts_5_1x/active.lock	task-specified snapshot file
+??	COMMIT	17007	reports/rag_quality_local_dev_receipts_5_1x/e5888f92-ac5c-48ba-a28f-943049d7ed8f/000.json	task-specified snapshot file
+??	COMMIT	231	reports/rag_quality_local_dev_receipts_5_1x/e5888f92-ac5c-48ba-a28f-943049d7ed8f/001.json	task-specified snapshot file
+??	COMMIT	233	reports/rag_quality_local_dev_receipts_5_1x/e5888f92-ac5c-48ba-a28f-943049d7ed8f/002.json	task-specified snapshot file
+??	COMMIT	2819	reports/rag_quality_preparation_5_1o/annotation_workflow.md	task-specified snapshot file
+??	COMMIT	3019	reports/rag_quality_preparation_5_1o/dataset_lineage_and_contamination.md	task-specified snapshot file
+??	COMMIT	3733	reports/rag_quality_preparation_5_1o/dataset_registry_summary.md	task-specified snapshot file
+??	COMMIT	3172	reports/rag_quality_preparation_5_1o/gold_evidence_inventory.md	task-specified snapshot file
+??	COMMIT	3802	reports/rag_quality_preparation_5_1o/metric_implementation.md	task-specified snapshot file
+??	COMMIT	2971	reports/rag_quality_preparation_5_1o/next_pilot_readiness.md	task-specified snapshot file
+??	COMMIT	4300	reports/rag_quality_preparation_5_1o/reproducibility_manifest.json	task-specified snapshot file
+??	COMMIT	3760	reports/rag_quality_preparation_5_1o/retrieval_runner_design.md	task-specified snapshot file
+??	COMMIT	4130	reports/rag_quality_preparation_5_1o/runner_test_results.md	task-specified snapshot file
+??	COMMIT	12741	reports/rag_quality_preparation_5_1o/runs/run_mechanics_2dc5d15e5942.json	task-specified snapshot file
+??	COMMIT	2326	reports/rag_quality_preparation_5_1o/task_summary.md	task-specified snapshot file
+??	COMMIT	3054	reports/rag_quality_preparation_5_1o/threshold_approval_matrix.md	task-specified snapshot file
+??	COMMIT	519455	reports/rag_quality_retrieval_ablation_5_1w/ablation_results.json	task-specified snapshot file
+??	COMMIT	32330	reports/rag_quality_retrieval_ablation_5_1w/index_membership.json	task-specified snapshot file
+??	COMMIT	3409	reports/rag_quality_retrieval_ablation_5_1w/paraphrase_probe_questions.json	task-specified snapshot file
+??	COMMIT	20327	reports/rag_quality_retrieval_ablation_5_1w/paraphrase_probe_results.json	task-specified snapshot file
+??	COMMIT	2541	reports/rag_quality_retrieval_ablation_5_1w/preregistration.json	task-specified snapshot file
+??	COMMIT	1316	reports/rag_quality_retrieval_ablation_5_1w/preregistration_addendum_paraphrase_veto.json	task-specified snapshot file
+??	COMMIT	2009	reports/rag_quality_retrieval_ablation_5_1w/rescore_5_1v_ranked_lists_v2.json	task-specified snapshot file
+??	COMMIT	2869225	reports/rag_quality_retrieval_ablation_5_1w/slice_inventory.json	lead R3 disposition
+??	COMMIT	124447	reports/rag_quality_retrieval_assessment_5_1y/assessment.json	task-specified snapshot file
+??	COMMIT	12940	reports/rag_quality_retrieval_assessment_5_1y/assessment.md	task-specified snapshot file
+??	COMMIT	1731	reports/rag_quality_windows_5_1t/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	26299	reports/rag_quality_windows_5_1t/ending_state.json	task-specified snapshot file
+??	COMMIT	634	reports/rag_quality_windows_5_1t/network_boundary_security.md	task-specified snapshot file
+??	COMMIT	121449	reports/rag_quality_windows_5_1t/preflight_state.json	task-specified snapshot file
+??	COMMIT	563	reports/rag_quality_windows_5_1t/production_store_integrity.md	task-specified snapshot file
+??	COMMIT	286	reports/rag_quality_windows_5_1t/startup_regression_tests.md	task-specified snapshot file
+??	COMMIT	3525	reports/rag_quality_windows_5_1t/task_summary.md	task-specified snapshot file
+??	COMMIT	597	reports/rag_quality_windows_5_1t/test_results.md	task-specified snapshot file
+??	COMMIT	763	reports/rag_quality_windows_5_1t/windows_socket_root_cause.md	task-specified snapshot file
+??	COMMIT	2340	reports/rag_quality_windows_5_1t_recovery/benchmark_preflight.md	task-specified snapshot file
+??	COMMIT	28021	reports/rag_quality_windows_5_1t_recovery/ending_state.json	task-specified snapshot file
+??	COMMIT	1655	reports/rag_quality_windows_5_1t_recovery/network_boundary_security.md	task-specified snapshot file
+??	COMMIT	1208	reports/rag_quality_windows_5_1t_recovery/preflight_log.txt	task-specified snapshot file
+??	COMMIT	123958	reports/rag_quality_windows_5_1t_recovery/preflight_state.json	task-specified snapshot file
+??	COMMIT	1337	reports/rag_quality_windows_5_1t_recovery/production_store_integrity.md	task-specified snapshot file
+??	COMMIT	935	reports/rag_quality_windows_5_1t_recovery/receipt_root_cause.md	task-specified snapshot file
+??	COMMIT	850	reports/rag_quality_windows_5_1t_recovery/receipt_security_tests.md	task-specified snapshot file
+??	COMMIT	1694	reports/rag_quality_windows_5_1t_recovery/receipt_state_machine.md	task-specified snapshot file
+??	COMMIT	1466	reports/rag_quality_windows_5_1t_recovery/report_hashes.json	task-specified snapshot file
+??	COMMIT	1899	reports/rag_quality_windows_5_1t_recovery/reproduction_asyncio.txt	task-specified snapshot file
+??	COMMIT	3702	reports/rag_quality_windows_5_1t_recovery/reproduction_lancedb.txt	task-specified snapshot file
+??	COMMIT	883	reports/rag_quality_windows_5_1t_recovery/startup_regression_tests.md	task-specified snapshot file
+??	COMMIT	2707	reports/rag_quality_windows_5_1t_recovery/task_summary.md	task-specified snapshot file
+??	COMMIT	1263	reports/rag_quality_windows_5_1t_recovery/test_results.md	task-specified snapshot file
+??	COMMIT	1512	reports/rag_quality_windows_5_1t_recovery/windows_socket_root_cause.md	task-specified snapshot file
+??	COMMIT	664	reports/regression_resolution/b7v_verifier.txt	task-specified snapshot file
+??	COMMIT	824	reports/regression_resolution/baseline_failures.md	task-specified snapshot file
+??	COMMIT	72914	reports/regression_resolution/baseline_pytest.txt	task-specified snapshot file
+??	COMMIT	442	reports/regression_resolution/doctor.txt	task-specified snapshot file
+??	COMMIT	19402	reports/regression_resolution/failure_index.json	task-specified snapshot file
+??	COMMIT	11057	reports/regression_resolution/failure_root_causes.md	task-specified snapshot file
+??	COMMIT	13326	reports/regression_resolution/final_git_status.txt	task-specified snapshot file
+??	COMMIT	2185	reports/regression_resolution/independent_review_handoff.md	task-specified snapshot file
+??	COMMIT	9780	reports/regression_resolution/portable_pytest.txt	task-specified snapshot file
+??	COMMIT	9780	reports/regression_resolution/portable_pytest_pre_final_delta.txt	task-specified snapshot file
+??	COMMIT	22852	reports/regression_resolution/regression_manifest.json	task-specified snapshot file
+??	COMMIT	2963	reports/regression_resolution/regression_results.md	task-specified snapshot file
+??	COMMIT	2029	reports/regression_resolution/related_pytest.txt	task-specified snapshot file
+??	COMMIT	1905	reports/regression_resolution/repair_summary.md	task-specified snapshot file
+??	COMMIT	1901	reports/regression_resolution/security_invariants.md	task-specified snapshot file
+??	COMMIT	568	reports/regression_resolution/targeted_pytest.txt	task-specified snapshot file
+??	COMMIT	12560	reports/synthetic_split_word_probe_2026_12_01.json	task-specified snapshot file
+??	COMMIT	3539	reports/synthetic_split_word_probe_2026_12_01.md	task-specified snapshot file
+??	COMMIT	3697	reports/versioned_candidate/candidate_boundary.md	task-specified snapshot file
+??	COMMIT	14120	reports/versioned_candidate/final_git_status.txt	task-specified snapshot file
+??	COMMIT	6850	reports/versioned_candidate/final_isolated_portable_pytest.txt	task-specified snapshot file
+??	COMMIT	6844	reports/versioned_candidate/final_portable_pytest.txt	task-specified snapshot file
+??	COMMIT	773587	reports/versioned_candidate/ignored_paths.txt.gz	task-specified snapshot file
+??	COMMIT	2717	reports/versioned_candidate/independent_review_handoff.md	task-specified snapshot file
+??	COMMIT	1458	reports/versioned_candidate/integrity.json	task-specified snapshot file
+??	COMMIT	11015	reports/versioned_candidate/isolated_portable_pytest.txt	task-specified snapshot file
+??	COMMIT	16956	reports/versioned_candidate/preflight.json	task-specified snapshot file
+??	COMMIT	3858	reports/versioned_candidate/three_failure_classification.md	task-specified snapshot file
+??	COMMIT	4687	results/group5_5_1a_checkpoint_verification.json	lead R3 disposition
+??	COMMIT	60484	scripts/assess_5_1y_retrieval.py	task-specified snapshot file
+??	COMMIT	30480	scripts/build_5_1o_registry.py	task-specified snapshot file
+??	COMMIT	28884	scripts/build_5_1p_automation.py	task-specified snapshot file
+??	COMMIT	13773	scripts/build_5_1w_dataset.py	task-specified snapshot file
+??	COMMIT	8027	scripts/build_5_1x_dataset.py	task-specified snapshot file
+??	COMMIT	15561	scripts/build_5_1y_dataset.py	task-specified snapshot file
+??	COMMIT	3719	scripts/build_split_word_probe.py	task-specified snapshot file
+??	COMMIT	10188	scripts/compare_chunk_strategies_dev.py	task-specified snapshot file
+??	COMMIT	390	scripts/compare_chunk_strategies_dev_50.py	task-specified snapshot file
+??	COMMIT	12478	scripts/compare_context_strategies_dev.py	task-specified snapshot file
+??	COMMIT	2110	scripts/compare_word_safe_chunks_dev.py	task-specified snapshot file
+??	COMMIT	2536	scripts/diagnose_5_1x_narrative_reach.py	task-specified snapshot file
+??	COMMIT	9125	scripts/diagnose_financebench_pdf_misses.py	task-specified snapshot file
+??	COMMIT	8810	scripts/evaluate_financebench_pdf_components.py	task-specified snapshot file
+??	COMMIT	7774	scripts/evaluate_financebench_production.py	task-specified snapshot file
+??	COMMIT	7499	scripts/evaluate_split_word_probe.py	task-specified snapshot file
+??	COMMIT	17566	scripts/experiment_5_1w_retrieval.py	task-specified snapshot file
+??	COMMIT	13933	scripts/finalize_5_1q_freeze.py	task-specified snapshot file
+??	COMMIT	4304	scripts/inspect_production_chunk_boundaries.py	task-specified snapshot file
+??	COMMIT	5034	scripts/inspect_production_embedding_sample.py	task-specified snapshot file
+??	COMMIT	7038	scripts/measure_5_1w_guard_scope.py	task-specified snapshot file
+??	COMMIT	3960	scripts/measure_5_1x_guard.py	task-specified snapshot file
+??	COMMIT	3470	scripts/measure_5_1x_scope_batteries.py	task-specified snapshot file
+??	COMMIT	22132	scripts/measure_5_1y_contract.py	task-specified snapshot file
+??	COMMIT	11203	scripts/measure_5_1y_guard.py	task-specified snapshot file
+??	COMMIT	7629	scripts/run_5_1r_benchmark.py	task-specified snapshot file
+??	COMMIT	10105	scripts/run_5_1s_local_dev.py	task-specified snapshot file
+??	COMMIT	10179	scripts/run_5_1t_local_dev.py	task-specified snapshot file
+??	COMMIT	10502	scripts/run_5_1v_local_dev.py	task-specified snapshot file
+??	COMMIT	14757	scripts/run_5_1w_local_dev.py	task-specified snapshot file
+??	COMMIT	26702	scripts/run_5_1x_local_dev.py	task-specified snapshot file
+??	COMMIT	162983	scripts/validate_independent_eval_5_1y.py	task-specified snapshot file
+??	COMMIT	3242	src/api/calculation_intent.py	task-specified snapshot file
+??	COMMIT	6581	src/eval/automated_evidence.py	task-specified snapshot file
+??	COMMIT	13836	src/eval/benchmark_authorization.py	task-specified snapshot file
+??	COMMIT	19413	src/eval/bounded_benchmark.py	task-specified snapshot file
+??	COMMIT	4614	src/eval/contract_harness_5_1w.py	task-specified snapshot file
+??	COMMIT	9293	src/eval/e2e_harness_5_1x.py	task-specified snapshot file
+??	COMMIT	11516	src/eval/eligible_freeze.py	task-specified snapshot file
+??	COMMIT	16445	src/eval/heldout_registry.py	task-specified snapshot file
+??	COMMIT	5668	src/eval/local_run_receipts.py	task-specified snapshot file
+??	COMMIT	5888	src/eval/local_runtime_boundary.py	task-specified snapshot file
+??	COMMIT	6118	src/eval/local_session_5_1w.py	task-specified snapshot file
+??	COMMIT	32835	src/eval/retrieval_runner.py	task-specified snapshot file
+??	COMMIT	11733	src/eval/scoring_5_1w.py	task-specified snapshot file
+??	COMMIT	4555	src/generation/semantic_cache.py	task-specified snapshot file
+??	COMMIT	3094	src/retrieval/lexical.py	task-specified snapshot file
+??	COMMIT	6022	src/retrieval/query_scope.py	task-specified snapshot file
+??	COMMIT	5310	src/retrieval/scoped_lexical.py	task-specified snapshot file
+??	COMMIT	9209	tests/test_5_1w_guard_scope.py	task-specified snapshot file
+??	COMMIT	8016	tests/test_5_1w_retrieval_scoring.py	task-specified snapshot file
+??	COMMIT	1422	tests/test_5_1w_runner_cli.py	task-specified snapshot file
+??	COMMIT	12560	tests/test_5_1x_e2e_repairs.py	task-specified snapshot file
+??	COMMIT	17705	tests/test_5_1y_guard_repairs.py	task-specified snapshot file
+??	COMMIT	3924	tests/test_5_1y_retrieval_assessment.py	task-specified snapshot file
+??	COMMIT	51840	tests/test_5_1y_task_semantics.py	task-specified snapshot file
+??	COMMIT	1738	tests/test_compare_chunk_strategies_dev.py	task-specified snapshot file
+??	COMMIT	1660	tests/test_compare_context_strategies_dev.py	task-specified snapshot file
+??	COMMIT	915	tests/test_compare_word_safe_chunks_dev.py	task-specified snapshot file
+??	COMMIT	1540	tests/test_financebench_pdf_components.py	task-specified snapshot file
+??	COMMIT	722	tests/test_financebench_pdf_diagnosis.py	task-specified snapshot file
+??	COMMIT	1543	tests/test_financebench_production_diagnostic.py	task-specified snapshot file
+??	COMMIT	100300	tests/test_independent_eval_5_1y_validator.py	task-specified snapshot file
+??	COMMIT	3555	tests/test_local_run_receipts.py	task-specified snapshot file
+??	COMMIT	7226	tests/test_local_runtime_boundary.py	task-specified snapshot file
+??	COMMIT	1064	tests/test_production_embedding_sample.py	task-specified snapshot file
+??	COMMIT	1331	tests/test_protected_local_data_safety.py	task-specified snapshot file
+??	COMMIT	24369	tests/test_rag_quality_5_1o.py	task-specified snapshot file
+??	COMMIT	10016	tests/test_rag_quality_5_1p.py	task-specified snapshot file
+??	COMMIT	6532	tests/test_rag_quality_5_1q.py	task-specified snapshot file
+??	COMMIT	10638	tests/test_rag_quality_5_1q_final.py	task-specified snapshot file
+??	COMMIT	18501	tests/test_rag_quality_5_1r_authorization.py	task-specified snapshot file
+??	COMMIT	6749	tests/test_rag_quality_5_1s_local_dev.py	task-specified snapshot file
+??	COMMIT	2426	tests/test_rag_quality_5_1t_cli.py	task-specified snapshot file
+??	COMMIT	1578	tests/test_rag_quality_5_1v_cli.py	task-specified snapshot file
+??	COMMIT	7362	tests/test_semantic_prompt_cache.py	task-specified snapshot file
+??	COMMIT	1154	tests/test_split_word_probe.py	task-specified snapshot file

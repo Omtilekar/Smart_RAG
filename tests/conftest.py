@@ -74,3 +74,42 @@ def _cleanup_artifacts_dir_if_created_by_tests():
     yield
     if not pre_existing and storage.artifacts_root.exists():
         shutil.rmtree(storage.artifacts_root, ignore_errors=True)
+
+
+# --- B7u3a: request-boundary default for tests ---------------------------------------------------------------------------------------------------------
+# The application now enforces its local request boundary by default (src.api.app.DEFAULT_REQUEST_BOUNDARY == "enforce"), with or without injected
+# dependencies. The modules below were written before that boundary existed. They test routing, scope, guard, output or UI-serving logic with injected
+# fakes through a plain TestClient, i.e. BELOW the HTTP request boundary, and none of them asserts anything about it. Rather than edit each (one is the frozen
+# B7t proposal-policy file), this table gives exactly these modules the explicit test-only default "off". Everything not listed - including every
+# test_b7u3* / test_b7u3a* module and the cache integration test - runs with the real default. Add a module here only with a reason, never to hide a failure.
+BELOW_BOUNDARY_MODULES = {
+    "test_api_app": "app factory/endpoint wiring with fakes",
+    "test_api_local_integration": "local-data integration with injected dependencies",
+    "test_api_metadata_routing": "metadata routing through /query with fakes",
+    "test_b6_routing_integration": "B6 routing integration with fakes",
+    "test_b7a_empty_evidence": "empty-evidence abstention with fakes",
+    "test_b7k_proposal_diagnostics": "B7k proposal diagnostics (prepare) with fakes",
+    "test_b7k_strict_form_contract": "B7k strict form contract with fakes",
+    "test_b7n_output_integrity": "B7n output integrity with fakes",
+    "test_b7n_proposal_semantics": "B7n proposal semantics with fakes",
+    "test_b7p_proposal_quality": "B7p proposal quality with fakes",
+    "test_b7r_deterministic_proposal_and_guard": "B7r proposal/guard repair with fakes",
+    "test_b7t_proposal_policy": "B7t proposal policy (38 known failures) - file deliberately left byte-identical",
+    "test_confirmed_query_api": "confirmed_scope_v1 executor/contract behaviour with spies; boundary covered in test_b7u3*",
+    "test_production_retriever": "production retriever wiring with fakes",
+    "test_static_ui": "static asset serving",
+}
+
+
+@pytest.fixture(autouse=True, scope="module")
+def _request_boundary_default_for_below_boundary_modules(request):
+    # Module scope on purpose: several of these modules build their app inside a scope="module" fixture, which runs before any function-scoped fixture.
+    if request.module.__name__.rsplit(".", 1)[-1] in BELOW_BOUNDARY_MODULES:
+        import src.api.app as app_module
+
+        mp = pytest.MonkeyPatch()
+        mp.setattr(app_module, "DEFAULT_REQUEST_BOUNDARY", "off")
+        yield
+        mp.undo()
+    else:
+        yield

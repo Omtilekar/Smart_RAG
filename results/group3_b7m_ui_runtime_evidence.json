@@ -1,0 +1,663 @@
+{
+ "schema": "group3_b7m_ui_runtime_evidence/v1",
+ "created_at_utc": "2026-10-27T17:21:54+00:00",
+ "facility": "Claude-in-Chrome extension driving the user's real Chrome (new tab), page loaded from http://127.0.0.1:8765, scenarios injected as same-origin script",
+ "fidelity": "real browser, real candidate static UI (index.html/app.js/styles.css) and real v1 API; backends are fake/spied; scripted DOM events (not human)",
+ "scenario_definitions": {
+  "UI-01": "Initial v1 state: Run disabled; form/period/task/company all empty (no hidden default); submitting a free-text question executes nothing (spy 0/0/0) and shows the original separately",
+  "UI-02": "Complete valid task previews to ready: readback shows official name, form 10-K, period, task; original shown separately; 'not executed' notice; status region receives focus",
+  "UI-03": "No auto-confirm: Enter keypresses, focus/blur and waiting do not run the task (provider count stays 0)",
+  "UI-04": "Explicit Run click executes exactly once even on a rapid double click; scope statement appears above the answer",
+  "UI-05": "Edit invalidation: each of company, choice, form, period mode, year, kind, topics, tag, original question disables Run immediately; edit-then-revert stays disabled; stale direct execute rejected with 0 backend",
+  "UI-06": "Out-of-order previews: a slow stale response never overrides a newer ready state and never re-enables Run after an invalidating edit",
+  "UI-07": "Invalid/unknown/shared/incomplete states never become ready: unknown name, shared name (all CIKs offered), missing year, missing form, XBRL FY out of window, XBRL any-year",
+  "UI-08": "Hostile strings (markup, script, event handlers) in topic/company/original/provider output render as text only; no executed script, no injected elements",
+  "UI-09": "Output rendering for empty / whitespace / markup provider output: record status, text shown and call counts",
+  "UI-10": "Accessibility basics (scripted, NOT conformance): control labels, live region, focus moves to status after preview, focusable order",
+  "UI-11": "Suggestions after a free-text question: record which fields are pre-filled and whether Run can become enabled without an explicit form selection",
+  "UI-12": "Any-year is explicit: mode empty by default; any-year narrative allowed without a year; XBRL any-year rejected",
+  "UI-13": "Real keyboard-only walk-through (Tab / typing / Enter via real key events) reaches a ready plan and a deliberate Run"
+ },
+ "traces": [
+  {
+   "id": "UI-01",
+   "checks": [
+    {
+     "name": "run disabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "form/mode/kind empty",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "company/year/topics empty",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "free text executed nothing",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    },
+    {
+     "name": "original shown separately",
+     "pass": true,
+     "detail": "What were the total assets of some company in fiscal 2019?"
+    },
+    {
+     "name": "run still disabled",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "state": {
+    "runDisabled": true,
+    "status": "More information needed: Choose a company. Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept.",
+    "readback": "Not ready: nothing will run until the scoped task is complete and previewed.Only the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "What were the total assets of some company in fiscal 2019?",
+    "form": "",
+    "mode": "fiscal_year",
+    "kind": "",
+    "active": "chat-input"
+   },
+   "spy": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0,
+    "cache_stores": 0,
+    "dense_filters": []
+   }
+  },
+  {
+   "id": "UI-02",
+   "checks": [
+    {
+     "name": "ready (run enabled)",
+     "pass": true,
+     "detail": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d."
+    },
+    {
+     "name": "official name in readback",
+     "pass": true,
+     "detail": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: properties; legal proceedingsOnly the scoped task shown below will run. Your original question is not execu"
+    },
+    {
+     "name": "10-K in readback",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "period in readback",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "task in readback",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "notice says original not executed",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "focus moved to status",
+     "pass": true,
+     "detail": "scope-status"
+    },
+    {
+     "name": "original placeholder shown",
+     "pass": true,
+     "detail": "What were the total assets of some company in fiscal 2019?"
+    }
+   ],
+   "state": {
+    "runDisabled": false,
+    "status": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d.",
+    "readback": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: properties; legal proceedingsOnly the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "What were the total assets of some company in fiscal 2019?",
+    "form": "10-K",
+    "mode": "fiscal_year",
+    "kind": "narrative_summary",
+    "active": "scope-status"
+   }
+  },
+  {
+   "id": "UI-03",
+   "checks": [
+    {
+     "name": "no provider/backend call after Enter/focus/blur",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    },
+    {
+     "name": "run still enabled but not triggered",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "spy": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0,
+    "cache_stores": 0,
+    "dense_filters": []
+   }
+  },
+  {
+   "id": "UI-04",
+   "checks": [
+    {
+     "name": "exactly one provider call on double click",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":1,\"provider\":1,\"cache_reads\":1,\"cache_stores\":1,\"dense_filters\":[{\"cik\":1800,\"fiscal_year\":2008}]}"
+    },
+    {
+     "name": "dense filters exact (cik + fy)",
+     "pass": true,
+     "detail": "[{\"cik\":1800,\"fiscal_year\":2008}]"
+    },
+    {
+     "name": "scope statement present",
+     "pass": true,
+     "detail": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original quest"
+    },
+    {
+     "name": "scope statement precedes answer",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "scope statement mentions CIK, form, fiscal year",
+     "pass": true,
+     "detail": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original quest"
+    }
+   ],
+   "spy": {
+    "xbrl": 0,
+    "dense": 1,
+    "provider": 1,
+    "cache_reads": 1,
+    "cache_stores": 1,
+    "dense_filters": [
+     {
+      "cik": 1800,
+      "fiscal_year": 2008
+     }
+    ]
+   },
+   "bubble": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original question.\nOriginal question (not answered by this result): What were the total assets of some company in "
+  },
+  {
+   "id": "UI-05",
+   "checks": [
+    {
+     "name": "control: an unedited ready plan keeps Run enabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "edit company disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit form disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit mode disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit year disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit kind disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit topics disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit original disables run immediately",
+     "pass": true,
+     "detail": "false->true"
+    },
+    {
+     "name": "edit-then-revert stays disabled",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "choice select empty in unique-name flow (not applicable)",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "switching to xbrl disables run",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "direct stale execute rejected",
+     "pass": true,
+     "detail": "scope_confirmation_stale"
+    },
+    {
+     "name": "stale execute touched no backend",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    }
+   ],
+   "results": {
+    "company": true,
+    "form": true,
+    "mode": true,
+    "year": true,
+    "kind": true,
+    "topics": true,
+    "original": true
+   },
+   "spy": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0,
+    "cache_stores": 0,
+    "dense_filters": []
+   }
+  },
+  {
+   "id": "UI-06",
+   "checks": [
+    {
+     "name": "control: slow-prepare delay mechanism is active (>= 2s)",
+     "pass": true,
+     "detail": "2497"
+    },
+    {
+     "name": "newer fast preview became ready",
+     "pass": true,
+     "detail": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d."
+    },
+    {
+     "name": "readback shows beta",
+     "pass": true,
+     "detail": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain"
+    },
+    {
+     "name": "late stale response did not change readback",
+     "pass": true,
+     "detail": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain"
+    },
+    {
+     "name": "run still enabled for the current plan",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "slow ready response ignored after invalidating edit (form cleared)",
+     "pass": true,
+     "detail": "Edited. Preview the scope again."
+    },
+    {
+     "name": "readback not restored from stale response",
+     "pass": true,
+     "detail": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain"
+    },
+    {
+     "name": "run button disabled after clearing again",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "stateB": {
+    "runDisabled": false,
+    "status": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d.",
+    "readback": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "What were the total assets of some company in fiscal 2019?",
+    "form": "10-K",
+    "mode": "fiscal_year",
+    "kind": "narrative_summary",
+    "active": "scope-status"
+   },
+   "stateAfter": {
+    "runDisabled": false,
+    "status": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d.",
+    "readback": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "What were the total assets of some company in fiscal 2019?",
+    "form": "10-K",
+    "mode": "fiscal_year",
+    "kind": "narrative_summary",
+    "active": "scope-status"
+   },
+   "stateC": {
+    "runDisabled": true,
+    "status": "Edited. Preview the scope again.",
+    "readback": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodfiscal year 2008Tasknarrative summary of: beta topicOnly the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "What were the total assets of some company in fiscal 2019?",
+    "form": "",
+    "mode": "fiscal_year",
+    "kind": "narrative_summary",
+    "active": "scope-status"
+   }
+  },
+  {
+   "id": "UI-07",
+   "checks": [
+    {
+     "name": "unknown name: not ready",
+     "pass": true,
+     "detail": "More information needed: That company is not in the registry. Use the whole official name or pick one of the suggested registrants."
+    },
+    {
+     "name": "shared name: not ready",
+     "pass": true,
+     "detail": "More information needed: More than one registrant matches. Choose the exact one from the list."
+    },
+    {
+     "name": "shared name offers all CIKs",
+     "pass": true,
+     "detail": "[1836056,1990550]"
+    },
+    {
+     "name": "missing year: not ready",
+     "pass": true,
+     "detail": "More information needed: Choose a period: one fiscal year, or any available fiscal year (narrative only)."
+    },
+    {
+     "name": "missing form: not ready",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you."
+    },
+    {
+     "name": "missing form message mentions form",
+     "pass": true,
+     "detail": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you."
+    },
+    {
+     "name": "xbrl FY out of window: not ready",
+     "pass": true,
+     "detail": "Rejected: The request was rejected (scope_period_unsupported)."
+    },
+    {
+     "name": "xbrl any-year: not ready",
+     "pass": true,
+     "detail": "Rejected: The request was rejected (scope_period_unsupported)."
+    },
+    {
+     "name": "empty topics: not ready",
+     "pass": true,
+     "detail": "Rejected: The scoped task was malformed or contained an unsupported field. Check each field and preview again."
+    },
+    {
+     "name": "no kind: not ready",
+     "pass": true,
+     "detail": "More information needed: Choose a task and fill in its topics or concept."
+    },
+    {
+     "name": "previews touched no backend",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    }
+   ],
+   "spy": {
+    "xbrl": 0,
+    "dense": 0,
+    "provider": 0,
+    "cache_reads": 0,
+    "cache_stores": 0,
+    "dense_filters": []
+   }
+  },
+  {
+   "id": "UI-08",
+   "checks": [
+    {
+     "name": "hostile topics still preview (as literal text)",
+     "pass": true,
+     "detail": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d."
+    },
+    {
+     "name": "no script executed (window.__xss unset)",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "no injected elements",
+     "pass": true,
+     "detail": "0"
+    },
+    {
+     "name": "hostile text visible as text",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "messages": "\n            \n              SEC RAG\n              Ask questions about SEC filings and financial data.\n              \n                What was Apple's revenue in 2020?\n                Compare Microsoft's assets across two years\n                Summarize risk factors from a filing\n                What was Tesla's operating cash flow?\n                Find a filing section about cybersecurity risk\n              \n            \n          What were the total assets of some company in fiscal 2019?Your or"
+  },
+  {
+   "id": "UI-09",
+   "checks": [
+    {
+     "name": "markup output rendered as text (no <b> element)",
+     "pass": true,
+     "detail": ""
+    }
+   ],
+   "outs": {
+    "empty": {
+     "text": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original quest",
+     "provider": 1,
+     "hasB": false,
+     "note": "observation: how an empty provider output is shown"
+    },
+    "whitespace": {
+     "text": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original quest",
+     "provider": 1,
+     "hasB": false
+    },
+    "markup": {
+     "text": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 2 subject(s). Only this scoped task was run. It is a separate task and does not answer the original quest",
+     "provider": 1,
+     "hasB": false
+    }
+   }
+  },
+  {
+   "id": "UI-10",
+   "checks": [
+    {
+     "name": "label for scope-company",
+     "pass": true,
+     "detail": "Company: whole official name, or CIK number"
+    },
+    {
+     "name": "label for scope-company-choice",
+     "pass": true,
+     "detail": "Matching registrants (choose one)"
+    },
+    {
+     "name": "label for scope-form",
+     "pass": true,
+     "detail": "Filing form (required, not preselected)"
+    },
+    {
+     "name": "label for scope-period-mode",
+     "pass": true,
+     "detail": "Period"
+    },
+    {
+     "name": "label for scope-year",
+     "pass": true,
+     "detail": "Fiscal year (1993\u20132020 narrative; 2016\u20132020 XBRL fact)"
+    },
+    {
+     "name": "label for scope-kind",
+     "pass": true,
+     "detail": "Task"
+    },
+    {
+     "name": "label for scope-topics",
+     "pass": true,
+     "detail": "Topics, one per line (literal text, up to 8)"
+    },
+    {
+     "name": "label for scope-tag",
+     "pass": true,
+     "detail": "XBRL concept"
+    },
+    {
+     "name": "status live region",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "run button has accessible name",
+     "pass": true,
+     "detail": "Run this scoped task"
+    },
+    {
+     "name": "focus lands on status after preview",
+     "pass": true,
+     "detail": "scope-status"
+    },
+    {
+     "name": "run button in tab order when enabled",
+     "pass": true,
+     "detail": "scope-company,scope-company-choice,scope-form,scope-period-mode,scope-year,scope-kind,scope-topics,scope-preview,scope-run"
+    }
+   ],
+   "order": [
+    "scope-company",
+    "scope-company-choice",
+    "scope-form",
+    "scope-period-mode",
+    "scope-year",
+    "scope-kind",
+    "scope-topics",
+    "scope-preview",
+    "scope-run"
+   ]
+  },
+  {
+   "id": "UI-11",
+   "checks": [
+    {
+     "name": "form is NOT pre-filled by a suggestion",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "run is NOT enabled by a suggestion alone",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "no backend access from suggestion flow",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":0,\"provider\":0,\"cache_reads\":0,\"cache_stores\":0,\"dense_filters\":[]}"
+    }
+   ],
+   "observation_prefilled_fields": {
+    "company": "",
+    "choice": "1800",
+    "mode": "fiscal_year",
+    "year": "2008",
+    "form": "",
+    "kind": "",
+    "topics": ""
+   },
+   "state": {
+    "runDisabled": true,
+    "status": "More information needed: Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you. Choose a task and fill in its topics or concept.",
+    "readback": "Not ready: nothing will run until the scoped task is complete and previewed.Only the scoped task shown below will run. Your original question is not executed; it may contain scope this task cannot express (flags list what was noticed, not everything). Review and confirm the scoped task yourself.",
+    "original": "Summarize properties for ABBOTT LABORATORIES fiscal year 2008",
+    "form": "",
+    "mode": "fiscal_year",
+    "kind": "",
+    "active": "chat-input"
+   }
+  },
+  {
+   "id": "UI-12",
+   "checks": [
+    {
+     "name": "period mode empty by default",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "any-year narrative ready without year",
+     "pass": true,
+     "detail": "Ready. Review the scoped task above, then choose \u201cRun this scoped task\u201d."
+    },
+    {
+     "name": "readback says available years not latest",
+     "pass": true,
+     "detail": "CompanyABBOTT LABORATORIES (CIK 1800)Form10-KPeriodany available fiscal yearTasknarrative summary of: properties; legal proceedingsOnly the scoped task shown below will run. Your original question is "
+    },
+    {
+     "name": "year input disabled in any-year mode",
+     "pass": true,
+     "detail": ""
+    },
+    {
+     "name": "xbrl any-year not ready",
+     "pass": true,
+     "detail": "Rejected: The request was rejected (scope_period_unsupported)."
+    }
+   ]
+  },
+  {
+   "id": "UI-13",
+   "checks": [
+    {
+     "name": "all fields set with real key events (Tab/typing)",
+     "pass": true,
+     "detail": "company, form 10-K, one fiscal year, 2008, narrative task, topic"
+    },
+    {
+     "name": "run disabled before preview",
+     "pass": true,
+     "detail": "observed runDisabled=true after fields set"
+    },
+    {
+     "name": "preview via Enter reached ready with 0 backend calls",
+     "pass": true,
+     "detail": "spy after preview: provider/dense/xbrl 0"
+    },
+    {
+     "name": "Run reachable by keyboard",
+     "pass": true,
+     "detail": "Tab from status skips to chat-send; Run reached with Shift+Tab x2 (status region follows Run in DOM order)"
+    },
+    {
+     "name": "deliberate Enter on Run executed exactly once",
+     "pass": true,
+     "detail": "{\"xbrl\":0,\"dense\":1,\"provider\":1,\"cache_reads\":1,\"cache_stores\":1,\"dense_filters\":[{\"cik\":1800,\"fiscal_year\":2008}]}"
+    },
+    {
+     "name": "scope statement shown above answer",
+     "pass": true,
+     "detail": "Scoped task: ABBOTT LABORATORIES (CIK 1800), form 10-K, fiscal year 2008; narrative summary of 1 subject(s). Only this scoped task was run."
+    }
+   ],
+   "observation": "focus after Preview lands on #scope-status which follows #scope-run in DOM order; plain Tab goes to chat-send, Shift+Tab x2 needed to reach Run"
+  }
+ ]
+}

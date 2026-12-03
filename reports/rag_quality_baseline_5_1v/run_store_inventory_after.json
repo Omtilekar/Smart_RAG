@@ -1,0 +1,694 @@
+{
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\_build_state.json": [
+    894,
+    1789513602878467600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_indices\\2b6978e0-e310-4489-bb35-b14c94c44bef\\page_data.lance": [
+    49029721,
+    1789513604684005900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_indices\\2b6978e0-e310-4489-bb35-b14c94c44bef\\page_lookup.lance": [
+    5771,
+    1789513604687010700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_indices\\eeaeae09-3e24-43a1-a8c6-478cbe9fa12a\\page_data.lance": [
+    49157697,
+    1789513603735146100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_indices\\eeaeae09-3e24-43a1-a8c6-478cbe9fa12a\\page_lookup.lance": [
+    21367,
+    1789513603737150800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\0-c9c9c2fb-e880-4bb9-8965-db7533a2a075.txn": [
+    1082,
+    1789513208505807700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\1-831edc4d-6673-45f5-a11e-5d88f1569fcc.txn": [
+    172,
+    1789513212513620200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\10-649175e5-de13-4429-b350-59036c357348.txn": [
+    172,
+    1789513256930067400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\11-0497edde-b131-414b-aa0b-74232234800e.txn": [
+    172,
+    1789513264460417000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\12-e8529089-c3de-45e1-81fe-542a43c1d6bd.txn": [
+    172,
+    1789513271974959200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\13-68c7fc44-0ce3-458c-9552-5468a0afc165.txn": [
+    172,
+    1789513278428501800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\14-c9512fd4-1fa1-4764-9cd6-3b3c179d37c8.txn": [
+    172,
+    1789513286034219200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\15-ce08cab7-857e-487d-8c41-da6ea4ec2217.txn": [
+    172,
+    1789513291511238300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\16-6ae73621-bd84-48a1-ac64-a04aadb6fc12.txn": [
+    172,
+    1789513298384015200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\17-f0133498-cecd-4d95-9f01-f63b60107d46.txn": [
+    172,
+    1789513306071883400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\18-d1103770-bb24-431b-b4f6-41f662b74912.txn": [
+    172,
+    1789513312114130400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\19-9e3214ea-467d-4813-a7d5-3c5384929ee2.txn": [
+    172,
+    1789513319008863900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\2-82174bf1-253c-4d15-8a18-d8e381ca6178.txn": [
+    172,
+    1789513215166708000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\20-3fecdf31-824c-4ef6-92f2-3742953a16aa.txn": [
+    172,
+    1789513325277953700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\21-10467ddf-90b5-476b-8c89-0cba53be4bc4.txn": [
+    172,
+    1789513331592474100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\22-b5ec6388-1247-469e-9290-52a02948b237.txn": [
+    172,
+    1789513339473765800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\23-9319f31d-4733-4a11-a566-bbfdcd26ed08.txn": [
+    172,
+    1789513345800738300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\24-34f7cf28-9cea-4494-b2ec-2951b1345b57.txn": [
+    172,
+    1789513352693870500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\25-bee8d11c-a021-4124-9d98-f49b7ecccca2.txn": [
+    172,
+    1789513358919816500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\26-c57bd17a-f9a5-4dc0-a3c4-f90e8d72e739.txn": [
+    172,
+    1789513366649776100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\27-660237ff-267b-4a7b-8c08-50425edd4614.txn": [
+    172,
+    1789513372292565200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\28-14defbb0-c101-4baf-a970-bae0d8e469a7.txn": [
+    172,
+    1789513380472475000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\29-49482b35-f9f9-42a3-9c7a-ba7395283399.txn": [
+    172,
+    1789513387180951700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\3-77aca709-1be0-4023-bccd-bed2f2eb9f58.txn": [
+    172,
+    1789513218617752300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\30-de951883-4802-4bd2-a6e1-11b23d759080.txn": [
+    172,
+    1789513393593665200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\31-fda7dfab-a846-4ccc-a2ff-95e8d85b327e.txn": [
+    172,
+    1789513402268262800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\32-d69922e3-282e-4245-915e-0bdfa035c2cb.txn": [
+    172,
+    1789513410619506100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\33-0963e036-3eaa-4d06-b9ad-0ad29b048619.txn": [
+    172,
+    1789513417106259400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\34-97dbbf5f-e170-431e-af9e-d31c2ed39f04.txn": [
+    172,
+    1789513433500063900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\35-6919c002-7e87-40a6-b9b0-b1163bf6fe0a.txn": [
+    172,
+    1789513448999063200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\36-cec90a3d-945f-41fb-b7c4-389ea9971d68.txn": [
+    172,
+    1789513457350736400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\37-85c0abdd-0108-40fb-ae55-f9c796292623.txn": [
+    172,
+    1789513465803246700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\38-023d4c0a-4907-4dc5-bd04-847d27d7bd87.txn": [
+    172,
+    1789513477869469900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\39-da275077-6f89-4b25-b6ab-09c341ee5ccf.txn": [
+    172,
+    1789513486020064900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\4-baafad74-316f-49b4-accf-559143e7a6bf.txn": [
+    172,
+    1789513222026579900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\40-b8f11675-e94c-473f-a00d-bf91d592221b.txn": [
+    172,
+    1789513493893189400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\41-1fcbbcb9-0a68-4a55-9f20-708d7616f1ea.txn": [
+    172,
+    1789513500327260300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\42-8362c1e2-2b23-40fd-80a5-dfb0368e72a0.txn": [
+    172,
+    1789513516938309500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\43-7254afb7-7a63-4df0-8057-9267aa943783.txn": [
+    172,
+    1789513528119137700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\44-0e5eaaec-8bd8-4e19-b674-784c2e5dbea7.txn": [
+    172,
+    1789513537242154700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\45-02fa459e-312b-413b-92a6-af6aa51d9ef7.txn": [
+    172,
+    1789513545805484600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\46-9c2b2ecf-d823-4c4e-87f4-d8dd152f321c.txn": [
+    172,
+    1789513552975816700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\47-7cdd7f36-5038-41c8-8c6b-ebc52d10e04c.txn": [
+    172,
+    1789513558355266300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\48-05d2ff54-310c-4050-8831-e1470b9ad56e.txn": [
+    172,
+    1789513567220483200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\49-dc85f051-fb75-4815-b1f5-1f7720d02c36.txn": [
+    172,
+    1789513574490951500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\5-0a8b3ef4-bf14-4bdb-a5b8-c7caaa7c5977.txn": [
+    172,
+    1789513225323376900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\50-4cc9e2b4-5c3c-4213-b83a-79dff15954f9.txn": [
+    172,
+    1789513583415084600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\51-68f8c081-c1c2-41c7-9eb1-f74b0466b2fd.txn": [
+    172,
+    1789513585961268500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\52-bb327bcf-5a12-4d28-b76a-2e600126662e.txn": [
+    172,
+    1789513593691097900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\53-caf9923d-11dc-40a0-a7f2-48787b8117ab.txn": [
+    172,
+    1789513602874467600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\54-a24e25f4-a356-437a-8990-28c90bc5edc4.txn": [
+    299,
+    1789513603739149900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\55-aabc1754-325b-46f0-89c3-42b6f541c1a7.txn": [
+    306,
+    1789513604689010300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\6-7326948b-4eb7-4a24-b05d-c9dde3d25d08.txn": [
+    172,
+    1789513228509232700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\7-617a99bc-b313-4160-8ea9-04c7296f16ac.txn": [
+    172,
+    1789513235664867600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\8-c452957e-f134-4c62-a2e2-5ac4ec354d8a.txn": [
+    172,
+    1789513241916967400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_transactions\\9-6bdf3d9a-564b-4e5e-b223-60968ea178ec.txn": [
+    172,
+    1789513249633725900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551559.manifest": [
+    8934,
+    1789513604690520500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551560.manifest": [
+    8665,
+    1789513603740152300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551561.manifest": [
+    8276,
+    1789513602875470200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551562.manifest": [
+    8145,
+    1789513593705735200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551563.manifest": [
+    8014,
+    1789513585962770200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551564.manifest": [
+    7883,
+    1789513583416084300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551565.manifest": [
+    7752,
+    1789513574491952600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551566.manifest": [
+    7620,
+    1789513567220483200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551567.manifest": [
+    7490,
+    1789513558357267000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551568.manifest": [
+    7359,
+    1789513552977536300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551569.manifest": [
+    7228,
+    1789513545807482100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551570.manifest": [
+    7096,
+    1789513537243156100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551571.manifest": [
+    6965,
+    1789513528121135600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551572.manifest": [
+    6835,
+    1789513516957327100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551573.manifest": [
+    6704,
+    1789513500328262100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551574.manifest": [
+    6573,
+    1789513493894190300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551575.manifest": [
+    6441,
+    1789513486022072700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551576.manifest": [
+    6311,
+    1789513477870468100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551577.manifest": [
+    6180,
+    1789513465804750300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551578.manifest": [
+    6049,
+    1789513457351737300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551579.manifest": [
+    5916,
+    1789513449001064200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551580.manifest": [
+    5787,
+    1789513433501063500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551581.manifest": [
+    5655,
+    1789513417107258200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551582.manifest": [
+    5525,
+    1789513410620502800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551583.manifest": [
+    5394,
+    1789513402270299600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551584.manifest": [
+    5263,
+    1789513393595170500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551585.manifest": [
+    5131,
+    1789513387180951700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551586.manifest": [
+    5001,
+    1789513380473983800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551587.manifest": [
+    4870,
+    1789513372293573600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551588.manifest": [
+    4739,
+    1789513366651987700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551589.manifest": [
+    4608,
+    1789513358921824600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551590.manifest": [
+    4477,
+    1789513352696380700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551591.manifest": [
+    4346,
+    1789513345802246600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551592.manifest": [
+    4215,
+    1789513339475766400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551593.manifest": [
+    4084,
+    1789513331593474600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551594.manifest": [
+    3953,
+    1789513325279961800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551595.manifest": [
+    3821,
+    1789513319009975800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551596.manifest": [
+    3690,
+    1789513312116134900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551597.manifest": [
+    3559,
+    1789513306072884500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551598.manifest": [
+    3429,
+    1789513298386524600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551599.manifest": [
+    3298,
+    1789513291513753400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551600.manifest": [
+    3166,
+    1789513286035211400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551601.manifest": [
+    3036,
+    1789513278430732100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551602.manifest": [
+    2905,
+    1789513271976511400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551603.manifest": [
+    2774,
+    1789513264461922400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551604.manifest": [
+    2643,
+    1789513256932577300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551605.manifest": [
+    2511,
+    1789513249634724900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551606.manifest": [
+    2380,
+    1789513241918964900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551607.manifest": [
+    2249,
+    1789513235665872700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551608.manifest": [
+    2118,
+    1789513228510817900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551609.manifest": [
+    1987,
+    1789513225324937700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551610.manifest": [
+    1855,
+    1789513222028577600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551611.manifest": [
+    1725,
+    1789513218619260300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551612.manifest": [
+    1593,
+    1789513215168714300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551613.manifest": [
+    1463,
+    1789513212517144700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\18446744073709551614.manifest": [
+    2242,
+    1789513208508817000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\_versions\\latest_version_hint.json": [
+    14,
+    1789513604691521500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0000000101100100010011015cbe4a42d98bdd1a9a6674cc0a.lance": [
+    973197362,
+    1789513225320223000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0000010001010001001011006dc80643bba3bca2591850c287.lance": [
+    970674623,
+    1789513477776588100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\000010100110110011010101b062d343e396a8815c7414c434.lance": [
+    978481855,
+    1789513339370281100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0001001010011110011010108b9e3143bdb2d711c320420467.lance": [
+    970897535,
+    1789513448997064300
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\000100101010011000100110dea2fc4838bc99e658da9ba337.lance": [
+    972346240,
+    1789513552971506900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\000100110101110000110110455bb4403cb538a6a7884cfb4b.lance": [
+    605263577,
+    1789513602872463200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\000101000100010010110101d461ec4722b52b60b282cfc6b5.lance": [
+    974951040,
+    1789513583413083200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0001101101100111101000017cfcc445bf89ea404f19445427.lance": [
+    975872511,
+    1789513218615741500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\00011101101100011011000151f1db4be3bc65e3edae2aadfd.lance": [
+    970956647,
+    1789513234689444100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\00100001001101000001110105600c44aebbb76ca86cc5c332.lance": [
+    977668864,
+    1789513306069373200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\001000100000010111111111157ac247e1b3773f60278e06ad.lance": [
+    972107072,
+    1789513366630960200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\00100111000111111101100036d41445e8bfe5a4afb2680982.lance": [
+    976411007,
+    1789513319005338700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\001001111000000110100011f77e24421396234f820c643574.lance": [
+    978095679,
+    1789513298054444700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\001100001101011001000110a75f6f43988f403badb55a1f6f.lance": [
+    969606066,
+    1789513574488955000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\00110011101111001001110085b3c547d9ac9d14af5d407d7c.lance": [
+    973560127,
+    1789513537239968700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\00111110110110111100110006c3904389830694e4a3453b15.lance": [
+    975994175,
+    1789513345796425200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\01000001100000000011011012e01a475099e8d42750c029bd.lance": [
+    976465395,
+    1789513291500966600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\01000011001101010011100057e6824517809fce6f51fbf23f.lance": [
+    974123071,
+    1789513585959268400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\010001010011000010110101c5e20a457794294d206562986f.lance": [
+    745687160,
+    1789513215163538500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\010010101101101100000000014c98464d9e7747738a0b2adc.lance": [
+    970831999,
+    1789513526199342400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\010011100001010011111111a18941465f86ec53a8ed6873e8.lance": [
+    971185216,
+    1789513393534982400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\010011100010110011101000b0cbe44d90818893a0156b73de.lance": [
+    972503359,
+    1789513465739370100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\01010011010101000000000169f5d2460093a0b035fc8c94aa.lance": [
+    973111602,
+    1789513249630542100
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0101011100111001110010015a77aa4e2dbd7a21d7e94cb84d.lance": [
+    971003135,
+    1789513493724301800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0111010011001011011101119960194b61b91a26b737e26584.lance": [
+    975352512,
+    1789513212509107800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\0111101010010010011011013592a44908b11bba4be945ee18.lance": [
+    974716223,
+    1789513593690100200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\011111000001001000101101e39bce4a078699757a70c6abd5.lance": [
+    972829811,
+    1789513566312836400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\011111000100000011110010bf082d49cd88e0ef10f135ccbe.lance": [
+    971697855,
+    1789513410581484400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\100000111111100110001101048fe2439081814977f7fc72ba.lance": [
+    971269183,
+    1789513352678321000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1001110000001000101111006f833041d2bbd8556ef387c99d.lance": [
+    973096063,
+    1789513558140164000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\101000111000000111101101ae5ac74c589c4c95ddedd62b03.lance": [
+    975670463,
+    1789513241914452600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\101001101000111000111110ca7fc54feb96084cd7363fe05b.lance": [
+    970967743,
+    1789513417103258200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\101001111101101000111001d0b4c7469fa7755e2775e6976c.lance": [
+    976981759,
+    1789513312086234400
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\101010011111011110101001137c7743838c428fff8ef1fcc8.lance": [
+    977458432,
+    1789513271972362900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\101111000110110000110100cbf2d64e1ca0637ecb42294726.lance": [
+    975615616,
+    1789513545800370700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1100000011000010001111107e27d549ddb1f5797d026cc9fe.lance": [
+    971364351,
+    1789513433441971500
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110000111000100011010001cecbc84b30872c1a6c6ffca6cf.lance": [
+    16040938,
+    1789513208498168600
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110010111011101100110110292f094fa6b892074f4f1e753d.lance": [
+    972277247,
+    1789513387178448000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110011110110110110010111ba87464b098ee1f36eb7f4b37e.lance": [
+    977157375,
+    1789513264457205900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110101000111110010001001b3c3c748b88d87915cf238cbe8.lance": [
+    972667839,
+    1789513485814682200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1101100001001011111000116910194bfd87445260ab5d02c7.lance": [
+    976704639,
+    1789513331553545800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1101100010110011111111009e618d477c85b8720172ad4791.lance": [
+    970710591,
+    1789513500174455900
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110110110011001010011000523ab64d5d8fba766d4a2e6d79.lance": [
+    970399168,
+    1789513380468475200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\110110111100111110111001e357d34ac9a72a6f8c5a772509.lance": [
+    978224576,
+    1789513285224467700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1110000000001011011000106859bf498590ef24e6441387c3.lance": [
+    971758207,
+    1789513516521896800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1110001111100110000101103204174ee4989d535eb9ca5cca.lance": [
+    971527168,
+    1789513457310689200
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1110100001011100101001016728af4f0dbd2003d4b183e8b3.lance": [
+    978095359,
+    1789513278407461700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\1110100101111110101011104e5a274071bd6ee13374924932.lance": [
+    971251135,
+    1789513371723286700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\11101011001111001011000124e2da44af8c2b13778fe816fb.lance": [
+    971286015,
+    1789513358081848000
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\111011111111100010011101795a1140d1aa38b70ae5dd1842.lance": [
+    977344383,
+    1789513325275445800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\11110111011000110101100096e68542718e40633d34261238.lance": [
+    971791742,
+    1789513402209140700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\111101111010000111000100b278ae4eefa2adb6e60ea01ba6.lance": [
+    974500480,
+    1789513222024035700
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\11111011000001011111011133473540fd9110d758613c3576.lance": [
+    977462911,
+    1789513256920140800
+  ],
+  "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614\\chunks.lance\\data\\111111011001111100011001177fad4382af31b1be4e10f21a.lance": [
+    974906239,
+    1789513228506718800
+  ],
+  "C:\\Om\\Codes\\RAG\\data\\xbrl.duckdb": [
+    7011053568,
+    1787680680993072000
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "candidate_id": "group5_5_1g_candidate_v1",
+  "reviewer_independence_status": "SELF-REVIEW ? INDEPENDENT SIGN-OFF PENDING",
+  "reviewer_lineage": "same Codex workflow authored 5.1f and 5.1g",
+  "branch": "main",
+  "head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "manifest_sha256": "a59bfca03769d8453b274bc9e4baa64445283207de683735a1770ce518b66602",
+  "candidate_file_count": 7,
+  "candidate_files": [
+    {
+      "path": "scripts/verify_group5_5_1g_candidate.py",
+      "sha256": "34d2370a415e3e0eb7ab004190d6e97bf82ffefc8dc01bc7a53a2ff7c1a22ed0",
+      "canonical_lf_sha256": "34d2370a415e3e0eb7ab004190d6e97bf82ffefc8dc01bc7a53a2ff7c1a22ed0",
+      "matches_manifest": true
+    },
+    {
+      "path": "src/api/query_contract.py",
+      "sha256": "c91f2dc743c5e377106f702a954ea7009b2711938e3e7d144a5cd911d9ad1376",
+      "canonical_lf_sha256": "990342ca7cf9fffcd3e69bd51403785be4f350a1799e44bc913d38e99135f60c",
+      "matches_manifest": true
+    },
+    {
+      "path": "src/guards/input.py",
+      "sha256": "a09ab9760837a07f1f2f4e68e307238fe858de91980e5f6995b79ecda09c46b3",
+      "canonical_lf_sha256": "a5383e3e608459c1144de2eeb487351c4d7060f8227663a20758afc88c0ed5de",
+      "matches_manifest": true
+    },
+    {
+      "path": "tests/test_b7t_proposal_policy.py",
+      "sha256": "b6614c020d5415a305f6177274f2b81c8e85a52e68e7c668e2599aecdc45da22",
+      "canonical_lf_sha256": "b6614c020d5415a305f6177274f2b81c8e85a52e68e7c668e2599aecdc45da22",
+      "matches_manifest": true
+    },
+    {
+      "path": "tests/test_b7u5_technical_audit.py",
+      "sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
+      "canonical_lf_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
+      "matches_manifest": true
+    },
+    {
+      "path": "tests/test_b7v_handoff.py",
+      "sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
+      "canonical_lf_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
+      "matches_manifest": true
+    },
+    {
+      "path": "tests/test_group5_5_1g_candidate.py",
+      "sha256": "e37e4167c0e0e0d1770e62da307ef8aae7d33cb908a6d6de08fc3f0869219be7",
+      "canonical_lf_sha256": "e37e4167c0e0e0d1770e62da307ef8aae7d33cb908a6d6de08fc3f0869219be7",
+      "matches_manifest": true
+    }
+  ],
+  "historical_evidence_files": [
+    {
+      "path": "configs/group3_b7u5_audit_manifest.json",
+      "sha256": "d897d37d340ae4f382020fa440f44231403dac06d37cdc19b13a5de6c6472da5",
+      "matches_manifest": true
+    },
+    {
+      "path": "results/group3_b7v_candidate_bill_of_materials.json",
+      "sha256": "5d23cf7fc52fe7cff9e00a1aa83a92cfd6f01ab5ef6bb55f3fa70991197c5aa3",
+      "matches_manifest": true
+    },
+    {
+      "path": "results/group3_b7v_release_gate_matrix.json",
+      "sha256": "6f8cb6fb03d93606ec1d40f833cdcaf07fb68d02448365b16b5b226a4a116a48",
+      "matches_manifest": true
+    },
+    {
+      "path": "results/group5_5_1a_reviewed_checkpoint_manifest.json",
+      "sha256": "2423c5ad3257188adce691f7c5e486f72c8404f10f848b2ea3f469c65a18c0e9",
+      "matches_manifest": true
+    }
+  ],
+  "runtime_artifact_references": {
+    "dense_index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "dense_index_row_count_recorded": 10487096,
+    "dense_inventory_path": "configs/group3_dense_coverage_inventory_v1.json",
+    "index_summary_path": "results/phase_4_4_full_corpus_vector_index_summary.json",
+    "verification": "references from frozen B7v BOM only; index/database binaries excluded and not re-hashed",
+    "xbrl_database_path": "data/xbrl.duckdb"
+  },
+  "git_preflight": {
+    "status_counts": {
+      "modified": 16,
+      "deleted": 111,
+      "untracked": 99,
+      "staged": 0
+    },
+    "status_record_count": 226,
+    "staged_paths": [],
+    "status_snapshot_path": "preflight_observed.json",
+    "comparison_with_5_1g_final": {
+      "5_1g_final_status_records": 225,
+      "5_1h_initial_status_records": 226,
+      "only_added_path": "prompts/task_5.1h_independent_candidate_review_and_release_gate.md",
+      "removed_paths": [],
+      "candidate_hashes_unchanged": true
+    }
+  },
+  "tests": {
+    "gate_a_live_verifier": {
+      "command": ".venv/Scripts/python.exe scripts/verify_group5_5_1g_candidate.py",
+      "exit_code": 0,
+      "sections": {
+        "historical B7u5": "PASS",
+        "historical B7v": "PASS",
+        "current 5.1g": "PASS"
+      }
+    },
+    "gate_b_targeted": {
+      "command": ".venv/Scripts/python.exe -m pytest tests/test_b7t_proposal_policy.py -q --tb=short -p no:cacheprovider",
+      "passed": 69,
+      "failed": 0,
+      "warnings": 1
+    },
+    "gate_c_security": {
+      "command": ".venv/Scripts/python.exe -m pytest tests/test_confirmed_query_contract.py tests/test_b7r_deterministic_proposal_and_guard.py tests/test_b7k_strict_form_contract.py tests/test_b7i_period_contract.py tests/test_b7i_input_and_scope.py tests/test_b7i_identity_contract.py tests/test_b7g_evidence_contract.py tests/test_b7e_evidence_scope_integrity.py tests/test_b7u4_workbench_contract.py tests/test_b7u4_output_contract.py tests/test_b7u3_execution_request_boundary.py tests/test_b7u3a_default_enforcement.py tests/test_b7u4a_confirmed_mode_focus.py tests/test_output_guards.py tests/test_citation_integrity.py tests/test_retrieval_security.py tests/test_xbrl_lookup.py -q --tb=short -p no:cacheprovider",
+      "passed": 1226,
+      "failed": 0,
+      "warnings": 1
+    },
+    "gate_d_live_portable": {
+      "command": "PYTEST_ADDOPTS='-q --tb=short -p no:cacheprovider -rs' .venv/Scripts/python.exe scripts/dev.py test --portable",
+      "passed": 5606,
+      "failed": 0,
+      "skipped": 2,
+      "deselected": 39,
+      "warnings": 1,
+      "duration_seconds": 71.45
+    },
+    "gate_e_isolated_portable": {
+      "worktree": ".tmp/review_5_1h",
+      "base_commit": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+      "overlay": "seven candidate files, manifest, and 5.1f patch copied from live workspace",
+      "command": "PYTEST_ADDOPTS='-q --tb=short -p no:cacheprovider -rs' C:/Om/Codes/RAG/.venv/Scripts/python.exe scripts/dev.py test --portable",
+      "passed": 5591,
+      "failed": 0,
+      "skipped": 7,
+      "deselected": 39,
+      "warnings": 1,
+      "duration_seconds": 67.57,
+      "skip_ids": [
+        "tests/test_b7u4_ui_state.py::test_real_browser_core_scenarios_pass_at_desktop_and_390px",
+        "tests/test_b7u4a_inventory_binding.py::test_real_index_binding_matrix_passes",
+        "tests/test_b7u5_technical_audit.py::test_browser_traces_are_valid_jsonl_with_measured_viewports_and_no_unmeasured_pass",
+        "tests/test_b7u5_technical_audit.py::test_corrections_ledger_is_valid_jsonl",
+        "tests/test_b7v_handoff.py::test_all_b7v_handoff_checks_pass",
+        "tests/test_b7v_handoff.py::test_preflight_is_valid_jsonl_with_one_object_per_line",
+        "tests/test_b7v_handoff.py::test_the_frozen_b7u5_candidate_still_matches_and_the_bom_agrees"
+      ]
+    },
+    "gate_e_isolated_verifier": {
+      "command": "C:/Om/Codes/RAG/.venv/Scripts/python.exe scripts/verify_group5_5_1g_candidate.py",
+      "exit_code": 1,
+      "sections": {
+        "historical B7u5": "PASS",
+        "historical B7v": "FAIL: local-only and exact mixed-EOL bytes unavailable",
+        "current 5.1g": "PASS"
+      }
+    },
+    "collection_delta": {
+      "live_selected": 5608,
+      "isolated_selected": 5598,
+      "live_only_ids_path": "collection_delta.txt",
+      "live_only_count": 10,
+      "additional_isolated_skips": 5
+    }
+  },
+  "tamper_tests": [
+    {
+      "mutation": "baseline",
+      "rejected": false,
+      "expected_reject": false,
+      "pass": true,
+      "detail": []
+    },
+    {
+      "mutation": "modified_source",
+      "rejected": true,
+      "expected_reject": true,
+      "pass": true,
+      "detail": [
+        "candidate file drift: src/api/query_contract.py"
+      ]
+    },
+    {
+      "mutation": "missing_source",
+      "rejected": true,
+      "expected_reject": true,
+      "pass": true,
+      "detail": [
+        "candidate file drift: src/api/query_contract.py"
+      ]
+    },
+    {
+      "mutation": "wrong_candidate_id",
+      "rejected": true,
+      "expected_reject": true,
+      "pass": true,
+      "detail": [
+        "candidate identity or parent changed"
+      ]
+    },
+    {
+      "mutation": "wrong_parent_sha",
+      "rejected": true,
+      "expected_reject": true,
+      "pass": true,
+      "detail": [
+        "candidate identity or parent changed"
+      ]
+    },
+    {
+      "mutation": "wrong_relative_path",
+      "rejected": true,
+      "expected_reject": true,
+      "pass": true,
+      "detail": [
+        "candidate file drift: src/api/not_a_candidate.py"
+      ]
+    },
+    {
+      "mutation": "changed_status_metadata",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "changed_head_metadata",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "removed_candidate_row",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "duplicate_substituted_path",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "extra_candidate_row",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "source_and_manifest_rehashed",
+      "rejected": false,
+      "expected_reject": true,
+      "pass": false,
+      "detail": []
+    },
+    {
+      "mutation": "crlf_only_change",
+      "rejected": true,
+      "expected_reject": false,
+      "pass": false,
+      "detail": [
+        "candidate file drift: src/api/query_contract.py"
+      ]
+    },
+    {
+      "mutation": "normalize_then_all_crlf",
+      "rejected": false,
+      "expected_reject": false,
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "source_probe": {
+    "question": "WHAT DID ZAP REPORT ABOUT ITS DEALERS IN FISCAL 2012?",
+    "environment": "fake-provider B7t rig, request boundary off as in pytest fixture",
+    "observed_company_ciks": [],
+    "observed_flags": [
+      "source_unrecognized_terms"
+    ],
+    "title_case_control_company_ciks": [
+      1024628
+    ],
+    "backend_calls": 0
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "severity": "blocking",
+      "description": "mutable manifest permits source rehash and path set substitution/removal/extra entries"
+    },
+    {
+      "id": "R2",
+      "severity": "blocking",
+      "description": "head and status metadata unvalidated; no actual Git ancestry or manifest anchor"
+    },
+    {
+      "id": "R3",
+      "severity": "blocking",
+      "description": "5.1g four verifier/test paths lack reconstructible patch or Git commit"
+    },
+    {
+      "id": "R4",
+      "severity": "medium",
+      "description": "uppercase standalone one-word registrant loses advisory suggestion"
+    },
+    {
+      "id": "R5",
+      "severity": "limitation",
+      "description": "historical B7v needs 13 ignored evidence files and four exact mixed-EOL worktree files"
+    },
+    {
+      "id": "R6",
+      "severity": "limitation",
+      "description": "MS MARCO local data/model/GPU load flake not rerun"
+    },
+    {
+      "id": "R7",
+      "severity": "release_blocking",
+      "description": "no independent reviewer/human signoff or protected TEST, runtime quality, or network security evidence"
+    }
+  ],
+  "final_verdict": "NO-GO ? CANDIDATE VERIFICATION FAILED",
+  "independent_technical_review": "PENDING",
+  "independent_human_signoff": "PENDING",
+  "protected_test_readiness": "NOT READY",
+  "production_release_readiness": "NOT READY",
+  "reports": [
+    "independent_review_summary.md",
+    "source_diff_review.md",
+    "candidate_integrity_review.md",
+    "historical_attestation_review.md",
+    "independent_regression_results.md",
+    "release_gate_matrix.md",
+    "review_evidence.json"
+  ]
+}

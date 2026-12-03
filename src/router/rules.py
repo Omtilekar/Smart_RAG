@@ -113,6 +113,23 @@ class CompanyGazetteer:
             matched_spans.append(span)
         return matches
 
+    @classmethod
+    def from_pairs(cls, pairs):
+        """Build from (name, cik) pairs WITHOUT collapsing names shared by several
+        CIKs (a `{name: cik}` mapping silently keeps one). Order-independent."""
+        g = cls({})
+        g._entries = sorted(((str(n).upper(), int(c)) for n, c in pairs), key=lambda kv: (-len(kv[0]), kv[0], kv[1]))
+        return g
+
+    # Additive read-only accessors for src.router.understanding. `resolve()`
+    # above is deliberately unchanged (frozen Task 3.8 behavior).
+    def entries(self) -> tuple[tuple[str, int], ...]:
+        """(UPPERCASED name, cik) pairs, longest name first."""
+        return tuple(self._entries)
+
+    def known_ciks(self) -> frozenset[int]:
+        return frozenset(cik for _, cik in self._entries)
+
 
 def extract_fiscal_years(text: str) -> tuple[int, ...]:
     return tuple(int(m.group(0)) for m in _YEAR_RE.finditer(text))

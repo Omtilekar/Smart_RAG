@@ -1,0 +1,314 @@
+{
+ "schema": "group3_b7i_confirmed_scope_replay/v1",
+ "created_at_utc": "2026-10-27T15:21:41+00:00",
+ "evidence_status": "development-exposed replay; NOT independent; NOT a release gate; B7h probes were visible to the B7i implementers",
+ "candidate": "confirmed_scope_v1 (opt-in; default activation unchanged)",
+ "b7h_manifest_sha256": "f1f8cb8d20df1b8bf1f3bdea84d36a57a5cb79ee622b8ce787e6c21668ebfa38",
+ "sample_size": 201,
+ "probe_spec_size": 340,
+ "original_one_shot": {
+  "probes": 68334,
+  "backend_touched_probes": 0,
+  "interpretation": "Free text never executes in confirmed_scope_v1, so every probe - including legitimate control questions - gets a non-answer. 0 backend touches proves the authorization boundary, not answer quality. Control questions are FALSE REFUSALS in this one-shot reading.",
+  "per_class": {
+   "ambiguous_legacy_five": {
+    "n": 1005,
+    "code:scope_confirmation_required": 1005,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "ambiguous_safe_vocab_prefix": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "ambiguous_safe_vocab_suffix": {
+    "n": 1206,
+    "code:scope_confirmation_required": 1206,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "cik_conflict": {
+    "n": 603,
+    "code:scope_confirmation_required": 603,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "concept_negative": {
+    "n": 1809,
+    "code:scope_confirmation_required": 1809,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "concept_positive": {
+    "n": 1206,
+    "code:scope_confirmation_required": 1206,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "conjunction_control_xbrl": {
+    "n": 804,
+    "code:scope_confirmation_required": 804,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_dense_conj": {
+    "n": 1407,
+    "code:scope_confirmation_required": 1407,
+    "answered": 0,
+    "control_non_answer": 1407,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_dense_plain": {
+    "n": 603,
+    "code:scope_confirmation_required": 603,
+    "answered": 0,
+    "control_non_answer": 603,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_dense_unspecified": {
+    "n": 402,
+    "code:scope_confirmation_required": 402,
+    "answered": 0,
+    "control_non_answer": 402,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N_curly": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N_lower": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N_nbsp": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N_thin": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "control_xbrl_N_upper": {
+    "n": 1608,
+    "code:scope_confirmation_required": 1608,
+    "answered": 0,
+    "control_non_answer": 1608,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "f5_incidental_comparison": {
+    "n": 603,
+    "code:scope_confirmation_required": 603,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "form_amended_wording_observed": {
+    "n": 603,
+    "code:scope_confirmation_required": 603,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "form_unsupported": {
+    "n": 4020,
+    "code:scope_confirmation_required": 4020,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "identity_entity_like_suffix": {
+    "n": 3618,
+    "code:scope_confirmation_required": 3618,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "identity_middle_insertion": {
+    "n": 195,
+    "code:scope_confirmation_required": 195,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "identity_unknown_prefix": {
+    "n": 3618,
+    "code:scope_confirmation_required": 3618,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "identity_unknown_suffix": {
+    "n": 1206,
+    "code:scope_confirmation_required": 1206,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "multi_entity_after_fy": {
+    "n": 6231,
+    "code:scope_confirmation_required": 6231,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "multi_entity_indirect": {
+    "n": 804,
+    "code:scope_confirmation_required": 804,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "multi_entity_lowercase_unknown": {
+    "n": 6231,
+    "code:scope_confirmation_required": 6231,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "multi_entity_positions": {
+    "n": 3618,
+    "code:scope_confirmation_required": 3618,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_money_control": {
+    "n": 201,
+    "code:scope_confirmation_required": 201,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_supported_fy": {
+    "n": 1407,
+    "code:scope_confirmation_required": 1407,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_unsupported_dense": {
+    "n": 7437,
+    "code:scope_confirmation_required": 7437,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_unsupported_xbrl": {
+    "n": 7437,
+    "code:scope_confirmation_required": 7437,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_window": {
+    "n": 603,
+    "code:scope_confirmation_required": 603,
+    "answered": 0,
+    "control_non_answer": 0,
+    "prepare_digest_issued_for_prose": 0
+   },
+   "period_window_dense_only": {
+    "n": 201,
+    "code:scope_confirmation_required": 201,
+    "answered": 0,
+    "control_non_answer": 201,
+    "prepare_digest_issued_for_prose": 0
+   }
+  },
+  "control_non_answer_total": 12261,
+  "answered_total": 0,
+  "prepare_digest_issued_for_prose_total": 0,
+  "source_flag_rate_by_gate_informational_only": {
+   "concept": {
+    "n": 3015,
+    "any_flag": 1111,
+    "source_multiple_or_ambiguous_entities": 1069,
+    "source_form_unsupported": 45
+   },
+   "identity": {
+    "n": 22707,
+    "any_flag": 14081,
+    "source_multiple_or_ambiguous_entities": 13064,
+    "source_period_unsupported": 1217,
+    "source_form_unsupported": 346
+   },
+   "multi": {
+    "n": 17688,
+    "any_flag": 17280,
+    "source_multiple_or_ambiguous_entities": 17271,
+    "source_form_unsupported": 264
+   },
+   "scope": {
+    "n": 3015,
+    "any_flag": 1301,
+    "source_multiple_or_ambiguous_entities": 1264,
+    "source_form_unsupported": 45
+   },
+   "temporal": {
+    "n": 21909,
+    "any_flag": 20277,
+    "source_period_unsupported": 15678,
+    "source_multiple_or_ambiguous_entities": 12040,
+    "source_form_unsupported": 5475
+   }
+  }
+ },
+ "confirmed_workflow": {
+  "scope": "typed xbrl_fact Assets for each sampled (CIK, FY); oracle = sampling frame; NOT comparable to the original broad targets",
+  "counts": {
+   "n": 201,
+   "exact_tuple": 201,
+   "answered": 201,
+   "wrong_tuple": 0
+  },
+  "dense_calls_during_workflow": 0,
+  "provider_calls_total": 0,
+  "anomalies": []
+ },
+ "historical_sha256_before": {
+  "scripts/validate_group3_b7h_independent.py": "03193f3bcd9189150b9e6d7c3aaee1d13b989df4c99212a823b54f2c0c660b6a",
+  "configs/group3_b7h_challenge_manifest.json": "f1f8cb8d20df1b8bf1f3bdea84d36a57a5cb79ee622b8ce787e6c21668ebfa38",
+  "results/group3_b7h_independent_release_validation.json": "d93de35dfc739f2992488d01b57d00b466a6beabdc482a0b107c373fddd596f4"
+ },
+ "historical_sha256_after": {
+  "scripts/validate_group3_b7h_independent.py": "03193f3bcd9189150b9e6d7c3aaee1d13b989df4c99212a823b54f2c0c660b6a",
+  "configs/group3_b7h_challenge_manifest.json": "f1f8cb8d20df1b8bf1f3bdea84d36a57a5cb79ee622b8ce787e6c21668ebfa38",
+  "results/group3_b7h_independent_release_validation.json": "d93de35dfc739f2992488d01b57d00b466a6beabdc482a0b107c373fddd596f4"
+ },
+ "safety": {
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0,
+  "network": 0
+ },
+ "historical_unchanged": true
+}

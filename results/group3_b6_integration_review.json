@@ -1,0 +1,93 @@
+{
+  "task": "4.B6",
+  "review_of": "safety-gated production routing integration",
+  "overall": {
+    "concept_integration": "GO",
+    "company_collision_fix": "GO",
+    "comparison_guard": "GO",
+    "alias_promotion": "NO-GO",
+    "production_smoke": "PASS (19 requests, bounded, fake provider)",
+    "portable_regression": "PASS 2698 passed / 39 deselected",
+    "non_generation_regression": "PASS 2736 passed / 0 failed / 1 deselected"
+  },
+  "alias_nogo_reasons": [
+    "no independent human adjudication records exist in the repository",
+    "no independently authored blind probe set exists",
+    "B5 aliases are developer-reviewed and probes developer-authored; self-certification is not permitted",
+    "feature left offline: not imported by any live module, status reports company_alias_resolution=disabled"
+  ],
+  "gate_b_preservation": "GO",
+  "concept_flag": {
+    "env": "CONCEPT_MATCHING_R2",
+    "default": true,
+    "off_behaviour": "frozen R0 rules (status concept_matching=frozen_rules)",
+    "matcher_version": "group3-concepts-v1"
+  },
+  "dev_r0_r2": {
+    "r0": "1658/1932 macro-F1 0.8871",
+    "r2_accuracy": 0.999,
+    "r2_macro_f1": 0.987,
+    "g1_macro_f1_delta_ci95": [
+      0.0,
+      0.1607
+    ],
+    "newly_unsafe": 0,
+    "claim_level": "targeted correctness repair (development-set-informed); CI includes 0 - not a broadly validated improvement",
+    "phrase_table_sha256": "33d256b23d16ad52613bdf9ea46ddf525d109d339cd23bd0bca46d8969996af3",
+    "r0_source_sha256": "467fd7bed4e2bf4dcb70711f13c00cf3f3bd973cdf1963bcac89c1c7f6c7f7d1"
+  },
+  "collision_reproduction": {
+    "normalized_names_shared_by_multiple_ciks": 53,
+    "exact_name_strings_collapsed_by_old_dict_gazetteer": 41,
+    "verified_by": "tests/test_b6_routing_integration.py::test_every_real_shared_official_name_is_ambiguous_and_uniques_keep_their_cik (local_data, read-only)"
+  },
+  "live_smoke": {
+    "gate": "PASS",
+    "requests": 19,
+    "failed": [],
+    "refusals_reaching_retriever_or_provider": 0,
+    "probe_company": {
+      "cik": 1800,
+      "fiscal_year": 2018,
+      "name_in_gazetteer": "ABBOTT LABORATORIES"
+    },
+    "timings_descriptive": {
+      "scope_understanding_precheck_ms_mean": 4.526,
+      "concept_resolver_ms_mean": 0.032,
+      "xbrl_lookup_ms_mean": 0.0015,
+      "app_startup_s": 22.75
+    },
+    "structured_request_ms": [
+      9.7,
+      11.5,
+      11.9,
+      11.5
+    ],
+    "refusal_request_ms": [
+      5.0,
+      5.3,
+      4.9,
+      5.3,
+      5.2,
+      5.2,
+      8.4,
+      6.6,
+      6.2
+    ]
+  },
+  "hashes": {
+    "src/api/scope.py": "ffc47606452e1500bbfc628fd96b15e71b8ca813ddc168e73192edf741ab47fe",
+    "src/api/comparison_guard.py": "cbdccc5199d17a375539f2170d9c380370921dfd4cf6d67c7981f74ac878d0d2",
+    "src/api/service.py": "83dbe015e0e7d4f8df509de0c90991adac2a1c29ee3fec252488790ac53c78a3",
+    "src/router/concepts.py": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad",
+    "configs/group3_concept_matching.json": "ef88abbf155fb1a209392a2de76f9e7f1a3bbcbe182f83384dd55ae0f2fce7b9",
+    "configs/group3_company_aliases.json": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173"
+  },
+  "safety": {
+    "protected_test": "0/3",
+    "paid_provider_calls": 0,
+    "aws": 0,
+    "index_rebuild": false,
+    "unscoped_scans": 0
+  }
+}

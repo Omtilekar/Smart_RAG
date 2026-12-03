@@ -1,0 +1,32 @@
+[
+  {
+    "mutation": "changed_status_metadata",
+    "accepted": true,
+    "errors": []
+  },
+  {
+    "mutation": "changed_head_metadata",
+    "accepted": true,
+    "errors": []
+  },
+  {
+    "mutation": "removed_candidate_row",
+    "accepted": true,
+    "errors": []
+  },
+  {
+    "mutation": "duplicate_substituted_path",
+    "accepted": true,
+    "errors": []
+  },
+  {
+    "mutation": "extra_candidate_row",
+    "accepted": true,
+    "errors": []
+  },
+  {
+    "mutation": "source_and_manifest_rehashed",
+    "accepted": true,
+    "errors": []
+  }
+]

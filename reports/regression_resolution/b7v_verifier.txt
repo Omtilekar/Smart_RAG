@@ -1,0 +1,6 @@
+bom          FAIL  missing: prompts/task_4.B7_group3_final_validation_and_release_gate.md; missing: prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md; missing: prompts/task_4.B7b_independent_group3_release_revalidation.md; missing: prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md; missing: prompts/task_4.B7d_independent_group3_final_release_gate.md
+candidate    FAIL  candidate drift: ['src/api/app.py', 'src/api/dependencies.py', 'src/api/query_contract.py', 'src/api/schemas.py', 'src/config.py', 'src/generation/minimal.py', 'src/guards/input.py']
+json         PASS
+disposition  PASS
+gates        PASS
+docs         PASS

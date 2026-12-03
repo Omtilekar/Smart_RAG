@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import duckdb
 
+from src.api.scope import DENSE_CORPUS_FISCAL_YEAR_WINDOW, ScopePolicy
 from src.config import Settings, get_settings, resolve_device
 from src.embeddings.bge import EMBEDDING_DIMENSION, MODEL_REVISION, load_model
 from src.embeddings.model_registry import QWEN3_EMBEDDING
@@ -29,6 +30,7 @@ from src.embeddings.model_registry import load_model as load_embedding_model
 from src.eval.tag_registry import get_registry
 from src.generation.factory import get_generation_provider
 from src.generation.minimal import MinimalGenerator
+from src.generation.semantic_cache import SemanticPromptCache
 from src.index.lancedb_index import DISTANCE_METRIC, INDEX_TYPE, TABLE_NAME, open_chunk_table, open_database
 from src.index.lancedb_index_full import open_chunk_table as open_production_table
 from src.index.lancedb_index_full import open_database as open_production_database
@@ -38,7 +40,12 @@ from src.retrieval.production import (
     ProductionDenseRetriever, ProductionIndexError, build_production_cache_identity,
     load_production_contract, smoke_lookup, validate_production_table,
 )
+from src.retrieval.scoped_lexical import (
+    FILTERED_RANKING_IDENTITY, RANKING_BM25_CLEAN, RANKING_DENSE, InFilterLexicalRetriever, lazy_registrant_names,
+)
+from src.router.concepts import CONCEPT_MATCHING_VERSION, ConceptResolver
 from src.router.rules import CompanyGazetteer
+from src.router.understanding import QueryUnderstandingExtractor
 from src.security import RetrievalSecurityGuard
 from src.storage import get_storage
 from src.sql.xbrl_lookup import XbrlFactIndex
@@ -90,11 +97,10 @@ def build_production_gazetteer(con) -> CompanyGazetteer:
     `src.nav.section_navigation.resolve_filing_document_id()` already
     reads) - never a new, independently-decided company-name source."""
     rows = con.execute("SELECT DISTINCT cik, name FROM submissions WHERE name IS NOT NULL").fetchall()
-    entries: dict[str, int] = {}
-    for cik, name in rows:
-        if name and name.strip():
-            entries[name] = cik
-    return CompanyGazetteer(entries)
+    # Gate B/B6: keep EVERY (name, cik) pair. A `{name: cik}` dict silently kept an
+    # arbitrary CIK for names shared by several registrants; the extractor now sees
+    # them all and reports such a name as ambiguous.
+    return CompanyGazetteer.from_pairs((name, cik) for cik, name in rows if name and name.strip())
 
 
 class ProductionDependencies:
@@ -105,7 +111,10 @@ class ProductionDependencies:
                  registry, xbrl_index: XbrlFactIndex, settings: Settings,
                  xbrl_con, lancedb_table, retrieval_cache: ExactRetrievalCache | None = None,
                  retrieval_security_guard: RetrievalSecurityGuard | None = None,
-                 dense_runtime: dict | None = None):
+                 dense_runtime: dict | None = None, scope_policy: ScopePolicy | None = None,
+                 concept_resolver: ConceptResolver | None = None):
+        self.scope_policy = scope_policy
+        self.concept_resolver = concept_resolver
         self.generator = generator
         self.gazetteer = gazetteer
         self.registry = registry
@@ -139,6 +148,11 @@ class ProductionDependencies:
             })
             return config
         config.update(runtime)
+        config["concept_matching"] = CONCEPT_MATCHING_VERSION if self.concept_resolver is not None else "frozen_rules"
+        config["company_alias_resolution"] = "disabled"
+        if self.scope_policy is not None:
+            config["metadata_scope_routing"] = "enabled" if self.scope_policy.filtering_supported else "disabled"
+            config["unscoped_dense_search"] = "allowed" if self.scope_policy.allow_unscoped else "refused"
         if runtime.get("dense_retriever_mode") == "dev":
             config["dev_chunk_config_hash"] = DEV_CHUNK_CONFIG_HASH
             config["dev_embedding_model"] = DEV_EMBEDDING_MODEL_REPO
@@ -163,6 +177,11 @@ class ProductionDependencies:
             "provider_mode": self.settings.prompt_cache_provider_mode,
             **(prompt_cache_metrics.snapshot() if prompt_cache_metrics is not None else {}),
         }
+        snapshot["semantic_prompt_cache"] = (
+            self.generator.semantic_cache.stats()
+            if getattr(self.generator, "semantic_cache", None) is not None
+            else {"enabled": False}
+        )
         return snapshot
 
 
@@ -222,6 +241,11 @@ def _build_production_dense(settings: Settings, storage):
     cache_identity = build_production_cache_identity(
         contract, schema_version=settings.retrieval_cache_schema_version, row_count=row_count,
     )
+    if getattr(settings, "filtered_ranking", RANKING_DENSE) == RANKING_BM25_CLEAN:
+        # 5.1w: CIK+FY-scoped requests are ranked in-filter by BM25 on the scope-cleaned query; other requests are unchanged.
+        # Registrant names (read-only `submissions`) load once, on the first scoped request; a load failure fails that request.
+        retriever = InFilterLexicalRetriever(retriever, names_for_cik=lazy_registrant_names(lambda: storage.xbrl_db))
+        cache_identity = {**cache_identity, **FILTERED_RANKING_IDENTITY}
     runtime = {
         "dense_retriever_mode": "production",
         "embedding_model": contract.embedding_model,
@@ -262,14 +286,37 @@ def build_production_dependencies(settings: Settings | None = None) -> Productio
     else:
         retriever = base_retriever
     provider = get_generation_provider(settings)
-    generator = MinimalGenerator(retriever, provider, cache_friendly_prompt=settings.prompt_cache_enabled)
+    semantic_cache = None
+    if settings.semantic_prompt_cache_enabled:
+        if settings.dense_retriever_mode == "dev":
+            embed = lambda question: base_retriever._encode_fn(
+                base_retriever._model, [question], batch_size=1,
+            )[0]
+        else:
+            embed = lambda question: base_retriever._encode_fn(
+                base_retriever._spec, base_retriever._model, [question], batch_size=1,
+            )[0]
+        semantic_cache = SemanticPromptCache(embed)
+    generator = MinimalGenerator(retriever, provider, cache_friendly_prompt=settings.prompt_cache_enabled,
+                                 semantic_cache=semantic_cache)
 
     registry = get_registry()
     xbrl_con = duckdb.connect(str(storage.xbrl_db), read_only=True)
     gazetteer = build_production_gazetteer(xbrl_con)
     xbrl_index = XbrlFactIndex(xbrl_con, registry.supported_tags())
 
+    # Production's retriever accepts cik/fiscal_year; the dev BGE retriever does not.
+    filtering = dense_runtime["dense_retriever_mode"] == "production"
+    scope_policy = ScopePolicy(
+        QueryUnderstandingExtractor(gazetteer, registry, fiscal_year_window=DENSE_CORPUS_FISCAL_YEAR_WINDOW)
+        if filtering else None,
+        filtering_supported=filtering, allow_unscoped=settings.allow_unscoped_dense_search,
+    )
+
+    concept_resolver = ConceptResolver(registry) if settings.concept_matching_r2 else None
+
     return ProductionDependencies(
+        scope_policy=scope_policy, concept_resolver=concept_resolver,
         generator=generator, gazetteer=gazetteer, registry=registry, xbrl_index=xbrl_index,
         settings=settings, xbrl_con=xbrl_con, lancedb_table=table,
         retrieval_cache=retrieval_cache,

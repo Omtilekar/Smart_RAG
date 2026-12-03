@@ -1,0 +1,11 @@
+{
+ "written_after_main_ablation_and_before_paraphrase_probe": true,
+ "why": "The main ablation selected bm25_clean (Recall@10 0.96 vs 0.30). The DEV narrative questions were drafted from their gold passages, which can inflate any lexical method. FinanceBench was checked as an independent source: all in-corpus rows (10-K, FY<=2020; 37) are table-derived metric calculations, unusable for narrative passage retrieval.",
+ "probe": "20 paraphrases (12 varied-narrative rows B-001..B-012, 8 employee-template rows) written to avoid the gold passage wording (e.g. 'headcount', 'workforce', 'staff', 'on the hook'). Same evidence and revised v2 labels as the source rows. Same author/lineage as the labels; a stress probe, not an independent benchmark.",
+ "veto_rule": {
+  "v1": "the selected variant must not lose more than 2 of the 20 paraphrase rows that dense_raw finds in its top 10",
+  "v2": "the selected variant's paraphrase Recall@10 must be >= dense_raw's paraphrase Recall@10",
+  "fallback": "if the selected variant fails v1 or v2, choose the eligible (main-rule a-e,g) non-diagnostic variant with the highest main Recall@10 that passes v1 and v2; if none passes, adopt nothing"
+ },
+ "variants_probed": ["dense_raw", "dense_clean", "bm25_clean", "hybrid_clean", "rerank_hybrid_clean", "rerank_dense_clean"]
+}

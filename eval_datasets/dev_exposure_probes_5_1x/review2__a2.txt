@@ -1,0 +1,45 @@
+How many employees did CYPRESS SEMICONDUCTOR CORP /DE/ have as of December 31, 2016 according to its fiscal 2016 10-K?
+How many employees did CYPRESS SEMICONDUCTOR CORP /DE/ have as of January 3, 2016 according to its fiscal 2016 10-K?
+How many holders of record did REGAL BELOIT CORP have as of February 25, 2016 according to its fiscal 2015 10-K?
+How many employees did MASIMO CORP have as of January 2, 2016 according to its fiscal 2015 10-K?
+How many employees did MASIMO CORP have as of January 3, 2015 according to its fiscal 2015 10-K?
+# comparison/relative second period after accepted date
+How many employees did KADANT INC have as of December 31, 2015 versus a year ago per its fiscal 2015 10-K?
+How many employees did KADANT INC have as of December 31, 2015 and a year before per its fiscal 2015 10-K?
+How did KADANT INC's headcount as of December 31, 2015 change from a year earlier per its fiscal 2015 10-K?
+How many employees did KADANT INC add since a year earlier as of December 31, 2015 per its fiscal 2015 10-K?
+How many fewer employees did FERRO CORP have as of December 31, 2015 than a year earlier per its fiscal 2015 10-K?
+How much did FERRO CORP's headcount grow as of December 31, 2015 over the preceding year per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and at the start of the year per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and at the beginning of 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and twelve months earlier per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and as of the previous year-end per its fiscal 2015 10-K?
+What was the change in FERRO CORP's employee count as of December 31, 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and how many does it have today per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and how many now per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and currently per its fiscal 2015 10-K?
+# operators after/before date, more forms
+How many employees did FERRO CORP have beyond December 31, 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 and later per its fiscal 2015 10-K?
+How many employees did FERRO CORP have as of December 31, 2015 onwards per its fiscal 2015 10-K?
+How many employees did FERRO CORP have at December 31, 2015 forward per its fiscal 2015 10-K?
+How many employees did FERRO CORP hire post year-end 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP hire in the wake of year-end 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP hire upon the end of 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have in the run-up to year-end 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have toward the end of 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have near the end of 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have around the end of 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have approaching year-end 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have until the end of 2015 per its fiscal 2015 10-K?
+# more allow-list leaks
+What employee severance liabilities did FERRO CORP have as of February 1, 2016 per its fiscal 2015 10-K?
+How many shares of common stock did FERRO CORP's employees hold as of February 1, 2016 per its fiscal 2015 10-K?
+How many options were granted to employees on February 1, 2016 per FERRO CORP's fiscal 2015 10-K?
+What was FERRO CORP's headcount-related spending as of February 1, 2016 per its fiscal 2015 10-K?
+What were FERRO CORP's obligations to employees as of February 1, 2016 per its fiscal 2015 10-K?
+How much did FERRO CORP pay its employees as of February 1, 2016 per its fiscal 2015 10-K?
+What were FERRO CORP's employee incentive awards as of February 1, 2016 per its fiscal 2015 10-K?
+How much did FERRO CORP owe its workers as of February 1, 2016 per its fiscal 2015 10-K?
+What were FERRO CORP's accrued vacation balances for employees as of February 1, 2016 per its fiscal 2015 10-K?
+How many employee stock options did KADANT INC have outstanding on March 1, 2016 per its fiscal 2015 10-K?

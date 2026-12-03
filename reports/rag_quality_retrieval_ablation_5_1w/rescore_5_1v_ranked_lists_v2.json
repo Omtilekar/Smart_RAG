@@ -1,0 +1,106 @@
+{
+ "note": "Offline re-score of the stored 5.1v ranked top-10 lists (run d1779935) under revised labels + v2 rules. No retrieval executed; 5.1v recorded scores unchanged.",
+ "changed_rows": [
+  [
+   "cand-B-023",
+   0.0,
+   1.0,
+   [
+    6
+   ]
+  ],
+  [
+   "cand-B-043",
+   0.0,
+   1.0,
+   [
+    2
+   ]
+  ]
+ ],
+ "aggregate": {
+  "overall": {
+   "n_rows": 50,
+   "scorable": 50,
+   "unscorable": 0,
+   "recall@5": {
+    "value": 0.2,
+    "denominator": 50
+   },
+   "full_coverage@5": {
+    "numerator": 10,
+    "denominator": 50,
+    "value": 0.2
+   },
+   "recall@10": {
+    "value": 0.3,
+    "denominator": 50
+   },
+   "full_coverage@10": {
+    "numerator": 15,
+    "denominator": 50,
+    "value": 0.3
+   },
+   "mrr": {
+    "value": 0.13785714285714287,
+    "denominator": 50
+   }
+  },
+  "by_pattern": {
+   "B_employee_count_template": {
+    "n_rows": 38,
+    "scorable": 38,
+    "unscorable": 0,
+    "recall@5": {
+     "value": 0.07894736842105263,
+     "denominator": 38
+    },
+    "full_coverage@5": {
+     "numerator": 3,
+     "denominator": 38,
+     "value": 0.07894736842105263
+    },
+    "recall@10": {
+     "value": 0.15789473684210525,
+     "denominator": 38
+    },
+    "full_coverage@10": {
+     "numerator": 6,
+     "denominator": 38,
+     "value": 0.15789473684210525
+    },
+    "mrr": {
+     "value": 0.07675438596491228,
+     "denominator": 38
+    }
+   },
+   "B_varied_narrative": {
+    "n_rows": 12,
+    "scorable": 12,
+    "unscorable": 0,
+    "recall@5": {
+     "value": 0.5833333333333334,
+     "denominator": 12
+    },
+    "full_coverage@5": {
+     "numerator": 7,
+     "denominator": 12,
+     "value": 0.5833333333333334
+    },
+    "recall@10": {
+     "value": 0.75,
+     "denominator": 12
+    },
+    "full_coverage@10": {
+     "numerator": 9,
+     "denominator": 12,
+     "value": 0.75
+    },
+    "mrr": {
+     "value": 0.33134920634920634,
+     "denominator": 12
+    }
+   }
+  }
+ }
+}

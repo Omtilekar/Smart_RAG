@@ -1,0 +1,112 @@
+[
+  {
+    "mutation": "baseline",
+    "rejected": false,
+    "expected_reject": false,
+    "pass": true,
+    "detail": []
+  },
+  {
+    "mutation": "modified_source",
+    "rejected": true,
+    "expected_reject": true,
+    "pass": true,
+    "detail": [
+      "candidate file drift: src/api/query_contract.py"
+    ]
+  },
+  {
+    "mutation": "missing_source",
+    "rejected": true,
+    "expected_reject": true,
+    "pass": true,
+    "detail": [
+      "candidate file drift: src/api/query_contract.py"
+    ]
+  },
+  {
+    "mutation": "wrong_candidate_id",
+    "rejected": true,
+    "expected_reject": true,
+    "pass": true,
+    "detail": [
+      "candidate identity or parent changed"
+    ]
+  },
+  {
+    "mutation": "wrong_parent_sha",
+    "rejected": true,
+    "expected_reject": true,
+    "pass": true,
+    "detail": [
+      "candidate identity or parent changed"
+    ]
+  },
+  {
+    "mutation": "wrong_relative_path",
+    "rejected": true,
+    "expected_reject": true,
+    "pass": true,
+    "detail": [
+      "candidate file drift: src/api/not_a_candidate.py"
+    ]
+  },
+  {
+    "mutation": "changed_status_metadata",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "changed_head_metadata",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "removed_candidate_row",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "duplicate_substituted_path",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "extra_candidate_row",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "source_and_manifest_rehashed",
+    "rejected": false,
+    "expected_reject": true,
+    "pass": false,
+    "detail": []
+  },
+  {
+    "mutation": "crlf_only_change",
+    "rejected": true,
+    "expected_reject": false,
+    "pass": false,
+    "detail": [
+      "candidate file drift: src/api/query_contract.py"
+    ]
+  },
+  {
+    "mutation": "normalize_then_all_crlf",
+    "rejected": false,
+    "expected_reject": false,
+    "pass": true,
+    "detail": []
+  }
+]

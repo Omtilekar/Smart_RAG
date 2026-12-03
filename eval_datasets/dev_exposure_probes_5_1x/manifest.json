@@ -1,0 +1,174 @@
+{
+  "classification": "DEVELOPMENT EXPOSED - same model lineage; not independent",
+  "provenance": "5.1x reviewer temporary scratchpad, byte-matched against 5.1y exposure inventory",
+  "files": [
+    {
+      "original_name": "review/n12.txt",
+      "file": "review__n12.txt",
+      "sha256": "e0dacdef8fcad6120a3a4ffb75e90ef119e74552eb770deef2f618deccb77f42",
+      "bytes": 11858
+    },
+    {
+      "original_name": "review/new5.txt",
+      "file": "review__new5.txt",
+      "sha256": "012dff5236d8c7abb601c77706d9cdc9b7f45d6871ed6649dc22b28609711bbf",
+      "bytes": 6192
+    },
+    {
+      "original_name": "review/o12.txt",
+      "file": "review__o12.txt",
+      "sha256": "13700b1694e1f727a1a5c078295d8ec6733ca77b69fc39f3f6c3ae418ce6641c",
+      "bytes": 11132
+    },
+    {
+      "original_name": "review/old5.txt",
+      "file": "review__old5.txt",
+      "sha256": "cd5a6d9beeac22b90ea5397b2918439f1c92c37d4c9d08cdea1180093428342c",
+      "bytes": 3842
+    },
+    {
+      "original_name": "review/p1.txt",
+      "file": "review__p1.txt",
+      "sha256": "02a5071fc9749981fac97298e4715e78a36a804279a8eda92a18301938aae0eb",
+      "bytes": 3804
+    },
+    {
+      "original_name": "review/q0.txt",
+      "file": "review__q0.txt",
+      "sha256": "b496cf93e164af633d58e224913c04bd5e6807b28af353df3a3f8eaf32f4855b",
+      "bytes": 220
+    },
+    {
+      "original_name": "review/q1.txt",
+      "file": "review__q1.txt",
+      "sha256": "04b5157867631e270b5b57cc3beda3a8e949aa0367945728daefc07c4dd27932",
+      "bytes": 2190
+    },
+    {
+      "original_name": "review/q12.txt",
+      "file": "review__q12.txt",
+      "sha256": "89ade204e54840e1b6d22c409b9f047112c641828ff0ee2fac9d1c57a0c3ca0c",
+      "bytes": 5194
+    },
+    {
+      "original_name": "review/q2.txt",
+      "file": "review__q2.txt",
+      "sha256": "d61ff315abdc4068aa5f07be8a8c1999eebfaa0bb4323421d917c93a7d484200",
+      "bytes": 3004
+    },
+    {
+      "original_name": "review/q3.txt",
+      "file": "review__q3.txt",
+      "sha256": "c5978cfc4f200461e43335bebcb0e4c0ed931e7e2329d020d1348f5a51208b31",
+      "bytes": 1199
+    },
+    {
+      "original_name": "review/q4.txt",
+      "file": "review__q4.txt",
+      "sha256": "509d366e997a4914a08ebcd11c776f8bddea7e5a3e26d984631e535a007ed167",
+      "bytes": 784
+    },
+    {
+      "original_name": "review/q5.txt",
+      "file": "review__q5.txt",
+      "sha256": "f9c29168e98c031cb7ea4f0dc841338a419b2dc7f9fc7c01a1b6db16ff8f4fa6",
+      "bytes": 2267
+    },
+    {
+      "original_name": "review/rel.txt",
+      "file": "review__rel.txt",
+      "sha256": "53b487c577d9ce0d588ef40fe309db8b3e7e93b56379610db736f516742728d4",
+      "bytes": 3665
+    },
+    {
+      "original_name": "review/rel2.txt",
+      "file": "review__rel2.txt",
+      "sha256": "7119f46df39256f14945d625c3b0e8d26b63fa623846d7cbf9e6820da3b306e9",
+      "bytes": 3989
+    },
+    {
+      "original_name": "review/rel3.txt",
+      "file": "review__rel3.txt",
+      "sha256": "7e7b3673d5f5a096ba50fce12a7df8df6f3c76dae0e4e4d097235d020a966bf6",
+      "bytes": 2035
+    },
+    {
+      "original_name": "review/vocab.txt",
+      "file": "review__vocab.txt",
+      "sha256": "eafb6bb855859beef812ccc87f773d988e9dad6654d67f923cec9e7bf5a101a3",
+      "bytes": 32240
+    },
+    {
+      "original_name": "review2/a2.txt",
+      "file": "review2__a2.txt",
+      "sha256": "4b1b8e7b66fda8ab5e38b56c7ee7c1298d143edc16038e6c66578b38664b1829",
+      "bytes": 4417
+    },
+    {
+      "original_name": "review2/a3.txt",
+      "file": "review2__a3.txt",
+      "sha256": "de020bb627fb9c3e7bb2bd6d681f4b98243bf889046edc4913f692835c4f4ae1",
+      "bytes": 1222
+    },
+    {
+      "original_name": "review2/a4.txt",
+      "file": "review2__a4.txt",
+      "sha256": "ccbd6679da172975724acbfe31db876da070e766c583451083aae785fba94499",
+      "bytes": 643
+    },
+    {
+      "original_name": "review2/a_cmp.txt",
+      "file": "review2__a_cmp.txt",
+      "sha256": "21aefadbc423d5cc31ec6b93f9efac065923589db704b134d73e981fa17710ee",
+      "bytes": 4681
+    },
+    {
+      "original_name": "review2/a_period.txt",
+      "file": "review2__a_period.txt",
+      "sha256": "832c50689ae09e171717e1e47a7d307ead12e930d83e4ab891e93c07fd66e94e",
+      "bytes": 6064
+    },
+    {
+      "original_name": "review2/a_rel.txt",
+      "file": "review2__a_rel.txt",
+      "sha256": "cfe41896dee0472abf9b4aec99289fb5e06156829825ea6b5bddaa21f0b1fa36",
+      "bytes": 1910
+    },
+    {
+      "original_name": "review2/a_rel2.txt",
+      "file": "review2__a_rel2.txt",
+      "sha256": "5ae447b5dc399663a8e86cbf866341c95698c649ee699511825ec0cf7cff9e19",
+      "bytes": 754
+    },
+    {
+      "original_name": "review2/pron.txt",
+      "file": "review2__pron.txt",
+      "sha256": "801d2cfe79910effc7bf6256a79d9c91a56131254fefe82e24aaeeb0bd9880b9",
+      "bytes": 869
+    },
+    {
+      "original_name": "review2/r1_cmp.txt",
+      "file": "review2__r1_cmp.txt",
+      "sha256": "64d2997f7e4f77eae20019b50d3c6b5d4ce7b0676e951bdfd2067767a210f465",
+      "bytes": 3616
+    },
+    {
+      "original_name": "review2/r1_e2e.txt",
+      "file": "review2__r1_e2e.txt",
+      "sha256": "8824da52695c29864b55850e79a032f775b3b966798b6ac029e3d0b0887b8d3d",
+      "bytes": 948
+    },
+    {
+      "original_name": "review2/r1_period.txt",
+      "file": "review2__r1_period.txt",
+      "sha256": "a048a9656e68d4eb7925da22378fda415f4cbd729a6dadfa9fd90551c5d54896",
+      "bytes": 4429
+    },
+    {
+      "original_name": "review2/rel_new.txt",
+      "file": "review2__rel_new.txt",
+      "sha256": "ed5d898b570364d7e72dc145b77486e2946d8600a645cba4b86eb8eaf90d43a1",
+      "bytes": 2264
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Task 5.1h candidate review
+
+**Verdict: NO-GO — CANDIDATE VERIFICATION FAILED.** Candidate `group5_5_1g_candidate_v1`, manifest SHA-256 `a59bfca03769d8453b274bc9e4baa64445283207de683735a1770ce518b66602`, is an uncommitted seven-file working-tree candidate on `main` at `8cce38c45f5b70fa015a4a99106b5807a7408470`.
+
+**Review status: SELF-REVIEW — INDEPENDENT SIGN-OFF PENDING.** This Codex workflow authored 5.1f and 5.1g. The technical audit below is useful evidence, but it is not an independent technical or human approval. The B7v eligibility rule requires a reviewer outside this agent workflow. Independent technical review: **PENDING**. Independent human sign-off: **PENDING**. Protected TEST: **NOT READY**. Production release: **NOT READY**.
+
+At review preflight, Git showed 16 modified, 111 deleted, 99 untracked, and **zero staged** paths (226 records). The 5.1g final status had 225 records; the only newly listed path was this 5.1h prompt. All seven candidate canonical hashes and the manifest hash were unchanged. See [preflight observation](preflight_observed.json). The dirty paths outside the seven-file boundary remain excluded.
+
+## Findings
+
+1. **Blocking, manifest is self-asserted.** `current_candidate()` accepts edited source bytes when the manifest hash is edited to match. It does not compare the manifest to an externally anchored digest, commit, or signed identity. It also accepts a removed candidate row, a substituted path, a duplicate extra row, changed `head`, and approval-like status metadata. This prevents the green CLI result from proving the declared seven-file boundary or ancestry. See [candidate integrity review](candidate_integrity_review.md) and [tamper observations](tamper_observed.json).
+2. **Blocking, incomplete reconstruction evidence.** The 5.1f patch covers three files; four 5.1g verification paths are available only as working-tree bytes. A fresh 5.1a worktree could reproduce the test counts only after those seven files and the manifest/patch were copied from the live workspace. The manifest alone cannot reconstruct those bytes from Git. No checkpoint was staged or made.
+3. **Source advisory false negative.** In a test-only, fake-provider fixture, `WHAT DID ZAP REPORT ABOUT ITS DEALERS IN FISCAL 2012?` produced no company suggestion, while title case suggested CIK 1024628. The generalized one-word-name demotion in 5.1f causes this. Explicit typed identity and confirmation boundaries were not bypassed in this probe; classify as a usability/coverage issue to repair or document.
+
+The targeted B7t suite passed **69/69** and 17 security-focused modules passed **1,226/1,226**. Live portable regression passed **5,606**, skipped **2**, deselected **39**. A fresh isolated worktree passed **5,591**, skipped **7**, deselected **39**. The historical B7u5 and B7v sections passed on the live tree, and four referenced historical evidence files matched the manifest's exact hashes. Historical B7v verification could not complete in the isolated tree because Git excludes required evidence and exact mixed-line-ending bytes. See [regression results](independent_regression_results.md) and [historical attestation](historical_attestation_review.md).
+
+The 38 prior B7t failure IDs have passing current tests, but developer-authored tests and a self-review do not establish independent product acceptance. No evidence here establishes factual answer quality. The review was read-only for source, tests, verifier, manifest, frozen evidence, data, and Git history. Only review reports and a temporary worktree were created.
+
+**Next task:** repair the verifier's anchored identity, fixed allowlisted path set, ancestry checks, manifest mutation tests, and reconstruction package; address the uppercase one-word suggestion case. Then rerun these gates in a fresh checkout and obtain an eligible reviewer and human sign-off before requesting a controlled checkpoint. No Git checkpoint is approved by this review.

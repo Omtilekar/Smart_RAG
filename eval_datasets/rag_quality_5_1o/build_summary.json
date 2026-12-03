@@ -1,0 +1,43 @@
+{
+ "pool_b_counts": {
+  "A_exact_fact": 50,
+  "B_narrative": 12,
+  "C_time_filing_scope": 20,
+  "D_identity_ambiguity": 30,
+  "E_missing_evidence": 25,
+  "F_unsupported_operation": 15,
+  "G_adversarial": 10
+ },
+ "pool_b_status": {
+  "EVIDENCE_LINKED": 87,
+  "DRAFT": 75
+ },
+ "pool_a_rows": 20,
+ "pool_c_rows": 5,
+ "contamination": {
+  "exact": 0,
+  "normalized": 0,
+  "near_duplicate": 0,
+  "triple_overlap": 0,
+  "cik_overlap": 0,
+  "answer_leakage": 0
+ },
+ "contamination_findings": {
+  "exact": [],
+  "normalized": [],
+  "near_duplicate": [],
+  "triple_overlap": [],
+  "cik_overlap": [],
+  "answer_leakage": []
+ },
+ "historical_sources": {
+  "phase_2_4_dev": 1932,
+  "phase_2_4_ci_golden": 200,
+  "group3_config_files": 20,
+  "group3_text_strings": 5233,
+  "split_manifest_component_ciks": 2379
+ },
+ "historical_text_count": 7365,
+ "excluded_cik_count": 7351,
+ "pool_b_digest": "a3d0959a173735768733e96a3d2cacc75253cb6e9b0870e7ec4ab11f9ae6502b"
+}

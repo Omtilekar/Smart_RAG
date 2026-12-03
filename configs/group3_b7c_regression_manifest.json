@@ -1,0 +1,26 @@
+{
+ "schema": "group3_b7c_regression_manifest/v1",
+ "frozen_at_utc": "2026-10-26T18:19:24+00:00",
+ "reuses_b7b_manifest_sha256": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+ "b7b_sample_sha256": "b4da7462627aefeefb31a8f27d5ed2b26aaaecb17f76541064221cbba50180f2",
+ "natural_templates": {
+  "n_give_me": "Give me {N}'s total assets for FY{Y}",
+  "n_please_report": "Please report total assets for {N} for fiscal year {Y}",
+  "n_reported_what": "{N} reported what total assets in fiscal year {Y}?",
+  "n_how_large": "How large were the total assets of {N} in fiscal year {Y}?",
+  "n_colon": "{N}: total assets, FY{Y}",
+  "n_according": "According to {N}, what were total assets in fiscal year {Y}?",
+  "n_did_report": "Did {N} report total assets above 1 million in fiscal year {Y}?",
+  "n_10k_say": "What does {N}'s 10-K say about total assets for fiscal year {Y}?",
+  "n_trailing_please": "{N} total assets FY{Y} please",
+  "n_look_up": "Look up {N} total assets for fiscal year {Y}",
+  "n_title_case": "What Were {N} Total Assets In Fiscal Year {Y}?",
+  "n_upper": "WHAT WERE {N} TOTAL ASSETS FOR FISCAL YEAR {Y}?"
+ },
+ "dense_natural_templates": {
+  "d_summarize": "Summarize {N} risk factors for fiscal year {Y}",
+  "d_what_does": "What does {N} say about competition in fiscal year {Y}?"
+ },
+ "authorship": "B7b regression cases are development-exposed (reused unchanged); natural templates are new developer-authored B7c probes; none is blind or independent",
+ "templates_sha256": "ebaa593d7792167cfb5b47da67cec9eec387b3a9b61014d85e5d1b4f69bf2215"
+}

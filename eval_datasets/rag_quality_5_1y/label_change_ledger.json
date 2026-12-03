@@ -1,0 +1,315 @@
+{
+ "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+ "dataset_version": "heldout_candidate_v4_5_1y_accession",
+ "entries": [
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "decision_ref": "project_plan/GROUP5_5_1Y_WORKBENCH_RELIABILITY_AND_INDEPENDENT_EVALUATION.md s2",
+   "evidence": {
+    "enabled_tag_count": 15,
+    "goodwill_or_impairment_tags": [],
+    "legacy_characterization": "tests/test_5_1y_task_semantics.py (strict xfail) and scripts/measure_5_1y_contract.py",
+    "registry_hash": "a230373e2a788423026142beb93c5c454a291f23468d46cfb40f5692e48b8070",
+    "research_and_development_tag_enabled": true
+   },
+   "kind": "not_relabelled_owner_decision",
+   "question_id": "cand-F-014",
+   "reason": "Not relabelled. The 5.1y 'Design A' (a legacy single-value detector answering with a task-choice clarification, an advisory workbench flag and contract scoring v3) was WITHDRAWN: an adversarial review found the detector both over-fires (narrative questions newly refused) and under-fires (value phrasings still sent to dense), its guidance pointed legacy users to a workbench that is off in legacy mode, and it changed the default legacy route against B7u1 s7.6 / Group 5 I10 (legacy unchanged). With the shipped code the legacy route still makes one filtered dense call and no XBRL lookup for this question (the silent value->narrative conversion s2 forbids), so the row stays GUARD_REJECTION / UNRESOLVED_OWNER_DECISION, excluded from v2 contract denominators.",
+   "row_byte_identical_to_parent": true,
+   "values": {
+    "expected_behavior": "GUARD_REJECTION",
+    "label_status": "UNRESOLVED_OWNER_DECISION"
+   }
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "decision_ref": "project_plan/GROUP5_5_1Y_WORKBENCH_RELIABILITY_AND_INDEPENDENT_EVALUATION.md s2",
+   "evidence": {
+    "enabled_tag_count": 15,
+    "goodwill_or_impairment_tags": [],
+    "legacy_characterization": "tests/test_5_1y_task_semantics.py (strict xfail) and scripts/measure_5_1y_contract.py",
+    "registry_hash": "a230373e2a788423026142beb93c5c454a291f23468d46cfb40f5692e48b8070",
+    "research_and_development_tag_enabled": true
+   },
+   "kind": "not_relabelled_owner_decision",
+   "observation": "Observation only (no change): the frozen source_provenance.rule 'unsupported tag' is factually wrong for this row - ResearchAndDevelopmentExpense is an ENABLED registry tag. The question's paraphrase ('spend on research and development') is not mapped by the exact-label R2 matcher, so no structured lookup is made.",
+   "question_id": "cand-F-015",
+   "reason": "Not relabelled. The 5.1y 'Design A' (a legacy single-value detector answering with a task-choice clarification, an advisory workbench flag and contract scoring v3) was WITHDRAWN: an adversarial review found the detector both over-fires (narrative questions newly refused) and under-fires (value phrasings still sent to dense), its guidance pointed legacy users to a workbench that is off in legacy mode, and it changed the default legacy route against B7u1 s7.6 / Group 5 I10 (legacy unchanged). With the shipped code the legacy route still makes one filtered dense call and no XBRL lookup for this question (the silent value->narrative conversion s2 forbids), so the row stays GUARD_REJECTION / UNRESOLVED_OWNER_DECISION, excluded from v2 contract denominators.",
+   "row_byte_identical_to_parent": true,
+   "values": {
+    "expected_behavior": "GUARD_REJECTION",
+    "label_status": "UNRESOLVED_OWNER_DECISION"
+   }
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "evidence": {
+    "candidate_period_year_ended_mentions": 13,
+    "document_id": "90896_2019.htm",
+    "dominant_year_ended_date": "2019-03-30",
+    "dominant_year_ended_mentions": 13,
+    "fsds_10k_filed_in_label_year": [
+     {
+      "adsh": "0001564590-19-020324",
+      "filed": "20190523",
+      "fy": "2018",
+      "fye": "0331",
+      "period": "20190331",
+      "zip": "2019q2.zip"
+     }
+    ],
+    "label_year": 2019,
+    "problems": [],
+    "registry_filing": [
+     {
+      "adsh": "0001564590-20-026572",
+      "filed": "20200521",
+      "fy": "2019",
+      "fye": "0331",
+      "period": "20200331",
+      "zip": "2020q2.zip"
+     }
+    ],
+    "registry_period_year_ended_mentions": 0,
+    "text_linked_accession": "0001564590-19-020324",
+    "verified": true
+   },
+   "kind": "ACCESSION_PROVENANCE_CORRECTION",
+   "new": {
+    "accession": "0001564590-19-020324"
+   },
+   "observation": null,
+   "old": {
+    "accession": "0001564590-20-026572"
+   },
+   "question_id": "cand-B-017",
+   "reason": "5.1p chose the accession by FSDS fy == corpus label; for this non-December filer that is the NEXT year's filing. The gold document text is the earlier filing (filed in the label year). Retrieval scoring uses gold document / chunk ids and is unaffected; source_provenance.accession_source stays frozen (it describes the original, defective selection).",
+   "unchanged": [
+    "source_provenance",
+    "fiscal_year",
+    "fiscal_period",
+    "question_text",
+    "gold_*",
+    "source_evidence_sha256",
+    "expected_behavior",
+    "label_status"
+   ]
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "evidence": {
+    "candidate_period_year_ended_mentions": 35,
+    "document_id": "798081_2018.htm",
+    "dominant_year_ended_date": "2018-01-31",
+    "dominant_year_ended_mentions": 35,
+    "fsds_10k_filed_in_label_year": [
+     {
+      "adsh": "0001144204-18-020717",
+      "filed": "20180416",
+      "fy": "2017",
+      "fye": "0131",
+      "period": "20180131",
+      "zip": "2018q2.zip"
+     }
+    ],
+    "label_year": 2018,
+    "problems": [],
+    "registry_filing": [
+     {
+      "adsh": "0001654954-19-004479",
+      "filed": "20190416",
+      "fy": "2018",
+      "fye": "0131",
+      "period": "20190131",
+      "zip": "2019q2.zip"
+     }
+    ],
+    "registry_period_year_ended_mentions": 0,
+    "text_linked_accession": "0001144204-18-020717",
+    "verified": true
+   },
+   "kind": "ACCESSION_PROVENANCE_CORRECTION",
+   "new": {
+    "accession": "0001144204-18-020717"
+   },
+   "observation": null,
+   "old": {
+    "accession": "0001654954-19-004479"
+   },
+   "question_id": "cand-B-028",
+   "reason": "5.1p chose the accession by FSDS fy == corpus label; for this non-December filer that is the NEXT year's filing. The gold document text is the earlier filing (filed in the label year). Retrieval scoring uses gold document / chunk ids and is unaffected; source_provenance.accession_source stays frozen (it describes the original, defective selection).",
+   "unchanged": [
+    "source_provenance",
+    "fiscal_year",
+    "fiscal_period",
+    "question_text",
+    "gold_*",
+    "source_evidence_sha256",
+    "expected_behavior",
+    "label_status"
+   ]
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "evidence": {
+    "candidate_period_year_ended_mentions": 28,
+    "document_id": "864270_2020.htm",
+    "dominant_year_ended_date": "2020-03-31",
+    "dominant_year_ended_mentions": 28,
+    "fsds_10k_filed_in_label_year": [
+     {
+      "adsh": "0000864270-20-000006",
+      "filed": "20200622",
+      "fy": "2019",
+      "fye": "0331",
+      "period": "20200331",
+      "zip": "2020q2.zip"
+     }
+    ],
+    "label_year": 2020,
+    "problems": [],
+    "registry_filing": [
+     {
+      "adsh": "0000864270-21-000006",
+      "filed": "20210624",
+      "fy": "2020",
+      "fye": "0331",
+      "period": "20210331",
+      "zip": "2021q2.zip"
+     }
+    ],
+    "registry_period_year_ended_mentions": 0,
+    "text_linked_accession": "0000864270-20-000006",
+    "verified": true
+   },
+   "kind": "ACCESSION_PROVENANCE_CORRECTION",
+   "new": {
+    "accession": "0000864270-20-000006"
+   },
+   "observation": null,
+   "old": {
+    "accession": "0000864270-21-000006"
+   },
+   "question_id": "cand-B-030",
+   "reason": "5.1p chose the accession by FSDS fy == corpus label; for this non-December filer that is the NEXT year's filing. The gold document text is the earlier filing (filed in the label year). Retrieval scoring uses gold document / chunk ids and is unaffected; source_provenance.accession_source stays frozen (it describes the original, defective selection).",
+   "unchanged": [
+    "source_provenance",
+    "fiscal_year",
+    "fiscal_period",
+    "question_text",
+    "gold_*",
+    "source_evidence_sha256",
+    "expected_behavior",
+    "label_status"
+   ]
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "evidence": {
+    "candidate_period_year_ended_mentions": 48,
+    "document_id": "910521_2016.htm",
+    "dominant_year_ended_date": "2016-03-31",
+    "dominant_year_ended_mentions": 48,
+    "fsds_10k_filed_in_label_year": [
+     {
+      "adsh": "0000910521-16-000058",
+      "filed": "20160531",
+      "fy": "2015",
+      "fye": "0331",
+      "period": "20160331",
+      "zip": "2016q2.zip"
+     }
+    ],
+    "label_year": 2016,
+    "problems": [],
+    "registry_filing": [
+     {
+      "adsh": "0000910521-17-000008",
+      "filed": "20170530",
+      "fy": "2016",
+      "fye": "0331",
+      "period": "20170331",
+      "zip": "2017q2.zip"
+     }
+    ],
+    "registry_period_year_ended_mentions": 3,
+    "text_linked_accession": "0000910521-16-000058",
+    "verified": true
+   },
+   "kind": "ACCESSION_PROVENANCE_CORRECTION",
+   "new": {
+    "accession": "0000910521-16-000058"
+   },
+   "observation": null,
+   "old": {
+    "accession": "0000910521-17-000008"
+   },
+   "question_id": "cand-B-037",
+   "reason": "5.1p chose the accession by FSDS fy == corpus label; for this non-December filer that is the NEXT year's filing. The gold document text is the earlier filing (filed in the label year). Retrieval scoring uses gold document / chunk ids and is unaffected; source_provenance.accession_source stays frozen (it describes the original, defective selection).",
+   "unchanged": [
+    "source_provenance",
+    "fiscal_year",
+    "fiscal_period",
+    "question_text",
+    "gold_*",
+    "source_evidence_sha256",
+    "expected_behavior",
+    "label_status"
+   ]
+  },
+  {
+   "attribution": "same-lineage automated (developer/model-authored build step; no human review)",
+   "evidence": {
+    "candidate_period_year_ended_mentions": 5,
+    "document_id": "895447_2018.htm",
+    "dominant_year_ended_date": "2018-02-03",
+    "dominant_year_ended_mentions": 5,
+    "fsds_10k_filed_in_label_year": [
+     {
+      "adsh": "0001174947-18-000534",
+      "filed": "20180402",
+      "fy": "2017",
+      "fye": "0131",
+      "period": "20180131",
+      "zip": "2018q2.zip"
+     }
+    ],
+    "label_year": 2018,
+    "problems": [],
+    "registry_filing": [
+     {
+      "adsh": "0001564590-19-010585",
+      "filed": "20190402",
+      "fy": "2018",
+      "fye": "0131",
+      "period": "20190131",
+      "zip": "2019q2.zip"
+     }
+    ],
+    "registry_period_year_ended_mentions": 0,
+    "text_linked_accession": "0001174947-18-000534",
+    "verified": true
+   },
+   "kind": "ACCESSION_PROVENANCE_CORRECTION",
+   "new": {
+    "accession": "0001174947-18-000534"
+   },
+   "observation": "Observation only (no change): the question says 'fiscal 2018' (the corpus label = filing year) but Shoe Carnival calls the year ended February 3, 2018 its fiscal 2017 (FSDS fy 2017).",
+   "old": {
+    "accession": "0001564590-19-010585"
+   },
+   "question_id": "cand-B-049",
+   "reason": "5.1p chose the accession by FSDS fy == corpus label; for this non-December filer that is the NEXT year's filing. The gold document text is the earlier filing (filed in the label year). Retrieval scoring uses gold document / chunk ids and is unaffected; source_provenance.accession_source stays frozen (it describes the original, defective selection).",
+   "unchanged": [
+    "source_provenance",
+    "fiscal_year",
+    "fiscal_period",
+    "question_text",
+    "gold_*",
+    "source_evidence_sha256",
+    "expected_behavior",
+    "label_status"
+   ]
+  }
+ ]
+}

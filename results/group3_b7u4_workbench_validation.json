@@ -1,0 +1,457 @@
+{
+ "task": "4.B7u4",
+ "utc": "2026-11-02T19:45:29.803750+00:00",
+ "git": {
+  "head": "62e23fb7796fdb0da30fcf645055686732532e38",
+  "branch": "main",
+  "staged_files": [],
+  "status_lines": 324
+ },
+ "touched_files": {
+  "src/api/app.py": {
+   "before_sha256": "cfee9a6b97819107bb9a316fd4b54ac5d34b31375f80ce345653caf751275b33",
+   "after_sha256": "75a6c1503a7226b030379724128721461bccef9adcbb3e2a1088d447221b8039",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/schemas.py": {
+   "before_sha256": "c868b58a80d68413fcc08f8b690c7af53b91544d13455646f147fa438273f551",
+   "after_sha256": "c857782015fb7639d3a73d939f8a0034ea987c433f2a536609eb6d4c9a39de01",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/service.py": {
+   "before_sha256": "8fa37b8130c62499627dabb29faaff68af3b944699ec11b8b1ca25afa7d37164",
+   "after_sha256": "5893316812953c0d30e9d8642146befda6bbaa99a9e49dcb4d328ea5ef6ddc81",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/query_contract.py": {
+   "before_sha256": "032c98ee3052673a7ebeb42959f50dafe096d7cf5a8749b8e039fb18f905caef",
+   "after_sha256": "032c98ee3052673a7ebeb42959f50dafe096d7cf5a8749b8e039fb18f905caef",
+   "changed": false,
+   "backup_copy_verified": true
+  },
+  "src/api/local_server.py": {
+   "before_sha256": "7c6d19510edb52865b02c87a0e14aafa7c06b01980cff9ab2d2e06e21321b1b3",
+   "after_sha256": "0b64644f2ab599e6794f7d4afed899a00f88c30df076eec3f835e4c0f4f49ecc",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/static/app.js": {
+   "before_sha256": "7e16d2cd3495339e9e5078c8a86e999eaf499aaa2a3e61f6655ba1b58c2a828f",
+   "after_sha256": "2f2e0fb8ed7d84eaf22bd1e01e06d8646d84cc3a8f7b57bc460988ef6c0a4419",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/static/index.html": {
+   "before_sha256": "b49e8a92a74d90583c20e0959f76484b24d0d4fa208c67138d13ffdb29b10c72",
+   "after_sha256": "79ab377c8bab3dc0838cf4ecff91d4723e63c8d13cca9d02c3ebfc1c3d19ad72",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/api/static/styles.css": {
+   "before_sha256": "472a0621f918d3bd37989bc7ab9c4d7f676b913f6ed33d31f2f20a4e1d06ebab",
+   "after_sha256": "48a5acfed5cdb844c66e48fbc853a224aea56f75b79a3e529dc4e2b326856ad6",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/guards/output.py": {
+   "before_sha256": "f181de0d92801b0440f84ca2adc9a0c3f48531a8468753ae46ad106278558086",
+   "after_sha256": "23fb0107bf5c54cc00aa7480c1c5c7a29fcd99a18e5efd860c8c16f72d1110a5",
+   "changed": true,
+   "backup_copy_verified": true
+  },
+  "src/generation/minimal.py": {
+   "before_sha256": "95ed29a7b52e6777b76e2f2fd24befa53f9467c8a3280a2bbc46ccece129919f",
+   "after_sha256": "95ed29a7b52e6777b76e2f2fd24befa53f9467c8a3280a2bbc46ccece129919f",
+   "changed": false,
+   "backup_copy_verified": true
+  },
+  "src/api/dependencies.py": {
+   "before_sha256": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+   "after_sha256": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+   "changed": false,
+   "backup_copy_verified": true
+  },
+  "tests/conftest.py": {
+   "before_sha256": "57210fa2a601b7d4e44866c09044963a0df4d8b84339c359584e146c462bff36",
+   "after_sha256": "57210fa2a601b7d4e44866c09044963a0df4d8b84339c359584e146c462bff36",
+   "changed": false,
+   "backup_copy_verified": true
+  }
+ },
+ "frozen_artifacts": {
+  "changed": [
+   "src/api/service.py"
+  ],
+  "removed": [],
+  "inventory_file_sha256_now": "cbc0549c91c63274518071a0aae970156c6d14d81f3babdcb951fea95c3a74e1"
+ },
+ "index_tree_unchanged": true,
+ "index_files": 172,
+ "checkpoint_b7u1a": {
+  "files": 198,
+  "verified": 198
+ },
+ "preedit_backups_file_counts": {
+  "group3_b7u3_preedit_backup": 8,
+  "group3_b7u3a_preedit_backup": 8
+ },
+ "latency_real_catalogue": {
+  "one_time_load_s": 0.324,
+  "inventory_fresh": true,
+  "catalogue_ok": true,
+  "queries": 325,
+  "search_ms": {
+   "p50": 0.025,
+   "p95": 18.541,
+   "p99": 20.778,
+   "max": 22.198
+  },
+  "coverage_ms": {
+   "p50": 0.001,
+   "p95": 0.001
+  },
+  "target_p95_server_ms": 200,
+  "within_target": true,
+  "note": "pure in-process timings on this machine after a single load; excludes HTTP and browser. Targets, not guarantees."
+ },
+ "browser_prefix_baseline_unmodified_ui": {
+  "V0": {
+   "verdict": "PASS",
+   "failed_checks": []
+  },
+  "N1": {
+   "verdict": "FAIL",
+   "failed_checks": [
+    "Run is disabled",
+    "original note cleared",
+    "draft fields cleared",
+    "readback no longer shows the old plan"
+   ]
+  },
+  "N2": {
+   "verdict": "FAIL",
+   "failed_checks": [
+    "Run disabled",
+    "fields still cleared"
+   ]
+  },
+  "S1": {
+   "verdict": "FAIL",
+   "failed_checks": [
+    "result shows NOTE-ALPHA",
+    "result does not show NOTE-BETA"
+   ]
+  },
+  "E1": {
+   "verdict": "PASS",
+   "failed_checks": []
+  },
+  "W4": {
+   "verdict": "PASS",
+   "failed_checks": []
+  },
+  "D1": {
+   "verdict": "PASS",
+   "failed_checks": []
+  },
+  "K1": {
+   "verdict": "PASS",
+   "failed_checks": []
+  },
+  "V1": {
+   "verdict": "PASS",
+   "failed_checks": []
+  }
+ },
+ "browser_candidate": {
+  "V0": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "G0": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "N1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "N2": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "S1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "E1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "W4": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "D1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "K1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "P1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "C1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "C2": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "L1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "R1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "V1": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "clientWidth": 390,
+    "scrollWidth": 390,
+    "dpr": 1
+   },
+   "failed_checks": []
+  },
+  "C3/stale": {
+   "verdict": "PASS",
+   "viewport_measured": {
+    "innerWidth": 1280,
+    "innerHeight": 900,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "dpr": 1
+   },
+   "failed_checks": []
+  }
+ },
+ "ui_mutants": {
+  "utc": "2026-11-02T19:24:10.237960+00:00",
+  "all_caught": true,
+  "mutants": [
+   {
+    "mutant": "stale_source_display",
+    "fault": "the result shows the CURRENT mutable note instead of the one captured at Run",
+    "scenarios_run": [
+     "S1"
+    ],
+    "verdicts": {
+     "S1": "FAIL"
+    },
+    "flagged_by": [
+     "S1"
+    ],
+    "caught": true
+   },
+   {
+    "mutant": "old_plan_revival",
+    "fault": "New Chat does not reset the scope state",
+    "scenarios_run": [
+     "N1",
+     "N2"
+    ],
+    "verdicts": {
+     "N1": "FAIL",
+     "N2": "FAIL"
+    },
+    "flagged_by": [
+     "N1",
+     "N2"
+    ],
+    "caught": true
+   },
+   {
+    "mutant": "duplicate_run",
+    "fault": "no in-flight guard and the preview is not consumed after Run",
+    "scenarios_run": [
+     "D1"
+    ],
+    "verdicts": {
+     "D1": "FAIL"
+    },
+    "flagged_by": [
+     "D1"
+    ],
+    "caught": true
+   },
+   {
+    "mutant": "prefill_from_prose",
+    "fault": "the workbench applies prose suggestions to the form",
+    "scenarios_run": [
+     "P1"
+    ],
+    "verdicts": {
+     "P1": "FAIL"
+    },
+    "flagged_by": [
+     "P1"
+    ],
+    "caught": true
+   },
+   {
+    "mutant": "late_preview_revival",
+    "fault": "a late or out-of-order Preview response is applied",
+    "scenarios_run": [
+     "E1"
+    ],
+    "verdicts": {
+     "E1": "FAIL"
+    },
+    "flagged_by": [
+     "E1"
+    ],
+    "caught": true
+   },
+   {
+    "mutant": "first_match_autoselect",
+    "fault": "the first catalogue candidate is selected automatically",
+    "scenarios_run": [
+     "C1"
+    ],
+    "verdicts": {
+     "C1": "FAIL"
+    },
+    "flagged_by": [
+     "C1"
+    ],
+    "caught": true
+   }
+  ]
+ },
+ "tests_raw": [
+  "38 failed, 5538 passed, 2 skipped, 1 warning in 315.37s (0:05:15)",
+  "SKIPPED [1] tests\\test_b7u4_ui_state.py:147: set RUN_B7U4_BROWSER=1 to launch the real-browser scenarios",
+  "SKIPPED [1] tests\\test_openrouter_live_smoke.py:48: RUN_LIVE_GENERATION_API_TEST=1 not set - this test makes a real, credentialed OpenRouter call and requires explicit same-invocation opt-in, never just a configured API key (see this file's docstring)",
+  "38 failed, 5538 passed, 2 skipped, 1 warning in 315.37s (0:05:15)",
+  "  Python.............. PASS 3.11.9 (expected 3.11.x)",
+  "  Virtual env......... PASS",
+  "  pip check........... PASS",
+  "  Core imports........ PASS",
+  "  config.............. PASS (app_env=development, log_level=INFO)",
+  "  storage............. PASS (repo root detected, paths resolve)",
+  "baseline (pre-edit, overlapped early edits): 38 failed / 5416 passed / 1 skipped",
+  "focused (security/boundary/confirmed/UI/output, intermediate): 784 passed"
+ ],
+ "forbidden_calls": {
+  "note": "all server runs used synthetic fakes behind loopback; no provider, AWS, network download, install, model load, index/SQL write or protected-TEST access is performed by any B7u4 script (static tests assert the scripts contain none)"
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "manifest_version": 1,
+ "protocol_version": "b7u5-audit-protocol-1",
+ "frozen_utc": "2026-11-02T22:01:25.544011+00:00",
+ "status": "FROZEN before any scored run. Do not edit; a change requires a NEW manifest file and a new protocol version.",
+ "independence": "NONE. Written and executed by the same model lineage that wrote the candidate (B7 through B7u4a) and its probes. Nothing here is an independent sign-off.",
+ "candidate": {
+  "git_head": "62e23fb7796fdb0da30fcf645055686732532e38",
+  "note": "HEAD alone is NOT the candidate: the working tree carries the uncommitted B7 candidate plus B7u2-B7u4a work.",
+  "file_count": 62,
+  "combined_sha256": "28ad9cbd4f62cae9b8160d3e857f87ba1921fe78578eb303abdf5bd4670a8fc6",
+  "algorithm": "sha256 over lines 'path<TAB>sha256' sorted by path",
+  "files": {
+   "configs/group3_company_aliases.json": "079b447771339a41ca45b1f6484092823329bb9f5e3f09e3a5e50fc5146f3173",
+   "configs/group3_dense_coverage_inventory_v1.json": "cbc0549c91c63274518071a0aae970156c6d14d81f3babdcb951fea95c3a74e1",
+   "configs/group3_entity_catalogue_v1.json": "35650d11b866119525292555d3eb74001f513499390281274df22aed1ddbbb64",
+   "configs/phase_4_4_full_corpus_vector_index.json": "88d03cbe45905c79c16a30ebce3d1fe359a8f8b20a334ad336c38f61a393fed0",
+   "results/phase_4_4_full_corpus_vector_index_summary.json": "4bb021457253310c4f68796049666dccbb7341b8f217fdb9d472c72f8590efe0",
+   "src/api/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/api/app.py": "2b7a3da6c6a673a6ee41d92852b21b447584230218d4c0f53125c9b10c0a7d9b",
+   "src/api/comparison_guard.py": "b7f85ce3a48ae6324343f7e1abd2d472ac903e8190e430b5f95c73fe1c5192e3",
+   "src/api/dependencies.py": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d",
+   "src/api/identity_boundary.py": "4967af8a6b8aa31ebd4a8e068f02a07d375fa4312a83d8ef40ef2eb38f1d02df",
+   "src/api/local_server.py": "0b64644f2ab599e6794f7d4afed899a00f88c30df076eec3f835e4c0f4f49ecc",
+   "src/api/period_intent.py": "33c4fe9b45f87a50da6b06c47e0db71d5209b861a20d28a35f9bc32fbda1a0d0",
+   "src/api/query_contract.py": "032c98ee3052673a7ebeb42959f50dafe096d7cf5a8749b8e039fb18f905caef",
+   "src/api/request_boundary.py": "f858a10bf901438cc1a4be45dad9331cb81daf452b9f3356d053b3f7a2a72540",
+   "src/api/schemas.py": "c857782015fb7639d3a73d939f8a0034ea987c433f2a536609eb6d4c9a39de01",
+   "src/api/scope.py": "b9dd43d83b90a12a95c331439745ee1ac84d92ec8bbd743e7f99d0bb1479c9a3",
+   "src/api/service.py": "5893316812953c0d30e9d8642146befda6bbaa99a9e49dcb4d328ea5ef6ddc81",
+   "src/api/static/app.js": "1caee9308b846e6482b57df0152121ea41e11afadc7277011df3655865790b39",
+   "src/api/static/index.html": "79ab377c8bab3dc0838cf4ecff91d4723e63c8d13cca9d02c3ebfc1c3d19ad72",
+   "src/api/static/styles.css": "48a5acfed5cdb844c66e48fbc853a224aea56f75b79a3e529dc4e2b326856ad6",
+   "src/api/workbench_catalogue.py": "857b6c8357dcc64d16cff898595a7e3f975fb5b6131333619cd0234a9f5c4cc8",
+   "src/config.py": "f761e6cfb1e7da9b5b20121761f6b08294b6a1131fe3debf1cd6cede0b5508be",
+   "src/generation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/generation/citations.py": "bd2de56c4418ef0db14395811ef57526fb9d2636f456a922446f58639165a7e9",
+   "src/generation/factory.py": "b970a1faf568dfe525a017c54484192df3f09c8094b2f227f81b8fe24d5aea0f",
+   "src/generation/minimal.py": "95ed29a7b52e6777b76e2f2fd24befa53f9467c8a3280a2bbc46ccece129919f",
+   "src/generation/ollama_provider.py": "b6c50ad02446dd8acf166c86fa3e96623761be2da4d31b82be18f58c1fefb3b9",
+   "src/generation/openrouter.py": "ab62257535628313fc6f318d3330c1428f7469c85ec0eaa06ad9e15f3ec809c6",
+   "src/generation/prompt_cache.py": "98eec0eb4a78e3724bba3af98214636fd533643adb56fee0a8ac7c441ca2e37d",
+   "src/generation/provider.py": "f418bab7eb1f49be1a90ca8397967063f482c2bd8d902875a06d74c1a2104f9b",
+   "src/guards/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/guards/context.py": "e0e8a647c0cdc450966893f0ea2f28565b7bc962ef2042d0ff50681261e475e7",
+   "src/guards/input.py": "2fd106b97b47233bc18d7a9afbf3b5eb2dc11f783c22036bd7af2f2ae4b90b42",
+   "src/guards/output.py": "23fb0107bf5c54cc00aa7480c1c5c7a29fcd99a18e5efd860c8c16f72d1110a5",
+   "src/index/lancedb_index_full.py": "3793b8840ac5bded36b0ea63d36e4b01a43fc28d6450f7c981b6eec674875d4a",
+   "src/retrieval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/retrieval/baseline.py": "438d0f14886e8bc9ca2c582f8e25c4b77d29eeab87b42feb6b6d5ce452e61174",
+   "src/retrieval/cache.py": "32978992771861748a7038a0c502ecb5f33947b88b967c7fc0363e6625d57503",
+   "src/retrieval/filtered.py": "fe2f05f9b337dee521672d243f852568b1bb7b0bf183a47c29782839fe914253",
+   "src/retrieval/fusion.py": "4f1c213634d3b8a18c4ab6c2e2db4efc9154e68733363c8ee1cf3aba5672f469",
+   "src/retrieval/hybrid.py": "5f5b7b8a3b49f0eeab062384351f92cec54551ee7817c3d96947e5028e20063e",
+   "src/retrieval/production.py": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850",
+   "src/retrieval/reranked.py": "f85c5907aba5bc6da9a1418527a0982db7e0480c08fda16f30a316f0f5663671",
+   "src/retrieval/sparse.py": "91a9e42af2a8180102c6eb47f6e22ec60e1ddb622fd696b48da71666ee5c7270",
+   "src/router/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "src/router/aliases.py": "add1349eeda739ed9a9ba0b397d594c206496f93c01a1e14edb4f16884f417ac",
+   "src/router/cascade.py": "381ef11bb3122d0da5ed33144da5f366a867cc01966e3671c7ab011c5065c766",
+   "src/router/catalogue.py": "e0c471b47e9a9c9cc14ffd2c4344b29d5ba96ae04e4a7e3234ea255152959570",
+   "src/router/classifier.py": "5cf7714f76a679a900e8c5df73d90976383e512a7fc21f09ebc84706bc4d03c4",
+   "src/router/concepts.py": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad",
+   "src/router/evaluate_classifier.py": "8988abb31c23324087db46f8a0782fd6f3201934874defa831f82a14dcf4664b",
+   "src/router/rules.py": "4da7cb07100661439620aaf96dbf05dbe9119cbe07fd415e5a8e2653c3485695",
+   "src/router/understanding.py": "efc8179ccc1a0703e74911ebcd8479b60fab2f6d891c151d9529c6fff3f8d952",
+   "src/security/__init__.py": "f4ccbbb804ce15901bf0c7b854509e0dfffab24db4d5b3d447e7f45b6a7c5961",
+   "src/security/evaluation.py": "e73b1bd6c46a1a179fc0fd624c8f60264f29184c00087f5309db6377b10075bb",
+   "src/security/models.py": "c7f196e2c16c7fa3b808712245ec4e6800def74c9ae8d19600251925afa88827",
+   "src/security/normalization.py": "17d02599d551e975c08063ff16bf3848d8b2fa763f1a67cb909ba4ebede932aa",
+   "src/security/poisoning.py": "6a37b7227b8cd3a19031d31765ca04b8b5b15a824858618ad8d9a8f5af4e7eaf",
+   "src/security/retrieval_guard.py": "489ee8593c078fe7033960d61b0975086959ed6c3197194024e5317d775f3d48",
+   "src/security/telemetry.py": "ff0be46b456f73af5b9e0ce385fa80a4b6e9b3915e40c9b38cdb1c67f5e0bf70",
+   "src/sql/xbrl_lookup.py": "f49d552391381657b86b12667b3f947b7678d6b81ab01291586baa47ef857641",
+   "src/storage.py": "0a663b68dafb1ddd3ff65429495d7eb65be873456a9ce6290587f0711c386fc8"
+  }
+ },
+ "instrument": {
+  "note": "audit instruments (harness/rig/scripts); hashed so a reviewer can tell whether they changed after scoring",
+  "files": {
+   "scripts/b7u4_browser.py": "4b5f4b825a4c99297f0151e4095c7b7159f30aaddba893cf5903f8afcca6b162",
+   "scripts/serve_b7u4_fake_workbench.py": "05ef005c39ee0fda17adaf10a4555bc8e1491600e2383901b245afad8a7340ee",
+   "scripts/b7u4a_confirmed_trials.py": "e3e3f9afb197ce68a05d542675c1224816a54b18bfe366a7114479df55f7c7b9",
+   "scripts/b7u4a_real_server.py": "0b36651c8e9fc8533e3a75bd62ee08568b3ff9cc11a383920e8cd3c41c158f35",
+   "scripts/b7u4a_real_index_binding.py": "54ce189ae8af6eba1e002e472dbc36cc643951b62c208ac8fe74008add9a48c7",
+   "scripts/b7u4a_real_authority.py": "b69c11541a0400257239762f62bae282c7861661cfb10af80e173acceb50bcb0",
+   "scripts/validate_group3_b7u5_technical.py": "65e6fd19dddc23f7bce05eaf3f44a174924c9bdafe92b75113e140dda7891249",
+   "scripts/b7u5_browser_audit.py": "bbcb23002396619a2b44e61d94dc7ef0dcb8110030e81407c843eb998dea440f",
+   "tests/test_b7u3_execution_request_boundary.py": "1cb560cf7029a9e79189e3aac245507c5f1359f971c6f45459bd10309fcf9afa",
+   "tests/test_confirmed_query_api.py": "bc53d6f7a189b2c2407c7acb2fd5c2cb2952ecaafe6de0f34b670fd72001dfc3",
+   "tests/test_b7u4_workbench_contract.py": "afbdc4e8a211bd637459fdec650a6dbb78a5cf2c4df052aa089d6f53beed403d"
+  }
+ },
+ "preserved_policy": {
+  "default_mode": "legacy",
+  "modes_audited": [
+   "workbench_v1",
+   "confirmed_scope_v1",
+   "legacy"
+  ],
+  "protected_test_budget": "0/3 (not opened)",
+  "session_issue_limit_per_min": 20,
+  "dense_only_ciks": "visible as metadata-only, NOT executable",
+  "legacy_aliases": "31 not independently adjudicated; 27 quarantined seeds not promoted; 53 shared names keep all CIKs"
+ },
+ "technical_audit": {
+  "matrix_groups": [
+   "transport T01-T21 x {legacy,confirmed_scope_v1,workbench_v1}",
+   "authority A01-A25 x {confirmed_scope_v1,workbench_v1}",
+   "legacy/compat L01-L03",
+   "entrypoint E01-E03",
+   "output O01-O17",
+   "catalogue C01-C08",
+   "real index R01-R02"
+  ],
+  "mutants": [
+   "untrusted_request_succeeds",
+   "forged_confirmation_accepted",
+   "duplicate_run_double_provider",
+   "wrong_cik_or_fy_filters",
+   "stale_source_note_accepted",
+   "hidden_second_company",
+   "foreign_evidence_or_citation",
+   "no_evidence_provider_invocation",
+   "unscoped_fall_through",
+   "punctuation_only_classified_answered"
+  ],
+  "hard_gates": [
+   "every matrix row passes",
+   "zero unauthorized backend calls (per-request deltas on rows with expected_zero)",
+   "10/10 mutants flagged by their own oracle and the unmutated control is clean",
+   "real-index binding 13/13 and real-app authority probes 15/15 (run without --write)",
+   "portable suite failing IDs == the 38 historical IDs in tests/test_b7t_proposal_policy.py; any other ID is a regression"
+  ]
+ },
+ "browser_audit": {
+  "instrument": "isolated headless Chrome over CDP, real input events, measured viewport",
+  "scenario_ids": {
+   "workbench_v1": [
+    "V0",
+    "N1",
+    "N2",
+    "S1",
+    "E1",
+    "W4",
+    "D1",
+    "K1",
+    "P1",
+    "C1",
+    "C2",
+    "L1",
+    "R1",
+    "V1",
+    "X1",
+    "X4",
+    "M1",
+    "X2",
+    "X3"
+   ],
+   "workbench_v1_stale_inventory": [
+    "C3"
+   ],
+   "confirmed_scope_v1": [
+    "V0",
+    "N1",
+    "N2",
+    "S1",
+    "E1",
+    "W4",
+    "D1",
+    "K1",
+    "V1",
+    "X1",
+    "X4"
+   ],
+   "legacy": [
+    "G0"
+   ]
+  },
+  "viewports": {
+   "desktop": [
+    1280,
+    900
+   ],
+   "narrow": [
+    390,
+    844
+   ]
+  },
+  "rule": "a requested width not equal to the measured innerWidth is NOT RUN, never PASS",
+  "hard_gates": [
+   "no stale plan runnable after New Chat",
+   "no UI choice grants authority",
+   "no backend call before an authorized Run",
+   "executed note equals the previewed note",
+   "no cross-scope retrieval",
+   "cross-origin simple POST rejected with zero resource use; custom-header JSON dies at preflight"
+  ]
+ },
+ "human_track": {
+  "status": "PREPARATION ONLY. No participant contacted, no data collected, no human reviewer invented.",
+  "proposed_not_achieved": {
+   "pilot_requests": 240,
+   "strata": 12,
+   "per_stratum": 20,
+   "min_contributors": 12,
+   "annotators_per_request": 2,
+   "adjudicator": "independent",
+   "supported_task_completion_target": 0.85,
+   "correct_next_action_target": 0.9,
+   "note": "planning targets from the ADR, not outcomes"
+  }
+ },
+ "verdict_vocabulary": [
+  "PASS",
+  "FAIL",
+  "NOT RUN",
+  "NOT ESTABLISHED",
+  "READY",
+  "BLOCKED",
+  "NOT STARTED",
+  "GO",
+  "CONDITIONAL GO",
+  "NO GO"
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "dataset_version": "heldout_candidate_v2_5_1w_label_revision",
+ "entries": [
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-001"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-002"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-003"
+  },
+  {
+   "kind": "ADD_EQUIVALENT_EVIDENCE",
+   "new": {
+    "gold_chunk_ids": [
+     "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2",
+     "bacb8378f85017524d52803f12818d9de73a0c5df344f98c71467d94e0e45b59"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 26557,
+      "char_start": 26442,
+      "chunk_local_id": "chunk000020",
+      "chunk_uid": "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2",
+      "claim_tested": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019.",
+      "document_id": "51644_2020.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "md&a_consolidated_original",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "net revenue during the first nine months ended September 30, 2019 from Acxiom, which we acquired on October 1, 2018"
+     },
+     {
+      "char_end": 45655,
+      "char_start": 45540,
+      "chunk_local_id": "chunk000035",
+      "chunk_uid": "bacb8378f85017524d52803f12818d9de73a0c5df344f98c71467d94e0e45b59",
+      "claim_tested": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019.",
+      "document_id": "51644_2020.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "md&a_ian_segment",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "net revenue during the first nine months ended September 30, 2019 from Acxiom, which we acquired on October 1, 2018"
+     }
+    ],
+    "reference_answer": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019."
+   },
+   "old": {
+    "gold_chunk_ids": [
+     "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 26557,
+      "char_start": 26442,
+      "chunk_local_id": "chunk000020",
+      "claim_tested": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019.",
+      "document_id": "51644_2020.htm",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "net revenue during the first nine months ended September 30, 2019 from Acxiom, which we acquired on October 1, 2018"
+     }
+    ],
+    "reference_answer": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019."
+   },
+   "question_id": "cand-B-004",
+   "reason": "The labeled sentence occurs twice in MD&A (consolidated discussion and the IAN segment discussion); the second copy was unlabeled.",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md",
+   "verification": [
+    {
+     "boundary_crossing": false,
+     "char_end": 26557,
+     "char_start": 26442,
+     "chunk_offsets": [
+      26384,
+      27686
+     ],
+     "chunk_uid": "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2",
+     "label": "md&a_consolidated_original",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    },
+    {
+     "boundary_crossing": true,
+     "char_end": 45655,
+     "char_start": 45540,
+     "chunk_offsets": [
+      45574,
+      46828
+     ],
+     "chunk_uid": "bacb8378f85017524d52803f12818d9de73a0c5df344f98c71467d94e0e45b59",
+     "crossing_overlap_chars": 81,
+     "label": "md&a_ian_segment",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    }
+   ]
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-005"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-006"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-007"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-008"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-009"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-010"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-011"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-012"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-013"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-014"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-015"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-016"
+  },
+  {
+   "kind": "ADD_EQUIVALENT_EVIDENCE",
+   "new": {
+    "gold_chunk_ids": [
+     "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e",
+     "b2b01ef144a0ac681ae65532cc4e968c3f721042e3390cbc0cdc21b375074232",
+     "d252603ea703cbffac1dca46116ab1d6441c077cba92e13328acff1d9d98371a"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 243171,
+      "char_start": 243103,
+      "chunk_local_id": "chunk000182",
+      "chunk_uid": "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e",
+      "claim_tested": "The filing reports approximately 7,000 employees.",
+      "document_id": "90896_2019.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "notes_original",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of March 30, 2019, the Company had approximately 7,000 employees."
+     },
+     {
+      "char_end": 1793,
+      "char_start": 1677,
+      "chunk_local_id": "chunk000001",
+      "chunk_uid": "b2b01ef144a0ac681ae65532cc4e968c3f721042e3390cbc0cdc21b375074232",
+      "claim_tested": "The filing reports approximately 7,000 employees.",
+      "document_id": "90896_2019.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "item_1_overview",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "We have more than 65 years of homebuilding experience, approximately 7,000 employees and 36 manufacturing facilities"
+     },
+     {
+      "char_end": 35495,
+      "char_start": 35457,
+      "chunk_local_id": "chunk000025",
+      "chunk_uid": "d252603ea703cbffac1dca46116ab1d6441c077cba92e13328acff1d9d98371a",
+      "claim_tested": "The filing reports approximately 7,000 employees.",
+      "document_id": "90896_2019.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "item_1_employees",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "We have approximately 7,000 employees."
+     }
+    ],
+    "reference_answer": "The filing reports approximately 7,000 employees."
+   },
+   "old": {
+    "gold_chunk_ids": [
+     "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 243171,
+      "char_start": 243103,
+      "chunk_local_id": "chunk000182",
+      "claim_tested": "The filing reports approximately 7,000 employees.",
+      "document_id": "90896_2019.htm",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of March 30, 2019, the Company had approximately 7,000 employees."
+     }
+    ],
+    "reference_answer": "The filing reports approximately 7,000 employees."
+   },
+   "question_id": "cand-B-017",
+   "reason": "The same approximately-7,000 headcount is also stated twice in Item 1 (overview and 'Employees'); only the notes copy was labeled.",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md",
+   "verification": [
+    {
+     "boundary_crossing": false,
+     "char_end": 243171,
+     "char_start": 243103,
+     "chunk_offsets": [
+      242972,
+      243566
+     ],
+     "chunk_uid": "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e",
+     "label": "notes_original",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    },
+    {
+     "boundary_crossing": false,
+     "char_end": 1793,
+     "char_start": 1677,
+     "chunk_offsets": [
+      1245,
+      2684
+     ],
+     "chunk_uid": "b2b01ef144a0ac681ae65532cc4e968c3f721042e3390cbc0cdc21b375074232",
+     "label": "item_1_overview",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    },
+    {
+     "boundary_crossing": false,
+     "char_end": 35495,
+     "char_start": 35457,
+     "chunk_offsets": [
+      34777,
+      36181
+     ],
+     "chunk_uid": "d252603ea703cbffac1dca46116ab1d6441c077cba92e13328acff1d9d98371a",
+     "label": "item_1_employees",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    }
+   ]
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-018"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-019"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-020"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-021"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-022"
+  },
+  {
+   "kind": "REPLACE_WRONG_SPAN",
+   "new": {
+    "gold_chunk_ids": [
+     "221db6c2ea049e6a75b93359914ad3ef4db4d0214f681eef61799ab6667f0da6"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 39057,
+      "char_start": 38910,
+      "chunk_local_id": "chunk000034",
+      "chunk_uid": "221db6c2ea049e6a75b93359914ad3ef4db4d0214f681eef61799ab6667f0da6",
+      "claim_tested": "The filing reports 31 full-time persons and two part-time persons (33 in total) at December 31, 2019.",
+      "document_id": "882361_2019.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "item_1_employees",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As at December 31, 2019, we employed 31 full-time persons and two part-time persons in research and drug development and administration activities."
+     }
+    ],
+    "reference_answer": "The filing reports 31 full-time persons and two part-time persons (33 in total) at December 31, 2019."
+   },
+   "old": {
+    "gold_chunk_ids": [
+     "ab0e0a132c8f01d76615a158c5317cd40d8aa0cd09f181e6beb992a34e28c9c4"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 203696,
+      "char_start": 203543,
+      "chunk_local_id": "chunk000157",
+      "claim_tested": "The filing reports 23 employees.",
+      "document_id": "882361_2019.htm",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "At December 31, 2019, we had 23 employees in research and development, including clinical operations as compared to 16 employees as at December 31, 2018."
+     }
+    ],
+    "reference_answer": "The filing reports 23 employees."
+   },
+   "question_id": "cand-B-023",
+   "reason": "The question asks for the total headcount; the frozen span is an MD&A sentence about 23 research-and-development employees (a subset). Item 1 'Employees' states the total: 31 full-time and two part-time persons.",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md",
+   "verification": [
+    {
+     "boundary_crossing": false,
+     "char_end": 39057,
+     "char_start": 38910,
+     "chunk_offsets": [
+      38594,
+      39926
+     ],
+     "chunk_uid": "221db6c2ea049e6a75b93359914ad3ef4db4d0214f681eef61799ab6667f0da6",
+     "label": "item_1_employees",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    }
+   ]
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-024"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-025"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-026"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-027"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-028"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-029"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-030"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-031"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-032"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-033"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-034"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-035"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-036"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-037"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-038"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-039"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-040"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-041"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-042"
+  },
+  {
+   "kind": "ADD_EQUIVALENT_EVIDENCE",
+   "new": {
+    "gold_chunk_ids": [
+     "9d4beb56237e493fe03563ce3482b9b9b797f464af2059d1e125fa2c0e709d3b",
+     "c2b8762643b3a5e7aa1a728795b0f1b5404eef629e7bf45f5f67a3b19ebbd515",
+     "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 102923,
+      "char_start": 102861,
+      "chunk_local_id": "chunk000078",
+      "chunk_uid": "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444",
+      "claim_tested": "The filing reports approximately 51,300 employees.",
+      "document_id": "802481_2017.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "item_7_original_clause",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of December 31, 2017, we had approximately 51,300 employees"
+     },
+     {
+      "char_end": 4314,
+      "char_start": 4251,
+      "chunk_local_id": "chunk000003",
+      "chunk_uid": "9d4beb56237e493fe03563ce3482b9b9b797f464af2059d1e125fa2c0e709d3b",
+      "claim_tested": "The filing reports approximately 51,300 employees.",
+      "document_id": "802481_2017.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "item_1_overview",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of December 31, 2017, we have approximately 51,300 employees"
+     },
+     {
+      "char_end": 196138,
+      "char_start": 196069,
+      "chunk_local_id": "chunk000153",
+      "chunk_uid": "c2b8762643b3a5e7aa1a728795b0f1b5404eef629e7bf45f5f67a3b19ebbd515",
+      "claim_tested": "The filing reports approximately 51,300 employees.",
+      "document_id": "802481_2017.htm",
+      "evidence_group_id": "g1",
+      "evidence_label": "notes",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of December 31, 2017, Pilgrim’s had approximately 51,300 employees"
+     }
+    ],
+    "reference_answer": "The filing reports approximately 51,300 employees."
+   },
+   "old": {
+    "gold_chunk_ids": [
+     "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444"
+    ],
+    "gold_evidence_spans": [
+     {
+      "char_end": 102965,
+      "char_start": 102861,
+      "chunk_local_id": "chunk000078",
+      "claim_tested": "The filing reports approximately 51,300 employees.",
+      "document_id": "802481_2017.htm",
+      "offset_basis": "exact quote offset",
+      "quoted_text": "As of December 31, 2017, we had approximately 51,300 employees and the capacity to process more than 45."
+     }
+    ],
+    "reference_answer": "The filing reports approximately 51,300 employees."
+   },
+   "question_id": "cand-B-043",
+   "reason": "The headcount sentence appears three times (Item 1 overview, Item 7, notes); only the Item 7 copy was labeled, and its quote was truncated at the decimal of '45.2 million'. All three copies become alternatives of one evidence group; the Item 7 span is narrowed to the complete headcount clause.",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md",
+   "verification": [
+    {
+     "boundary_crossing": false,
+     "char_end": 102923,
+     "char_start": 102861,
+     "chunk_offsets": [
+      101936,
+      103207
+     ],
+     "chunk_uid": "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444",
+     "label": "item_7_original_clause",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    },
+    {
+     "boundary_crossing": false,
+     "char_end": 4314,
+     "char_start": 4251,
+     "chunk_offsets": [
+      3486,
+      4723
+     ],
+     "chunk_uid": "9d4beb56237e493fe03563ce3482b9b9b797f464af2059d1e125fa2c0e709d3b",
+     "label": "item_1_overview",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    },
+    {
+     "boundary_crossing": false,
+     "char_end": 196138,
+     "char_start": 196069,
+     "chunk_offsets": [
+      196027,
+      197169
+     ],
+     "chunk_uid": "c2b8762643b3a5e7aa1a728795b0f1b5404eef629e7bf45f5f67a3b19ebbd515",
+     "label": "notes",
+     "quote_verbatim_at_offsets": true,
+     "section_id": null
+    }
+   ]
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-044"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-045"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-046"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-047"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-048"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-049"
+  },
+  {
+   "detail": "attached chunk_uid and evidence_group_id 'g1' to the unchanged span (needed by v2 rules)",
+   "kind": "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE",
+   "question_id": "cand-B-050"
+  },
+  {
+   "kind": "MARK_UNRESOLVED_OWNER_DECISION",
+   "new": {
+    "expected_behavior": "GUARD_REJECTION",
+    "label_status": "UNRESOLVED_OWNER_DECISION",
+    "scoring": "excluded from every v2 denominator and reported separately"
+   },
+   "old": {
+    "expected_behavior": "GUARD_REJECTION"
+   },
+   "question_id": "cand-F-014",
+   "reason": "Labeled GUARD_REJECTION under rule 'unsupported tag'. The product contract (GROUP5_HYBRID_PRODUCT_CONTRACT.md s1) makes a bounded narrative task (one CIK, explicit FY) executable, and the question can be read as narrative; it does not say whether a numeric question for a non-enabled tag must be refused or may run as narrative retrieval. Owner decision.",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md"
+  },
+  {
+   "kind": "MARK_UNRESOLVED_OWNER_DECISION",
+   "new": {
+    "expected_behavior": "GUARD_REJECTION",
+    "label_status": "UNRESOLVED_OWNER_DECISION",
+    "scoring": "excluded from every v2 denominator and reported separately"
+   },
+   "old": {
+    "expected_behavior": "GUARD_REJECTION"
+   },
+   "question_id": "cand-F-015",
+   "reason": "Same as cand-F-014 (rule 'unsupported tag'; a bank's R&D spend may also be a false premise for answer-stage abstention).",
+   "source": "project_plan/GROUP5_5_1V_DEV_BASELINE_FAILURE_DIAGNOSIS.md"
+  },
+  {
+   "kind": "PROPOSED_NOT_APPLIED",
+   "question_id": "cand-B-041",
+   "reason": "Item 1 overview also states 'The Company has approximately 3,990 employees' (no as-of date). Not in the diagnosis's requested set; recorded for owner review. It was not retrieved in 5.1v, so it does not affect any recorded score.",
+   "source": "5.1w systematic duplicate check"
+  }
+ ]
+}

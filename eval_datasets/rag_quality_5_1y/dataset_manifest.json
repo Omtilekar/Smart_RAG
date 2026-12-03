@@ -1,0 +1,34 @@
+{
+ "build_code_sha256": {
+  "scripts/build_5_1y_dataset.py": "fc158cdeec7585f06a1e8d03438ad52a0d544d12f350213ca07f066400dae37a",
+  "src/eval/heldout_registry.py": "42cd3dcec6604ed2b846adca93f8681cf608e611ad6017156036db2fc048ab7b"
+ },
+ "changed_rows": [
+  "cand-B-017",
+  "cand-B-028",
+  "cand-B-030",
+  "cand-B-037",
+  "cand-B-049"
+ ],
+ "dataset_version": "heldout_candidate_v4_5_1y_accession",
+ "ledger": "eval_datasets/rag_quality_5_1y/label_change_ledger.json",
+ "ledger_sha256": "66af64449cf7422f82c9e6ff6e9df05d0b42fee8a9b0d34ce7b3b6f1b80cd1a3",
+ "not_relabelled_owner_decision": [
+  "cand-F-014",
+  "cand-F-015"
+ ],
+ "parent": "eval_datasets/rag_quality_5_1x/candidate_registry.json",
+ "parent_dataset_version": "heldout_candidate_v3_5_1x_label_revision",
+ "parent_registry_digest": "2abfe9d15c7e68edf92df73546a43a5285ad90793e70ec6bc67d5761f9b40af5",
+ "parent_sha256": "e64cb1742c3924372884510279c5dc96498a2a06edb915cde6917e19681479d8",
+ "registry_digest": "c4df30a58587f4bff1b75733618d2e246f89309c6ada8814245e1787391453ab",
+ "registry_sha256": "3811b99d3411abe77c4765fc33e8fca8eb96b379b64ae393b3d6e33773541e82",
+ "scoring_rules": "eval_datasets/rag_quality_5_1w/scoring_rules_5_1w_v2.md (contract_scoring_5_1w_v2, src/eval/scoring_5_1w.py; unchanged)",
+ "status": "DEV silver labels; same authoring lineage; not independently reviewed; accession-only provenance revision of the 5.1x registry",
+ "unchanged_after_verification": [],
+ "validate_registry": {
+  "new_errors": [],
+  "parent_errors": 6,
+  "v4_errors": 6
+ }
+}

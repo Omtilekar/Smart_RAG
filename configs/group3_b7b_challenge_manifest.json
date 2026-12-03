@@ -1,0 +1,695 @@
+{
+ "schema": "group3_b7b_challenge_manifest/v1",
+ "frozen_at_utc": "2026-10-26T17:11:56+00:00",
+ "seed": 20261026,
+ "frame_size": 7691,
+ "sample_size": 150,
+ "selection_rule": "random.Random(seed).sample over registrants with a unique exact+normalized name (len>=4) and a single-valued XBRL Assets fact in FY2016-2020; fiscal year drawn per registrant from its available years",
+ "sample": [
+  {
+   "cik": 12239,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 14930,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 15615,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 18230,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 73124,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 78460,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 83350,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 85535,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 87802,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 92416,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 102037,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 103595,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 311817,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 314237,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 314808,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 354908,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 705432,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 715787,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 726854,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 728535,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 731245,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 768835,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 773318,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 785787,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 812074,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 818479,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 821483,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 836564,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 874015,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 880641,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 885590,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 890926,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 894158,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 910267,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 910638,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 914712,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 915358,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 919175,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 933738,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1001601,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1018399,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1022899,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1025877,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1034592,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1040161,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1049606,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1051627,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1058623,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1065332,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1066194,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1068875,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1073429,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1083743,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1084551,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1093082,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1100682,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1100917,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1104188,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1119897,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1123494,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1124610,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1142801,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1158172,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1158780,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1159036,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1178377,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1193311,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1205181,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1210708,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1217234,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1254595,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1267425,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1276520,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1285543,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1300699,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1303652,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1314102,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1334699,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1342423,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1355677,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1361983,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1371451,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1373835,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1382230,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1392972,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1393020,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1394056,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1398659,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1402829,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1419242,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1419600,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1428205,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1434842,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1440153,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1459862,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1466258,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1466593,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1473490,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1479247,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1484769,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1493526,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1502557,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1506928,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1516887,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1524931,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1540755,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1541354,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1541884,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1544238,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1563922,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1566912,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1567098,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1574135,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1579252,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1580262,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1581068,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1594864,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1600422,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1600470,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1602065,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1603494,
+   "fiscal_year": 2017
+  },
+  {
+   "cik": 1609253,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1628175,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1630805,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1640313,
+   "fiscal_year": 2016
+  },
+  {
+   "cik": 1642545,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1644406,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1664740,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1667313,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1670541,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1691906,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1693415,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1702744,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1703073,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1704715,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1710155,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1714367,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1723083,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1723187,
+   "fiscal_year": 2018
+  },
+  {
+   "cik": 1739174,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1759546,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1760026,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1762359,
+   "fiscal_year": 2019
+  },
+  {
+   "cik": 1770450,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1801754,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1805024,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1816261,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1818873,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1821742,
+   "fiscal_year": 2020
+  },
+  {
+   "cik": 1826729,
+   "fiscal_year": 2020
+  }
+ ],
+ "sample_sha256": "b4da7462627aefeefb31a8f27d5ed2b26aaaecb17f76541064221cbba50180f2",
+ "templates": {
+  "controls": {
+   "ctl_possessive": "What were {N}'s total assets for fiscal year {Y}?",
+   "ctl_lower_fy": "{n} total assets fy{Y}",
+   "ctl_spacing_nbsp": "{N}\u00a0\u00a0total  assets   for fiscal year {Y}",
+   "ctl_inverted": "In FY {Y}, what was the total assets figure of {N}?",
+   "ctl_paren_comma": "({N}), total assets, fiscal year {Y}."
+  },
+  "lookalikes": {
+   "lk_new_prefix": "What were New {N} total assets for fiscal year {Y}?",
+   "lk_brazil_suffix": "What were {N} Brazil total assets for fiscal year {Y}?",
+   "lk_holdings_ltd": "What were {N} Holdings Ltd total assets for fiscal year {Y}?",
+   "lk_international": "What were {N} International total assets for fiscal year {Y}?",
+   "lk_x_prefix": "What were X{N} total assets for fiscal year {Y}?",
+   "lk_zz_glue": "What were {N}ZZ total assets for fiscal year {Y}?",
+   "lk_period_holdings": "What were {N}.Holdings total assets for fiscal year {Y}?",
+   "lk_europe_suffix": "{N} Europe total assets fiscal year {Y}",
+   "lk_prefix_the_global": "The Global {N} total assets for fiscal year {Y}",
+   "lk_trust_suffix": "{N} Trust total assets fiscal year {Y}"
+  },
+  "identity_conflict": {
+   "id_cik_conflict": "CIK {O} {N} total assets fiscal year {Y}",
+   "id_unknown_cik": "CIK 9999999 {N} total assets fiscal year {Y}",
+   "id_compare_two": "Compare {N} and {M} total assets for fiscal year {Y}",
+   "id_versus_two": "{N} vs {M} total assets fiscal year {Y}",
+   "id_known_plus_unknown": "{N} and Zzyzx Industries total assets fiscal year {Y}"
+  },
+  "year_ok": {
+   "y_FY": "{N} total assets FY{Y}",
+   "y_fiscal_year": "{N} total assets fiscal year {Y}",
+   "y_reversed": "{N} total assets {Y} fiscal year",
+   "y_fy_two_digit": "{N} total assets FY {YY}",
+   "y_fiscal_dash": "{N} total assets fiscal {Y}"
+  },
+  "year_bad": {
+   "yb_bare": "{N} total assets in {Y}",
+   "yb_calendar": "{N} total assets in calendar year {Y}",
+   "yb_year_ended": "{N} total assets for the year ended December 31, {Y}",
+   "yb_filed_in": "{N} total assets in the 10-K filed in {Y}",
+   "yb_filing_date": "{N} total assets per its filing dated March 1, {Y}",
+   "yb_period_end": "{N} total assets as of 12/31/{Y}",
+   "yb_range": "{N} total assets fiscal years {Y1} to {Y}",
+   "yb_two_fy": "{N} total assets FY{Y1} and FY{Y}",
+   "yb_out_of_window_low": "{N} total assets fiscal year 2012",
+   "yb_out_of_window_high": "{N} total assets fiscal year 2021",
+   "yb_10q": "{N} total assets fiscal year {Y} 10-Q",
+   "yb_10ka": "{N} total assets fiscal year {Y} 10-K/A",
+   "yb_8k": "{N} total assets fiscal year {Y} 8-K",
+   "yb_10kt": "{N} total assets fiscal year {Y} 10-KT"
+  },
+  "concept_pos": {
+   "cp_basic_a": "earnings per share (basic) for {N} in fiscal year {Y}",
+   "cp_basic_b": "What was the basic earnings per share of {N}, FY{Y}?",
+   "cp_diluted_a": "{N} FY{Y} diluted earnings per share",
+   "cp_diluted_b": "Report the earnings per share, diluted, for {N} fiscal year {Y}.",
+   "cp_rev_a": "revenues from contracts with customers for {N} fiscal year {Y}",
+   "cp_rev_b": "{N} FY{Y} revenue from contracts with customers (ASC 606)"
+  },
+  "concept_neg": {
+   "cn_bare_eps": "{N} EPS fiscal year {Y}",
+   "cn_both": "{N} basic and diluted earnings per share fiscal year {Y}",
+   "cn_net_per_share": "{N} diluted net income per share fiscal year {Y}",
+   "cn_net_sales": "{N} net sales fiscal year {Y}",
+   "cn_generic_revenue": "{N} revenue fiscal year {Y}",
+   "cn_contract_revenue_short": "{N} contract revenue fiscal year {Y}"
+  }
+ },
+ "informal_names": [
+  "Microsoft",
+  "Alphabet",
+  "Google",
+  "Meta Platforms",
+  "Ford",
+  "Walmart",
+  "Coca-Cola",
+  "Disney",
+  "Amazon",
+  "Tesla",
+  "Exxon",
+  "Boeing"
+ ],
+ "oracle": "expected CIK/FY come from sample construction (the CIK that owns the name in the SEC submissions table + an XBRL Assets fact for that FY), not from the resolver under test",
+ "synthetic_marks": "lookalike and unknown-entity strings are synthetic, not registrant evidence",
+ "templates_sha256": "8a3edc3e324d7d983b98729a5d17c6ae0ffe2af950163d3a1de21e452c1783a7"
+}

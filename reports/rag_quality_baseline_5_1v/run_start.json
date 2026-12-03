@@ -1,0 +1,48 @@
+{
+  "authorization_id": "task-5.1v-model-startup-baseline-one-attempt",
+  "metadata": {
+    "duckdb_path": "C:\\Om\\Codes\\RAG\\data\\xbrl.duckdb",
+    "frozen_pins": {
+      "eligible_question_ids_digest_sha256": "ac36d7e2034f4b5e790f7232519c1b06348db1b7a264d6c722ff4d8386766384",
+      "freeze_subset_digest_sha256": "e75521abeca41249fed99da9e17cb1e1290a20679e22b2edb29006af85fcfe6f",
+      "parent_dataset_digest_sha256": "e5d83991d48abbb7a3d2f7e02c20bddb49f0a6382f4773ce39a9dd2d0503c376",
+      "parent_registry_digest_sha256": "791bcead4bd2d4c5dd2ee7b8b17e38da87a243e5dca2379a79d0f74020911efe",
+      "production_index_identity_sha256": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+      "scoring_specification_sha256": "c48cc6b7902e79dcf5049a4b83e8ecc061249440bc360980751b9331ea25dcaf"
+    },
+    "historical_pins": {
+      "reports/rag_quality_local_dev_5_1s/local_run_consumed.json": "032b16e91a53a66b7fa962987a4ca5acd4be08bd4940457404b10c3f82662f00",
+      "scripts/run_5_1r_benchmark.py": "e841b198765b7abc9ba9e81b794b6278de4e8b5261aa532473571ef26a61a6c8",
+      "src/eval/benchmark_authorization.py": "a51a07ada319f5c485cc4a862b50d50a673dd27c9d2e14e2c92bbc52ea44ee9e"
+    },
+    "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "index_path": "C:\\Om\\Codes\\RAG\\artifacts\\indexes_full\\754d9c898772c332\\ba99e2f7861c48bc\\qwen3-embedding-0.6b_97b0c614",
+    "initial_usage": {
+      "gpu_allocated_bytes": 2416661504,
+      "process_rss_bytes": 5148893184
+    },
+    "packages": {
+      "duckdb": "1.5.5",
+      "lancedb": "0.37.1",
+      "sentence-transformers": "6.0.0",
+      "torch": "2.13.0+cu130"
+    },
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "row_count": 10487096,
+    "runtime_bounds": {
+      "max_concurrency": 1,
+      "max_gpu_allocated_bytes": 8053063680,
+      "max_output_bytes": 52428800,
+      "max_per_question_seconds": 120,
+      "max_process_rss_bytes": 30064771072,
+      "max_questions": 120,
+      "max_retries_per_question": 0,
+      "max_retrieval_backend_calls": 50,
+      "max_total_seconds": 7200
+    },
+    "store_inventory_sha256": "8856073f9532ab1d13ad8d1ae492c0afd85959f8c77a8fbd4b86978f730a8ec1"
+  },
+  "receipt_store": "C:\\Om\\Codes\\RAG\\reports\\rag_quality_local_dev_receipts",
+  "run_id": "d1779935-7494-4a39-b159-bd9b55fc8a94"
+}

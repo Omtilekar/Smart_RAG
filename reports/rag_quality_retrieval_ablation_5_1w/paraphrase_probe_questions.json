@@ -1,0 +1,25 @@
+{
+ "note": "Written before running the probe; same author as the labels. Each paraphrase keeps the source row's company, fiscal year and evidence; wording avoids the gold passage's distinctive phrases.",
+ "rows": [
+  {"source": "cand-B-001", "question": "Is the Federal Home Loan Bank of Boston on the hook for debt that the other Home Loan Banks issue, according to its fiscal 2020 10-K?"},
+  {"source": "cand-B-002", "question": "In Papa John's fiscal 2019 annual report, roughly how many countries outside the U.S. has it sought trademark protection in for its main pizza logo?"},
+  {"source": "cand-B-003", "question": "How many plants make Kimberly-Clark's tissue and professional products versus its diapers and other personal-care goods, per the fiscal 2019 10-K?"},
+  {"source": "cand-B-004", "question": "In Interpublic's fiscal 2020 10-K, which purchased business added revenue in the comparison period through September 2019?"},
+  {"source": "cand-B-005", "question": "What evidence does ProPhase Labs say it must have before making claims in its ads, per its fiscal 2017 annual report?"},
+  {"source": "cand-B-006", "question": "How large is the patient population in which entinostat has been tested in oncology studies, according to Syndax's fiscal 2020 10-K?"},
+  {"source": "cand-B-007", "question": "After its divestitures, which operations does tZERO still run, according to Overstock's fiscal 2019 10-K?"},
+  {"source": "cand-B-008", "question": "How many years have eHealth's biggest insurance partners been working with it, per its fiscal 2020 10-K?"},
+  {"source": "cand-B-009", "question": "What accounting hit could Sonoco take if a business it bought underperforms, according to its fiscal 2016 annual report?"},
+  {"source": "cand-B-010", "question": "Has US Energy Corp collected any money yet from its royalty interest, according to its fiscal 2016 10-K?"},
+  {"source": "cand-B-011", "question": "When will the last U.S. dollar LIBOR tenors be discontinued, according to Hines Global REIT's fiscal 2020 10-K?"},
+  {"source": "cand-B-012", "question": "How much does each WES preferred unit earn in distributions every three months, according to Western Gas Equity Partners' fiscal 2016 10-K?"},
+  {"source": "cand-B-013", "question": "What was Navigators Group Inc's staff size at the end of 2015, according to its fiscal 2015 Form 10-K?"},
+  {"source": "cand-B-016", "question": "How big was Tribune Media Co's workforce at year-end 2018, according to its fiscal 2018 Form 10-K?"},
+  {"source": "cand-B-026", "question": "What headcount did Consumer Portfolio Services Inc disclose at the close of 2016 in its fiscal 2016 Form 10-K?"},
+  {"source": "cand-B-031", "question": "How many people worked for Geo Group Inc at the end of 2015, according to its fiscal 2015 Form 10-K?"},
+  {"source": "cand-B-037", "question": "What was Deckers Outdoor Corp's total personnel count in March 2016, according to its fiscal 2016 Form 10-K?"},
+  {"source": "cand-B-041", "question": "How many workers did Alamo Group Inc have at the end of 2020, per its fiscal 2020 Form 10-K?"},
+  {"source": "cand-B-047", "question": "What was the size of Belden Inc.'s global workforce at the end of 2016, according to its fiscal 2016 Form 10-K?"},
+  {"source": "cand-B-049", "question": "How many people did Shoe Carnival Inc employ in early February 2018, according to its fiscal 2018 Form 10-K?"}
+ ]
+}

@@ -1,0 +1,1376 @@
+{
+ "meta": {
+  "command": "probe",
+  "elapsed_s": 6.4,
+  "git_head": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+  "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "index_row_count": 10487096,
+  "label": "LOCAL DEV - AUTOMATED SILVER - EXPERIMENT",
+  "original_registry_sha256": "df5f10d16f300f063c04a22b372ca3660b9f622d0cd0127ebfbb52f4d0dd9454",
+  "protected_test_opened": false,
+  "provider_calls": 0,
+  "python": "3.11.9",
+  "revised_registry_sha256": null,
+  "store_inventory_unchanged": true
+ },
+ "rows": [
+  {
+   "cik": 1331463,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "388926491a0ca0c114ea53789c7f0b521558a082405707245621e4f2319ad64f": [
+     21552,
+     22753
+    ]
+   },
+   "gold_chunks_present": {
+    "388926491a0ca0c114ea53789c7f0b521558a082405707245621e4f2319ad64f": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 21882,
+     "char_start": 21758,
+     "containing_chunks": [
+      "388926491a0ca0c114ea53789c7f0b521558a082405707245621e4f2319ad64f"
+     ]
+    }
+   ],
+   "question_id": "cand-B-001",
+   "slice_documents": [
+    "1331463_2020.htm"
+   ],
+   "slice_size": 454
+  },
+  {
+   "cik": 901491,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "4735aa22b78beac00d6b41f417f95d1435430ab86f89f906db0fcdff3e9ccc8f": [
+     43048,
+     44318
+    ]
+   },
+   "gold_chunks_present": {
+    "4735aa22b78beac00d6b41f417f95d1435430ab86f89f906db0fcdff3e9ccc8f": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 43478,
+     "char_start": 43417,
+     "containing_chunks": [
+      "4735aa22b78beac00d6b41f417f95d1435430ab86f89f906db0fcdff3e9ccc8f"
+     ]
+    }
+   ],
+   "question_id": "cand-B-002",
+   "slice_documents": [
+    "901491_2019.htm"
+   ],
+   "slice_size": 270
+  },
+  {
+   "cik": 55785,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "fbfb0af88b37cca3fe6750269cde307174fdce38f39afe5a7437615c0b085919": [
+     28410,
+     29766
+    ]
+   },
+   "gold_chunks_present": {
+    "fbfb0af88b37cca3fe6750269cde307174fdce38f39afe5a7437615c0b085919": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 29052,
+     "char_start": 28933,
+     "containing_chunks": [
+      "fbfb0af88b37cca3fe6750269cde307174fdce38f39afe5a7437615c0b085919"
+     ]
+    }
+   ],
+   "question_id": "cand-B-003",
+   "slice_documents": [
+    "55785_2019.htm"
+   ],
+   "slice_size": 123
+  },
+  {
+   "cik": 51644,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2": [
+     26384,
+     27686
+    ]
+   },
+   "gold_chunks_present": {
+    "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 26557,
+     "char_start": 26442,
+     "containing_chunks": [
+      "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2"
+     ]
+    }
+   ],
+   "question_id": "cand-B-004",
+   "slice_documents": [
+    "51644_2020.htm"
+   ],
+   "slice_size": 192
+  },
+  {
+   "cik": 868278,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "7c3af306addef9d6b1376430d191707f8e48f8525a244c5d4daf9fcf91ec72ab": [
+     18359,
+     19664
+    ]
+   },
+   "gold_chunks_present": {
+    "7c3af306addef9d6b1376430d191707f8e48f8525a244c5d4daf9fcf91ec72ab": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 18847,
+     "char_start": 18715,
+     "containing_chunks": [
+      "7c3af306addef9d6b1376430d191707f8e48f8525a244c5d4daf9fcf91ec72ab"
+     ]
+    }
+   ],
+   "question_id": "cand-B-005",
+   "slice_documents": [
+    "868278_2017.htm"
+   ],
+   "slice_size": 158
+  },
+  {
+   "cik": 1395937,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "8dcbf9d5796c53f1dd0a6e531a5f43f0f0c25aafca0bf0d97b4f821dd37b63e1": [
+     14085,
+     15318
+    ]
+   },
+   "gold_chunks_present": {
+    "8dcbf9d5796c53f1dd0a6e531a5f43f0f0c25aafca0bf0d97b4f821dd37b63e1": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 14203,
+     "char_start": 14085,
+     "containing_chunks": [
+      "8dcbf9d5796c53f1dd0a6e531a5f43f0f0c25aafca0bf0d97b4f821dd37b63e1"
+     ]
+    }
+   ],
+   "question_id": "cand-B-006",
+   "slice_documents": [
+    "1395937_2020.htm"
+   ],
+   "slice_size": 324
+  },
+  {
+   "cik": 1130713,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "203004138a10b013037ad5d9c194fad66e44649cc4a136bb5e20cc0d7aaf9f87": [
+     19333,
+     20634
+    ]
+   },
+   "gold_chunks_present": {
+    "203004138a10b013037ad5d9c194fad66e44649cc4a136bb5e20cc0d7aaf9f87": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 19658,
+     "char_start": 19476,
+     "containing_chunks": [
+      "203004138a10b013037ad5d9c194fad66e44649cc4a136bb5e20cc0d7aaf9f87"
+     ]
+    }
+   ],
+   "question_id": "cand-B-007",
+   "slice_documents": [
+    "1130713_2019.htm"
+   ],
+   "slice_size": 285
+  },
+  {
+   "cik": 1333493,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "a4a33850f28954a411ba7b13c8db7d9022ca0cc750292f6a5932d56506c03217": [
+     25893,
+     27323
+    ]
+   },
+   "gold_chunks_present": {
+    "a4a33850f28954a411ba7b13c8db7d9022ca0cc750292f6a5932d56506c03217": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 26278,
+     "char_start": 26187,
+     "containing_chunks": [
+      "a4a33850f28954a411ba7b13c8db7d9022ca0cc750292f6a5932d56506c03217"
+     ]
+    }
+   ],
+   "question_id": "cand-B-008",
+   "slice_documents": [
+    "1333493_2020.htm"
+   ],
+   "slice_size": 277
+  },
+  {
+   "cik": 91767,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "1e8ecb9a658b7ef4f4e58072a457f5cec89dfe68c907845db7ffe099ea22c88b": [
+     29167,
+     30581
+    ]
+   },
+   "gold_chunks_present": {
+    "1e8ecb9a658b7ef4f4e58072a457f5cec89dfe68c907845db7ffe099ea22c88b": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 29767,
+     "char_start": 29678,
+     "containing_chunks": [
+      "1e8ecb9a658b7ef4f4e58072a457f5cec89dfe68c907845db7ffe099ea22c88b"
+     ]
+    }
+   ],
+   "question_id": "cand-B-009",
+   "slice_documents": [
+    "91767_2016.htm"
+   ],
+   "slice_size": 232
+  },
+  {
+   "cik": 101594,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "3657538d667fb845cc53f814d050c3af0e7c88d8f8a5d1c8d908555973d30cf6": [
+     12903,
+     14414
+    ]
+   },
+   "gold_chunks_present": {
+    "3657538d667fb845cc53f814d050c3af0e7c88d8f8a5d1c8d908555973d30cf6": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 12969,
+     "char_start": 12903,
+     "containing_chunks": [
+      "3657538d667fb845cc53f814d050c3af0e7c88d8f8a5d1c8d908555973d30cf6"
+     ]
+    }
+   ],
+   "question_id": "cand-B-010",
+   "slice_documents": [
+    "101594_2016.htm"
+   ],
+   "slice_size": 133
+  },
+  {
+   "cik": 1453818,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "2a715e117edbe8dcb2dfba22b90829226c58148af126055a7e8bb9ad7fb9d8e4": [
+     38737,
+     40038
+    ]
+   },
+   "gold_chunks_present": {
+    "2a715e117edbe8dcb2dfba22b90829226c58148af126055a7e8bb9ad7fb9d8e4": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 39023,
+     "char_start": 38930,
+     "containing_chunks": [
+      "2a715e117edbe8dcb2dfba22b90829226c58148af126055a7e8bb9ad7fb9d8e4"
+     ]
+    }
+   ],
+   "question_id": "cand-B-011",
+   "slice_documents": [
+    "1453818_2020.htm"
+   ],
+   "slice_size": 205
+  },
+  {
+   "cik": 1423902,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "43baa140749794e6e8472bc2652affc36628245204075d1d23046557cab996a9": [
+     30890,
+     32201
+    ]
+   },
+   "gold_chunks_present": {
+    "43baa140749794e6e8472bc2652affc36628245204075d1d23046557cab996a9": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 31262,
+     "char_start": 31148,
+     "containing_chunks": [
+      "43baa140749794e6e8472bc2652affc36628245204075d1d23046557cab996a9"
+     ]
+    }
+   ],
+   "question_id": "cand-B-012",
+   "slice_documents": [
+    "1423902_2016.htm"
+   ],
+   "slice_size": 328
+  },
+  {
+   "cik": 793547,
+   "fiscal_year": 2015,
+   "gold_chunk_offsets_match": {
+    "ad8816c0ca45d330b6630ad74b29830839c79ee215f8dcbc43e497cd30ffa479": [
+     5386,
+     6728
+    ]
+   },
+   "gold_chunks_present": {
+    "ad8816c0ca45d330b6630ad74b29830839c79ee215f8dcbc43e497cd30ffa479": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 6618,
+     "char_start": 6383,
+     "containing_chunks": [
+      "ad8816c0ca45d330b6630ad74b29830839c79ee215f8dcbc43e497cd30ffa479"
+     ]
+    }
+   ],
+   "question_id": "cand-B-013",
+   "slice_documents": [
+    "793547_2015.htm"
+   ],
+   "slice_size": 198
+  },
+  {
+   "cik": 704562,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "53529196f1abcf542a981c6d95063299395b273e9280261e3c7d63e00c995c09": [
+     42060,
+     43404
+    ]
+   },
+   "gold_chunks_present": {
+    "53529196f1abcf542a981c6d95063299395b273e9280261e3c7d63e00c995c09": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 43037,
+     "char_start": 42949,
+     "containing_chunks": [
+      "53529196f1abcf542a981c6d95063299395b273e9280261e3c7d63e00c995c09"
+     ]
+    }
+   ],
+   "question_id": "cand-B-014",
+   "slice_documents": [
+    "704562_2016.htm"
+   ],
+   "slice_size": 223
+  },
+  {
+   "cik": 7623,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "8de607d907d1851b1849f28ad601d804f049f721324a72362506a5d35687bfe7": [
+     25332,
+     26777
+    ]
+   },
+   "gold_chunks_present": {
+    "8de607d907d1851b1849f28ad601d804f049f721324a72362506a5d35687bfe7": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 26714,
+     "char_start": 26564,
+     "containing_chunks": [
+      "8de607d907d1851b1849f28ad601d804f049f721324a72362506a5d35687bfe7"
+     ]
+    }
+   ],
+   "question_id": "cand-B-015",
+   "slice_documents": [
+    "7623_2017.htm"
+   ],
+   "slice_size": 95
+  },
+  {
+   "cik": 726513,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "c119c2a8ee6211d6cba3915cd983e3080c9b662d18b00f11e528075a26e7a70e": [
+     42596,
+     44026
+    ]
+   },
+   "gold_chunks_present": {
+    "c119c2a8ee6211d6cba3915cd983e3080c9b662d18b00f11e528075a26e7a70e": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 43299,
+     "char_start": 43191,
+     "containing_chunks": [
+      "c119c2a8ee6211d6cba3915cd983e3080c9b662d18b00f11e528075a26e7a70e"
+     ]
+    }
+   ],
+   "question_id": "cand-B-016",
+   "slice_documents": [
+    "726513_2018.htm"
+   ],
+   "slice_size": 356
+  },
+  {
+   "cik": 90896,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e": [
+     242972,
+     243566
+    ]
+   },
+   "gold_chunks_present": {
+    "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 243171,
+     "char_start": 243103,
+     "containing_chunks": [
+      "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e"
+     ]
+    }
+   ],
+   "question_id": "cand-B-017",
+   "slice_documents": [
+    "90896_2019.htm"
+   ],
+   "slice_size": 183
+  },
+  {
+   "cik": 798359,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "3e6c332e7eb6cf145502fe3efaeeefa22426a032bd5885dd20a822589c906dba": [
+     12663,
+     14051
+    ]
+   },
+   "gold_chunks_present": {
+    "3e6c332e7eb6cf145502fe3efaeeefa22426a032bd5885dd20a822589c906dba": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 13544,
+     "char_start": 13447,
+     "containing_chunks": [
+      "3e6c332e7eb6cf145502fe3efaeeefa22426a032bd5885dd20a822589c906dba"
+     ]
+    }
+   ],
+   "question_id": "cand-B-018",
+   "slice_documents": [
+    "798359_2020.htm"
+   ],
+   "slice_size": 173
+  },
+  {
+   "cik": 822663,
+   "fiscal_year": 2015,
+   "gold_chunk_offsets_match": {
+    "2e476860913a4d08f59d96753398e957ed1f1e086bb771713cfd8cc0552b7f68": [
+     47017,
+     48262
+    ]
+   },
+   "gold_chunks_present": {
+    "2e476860913a4d08f59d96753398e957ed1f1e086bb771713cfd8cc0552b7f68": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 47436,
+     "char_start": 47374,
+     "containing_chunks": [
+      "2e476860913a4d08f59d96753398e957ed1f1e086bb771713cfd8cc0552b7f68"
+     ]
+    }
+   ],
+   "question_id": "cand-B-019",
+   "slice_documents": [
+    "822663_2015.htm"
+   ],
+   "slice_size": 216
+  },
+  {
+   "cik": 880115,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "e4fdece6e3798e3e918e02b3ead6a5686a025872a1a234086a2d66e0f739c2d8": [
+     76618,
+     77992
+    ]
+   },
+   "gold_chunks_present": {
+    "e4fdece6e3798e3e918e02b3ead6a5686a025872a1a234086a2d66e0f739c2d8": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 77496,
+     "char_start": 77395,
+     "containing_chunks": [
+      "e4fdece6e3798e3e918e02b3ead6a5686a025872a1a234086a2d66e0f739c2d8"
+     ]
+    }
+   ],
+   "question_id": "cand-B-020",
+   "slice_documents": [
+    "880115_2016.htm"
+   ],
+   "slice_size": 367
+  },
+  {
+   "cik": 35214,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "cb3e974fcd0bc55c5fd5ac8569fadfd0cea71d02cd29665c8974f2a60a43ec6f": [
+     11573,
+     12843
+    ]
+   },
+   "gold_chunks_present": {
+    "cb3e974fcd0bc55c5fd5ac8569fadfd0cea71d02cd29665c8974f2a60a43ec6f": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 12644,
+     "char_start": 12483,
+     "containing_chunks": [
+      "cb3e974fcd0bc55c5fd5ac8569fadfd0cea71d02cd29665c8974f2a60a43ec6f"
+     ]
+    }
+   ],
+   "question_id": "cand-B-021",
+   "slice_documents": [
+    "35214_2017.htm"
+   ],
+   "slice_size": 205
+  },
+  {
+   "cik": 790816,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "0934f2b16e0df2650cd3ca17a0cf82d72ce9612bbdd460027544746206c99b0d": [
+     47036,
+     48550
+    ]
+   },
+   "gold_chunks_present": {
+    "0934f2b16e0df2650cd3ca17a0cf82d72ce9612bbdd460027544746206c99b0d": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 47772,
+     "char_start": 47686,
+     "containing_chunks": [
+      "0934f2b16e0df2650cd3ca17a0cf82d72ce9612bbdd460027544746206c99b0d"
+     ]
+    }
+   ],
+   "question_id": "cand-B-022",
+   "slice_documents": [
+    "790816_2018.htm"
+   ],
+   "slice_size": 415
+  },
+  {
+   "cik": 882361,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "ab0e0a132c8f01d76615a158c5317cd40d8aa0cd09f181e6beb992a34e28c9c4": [
+     202516,
+     203758
+    ]
+   },
+   "gold_chunks_present": {
+    "ab0e0a132c8f01d76615a158c5317cd40d8aa0cd09f181e6beb992a34e28c9c4": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 203696,
+     "char_start": 203543,
+     "containing_chunks": [
+      "ab0e0a132c8f01d76615a158c5317cd40d8aa0cd09f181e6beb992a34e28c9c4"
+     ]
+    }
+   ],
+   "question_id": "cand-B-023",
+   "slice_documents": [
+    "882361_2019.htm"
+   ],
+   "slice_size": 209
+  },
+  {
+   "cik": 798949,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "a3d3a64cecdd2f892a1f3a1fe41f3e2bde69aa90207d4c4bc35f97f0c1de5802": [
+     35722,
+     37153
+    ]
+   },
+   "gold_chunks_present": {
+    "a3d3a64cecdd2f892a1f3a1fe41f3e2bde69aa90207d4c4bc35f97f0c1de5802": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 36984,
+     "char_start": 36882,
+     "containing_chunks": [
+      "a3d3a64cecdd2f892a1f3a1fe41f3e2bde69aa90207d4c4bc35f97f0c1de5802"
+     ]
+    }
+   ],
+   "question_id": "cand-B-024",
+   "slice_documents": [
+    "798949_2020.htm"
+   ],
+   "slice_size": 313
+  },
+  {
+   "cik": 891532,
+   "fiscal_year": 2015,
+   "gold_chunk_offsets_match": {
+    "14cc9b8bf0258208f486190fc7cb952eb77204ffadc13073f082f77fa9443f0c": [
+     25234,
+     26737
+    ]
+   },
+   "gold_chunks_present": {
+    "14cc9b8bf0258208f486190fc7cb952eb77204ffadc13073f082f77fa9443f0c": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 25459,
+     "char_start": 25314,
+     "containing_chunks": [
+      "14cc9b8bf0258208f486190fc7cb952eb77204ffadc13073f082f77fa9443f0c"
+     ]
+    }
+   ],
+   "question_id": "cand-B-025",
+   "slice_documents": [
+    "891532_2015.htm"
+   ],
+   "slice_size": 292
+  },
+  {
+   "cik": 889609,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "3f101980242cf9cdbf2d0645fe85598bb40c91d48acc023324a0ce0955fbecc2": [
+     49289,
+     50792
+    ]
+   },
+   "gold_chunks_present": {
+    "3f101980242cf9cdbf2d0645fe85598bb40c91d48acc023324a0ce0955fbecc2": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 50679,
+     "char_start": 50633,
+     "containing_chunks": [
+      "3f101980242cf9cdbf2d0645fe85598bb40c91d48acc023324a0ce0955fbecc2"
+     ]
+    }
+   ],
+   "question_id": "cand-B-026",
+   "slice_documents": [
+    "889609_2016.htm"
+   ],
+   "slice_size": 188
+  },
+  {
+   "cik": 310354,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "6c7d6713d0c479baf189dbf42572a9f6e21814a7364f91bb74363512567c49e7": [
+     22526,
+     24029
+    ]
+   },
+   "gold_chunks_present": {
+    "6c7d6713d0c479baf189dbf42572a9f6e21814a7364f91bb74363512567c49e7": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 23788,
+     "char_start": 23670,
+     "containing_chunks": [
+      "6c7d6713d0c479baf189dbf42572a9f6e21814a7364f91bb74363512567c49e7"
+     ]
+    }
+   ],
+   "question_id": "cand-B-027",
+   "slice_documents": [
+    "310354_2017.htm"
+   ],
+   "slice_size": 167
+  },
+  {
+   "cik": 798081,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "fe15ecf1fe2af45c2e761ec558e8d0069b4fddeaae73a6130777880ab9ac7066": [
+     41385,
+     42771
+    ]
+   },
+   "gold_chunks_present": {
+    "fe15ecf1fe2af45c2e761ec558e8d0069b4fddeaae73a6130777880ab9ac7066": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 42326,
+     "char_start": 42138,
+     "containing_chunks": [
+      "fe15ecf1fe2af45c2e761ec558e8d0069b4fddeaae73a6130777880ab9ac7066"
+     ]
+    }
+   ],
+   "question_id": "cand-B-028",
+   "slice_documents": [
+    "798081_2018.htm"
+   ],
+   "slice_size": 200
+  },
+  {
+   "cik": 887247,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "4d80a889d3438029cc37a073de02aa1d647ee5e59c60b82a97fd86659f3730eb": [
+     118440,
+     119769
+    ]
+   },
+   "gold_chunks_present": {
+    "4d80a889d3438029cc37a073de02aa1d647ee5e59c60b82a97fd86659f3730eb": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 118712,
+     "char_start": 118576,
+     "containing_chunks": [
+      "4d80a889d3438029cc37a073de02aa1d647ee5e59c60b82a97fd86659f3730eb"
+     ]
+    }
+   ],
+   "question_id": "cand-B-029",
+   "slice_documents": [
+    "887247_2019.htm"
+   ],
+   "slice_size": 332
+  },
+  {
+   "cik": 864270,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "be0eee19398a9b432cb0dce67df045db17fb167a3fe814cb5a5d3cd27c47de34": [
+     40545,
+     41998
+    ]
+   },
+   "gold_chunks_present": {
+    "be0eee19398a9b432cb0dce67df045db17fb167a3fe814cb5a5d3cd27c47de34": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 41110,
+     "char_start": 41068,
+     "containing_chunks": [
+      "be0eee19398a9b432cb0dce67df045db17fb167a3fe814cb5a5d3cd27c47de34"
+     ]
+    }
+   ],
+   "question_id": "cand-B-030",
+   "slice_documents": [
+    "864270_2020.htm"
+   ],
+   "slice_size": 181
+  },
+  {
+   "cik": 923796,
+   "fiscal_year": 2015,
+   "gold_chunk_offsets_match": {
+    "82e07abc9edf4be988e1a88a67c2d2540ffe03f2b444f098a3b752b789ea5872": [
+     40931,
+     42297
+    ]
+   },
+   "gold_chunks_present": {
+    "82e07abc9edf4be988e1a88a67c2d2540ffe03f2b444f098a3b752b789ea5872": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 41640,
+     "char_start": 41584,
+     "containing_chunks": [
+      "82e07abc9edf4be988e1a88a67c2d2540ffe03f2b444f098a3b752b789ea5872"
+     ]
+    }
+   ],
+   "question_id": "cand-B-031",
+   "slice_documents": [
+    "923796_2015.htm"
+   ],
+   "slice_size": 365
+  },
+  {
+   "cik": 894315,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "204af96b7cfc0db974cf040409cb249f0347a0810fb5c01f64556e0d1c2c24f9": [
+     6551,
+     7770
+    ]
+   },
+   "gold_chunks_present": {
+    "204af96b7cfc0db974cf040409cb249f0347a0810fb5c01f64556e0d1c2c24f9": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 7102,
+     "char_start": 7038,
+     "containing_chunks": [
+      "204af96b7cfc0db974cf040409cb249f0347a0810fb5c01f64556e0d1c2c24f9"
+     ]
+    }
+   ],
+   "question_id": "cand-B-032",
+   "slice_documents": [
+    "894315_2016.htm"
+   ],
+   "slice_size": 217
+  },
+  {
+   "cik": 778946,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "75ef133b1e40ef64a8fb91d41aa4c7e209cf55706be07be6a6eb3c9a91361b04": [
+     53809,
+     55212
+    ]
+   },
+   "gold_chunks_present": {
+    "75ef133b1e40ef64a8fb91d41aa4c7e209cf55706be07be6a6eb3c9a91361b04": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 54545,
+     "char_start": 54331,
+     "containing_chunks": [
+      "75ef133b1e40ef64a8fb91d41aa4c7e209cf55706be07be6a6eb3c9a91361b04"
+     ]
+    }
+   ],
+   "question_id": "cand-B-033",
+   "slice_documents": [
+    "778946_2017.htm"
+   ],
+   "slice_size": 268
+  },
+  {
+   "cik": 842183,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "597e558c735b81ffe9bec00cb102808f18f697cef6354c35fd5293af08230df1": [
+     0,
+     1098
+    ]
+   },
+   "gold_chunks_present": {
+    "597e558c735b81ffe9bec00cb102808f18f697cef6354c35fd5293af08230df1": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 971,
+     "char_start": 907,
+     "containing_chunks": [
+      "597e558c735b81ffe9bec00cb102808f18f697cef6354c35fd5293af08230df1"
+     ]
+    }
+   ],
+   "question_id": "cand-B-034",
+   "slice_documents": [
+    "842183_2018.htm"
+   ],
+   "slice_size": 163
+  },
+  {
+   "cik": 906345,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "8c0b442fbc5af94111f9948c2e66b23f97978c4e48e2ed1591b36bffb6229654": [
+     8436,
+     9739
+    ]
+   },
+   "gold_chunks_present": {
+    "8c0b442fbc5af94111f9948c2e66b23f97978c4e48e2ed1591b36bffb6229654": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 8989,
+     "char_start": 8868,
+     "containing_chunks": [
+      "8c0b442fbc5af94111f9948c2e66b23f97978c4e48e2ed1591b36bffb6229654"
+     ]
+    }
+   ],
+   "question_id": "cand-B-035",
+   "slice_documents": [
+    "906345_2019.htm"
+   ],
+   "slice_size": 156
+  },
+  {
+   "cik": 879169,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "dd44c88eb5075472154fa4071aa9e16ea2e8c808f1870779419de7766daca4d9": [
+     106841,
+     108230
+    ]
+   },
+   "gold_chunks_present": {
+    "dd44c88eb5075472154fa4071aa9e16ea2e8c808f1870779419de7766daca4d9": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 107726,
+     "char_start": 107515,
+     "containing_chunks": [
+      "dd44c88eb5075472154fa4071aa9e16ea2e8c808f1870779419de7766daca4d9"
+     ]
+    }
+   ],
+   "question_id": "cand-B-036",
+   "slice_documents": [
+    "879169_2020.htm"
+   ],
+   "slice_size": 344
+  },
+  {
+   "cik": 910521,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "0523f06c7d15ced6a5bdbc5e80f22c3680addd927cae504c7c2c610bd1d7735f": [
+     27753,
+     29178
+    ]
+   },
+   "gold_chunks_present": {
+    "0523f06c7d15ced6a5bdbc5e80f22c3680addd927cae504c7c2c610bd1d7735f": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 28931,
+     "char_start": 28800,
+     "containing_chunks": [
+      "0523f06c7d15ced6a5bdbc5e80f22c3680addd927cae504c7c2c610bd1d7735f"
+     ]
+    }
+   ],
+   "question_id": "cand-B-037",
+   "slice_documents": [
+    "910521_2016.htm"
+   ],
+   "slice_size": 259
+  },
+  {
+   "cik": 781902,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "c0b2115238e73f79de1dc952deb6cb69d0574d60f540d9a76fc0d65fae60a9ed": [
+     9055,
+     10450
+    ]
+   },
+   "gold_chunks_present": {
+    "c0b2115238e73f79de1dc952deb6cb69d0574d60f540d9a76fc0d65fae60a9ed": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 10362,
+     "char_start": 10160,
+     "containing_chunks": [
+      "c0b2115238e73f79de1dc952deb6cb69d0574d60f540d9a76fc0d65fae60a9ed"
+     ]
+    }
+   ],
+   "question_id": "cand-B-038",
+   "slice_documents": [
+    "781902_2017.htm"
+   ],
+   "slice_size": 53
+  },
+  {
+   "cik": 855654,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "ce39e6bd28045d7d3ab69b9e9e8076592b5e5ac2606f71f4331efc64b0c186be": [
+     97230,
+     98616
+    ]
+   },
+   "gold_chunks_present": {
+    "ce39e6bd28045d7d3ab69b9e9e8076592b5e5ac2606f71f4331efc64b0c186be": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 98565,
+     "char_start": 98444,
+     "containing_chunks": [
+      "ce39e6bd28045d7d3ab69b9e9e8076592b5e5ac2606f71f4331efc64b0c186be"
+     ]
+    }
+   ],
+   "question_id": "cand-B-039",
+   "slice_documents": [
+    "855654_2018.htm"
+   ],
+   "slice_size": 306
+  },
+  {
+   "cik": 944809,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "8bc7d98a4ab790c42be70782dc6c5a141a890f4b2eddaf78199e82f75c04e380": [
+     108141,
+     109470
+    ]
+   },
+   "gold_chunks_present": {
+    "8bc7d98a4ab790c42be70782dc6c5a141a890f4b2eddaf78199e82f75c04e380": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 109031,
+     "char_start": 108963,
+     "containing_chunks": [
+      "8bc7d98a4ab790c42be70782dc6c5a141a890f4b2eddaf78199e82f75c04e380"
+     ]
+    }
+   ],
+   "question_id": "cand-B-040",
+   "slice_documents": [
+    "944809_2019.htm"
+   ],
+   "slice_size": 469
+  },
+  {
+   "cik": 897077,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "4c7a02d7ce5304c4df0701a0fea19067decf2eebeb3df4b0e1bcad11ad73efcd": [
+     41805,
+     43307
+    ]
+   },
+   "gold_chunks_present": {
+    "4c7a02d7ce5304c4df0701a0fea19067decf2eebeb3df4b0e1bcad11ad73efcd": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 43230,
+     "char_start": 43163,
+     "containing_chunks": [
+      "4c7a02d7ce5304c4df0701a0fea19067decf2eebeb3df4b0e1bcad11ad73efcd"
+     ]
+    }
+   ],
+   "question_id": "cand-B-041",
+   "slice_documents": [
+    "897077_2020.htm"
+   ],
+   "slice_size": 163
+  },
+  {
+   "cik": 911109,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "d0ca7352f85ee3f6742dae6df437b91fe565e8707acde33c80d895c03bb0bc0c": [
+     42899,
+     44335
+    ]
+   },
+   "gold_chunks_present": {
+    "d0ca7352f85ee3f6742dae6df437b91fe565e8707acde33c80d895c03bb0bc0c": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 43295,
+     "char_start": 43205,
+     "containing_chunks": [
+      "d0ca7352f85ee3f6742dae6df437b91fe565e8707acde33c80d895c03bb0bc0c"
+     ]
+    }
+   ],
+   "question_id": "cand-B-042",
+   "slice_documents": [
+    "911109_2016.htm"
+   ],
+   "slice_size": 218
+  },
+  {
+   "cik": 802481,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444": [
+     101936,
+     103207
+    ]
+   },
+   "gold_chunks_present": {
+    "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 102965,
+     "char_start": 102861,
+     "containing_chunks": [
+      "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444"
+     ]
+    }
+   ],
+   "question_id": "cand-B-043",
+   "slice_documents": [
+    "802481_2017.htm"
+   ],
+   "slice_size": 286
+  },
+  {
+   "cik": 886346,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "06a7cf05674cb654d7a5c29bf86e841eca73fb05e8453d5d74bc11ab0ebd3ead": [
+     19784,
+     21119
+    ]
+   },
+   "gold_chunks_present": {
+    "06a7cf05674cb654d7a5c29bf86e841eca73fb05e8453d5d74bc11ab0ebd3ead": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 20352,
+     "char_start": 20287,
+     "containing_chunks": [
+      "06a7cf05674cb654d7a5c29bf86e841eca73fb05e8453d5d74bc11ab0ebd3ead"
+     ]
+    }
+   ],
+   "question_id": "cand-B-044",
+   "slice_documents": [
+    "886346_2018.htm"
+   ],
+   "slice_size": 225
+  },
+  {
+   "cik": 1014052,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "278e68cd6b08e87daed808e1cd499d60eb49bf17d549d762d5024d0e44e28335": [
+     25561,
+     26862
+    ]
+   },
+   "gold_chunks_present": {
+    "278e68cd6b08e87daed808e1cd499d60eb49bf17d549d762d5024d0e44e28335": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 26575,
+     "char_start": 26452,
+     "containing_chunks": [
+      "278e68cd6b08e87daed808e1cd499d60eb49bf17d549d762d5024d0e44e28335"
+     ]
+    }
+   ],
+   "question_id": "cand-B-045",
+   "slice_documents": [
+    "1014052_2019.htm"
+   ],
+   "slice_size": 205
+  },
+  {
+   "cik": 910329,
+   "fiscal_year": 2020,
+   "gold_chunk_offsets_match": {
+    "dc4dc9afebfd2d9adac63f698e8d56542cccbdf8ce01fc838854d4e89b1cd5fc": [
+     44290,
+     45677
+    ]
+   },
+   "gold_chunks_present": {
+    "dc4dc9afebfd2d9adac63f698e8d56542cccbdf8ce01fc838854d4e89b1cd5fc": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 44931,
+     "char_start": 44694,
+     "containing_chunks": [
+      "dc4dc9afebfd2d9adac63f698e8d56542cccbdf8ce01fc838854d4e89b1cd5fc"
+     ]
+    }
+   ],
+   "question_id": "cand-B-046",
+   "slice_documents": [
+    "910329_2020.htm"
+   ],
+   "slice_size": 142
+  },
+  {
+   "cik": 913142,
+   "fiscal_year": 2016,
+   "gold_chunk_offsets_match": {
+    "b1a0fbd4cbf045c75391d2384dfaf812d64601daddfc283c0f1a9ca0d95c161c": [
+     24603,
+     25948
+    ]
+   },
+   "gold_chunks_present": {
+    "b1a0fbd4cbf045c75391d2384dfaf812d64601daddfc283c0f1a9ca0d95c161c": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 25899,
+     "char_start": 25827,
+     "containing_chunks": [
+      "b1a0fbd4cbf045c75391d2384dfaf812d64601daddfc283c0f1a9ca0d95c161c"
+     ]
+    }
+   ],
+   "question_id": "cand-B-047",
+   "slice_documents": [
+    "913142_2016.htm"
+   ],
+   "slice_size": 215
+  },
+  {
+   "cik": 846913,
+   "fiscal_year": 2017,
+   "gold_chunk_offsets_match": {
+    "57eb34637e90a048a6188ae28300c4e18d7eae1213cc89737368d540d2acf373": [
+     25593,
+     27010
+    ]
+   },
+   "gold_chunks_present": {
+    "57eb34637e90a048a6188ae28300c4e18d7eae1213cc89737368d540d2acf373": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 25804,
+     "char_start": 25707,
+     "containing_chunks": [
+      "57eb34637e90a048a6188ae28300c4e18d7eae1213cc89737368d540d2acf373"
+     ]
+    }
+   ],
+   "question_id": "cand-B-048",
+   "slice_documents": [
+    "846913_2017.htm"
+   ],
+   "slice_size": 155
+  },
+  {
+   "cik": 895447,
+   "fiscal_year": 2018,
+   "gold_chunk_offsets_match": {
+    "02eb9e3655b8b14feee52deae5ba30ca72d2833cc292b4a7e554943be6ff81c4": [
+     23598,
+     25109
+    ]
+   },
+   "gold_chunks_present": {
+    "02eb9e3655b8b14feee52deae5ba30ca72d2833cc292b4a7e554943be6ff81c4": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 24897,
+     "char_start": 24774,
+     "containing_chunks": [
+      "02eb9e3655b8b14feee52deae5ba30ca72d2833cc292b4a7e554943be6ff81c4"
+     ]
+    }
+   ],
+   "question_id": "cand-B-049",
+   "slice_documents": [
+    "895447_2018.htm"
+   ],
+   "slice_size": 148
+  },
+  {
+   "cik": 1025953,
+   "fiscal_year": 2019,
+   "gold_chunk_offsets_match": {
+    "d68f36ee983d167fc3a303c5611b9a81ba41fb11e7c7d7e2475a3dca997c4c58": [
+     11316,
+     12444
+    ]
+   },
+   "gold_chunks_present": {
+    "d68f36ee983d167fc3a303c5611b9a81ba41fb11e7c7d7e2475a3dca997c4c58": true
+   },
+   "gold_spans": [
+    {
+     "char_end": 11706,
+     "char_start": 11609,
+     "containing_chunks": [
+      "d68f36ee983d167fc3a303c5611b9a81ba41fb11e7c7d7e2475a3dca997c4c58"
+     ]
+    }
+   ],
+   "question_id": "cand-B-050",
+   "slice_documents": [
+    "1025953_2019.htm"
+   ],
+   "slice_size": 133
+  }
+ ],
+ "summary": {
+  "rows": 50,
+  "rows_all_gold_chunks_present": 50,
+  "rows_all_gold_spans_inside_an_indexed_chunk": 50,
+  "slice_size_max": 469,
+  "slice_size_median": 216,
+  "slice_size_min": 53
+ }
+}

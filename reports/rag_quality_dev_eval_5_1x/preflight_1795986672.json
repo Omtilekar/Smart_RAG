@@ -1,0 +1,53 @@
+{
+  "claims": {
+    "authorization_id": "task-5.1x-end-to-end-dev-validation-one-attempt",
+    "bounds": {
+      "max_concurrency": 1,
+      "max_per_question_seconds": 120,
+      "max_questions": 220,
+      "max_retries_per_question": 0,
+      "max_retrieval_backend_calls": 700,
+      "max_total_seconds": 7200
+    },
+    "execution_policy": {
+      "generation": false,
+      "network": false,
+      "protected_test_authorized": false,
+      "provider_calls_authorized": false
+    },
+    "git_head": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+    "implementation_sha256": {
+      "eval_datasets/rag_quality_5_1x/scoring_rules_5_1x_e2e.md": "4d1651424775c222d01ec468b89381435e3c9b21afa49ac20e6ac7d02d76dd0d",
+      "scripts/run_5_1x_local_dev.py": "adbe87cc24565cde989b51721f619113cc8ce7a02b9767c2cc176305988a60cb",
+      "src/api/app.py": "9f7fcc8a2596494928692b2902b9ced0a1d7637e54db2ab6c82d4b0e6c435ad0",
+      "src/api/calculation_intent.py": "c9720adef42ff8fe2f2f4a73d0b4fc2c967257b9f50a91c84fad73a27db321ff",
+      "src/api/common_vocabulary.py": "37668dc11672102ef87b92e3593d9de042c94a754de4038dd57e8e4fc1e4711d",
+      "src/api/comparison_guard.py": "797c6eee7f59d7016a293fc59f5b7bf860469e76eaaea234915961eeacf3992b",
+      "src/api/period_intent.py": "f34e96e99d91a6aa5ed173861659a70314aa19c1e2890c99d3eeea3c45b874ee",
+      "src/api/query_contract.py": "470c5806cddc930c93faaf86ace3e2050d67f0028a7e4fde4b341c59c4781abe",
+      "src/api/scope.py": "76544407d363ffd52adc1fe569433743a7d43dafd33bfd9c3621571ba8df6b2b",
+      "src/api/service.py": "5893316812953c0d30e9d8642146befda6bbaa99a9e49dcb4d328ea5ef6ddc81",
+      "src/eval/contract_harness_5_1w.py": "094d4818d54add3bf3ee83db82563d3f6987afbf8e640b5588ebc6c0cffdc24c",
+      "src/eval/e2e_harness_5_1x.py": "da2521bcd139c64d8aba0c7eda03a7bdd253b350b6369e99b0bdcab9362618d7",
+      "src/eval/local_session_5_1w.py": "bbbf850b8e16c722eed26a2d1ff0437efa536065836bac05116ca0f4f31c665c",
+      "src/eval/scoring_5_1w.py": "246f77e12d2477afad2a023660ca45c4e6cf9599b141041710ca4fabf7cb30ff",
+      "src/guards/input.py": "bc31b21f91826c34ffc50590e11e63377a0adf9c0558615bfeaadfe737cf5c8b",
+      "src/retrieval/lexical.py": "c3fe052d7ee105f69810eda63ac27e2a9fd10d3480fd446a79719bd7bd298b88",
+      "src/retrieval/query_scope.py": "48f125c02abef0c460cf54583d2e8694b42722fcc7bb2d2362dd13b4c170fa4c",
+      "src/retrieval/scoped_lexical.py": "2025ba800741983e3e77397ca5f9b2ae77aed9f194006552973c2b80dc08c79c"
+    },
+    "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "index_row_count": 10487096,
+    "inputs_sha256": {
+      "eval_datasets/rag_quality_5_1p/candidate_registry.json": "df5f10d16f300f063c04a22b372ca3660b9f622d0cd0127ebfbb52f4d0dd9454",
+      "eval_datasets/rag_quality_5_1w/candidate_registry.json": "ba3d28dd5f0e35203403645f3610ae1633c54e429b2a4a66adca6502e8e2610b",
+      "eval_datasets/rag_quality_5_1x/candidate_registry.json": "e64cb1742c3924372884510279c5dc96498a2a06edb915cde6917e19681479d8",
+      "eval_datasets/rag_quality_reworded_5_1x/questions.json": "f61b2136679126c4cac0daaf10390769d1006773e5a177e875627d9371e50b2f"
+    },
+    "label": "LOCAL DEV - AUTOMATED SILVER / DEVELOPER-AUTHORED END-TO-END VALIDATION (5.1x)",
+    "working_tree_note": "uncommitted working tree; implementation identified by the file hashes above"
+  },
+  "claims_sha256": "50e603b2ed69d35390831d0389696f51ab9c1e8091c1293a62682c3a6765aa2f",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9"
+}

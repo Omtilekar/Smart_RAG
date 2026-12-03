@@ -1,0 +1,270 @@
+{
+ "schema": "group3_b7j_independent_real_index_smoke/v1",
+ "created_at_utc": "2026-10-27T16:29:18+00:00",
+ "evidence_status": "bounded read-only real-asset smoke, FAKE provider; no SLA, no quality, no cloud claim; wall times are tiny-sample and unrepresentative",
+ "manifest_sha256": "6f19d3191e0c01f51c5fcbec3008f5024d7b3a39c47c3937989cf56b8df96c2a",
+ "dependency_build_seconds": 23.8,
+ "dense_runtime": {
+  "dense_retriever_mode": "production",
+  "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+  "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "embedding_dimension": 1024,
+  "dense_index_row_count": 10487096,
+  "dense_index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "artifact_status": "production",
+  "startup_smoke_self_distance": 0.0
+ },
+ "provider_class": "FakeProvider",
+ "scenarios": [
+  {
+   "label": "C-narrative_fy-0005",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1024657_1998.txt::chunk000060"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 1024657,
+     "fiscal_year": 1998
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "wall_ms": 247.4,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "C-narrative_fy-0016",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "35527_2005.htm::chunk000024"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 35527,
+     "fiscal_year": 2005
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "wall_ms": 70.3,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "C-narrative_fy-0017",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "870753_2012.htm::chunk000130"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 870753,
+     "fiscal_year": 2012
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "wall_ms": 94.6,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "C-narrative_any_year-0001",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1056696_2013.htm::chunk000028"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 1056696
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "wall_ms": 59.3,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "C-narrative_any_year-0003",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "823768_2020.htm::chunk000048"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 823768
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 0,
+   "wall_ms": 181.9,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "cache_repeat_C-narrative_fy-0005",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "dense",
+   "citations": [
+    "1024657_1998.txt::chunk000060"
+   ],
+   "retrieve_filters": [
+    {
+     "cik": 1024657,
+     "fiscal_year": 1998
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 1,
+   "cache_hits": 1,
+   "wall_ms": 9.2,
+   "cited_rows_in_scope": true
+  },
+  {
+   "label": "zero_row_scope",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "rejected",
+   "reason": "scope_no_evidence",
+   "route": null,
+   "citations": [],
+   "retrieve_filters": [
+    {
+     "cik": 1024657,
+     "fiscal_year": 1993
+    }
+   ],
+   "xbrl": [],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "wall_ms": 82.5
+  },
+  {
+   "label": "xbrl_EarningsPerShareBasic",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0000031791-17-000003"
+   ],
+   "retrieve_filters": [],
+   "xbrl": [
+    [
+     31791,
+     2016,
+     "EarningsPerShareBasic"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "wall_ms": 4.5,
+   "expected_tuple": [
+    31791,
+    2016,
+    "EarningsPerShareBasic"
+   ],
+   "exact_tuple": true
+  },
+  {
+   "label": "xbrl_EarningsPerShareDiluted",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0001493152-18-016792"
+   ],
+   "retrieve_filters": [],
+   "xbrl": [
+    [
+     67625,
+     2018,
+     "EarningsPerShareDiluted"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "wall_ms": 3.8,
+   "expected_tuple": [
+    67625,
+    2018,
+    "EarningsPerShareDiluted"
+   ],
+   "exact_tuple": true
+  },
+  {
+   "label": "xbrl_RevenueFromContractWithCustomerExcludingAssessedTax",
+   "prepare_status": "ready",
+   "prepare_backend_touched": false,
+   "status": "answered",
+   "reason": null,
+   "route": "structured_xbrl",
+   "citations": [
+    "0001346302-21-000026"
+   ],
+   "retrieve_filters": [],
+   "xbrl": [
+    [
+     1346302,
+     2020,
+     "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ]
+   ],
+   "provider_calls": 0,
+   "cache_hits": 0,
+   "wall_ms": 3.0,
+   "expected_tuple": [
+    1346302,
+    2020,
+    "RevenueFromContractWithCustomerExcludingAssessedTax"
+   ],
+   "exact_tuple": true
+  }
+ ],
+ "unconfirmed": {
+  "codes": [
+   "scope_confirmation_required",
+   "scope_confirmation_required",
+   "scope_confirmation_required",
+   "scope_task_invalid"
+  ],
+  "backend_touched": false
+ },
+ "fake_provider_calls_total": 6,
+ "safety": {
+  "real_provider_calls": 0,
+  "network_generation": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ }
+}

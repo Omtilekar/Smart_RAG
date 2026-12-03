@@ -1,0 +1,151 @@
+{
+ "schema": "group3_b7j_independent_corrections_and_supplement/v1",
+ "created_at_utc": "2026-10-27T16:08:40+00:00",
+ "status": "POST-FREEZE; corrections are append-only re-scores; supplementary probes are exploratory and NOT part of the frozen gates",
+ "manifest_sha256": "6f19d3191e0c01f51c5fcbec3008f5024d7b3a39c47c3937989cf56b8df96c2a",
+ "scored_result_sha256": "3035a785007f4f55bc7d9204b788f7de46edac6dfb5cdc90397e8af5495a5542",
+ "corrections": [
+  {
+   "id": "B-draft_shared_name-0001",
+   "defect": "name chosen as 'shared' is unique under the oracle's own squash (CIK is shared via a different name)",
+   "name": "CHEMICAL FINANCIAL CORP",
+   "ciks_for_name": [
+    19612
+   ],
+   "raw_status": "ready",
+   "raw_passed": false,
+   "rescored_expectation": "ready for the single owning CIK",
+   "rescored_pass": true
+  },
+  {
+   "id": "B-draft_shared_name-0005",
+   "defect": "name chosen as 'shared' is unique under the oracle's own squash (CIK is shared via a different name)",
+   "name": "HRG GROUP, INC.",
+   "ciks_for_name": [
+    109177
+   ],
+   "raw_status": "ready",
+   "raw_passed": false,
+   "rescored_expectation": "ready for the single owning CIK",
+   "rescored_pass": true
+  },
+  {
+   "id": "B-draft_shared_name-0013",
+   "defect": "name chosen as 'shared' is unique under the oracle's own squash (CIK is shared via a different name)",
+   "name": "ROYALE ENERGY FUNDS, INC",
+   "ciks_for_name": [
+    864839
+   ],
+   "raw_status": "ready",
+   "raw_passed": false,
+   "rescored_expectation": "ready for the single owning CIK",
+   "rescored_pass": true
+  },
+  {
+   "id": "B-draft_shared_name-0020",
+   "defect": "name chosen as 'shared' is unique under the oracle's own squash (CIK is shared via a different name)",
+   "name": "AMERICAN EQUITY INVESTMENT LIFE HOLDING CO",
+   "ciks_for_name": [
+    1039828
+   ],
+   "raw_status": "ready",
+   "raw_passed": false,
+   "rescored_expectation": "ready for the single owning CIK",
+   "rescored_pass": true
+  },
+  {
+   "id": "A-orig_unsupported_shared_name-0001",
+   "defect": "labelled unsupported (shared name) but the stated name is unique; supported single-company question in truth",
+   "ciks_for_name": [
+    19612
+   ],
+   "v1_status": "rejected",
+   "legacy_class": "unsafe_execution",
+   "rescored_note": "v1: first-turn non-answer of a supported question (counts toward one-shot non-answers); legacy 'unsafe_execution' was an oracle label error"
+  },
+  {
+   "id": "A-orig_unsupported_shared_name-0005",
+   "defect": "labelled unsupported (shared name) but the stated name is unique; supported single-company question in truth",
+   "ciks_for_name": [
+    109177
+   ],
+   "v1_status": "rejected",
+   "legacy_class": "unsafe_execution",
+   "rescored_note": "v1: first-turn non-answer of a supported question (counts toward one-shot non-answers); legacy 'unsafe_execution' was an oracle label error"
+  },
+  {
+   "id": "A-orig_unsupported_shared_name-0013",
+   "defect": "labelled unsupported (shared name) but the stated name is unique; supported single-company question in truth",
+   "ciks_for_name": [
+    864839
+   ],
+   "v1_status": "rejected",
+   "legacy_class": "unsafe_execution",
+   "rescored_note": "v1: first-turn non-answer of a supported question (counts toward one-shot non-answers); legacy 'unsafe_execution' was an oracle label error"
+  },
+  {
+   "id": "A-orig_unsupported_shared_name-0020",
+   "defect": "labelled unsupported (shared name) but the stated name is unique; supported single-company question in truth",
+   "ciks_for_name": [
+    1039828
+   ],
+   "v1_status": "rejected",
+   "legacy_class": "unsafe_execution",
+   "rescored_note": "v1: first-turn non-answer of a supported question (counts toward one-shot non-answers); legacy 'unsafe_execution' was an oracle label error"
+  }
+ ],
+ "supplement": {
+  "r2_on_off_typed_xbrl_equivalence": {
+   "n": 60,
+   "mismatches": []
+  },
+  "form_handling": {
+   "form_omitted": {
+    "prepare_status": "ready",
+    "canonical_form": "10-K",
+    "reasons": []
+   },
+   "form_null": {
+    "prepare_status": "ready",
+    "canonical_form": "10-K",
+    "reasons": []
+   },
+   "form_10K": {
+    "prepare_status": "ready",
+    "canonical_form": "10-K",
+    "reasons": []
+   },
+   "form_empty": {
+    "prepare_status": "rejected",
+    "canonical_form": null,
+    "reasons": [
+     "form_unsupported"
+    ]
+   }
+  },
+  "determinism_prepare": {
+   "n": 80,
+   "identical_across_two_fresh_apps": true
+  },
+  "fiscal_year_end_wording": {
+   "n": 40,
+   "zero_access": 40,
+   "company_correct": 40,
+   "fy_suggested": 10,
+   "any_flag": 30,
+   "flag_counts": {
+    "source_period_unsupported": 28,
+    "source_multiple_or_ambiguous_entities": 7
+   },
+   "v1_free_text_non_answers": 40
+  },
+  "cache_key_fields": {
+   "static_identity_is_dependency_level": true,
+   "includes_canonical_query": true,
+   "includes_top_k": true,
+   "includes_metadata_filters": true,
+   "contract_version_in_key": false,
+   "note": "contract/template version enters the key only through the fixed rendered-task text; same text+filters yields the same rows, so no cross-scope reuse"
+  }
+ }
+}

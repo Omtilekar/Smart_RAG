@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "filtered": "cik+fiscal_year; passage metrics primary; filing metrics diagnostic",
+    "unfiltered": "separate arm; not run or mixed with filtered results"
+  },
+  "filing_identity": ["cik", "fiscal_year", "filing_form", "document_id"],
+  "guard_metrics": ["expected_clarification", "expected_refusal", "expected_abstention", "zero_backend_calls", "correct_routing"],
+  "interpretation": {
+    "A": "deterministic consistency only when independently corroborated",
+    "B": "silver-label estimate",
+    "C": "contract conformance; excluded from passage-retrieval metrics"
+  },
+  "passage_matching": {
+    "alternatives": "spans with the same evidence_group_id are alternatives for one evidence unit",
+    "chunk_id": "exact chunk_uid",
+    "duplicates": "a gold evidence unit is counted at most once",
+    "missing_gold": "UNSCORABLE and disclosed; never converted to zero or silently excluded",
+    "multi_evidence": "distinct evidence groups and chunk IDs are each required coverage units",
+    "semantic_equivalence": "disabled",
+    "source_span": "same document_id and exact span or >=0.5 overlap of gold span or returned chunk"
+  },
+  "ranking_metrics": ["passage_recall@5", "passage_recall@10", "passage_mrr", "gold_evidence_coverage"],
+  "status": "PROPOSAL_OWNER_ACCEPTANCE_PENDING",
+  "thresholds": {
+    "doc_cik_fy_accuracy_proposed": 0.95,
+    "false_abstention_rate_proposed_max": 0.1,
+    "integrity_max_failures": 0,
+    "latency": null,
+    "passage_recall@10": null,
+    "passage_recall@5": null,
+    "tier_a_deterministic_accuracy_proposed": 0.9,
+    "unsupported_answer_rate_proposed_max": 0.05
+  },
+  "version": "retrieval_scoring_5_1q_v1"
+}

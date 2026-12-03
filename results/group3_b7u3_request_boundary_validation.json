@@ -1,0 +1,129 @@
+{
+ "schema": "group3-b7u3-validation-v1",
+ "captured": "2026-10-29",
+ "single_document": true,
+ "verdict": "CONDITIONAL GO for local-only candidate integration; NO GO for public/network release",
+ "conditions": [
+  "real-browser verification NOT TESTED",
+  "UI plumbing (app.js) not exercised in a browser",
+  "one existing test edited (request_boundary='off')",
+  "auto default leaves boundary off when real deps are injected programmatically"
+ ],
+ "environment": {
+  "head": "62e23fb",
+  "branch": "main",
+  "python": "3.11.9",
+  "fakes": "retriever/XBRL/provider/registry; real MinimalGenerator, guards, CachedRetriever, ScopePolicy, ContractEngine",
+  "client": "in-process starlette TestClient only"
+ },
+ "gates": {
+  "G0": "PASS",
+  "G1": "PASS (server-level)",
+  "G2": "PASS (server-level; browser NOT TESTED)",
+  "G3": "PASS",
+  "G4": "PASS (unit + gated threads + simulated stale/crash; no real restart/multiworker)",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS (0 new failures; 1 existing test edited and disclosed)",
+  "G8": "PASS (declared edits only)",
+  "G9": "limitations stated; local-only"
+ },
+ "matrix": {
+  "pre_patch_cases": 105,
+  "pre_patch_backend_touched": 30,
+  "pre_patch_touched_but_should_be_rejected": 18,
+  "post_patch_cases": 109,
+  "post_patch_backend_touched": 12,
+  "post_patch_touched_all_authorised_happy_paths": true,
+  "jsonl": "results/group3_b7u3_request_boundary_cases.jsonl",
+  "adjudication_corrections": 1,
+  "replay_x3_provider_calls": {
+   "pre": 3,
+   "post": 1
+  },
+  "concurrent_x2_provider_calls": {
+   "pre": 2,
+   "post": 1
+  }
+ },
+ "tests": {
+  "b7u3_module": {
+   "passed": 170,
+   "failed": 0
+  },
+  "mutants_detected": "10/10",
+  "focused": {
+   "failed": 38,
+   "passed": 313
+  },
+  "portable": {
+   "failed": 38,
+   "passed": 5290,
+   "deselected": 39
+  },
+  "failures_outside_b7t": 0,
+  "baseline_38_ids_identical_to_b7u1a": true,
+  "doctor": "PASS"
+ },
+ "not_tested": [
+  "real browser (keyboard/mouse, preflight delivery, response readability, UI double-click)",
+  "DNS rebinding on a real network stack",
+  "reverse proxy",
+  "multi-worker",
+  "real process restart",
+  "client cancel mid-flight",
+  "LAN/public exposure"
+ ],
+ "files_changed": [
+  [
+   "src/api/app.py",
+   "b3eb073713b1654f",
+   "0bcc4f083dc18193",
+   "CHANGED"
+  ],
+  [
+   "src/api/static/app.js",
+   "9821d1dd3662a1ef",
+   "7e16d2cd3495339e",
+   "CHANGED"
+  ],
+  [
+   "src/api/static/index.html",
+   "b49e8a92a74d9058",
+   "b49e8a92a74d9058",
+   "unchanged"
+  ],
+  [
+   "src/api/schemas.py",
+   "c868b58a80d68413",
+   "c868b58a80d68413",
+   "unchanged"
+  ],
+  [
+   "src/api/query_contract.py",
+   "032c98ee3052673a",
+   "032c98ee3052673a",
+   "unchanged"
+  ],
+  [
+   "src/api/service.py",
+   "8fa37b8130c62499",
+   "8fa37b8130c62499",
+   "unchanged"
+  ],
+  [
+   "tests/test_api_retrieval_cache_integration.py",
+   "f25f3edcd7254b75",
+   "9d5c0f5321208854",
+   "CHANGED"
+  ]
+ ],
+ "files_created": {
+  "src/api/request_boundary.py": "13e3834b41538fb96ed77ac89129a42eb9c100067e53df08ee857f3e7c6bd9db",
+  "src/api/local_server.py": "4bcc37108c22082a26ba50377042e31f1cac6c6e6bed1706f7d4badb3d060550",
+  "tests/test_b7u3_execution_request_boundary.py": "c5471c2e402fd12f3567b183a951f489938d10cb5ca8402a789a2a6aa61b066e",
+  "scripts/validate_group3_b7u3_matrix.py": "839e85e44d74fa829768c6a0fa3aaf4f0047d5aba8a402a524d4a86b4a598e45",
+  "project_plan/GROUP3_B7U3_EXECUTION_BOUNDARY_DESIGN.md": "2494cc11cc2a6416b8d41926a8659adc041201f845fd2d4906ef53cc187c6ca8",
+  "results/group3_b7u3_request_boundary_cases.jsonl": "65fadfa9dde562b0c0b10331778646c0fdc73f5e0b64cf201e06ae268f6a9409"
+ }
+}

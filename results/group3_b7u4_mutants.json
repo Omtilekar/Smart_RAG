@@ -1,0 +1,93 @@
+{
+ "utc": "2026-11-02T19:24:10.237960+00:00",
+ "all_caught": true,
+ "mutants": [
+  {
+   "mutant": "stale_source_display",
+   "fault": "the result shows the CURRENT mutable note instead of the one captured at Run",
+   "scenarios_run": [
+    "S1"
+   ],
+   "verdicts": {
+    "S1": "FAIL"
+   },
+   "flagged_by": [
+    "S1"
+   ],
+   "caught": true
+  },
+  {
+   "mutant": "old_plan_revival",
+   "fault": "New Chat does not reset the scope state",
+   "scenarios_run": [
+    "N1",
+    "N2"
+   ],
+   "verdicts": {
+    "N1": "FAIL",
+    "N2": "FAIL"
+   },
+   "flagged_by": [
+    "N1",
+    "N2"
+   ],
+   "caught": true
+  },
+  {
+   "mutant": "duplicate_run",
+   "fault": "no in-flight guard and the preview is not consumed after Run",
+   "scenarios_run": [
+    "D1"
+   ],
+   "verdicts": {
+    "D1": "FAIL"
+   },
+   "flagged_by": [
+    "D1"
+   ],
+   "caught": true
+  },
+  {
+   "mutant": "prefill_from_prose",
+   "fault": "the workbench applies prose suggestions to the form",
+   "scenarios_run": [
+    "P1"
+   ],
+   "verdicts": {
+    "P1": "FAIL"
+   },
+   "flagged_by": [
+    "P1"
+   ],
+   "caught": true
+  },
+  {
+   "mutant": "late_preview_revival",
+   "fault": "a late or out-of-order Preview response is applied",
+   "scenarios_run": [
+    "E1"
+   ],
+   "verdicts": {
+    "E1": "FAIL"
+   },
+   "flagged_by": [
+    "E1"
+   ],
+   "caught": true
+  },
+  {
+   "mutant": "first_match_autoselect",
+   "fault": "the first catalogue candidate is selected automatically",
+   "scenarios_run": [
+    "C1"
+   ],
+   "verdicts": {
+    "C1": "FAIL"
+   },
+   "flagged_by": [
+    "C1"
+   ],
+   "caught": true
+  }
+ ]
+}

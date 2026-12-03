@@ -1,0 +1,71 @@
+{
+  "task": "4.B7u2",
+  "catalogue_checksum": "584981f36f694803153bcfa06b2892fbb42412d1d87e75d276952763585979d6",
+  "snapshot_date": "2026-11-02",
+  "source": {
+    "source_kind": "sec_xbrl_submissions",
+    "artifact": "data/xbrl.duckdb",
+    "table": "submissions",
+    "distinct_cik_name_pairs": 13484,
+    "distinct_ciks": 10757,
+    "pairs_sha256": "c02809b862cb1a50966a7a0f3bad1308e1ce3301cd1ce22216cb117d6e86befe",
+    "xbrl_fiscal_year_range": [
+      2004,
+      2025
+    ],
+    "facts_distinct_ciks": 10757
+  },
+  "aliases": {
+    "total": 13341,
+    "by_status": {
+      "proposed": 13314,
+      "quarantined": 27
+    },
+    "by_type": {
+      "official_name": 10930,
+      "former_legal_name": 2353,
+      "verified_short_name": 56,
+      "legal_name_variant": 2
+    },
+    "shared_normalized_names": 53,
+    "common_word_risk": 12,
+    "user_facing_ok": 0,
+    "with_unknown_effective_dates": 13341
+  },
+  "legacy_31": {
+    "count": 31,
+    "status": {
+      "proposed": 31
+    },
+    "independent_reviewers_min": 0,
+    "note": "development material, not independent truth; none is user-facing until adjudicated by >= 2 independent reviewers"
+  },
+  "quarantined": {
+    "count": 27,
+    "all_without_cik": true
+  },
+  "coverage": {
+    "ciks": 10757,
+    "dense": {
+      "unverified": 10757
+    },
+    "xbrl_submissions": {
+      "present": 10757
+    },
+    "xbrl_facts": {
+      "present": 10757
+    },
+    "dense_fiscal_year_window": [
+      1993,
+      2020
+    ],
+    "xbrl_fiscal_year_range": [
+      2004,
+      2025
+    ],
+    "caveat": "Dense membership was NOT enumerated (no approved bounded read plan), so every CIK is `unverified`. XBRL submissions cover FY2004-2025; the dense corpus covers FY1993-2020. Neither population implies the other."
+  },
+  "probe_unknown_entity": [
+    "unknown_entity"
+  ]
+}

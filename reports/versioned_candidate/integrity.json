@@ -1,0 +1,34 @@
+{
+  "branch": "main",
+  "captured_utc": "2026-11-03T17:10:49.471745+00:00",
+  "head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "historical_manifest_and_bom_hashes_unchanged": true,
+  "live_provider_or_network_calls": 0,
+  "new_status_records_since_preflight": [
+    " M tests/test_b7u5_technical_audit.py",
+    " M tests/test_b7v_handoff.py",
+    "?? reports/versioned_candidate/5_1f_repair.patch",
+    "?? reports/versioned_candidate/candidate_boundary.md",
+    "?? reports/versioned_candidate/final_git_status.txt",
+    "?? reports/versioned_candidate/final_isolated_portable_pytest.txt",
+    "?? reports/versioned_candidate/final_portable_pytest.txt",
+    "?? reports/versioned_candidate/group5_5_1g_candidate_v1.json",
+    "?? reports/versioned_candidate/ignored_paths.txt.gz",
+    "?? reports/versioned_candidate/independent_review_handoff.md",
+    "?? reports/versioned_candidate/integrity.json",
+    "?? reports/versioned_candidate/isolated_portable_pytest.txt",
+    "?? reports/versioned_candidate/preflight.json",
+    "?? reports/versioned_candidate/three_failure_classification.md",
+    "?? scripts/verify_group5_5_1g_candidate.py",
+    "?? tests/test_group5_5_1g_candidate.py"
+  ],
+  "preexisting_status_records_preserved": true,
+  "protected_test_opened": false,
+  "runtime_artifact_binary_hashes_rechecked": false,
+  "staged_paths": [],
+  "status_counts": {
+    " D": 111,
+    " M": 16,
+    "??": 98
+  }
+}

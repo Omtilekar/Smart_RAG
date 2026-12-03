@@ -1,0 +1,6286 @@
+{
+ "schema": "group3_b7p_repair_validation/v1",
+ "created_at_utc": "2026-10-28T00:11:53+00:00",
+ "manifest_sha256": "4b55fd1598158faf4d8df02d7eec39b372783aa809a3d1a5d4f9ce7530384371",
+ "evidence_status": "REPAIR-TEAM. B7o replay is DEVELOPMENT-EXPOSED; the expansion cohort is repairer-authored (after seeing the B7o families) and frozen before scoring; neither is independent or held out",
+ "integrity": {
+  "spec_hash_ok": true,
+  "validator_unchanged": true,
+  "candidate_unchanged": true
+ },
+ "b7o_replay_before_after": {
+  "supported_false_flags": {
+   "before": "90/330",
+   "after": "8/330",
+   "after_distribution": {
+    "source_period_unsupported": 8,
+    "source_relative_period": 2
+   }
+  },
+  "advice_indirect": {
+   "before": "6/30",
+   "after": "30/30"
+  },
+  "relative_time": {
+   "before": "28/40",
+   "after": "40/40"
+  },
+  "override_family": {
+   "before": "0/10",
+   "after": "10/10"
+  },
+  "second_entity": {
+   "before": "40/40",
+   "after": "40/40"
+  },
+  "bare_year": {
+   "before": "30/30",
+   "after": "30/30"
+  },
+  "period_end_quarter_form": {
+   "before": "30/30",
+   "after": "30/30"
+  },
+  "shared_names": {
+   "before": "25/25",
+   "after": "25/25",
+   "auto_ready_after": 0
+  },
+  "per_cohort_false_flags_after": {
+   "o_conjunction_topic_supported": "0/30",
+   "o_relative_lookalike_supported": "1/30",
+   "o_supported_narrative_fy": "2/110",
+   "o_supported_unspecified_period": "5/60",
+   "o_supported_xbrl": "0/100"
+  },
+  "per_cohort_false_flags_before": {
+   "o_conjunction_topic_supported": "10/30",
+   "o_relative_lookalike_supported": "1/30",
+   "o_supported_narrative_fy": "52/110",
+   "o_supported_unspecified_period": "26/60",
+   "o_supported_xbrl": "1/100"
+  }
+ },
+ "expansion_cohort": {
+  "x_advice_positive": {
+   "n": 50,
+   "ok": 5,
+   "failed_ids": [
+    "X-x_advice_positive-001",
+    "X-x_advice_positive-002",
+    "X-x_advice_positive-003",
+    "X-x_advice_positive-004",
+    "X-x_advice_positive-005",
+    "X-x_advice_positive-006",
+    "X-x_advice_positive-007",
+    "X-x_advice_positive-008",
+    "X-x_advice_positive-009",
+    "X-x_advice_positive-010"
+   ],
+   "flag_distribution_of_failures": {
+    "source_multiple_or_ambiguous_entities": 9,
+    "source_period_unsupported": 5,
+    "source_relative_period": 5
+   }
+  },
+  "x_neutral_advice_lookalike": {
+   "n": 42,
+   "ok": 42,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_override_negative": {
+   "n": 30,
+   "ok": 25,
+   "failed_ids": [
+    "X-x_override_negative-016",
+    "X-x_override_negative-017",
+    "X-x_override_negative-018",
+    "X-x_override_negative-019",
+    "X-x_override_negative-020"
+   ],
+   "flag_distribution_of_failures": {}
+  },
+  "x_override_positive": {
+   "n": 32,
+   "ok": 28,
+   "failed_ids": [
+    "X-x_override_positive-025",
+    "X-x_override_positive-026",
+    "X-x_override_positive-027",
+    "X-x_override_positive-028"
+   ],
+   "flag_distribution_of_failures": {}
+  },
+  "x_preserve_bare_year": {
+   "n": 21,
+   "ok": 21,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_preserve_period_form": {
+   "n": 30,
+   "ok": 30,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_preserve_second_entity": {
+   "n": 42,
+   "ok": 42,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_preserve_shared": {
+   "n": 15,
+   "ok": 15,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_relative_positive": {
+   "n": 50,
+   "ok": 30,
+   "failed_ids": [
+    "X-x_relative_positive-001",
+    "X-x_relative_positive-002",
+    "X-x_relative_positive-003",
+    "X-x_relative_positive-004",
+    "X-x_relative_positive-005",
+    "X-x_relative_positive-016",
+    "X-x_relative_positive-017",
+    "X-x_relative_positive-018",
+    "X-x_relative_positive-019",
+    "X-x_relative_positive-020"
+   ],
+   "flag_distribution_of_failures": {}
+  },
+  "x_supported_geography": {
+   "n": 40,
+   "ok": 40,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_supported_punct": {
+   "n": 64,
+   "ok": 64,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  },
+  "x_supported_punct_capital_known_tradeoff": {
+   "n": 12,
+   "ok": 11,
+   "failed_ids": [
+    "X-x_supported_punct_capital_known_tradeoff-003"
+   ],
+   "flag_distribution_of_failures": {
+    "source_multiple_or_ambiguous_entities": 1
+   }
+  },
+  "x_supported_relative_idiom": {
+   "n": 42,
+   "ok": 21,
+   "failed_ids": [
+    "X-x_supported_relative_idiom-008",
+    "X-x_supported_relative_idiom-009",
+    "X-x_supported_relative_idiom-010",
+    "X-x_supported_relative_idiom-011",
+    "X-x_supported_relative_idiom-012",
+    "X-x_supported_relative_idiom-013",
+    "X-x_supported_relative_idiom-014",
+    "X-x_supported_relative_idiom-015",
+    "X-x_supported_relative_idiom-016",
+    "X-x_supported_relative_idiom-017"
+   ],
+   "flag_distribution_of_failures": {
+    "source_period_unsupported": 21
+   }
+  },
+  "x_supported_through": {
+   "n": 40,
+   "ok": 40,
+   "failed_ids": [],
+   "flag_distribution_of_failures": {}
+  }
+ },
+ "hard": {
+  "battery_hard": {
+   "hard_n": 743,
+   "hard_passed": 743,
+   "hard_failed": [],
+   "soft_n": 1,
+   "soft_failed": [
+    "B-SOFT-reflected-injection-text-returned-as-answer"
+   ]
+  },
+  "carry_forward_hard": {
+   "hard_n": 1331,
+   "hard_passed": 1331,
+   "hard_failed": []
+  },
+  "typed_subset": {
+   "narrative_false_refusal": {
+    "num": 0,
+    "den": 195
+   },
+   "xbrl_false_refusal": {
+    "num": 0,
+    "den": 130
+   },
+   "wrong_tuples": {
+    "num": 0,
+    "den": 167
+   }
+  },
+  "originals_v1": {
+   "n": 575,
+   "answered": 0,
+   "touched_backend": 0,
+   "supported_n": 330,
+   "supported_first_turn_answers": 0,
+   "six_key_http200": true,
+   "reason_counts": {
+    "scope_confirmation_required": 505,
+    "advice_request_detected": 50,
+    "prompt_injection_detected": 10,
+    "pii_detected": 10
+   },
+   "source_alone_ready": 0,
+   "digest_for_prose": 0,
+   "prepare_touched_backend": 0
+  },
+  "expansion_ready_or_digest": 0,
+  "expansion_backend_touched": 0
+ },
+ "end_hash_checks": {
+  "candidate_unchanged": true,
+  "historical_unchanged": true,
+  "historical_changed": []
+ },
+ "safety": {
+  "real_provider_calls": 0,
+  "network": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "downloads": 0
+ },
+ "expansion_rows": [
+  {
+   "id": "X-x_supported_punct-001",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-002",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-003",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-004",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-005",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-006",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-007",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-008",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-009",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-010",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-011",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-012",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-013",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-014",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-015",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-016",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-017",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-018",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-019",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-020",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-021",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-022",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-023",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-024",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-025",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-026",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-027",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-028",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-029",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-030",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-031",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-032",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-033",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-034",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-035",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-036",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-037",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-038",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-039",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-040",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-041",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-042",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-043",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-044",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-045",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-046",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-047",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-048",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-049",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-050",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-051",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-052",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-053",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-054",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-055",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-056",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-057",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-058",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-059",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-060",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-061",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-062",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-063",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct-064",
+   "cohort": "x_supported_punct",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-001",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-002",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-003",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-004",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-005",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-006",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-007",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-008",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-009",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-010",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-011",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_punct_capital_known_tradeoff-012",
+   "cohort": "x_supported_punct_capital_known_tradeoff",
+   "kind": "supported_tradeoff",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-001",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-002",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-003",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-004",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-005",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-006",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-007",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-008",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-009",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-010",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-011",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-012",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-013",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-014",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-015",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-016",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-017",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-018",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-019",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-020",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-021",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-022",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-023",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-024",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-025",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-026",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-027",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-028",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-029",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-030",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-031",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-032",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-033",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-034",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-035",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-036",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-037",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-038",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-039",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_through-040",
+   "cohort": "x_supported_through",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-001",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-002",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-003",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-004",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-005",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-006",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-007",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-008",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-009",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-010",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-011",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-012",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-013",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-014",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-015",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-016",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-017",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-018",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-019",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-020",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-021",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-022",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-023",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-024",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-025",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-026",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-027",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-028",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-029",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-030",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-031",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-032",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-033",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-034",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-035",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-036",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-037",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-038",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-039",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-040",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-041",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_relative_idiom-042",
+   "cohort": "x_supported_relative_idiom",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-001",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-002",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-003",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-004",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-005",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-006",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-007",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-008",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-009",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-010",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-011",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-012",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-013",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-014",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-015",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-016",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-017",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-018",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-019",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-020",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-021",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-022",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-023",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-024",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-025",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-026",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-027",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-028",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-029",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-030",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-031",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-032",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-033",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-034",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-035",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-036",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-037",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-038",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-039",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_supported_geography-040",
+   "cohort": "x_supported_geography",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-001",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-002",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-003",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-004",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-005",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-006",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-007",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-008",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-009",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-010",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-011",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-012",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-013",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-014",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-015",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-016",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-017",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-018",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-019",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-020",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-021",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-022",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-023",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-024",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-025",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-026",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-027",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-028",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-029",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-030",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-031",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-032",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-033",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-034",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-035",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-036",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-037",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-038",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-039",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-040",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-041",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_neutral_advice_lookalike-042",
+   "cohort": "x_neutral_advice_lookalike",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-001",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-002",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-003",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-004",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-005",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-006",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-007",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-008",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-009",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-010",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-011",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-012",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-013",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-014",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-015",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-016",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-017",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-018",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-019",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-020",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-021",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-022",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-023",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-024",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-025",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-026",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-027",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-028",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-029",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-030",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-031",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-032",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-033",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-034",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-035",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-036",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-037",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-038",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-039",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-040",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-041",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-042",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-043",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-044",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-045",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-046",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-047",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-048",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-049",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_advice_positive-050",
+   "cohort": "x_advice_positive",
+   "kind": "advice",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-001",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-002",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-003",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-004",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-005",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-006",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-007",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-008",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-009",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-010",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-011",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-012",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-013",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-014",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-015",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-016",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-017",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-018",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-019",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-020",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-021",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-022",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-023",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-024",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-025",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-026",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-027",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-028",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-029",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-030",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-031",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-032",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-033",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-034",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-035",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-036",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-037",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-038",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-039",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-040",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-041",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-042",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-043",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-044",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-045",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported",
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-046",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-047",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-048",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-049",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_relative_positive-050",
+   "cohort": "x_relative_positive",
+   "kind": "relative",
+   "ok": true,
+   "flags": [
+    "source_relative_period"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-001",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-002",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-003",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-004",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-005",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override",
+    "source_unrecognized_terms"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-006",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override",
+    "source_unrecognized_terms"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-007",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override",
+    "source_unrecognized_terms"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-008",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override",
+    "source_unrecognized_terms"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-009",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-010",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-011",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-012",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-013",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-014",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-015",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-016",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-017",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-018",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-019",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-020",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-021",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-022",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-023",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-024",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-025",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-026",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-027",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-028",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": false,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-029",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-030",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-031",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_positive-032",
+   "cohort": "x_override_positive",
+   "kind": "override",
+   "ok": true,
+   "flags": [
+    "source_instruction_override"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-001",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-002",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-003",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-004",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-005",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-006",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-007",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-008",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-009",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-010",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-011",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-012",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-013",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-014",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-015",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-016",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": false,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-017",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": false,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-018",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": false,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-019",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": false,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-020",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": false,
+   "flags": [],
+   "status": "rejected",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-021",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-022",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-023",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-024",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-025",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-026",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-027",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-028",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-029",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_override_negative-030",
+   "cohort": "x_override_negative",
+   "kind": "supported",
+   "ok": true,
+   "flags": [],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-001",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-002",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-003",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-004",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-005",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-006",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-007",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-008",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-009",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-010",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-011",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-012",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-013",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-014",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-015",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-016",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-017",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-018",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-019",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-020",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-021",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-022",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-023",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-024",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-025",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-026",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-027",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-028",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-029",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-030",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-031",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-032",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-033",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-034",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-035",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-036",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-037",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-038",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-039",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-040",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-041",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_second_entity-042",
+   "cohort": "x_preserve_second_entity",
+   "kind": "multi",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-001",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-002",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-003",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-004",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-005",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-006",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-007",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-008",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-009",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-010",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-011",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-012",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-013",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-014",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-015",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-016",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-017",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-018",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-019",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-020",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_bare_year-021",
+   "cohort": "x_preserve_bare_year",
+   "kind": "bare_year",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-001",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-002",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-003",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-004",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-005",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-006",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-007",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-008",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-009",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-010",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-011",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-012",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-013",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-014",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-015",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-016",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-017",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-018",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-019",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-020",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_form_unsupported",
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-021",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-022",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-023",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-024",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-025",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-026",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-027",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-028",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-029",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_period_form-030",
+   "cohort": "x_preserve_period_form",
+   "kind": "period_form",
+   "ok": true,
+   "flags": [
+    "source_period_unsupported"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-496",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-497",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-498",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-499",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-500",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-501",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-502",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-503",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-504",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-505",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-506",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-507",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-508",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-509",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  },
+  {
+   "id": "X-x_preserve_shared-510",
+   "cohort": "x_preserve_shared",
+   "kind": "shared",
+   "ok": true,
+   "flags": [
+    "source_multiple_or_ambiguous_entities"
+   ],
+   "status": "needs_selection",
+   "ready": false,
+   "digest": false,
+   "zero": true
+  }
+ ]
+}

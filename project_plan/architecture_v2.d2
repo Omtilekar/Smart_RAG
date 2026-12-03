@@ -1,0 +1,207 @@
+# SEC RAG — System Architecture (D2), v2
+#
+# Modeled on the layout style of a reference mockup the user supplied,
+# minus its "Serving Status", "Key Capabilities", and "Legend" panels
+# (excluded per explicit request). Status color-coding is kept inline on
+# each box instead (same live/frozen/planned/not-routed language as
+# architecture.d2 and the project's own web showcase) since that's
+# substantive accuracy, not decorative legend text.
+#
+# Render:
+#   d2 --layout elk project_plan/architecture_v2.d2 project_plan/architecture_v2.svg
+
+direction: down
+
+vars: {
+  d2-config: {
+    layout-engine: elk
+  }
+}
+
+classes: {
+  live: {
+    style: {
+      fill: "#05210f"
+      stroke: "#22c55e"
+      stroke-width: 2
+      font-color: "#eafff2"
+    }
+  }
+  frozen: {
+    style: {
+      fill: "#0b1b33"
+      stroke: "#60a5fa"
+      stroke-width: 2
+      font-color: "#eaf2ff"
+    }
+  }
+  planned: {
+    style: {
+      fill: "#2a1d02"
+      stroke: "#fbbf24"
+      stroke-width: 2
+      stroke-dash: 3
+      font-color: "#fff7e0"
+    }
+  }
+  not_routed: {
+    style: {
+      fill: "#12151c"
+      stroke: "#94a3b8"
+      stroke-width: 1
+      stroke-dash: 4
+      font-color: "#cbd5e1"
+    }
+  }
+}
+
+title: {
+  shape: rectangle
+  label: "SEC RAG System Architecture\nLocal-first SEC filings + XBRL retrieval system"
+  style: {
+    fill: "#061224"
+    stroke: "#38bdf8"
+    stroke-width: 2
+    font-size: 20
+    font-color: "#e2e8f0"
+    bold: true
+  }
+}
+
+title -> serving: "" { style.stroke: "#38bdf8" }
+
+# ================================================== Online query/serving
+serving: "Online Query / Serving Pipeline" {
+  tooltip: "User questions -> retrieval -> grounded answers with citations"
+  style.stroke: "#38bdf8"
+  style.fill: "#020617"
+  style.font-color: "#e2e8f0"
+
+  user: "User\nAsks a question about a company, filing, or financial data" {
+    shape: person
+    class: live
+  }
+  webui: "Chat-style Web UI\nsrc/api/static/ - natural-language query interface" { class: live }
+  api: "FastAPI API Layer\nPOST /query - GET /health - GET /status" { class: live }
+  validate: "Request Validation\nPydantic QueryRequest schema" { class: live }
+  guard_in: "Input Guardrails\nlength - scope - advice - PII - injection (7 checks)" { class: live }
+  route: "Intent / Route Decision\nrules-first router, 6 intents, 85.82% accuracy" { class: live }
+
+  user -> webui -> api -> validate -> guard_in -> route
+}
+
+# ============================================================ 3 branches
+dense: "Dense Retrieval\nLive index - LanceDB (dev index)" {
+  class: live
+  embed: "Query Embedding\nBAAI/bge-small-en-v1.5" { class: live }
+  vecsearch: "LanceDB Search\nexact cosine, unfiltered top-k" { class: live }
+  candidates: "Candidate Chunks\ntop-k passages" { class: live }
+  crag: "CRAG / relevance threshold\nthreshold 0.5531 - NOT wired live" { class: not_routed }
+  metafilter: "Metadata + provenance\nselected (Task 3.9) - NOT wired live" { class: not_routed }
+  context: "Context Construction\nassemble retrieval context" { class: live }
+
+  embed -> vecsearch -> candidates
+  candidates -> crag
+  candidates -> metafilter
+  candidates -> context
+}
+
+navigate: "Tree / Section Navigation\nImplemented + evaluated - NOT live-routed" {
+  class: not_routed
+  filing: "Filing Resolution\nticker / CIK / accession" { class: not_routed }
+  section: "Section Identification\nnavigate filing structure" { class: not_routed }
+  evidence: "Evidence Extraction\nextract relevant sections" { class: not_routed }
+
+  filing -> section -> evidence
+}
+
+structured: "Structured XBRL Route\nDeterministic SQL over DuckDB" {
+  class: live
+  cik: "Company / CIK Resolution\nname -> CIK mapping" { class: live }
+  fy: "Fiscal Period Resolution\n2016-2020 supported window" { class: live }
+  tag: "Metric / Tag Resolution\n15-tag frozen registry" { class: live }
+  sql: "DuckDB SQL Query\ndata/xbrl.duckdb" { class: live }
+  fact: "Canonical Fact Selection\nchoose authoritative value" { class: live }
+  derived: "Optional Derived Calculation\nevaluated - NOT wired live" { class: not_routed }
+  provenance: "Structured Provenance\ncheck_structured_numeric_output()" { class: live }
+
+  cik -> fy -> tag -> sql -> fact
+  fact -> derived
+  fact -> provenance
+}
+
+serving.route -> dense
+serving.route -> structured
+serving.route -> navigate: "not reachable from\nthe live router today" { style.stroke-dash: 4 }
+
+# ============================================================ Convergence
+ctx_guard: "Context Guardrails\nuntrusted retrieved evidence, provenance checks" { class: live }
+gen: "Generation Provider\nconfig-driven provider abstraction (dense route only)" { class: live }
+cite: "Citation Validation" { class: live }
+out_guard: "Output Guardrails\nverify claims, check source, enforce citations" { class: live }
+response: "FastAPI Response\nstructured response (JSON + text)" { class: live }
+rendered: "Rendered Answer + Citations\nanswer with inline citations and sources" {
+  shape: page
+  class: live
+}
+
+dense.context -> ctx_guard
+ctx_guard -> gen -> cite -> out_guard -> response -> rendered
+structured.provenance -> response: "deterministic answer,\nno generation call"
+
+# ==================================================== Offline build pipeline
+offline: "Offline Data & Index Build Pipeline" {
+  tooltip: "Build and maintain retrieval and structured data assets"
+  style.stroke: "#38bdf8"
+  style.fill: "#020617"
+  style.font-color: "#e2e8f0"
+
+  sources: "Data Sources" {
+    style.stroke: "#334155"
+    style.font-color: "#e2e8f0"
+    edgar: "EDGAR-CORPUS\nFull SEC submissions - 91,086 filings" { shape: document; class: frozen }
+    primary: "Primary SEC Filings\n10-K, 10-Q, 8-K, etc. - 990 filings" { shape: document; class: frozen }
+    xbrl_raw: "XBRL Facts\nStructured financial data" { shape: document; class: frozen }
+  }
+
+  text_pipeline: "SEC Filings -> Text Embedding Pipeline" {
+    style.stroke: "#334155"
+    style.font-color: "#e2e8f0"
+    readiness: "Validation / Data Readiness\ndedup, clean, validate" { class: frozen }
+    normalize: "Normalization\n90,239 normalized - 847 valid-empty" { class: frozen }
+    chunk: "Fixed-window Chunking\n256 tokens - 0 overlap - stride 256" { class: frozen }
+    embed: "Qwen3 Embedding Generation\nQwen/Qwen3-Embedding-0.6B - 1024-d" { class: frozen }
+    shards: "Embedding Shards\n54 shards" { class: frozen }
+    index: "LanceDB Production Index\n10,487,096 rows, exact search" { class: frozen }
+    artifact: "Production Retrieval Artifact\nINTEGRATION PENDING" { class: planned }
+
+    readiness -> normalize -> chunk -> embed -> shards -> index -> artifact
+  }
+
+  xbrl_pipeline: "XBRL -> Structured Data Pipeline" {
+    style.stroke: "#334155"
+    style.font-color: "#e2e8f0"
+    duckdb_load: "Normalization / Modeling\nstandardize taxonomy and schema" { class: live }
+    duckdb_store: "DuckDB Structured Store\ncolumnar store for fast queries" { class: live }
+    xbrl_serve: "Structured XBRL Serving Representation\n15,852,990 rows (15-tag export)" { class: live }
+
+    duckdb_load -> duckdb_store -> xbrl_serve
+  }
+
+  sources.edgar -> text_pipeline.readiness
+  sources.primary -> text_pipeline.readiness
+  sources.xbrl_raw -> xbrl_pipeline.duckdb_load
+}
+
+dense.vecsearch -> offline.text_pipeline.index: "queries the LIVE dev index today\n(162,357 rows, NOT this production artifact)" {
+  style.stroke: "#fbbf24"
+  style.stroke-dash: 4
+}
+offline.text_pipeline.artifact -> dense.vecsearch: "PLANNED: production adapter\n(readiness Gate A, not started)" {
+  style.stroke: "#fbbf24"
+  style.stroke-dash: 4
+}
+structured.sql -> offline.xbrl_pipeline.xbrl_serve: "reads the real, frozen store directly\n(no schema gap)" {
+  style.stroke: "#60a5fa"
+  style.stroke-dash: 2
+}

@@ -90,6 +90,11 @@ def open_chunk_table(db):
     return db.open_table(TABLE_NAME)
 
 
+def open_chunk_table_read_only(db):
+    latest = db.open_table(TABLE_NAME)
+    return db.open_table(TABLE_NAME, version=latest.version)
+
+
 def append_shard(table, data: pa.Table) -> None:
     """Appends one already-schema-verified Task 4.3 embedding shard to the
     table. A thin, explicit wrapper (rather than calling `table.add()`
@@ -194,7 +199,7 @@ __all__ = [
     "TABLE_NAME", "DISTANCE_METRIC", "EMBEDDING_DIMENSION", "INDEX_TYPE",
     "EXPECTED_COLUMNS", "SCALAR_INDEX_COLUMNS", "SCALAR_INDEX_TYPE",
     "VectorIndexFullError",
-    "open_database", "create_chunk_table", "open_chunk_table", "append_shard",
+    "open_database", "create_chunk_table", "open_chunk_table", "open_chunk_table_read_only", "append_shard",
     "validate_shard_schema", "validate_chunk_table",
     "existing_scalar_index_columns", "build_scalar_indexes", "validate_scalar_indexes",
 ]

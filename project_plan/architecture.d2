@@ -1,0 +1,183 @@
+# SEC RAG — System Architecture (D2)
+#
+# Open this file in an editor with the D2 extension for a live preview,
+# or render it on the command line once the D2 CLI is installed:
+#   d2 --layout elk project_plan/architecture.d2 project_plan/architecture.svg
+#
+# Every label/number here is sourced from the same verified facts used in
+# the project's own web showcase (src/api/static/project-data.js):
+#   - live       = actually reachable from the current FastAPI /query route
+#   - frozen     = built/selected offline, NOT yet wired into the live route
+#   - planned    = does not exist yet
+#   - not-routed = implemented + evaluated, but no live routing decision reaches it
+#
+# Real findings baked in (verified against source, not assumed):
+#   - CRAG confidence gating (src/crag/confidence.py) and metadata
+#     pre-filtering (src/retrieval/filtered.py) are both selected by Phase 3
+#     but never imported by the live path (src/api/dependencies.py uses a
+#     bare BaselineRetriever) -> shown as not-routed.
+#   - numeric_derived/cross_entity ("derived calculation") is evaluated but
+#     not wired into src/api/service.py's live structured route -> not-routed.
+
+direction: down
+
+vars: {
+  d2-config: {
+    layout-engine: elk
+    theme-id: 200
+  }
+}
+
+classes: {
+  live: {
+    style: {
+      fill: "#05210f"
+      stroke: "#22c55e"
+      stroke-width: 2
+      font-color: "#eafff2"
+    }
+  }
+  frozen: {
+    style: {
+      fill: "#0b1b33"
+      stroke: "#60a5fa"
+      stroke-width: 2
+      font-color: "#eaf2ff"
+    }
+  }
+  planned: {
+    style: {
+      fill: "#2a1d02"
+      stroke: "#fbbf24"
+      stroke-width: 2
+      stroke-dash: 3
+      font-color: "#fff7e0"
+    }
+  }
+  not_routed: {
+    style: {
+      fill: "#12151c"
+      stroke: "#94a3b8"
+      stroke-width: 1
+      stroke-dash: 4
+      font-color: "#cbd5e1"
+    }
+  }
+}
+
+title: {
+  label: "SEC RAG — Online Query Path + Offline Build Pipeline"
+  shape: text
+  near: top-center
+  style: {
+    font-size: 22
+    bold: true
+  }
+}
+
+# ============================================================ Online path
+online: "Online Query Path (live request lifecycle)" {
+  style.stroke: "#334155"
+  style.fill: "#020617"
+
+  client: "Browser / Client" { class: live }
+  api: "FastAPI\nPOST /query · GET /health · GET /status" { class: live }
+  validate: "Request Validation\nPydantic QueryRequest schema" { class: live }
+  guard_in: "Input Guardrails\ntype → empty → length(2000) → control-chars\n→ injection → advice → PII → out-of-scope" { class: live }
+  route: "Intent / Route Decision\nrules-first router, 6 intents, 85.82% accuracy" { class: live }
+
+  dense: "Dense Retrieval" {
+    class: live
+    embed: "Query Embedding\nBAAI/bge-small-en-v1.5 (live dev model)" { class: live }
+    vecsearch: "LanceDB Vector Search\nexact cosine, unfiltered top-k" { class: live }
+    candidates: "Candidate Chunks" { class: live }
+    crag: "CRAG / relevance threshold\nthreshold 0.5531 — NOT wired live" { class: not_routed }
+    metafilter: "Metadata + provenance filter\nselected (Task 3.9) — NOT wired live" { class: not_routed }
+    embed -> vecsearch -> candidates
+    candidates -> crag
+    candidates -> metafilter
+  }
+
+  structured: "Structured XBRL Route\ndeterministic, no LLM call" {
+    class: live
+    cik: "Company / CIK Resolution" { class: live }
+    fy: "Fiscal Period Resolution\n2016–2020 supported window" { class: live }
+    tag: "Metric / Tag Resolution\n15-tag frozen registry" { class: live }
+    sql: "DuckDB SQL Query\ndata/xbrl.duckdb" { class: live }
+    fact: "Canonical Fact Selection" { class: live }
+    derived: "Optional Derived Calculation\nevaluated — NOT wired live" { class: not_routed }
+    provenance: "Structured Provenance\ncheck_structured_numeric_output()" { class: live }
+    cik -> fy -> tag -> sql -> fact
+    fact -> derived
+    fact -> provenance
+  }
+
+  navigate: "Tree / Section Navigation\nIMPLEMENTED + EVALUATED\nNOT CURRENTLY LIVE-ROUTED" { class: not_routed }
+
+  ctx_guard: "Context Guardrails\nuntrusted retrieved evidence, provenance checks" { class: live }
+  gen: "Generation\nconfig-driven provider (dense route only)" { class: live }
+  cite: "Citation Validation" { class: live }
+  out_guard: "Output Guardrails\ncitation + advice checks" { class: live }
+  response: "FastAPI Response\n{status, answer, citations, route, reason_code, request_id}" { class: live }
+
+  client -> api -> validate -> guard_in -> route
+  route -> dense
+  route -> structured
+  route -> navigate
+  dense.candidates -> ctx_guard: "context construction"
+  ctx_guard -> gen -> cite -> out_guard -> response
+  structured.provenance -> response: "deterministic answer,\nno generation call"
+}
+
+# =========================================================== Offline path
+offline: "Offline Data & Index Build Pipeline" {
+  style.stroke: "#334155"
+  style.fill: "#020617"
+
+  edgar: "EDGAR-CORPUS\n91,086 filings" { class: frozen }
+  xbrl_raw: "XBRL raw data" { class: frozen }
+  primary: "Primary SEC filings\n990 filings, Docling-parsed" { class: frozen }
+
+  readiness: "Validation / Data Readiness" { class: frozen }
+  normalize: "Normalization\n90,239 normalized · 847 valid-empty" { class: frozen }
+  chunk: "Fixed-window Chunking\n256 tokens · 0 overlap · stride 256" { class: frozen }
+  embed: "Embedding\nQwen/Qwen3-Embedding-0.6B · 1024-d · cosine" { class: frozen }
+  shards: "Embedding Shards\n54 shards" { class: frozen }
+  index: "LanceDB Vector Index\n10,487,096 rows, exact search" { class: frozen }
+  artifact: "Production Retrieval Artifact\nPRODUCTION ARTIFACT — INTEGRATION PENDING" { class: planned }
+
+  duckdb_load: "DuckDB Loading / Normalization" { class: live }
+  xbrl_serve: "Structured XBRL Serving Representation\n15,852,990 rows (15-tag export)" { class: live }
+
+  edgar -> readiness
+  primary -> readiness
+  readiness -> normalize -> chunk -> embed -> shards -> index -> artifact
+  xbrl_raw -> duckdb_load -> xbrl_serve
+}
+
+online.dense.vecsearch -> offline.index: "queries the LIVE dev index today\n(162,357 rows, NOT this production artifact)" {
+  style.stroke: "#fbbf24"
+  style.stroke-dash: 4
+  style.stroke-width: 2
+}
+offline.artifact -> online.dense.vecsearch: "PLANNED: production adapter\n(readiness Gate A, not started)" {
+  style.stroke: "#fbbf24"
+  style.stroke-dash: 4
+}
+online.structured.sql -> offline.xbrl_serve: "reads the real, frozen store directly\n(no schema gap)" {
+  style.stroke: "#60a5fa"
+  style.stroke-dash: 2
+}
+
+# ================================================================= Legend
+legend: "Status legend" {
+  near: bottom-center
+  direction: right
+  style.fill: transparent
+  style.stroke: "#334155"
+
+  l1: "Live" { class: live }
+  l2: "Frozen artifact" { class: frozen }
+  l3: "Planned" { class: planned }
+  l4: "Not live-routed" { class: not_routed }
+}

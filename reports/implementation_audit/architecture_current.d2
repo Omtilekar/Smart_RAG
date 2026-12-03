@@ -1,0 +1,37 @@
+direction: down
+
+client: Local browser / CLI
+boundary: Loopback request boundary\npeer, Host, JSON, session, limits
+api: FastAPI create_app\nlegacy default, workbench opt-in
+client -> boundary -> api
+
+legacy: Legacy POST /query\ninput guard + scope precheck
+prepare: Workbench /query/prepare\ncanonical task + single-use plan
+execute: Workbench /query/execute\nauthorize + consume plan
+api -> legacy
+api -> prepare -> execute
+
+router: Rules + understanding\nCIK / FY / form / concept
+legacy -> router
+router -> xbrl: resolved fact
+router -> cache: scoped narrative / legacy fallback
+execute -> xbrl: exact fact only
+execute -> cache: exact CIK / optional FY
+
+dense: Qwen3 + LanceDB\n10,487,096 rows, exact cosine
+xbrl: DuckDB XBRL lookup\nprovenance guard, no LLM
+cache: Exact retrieval cache\nindex identity + TTL
+cache -> dense: miss
+cache -> evidence: hit
+dense -> evidence
+evidence: Scope check + retrieval security\ncontext guard
+provider: Provider\nOpenRouter / Ollama
+output: Output + citation guard\nworkbench v2 policy opt-in
+evidence -> provider -> output
+
+response: Answer, abstention or rejection
+xbrl -> response
+output -> response
+
+offline: Offline build: EDGAR + XBRL -> normalize -> chunk -> Qwen embed -> index
+offline -> dense: frozen artifact

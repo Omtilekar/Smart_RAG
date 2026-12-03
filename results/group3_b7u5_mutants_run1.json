@@ -1,0 +1,103 @@
+{
+ "utc": "2026-11-02T22:28:17.356704+00:00",
+ "control_clean": true,
+ "control_findings": [],
+ "all_caught": false,
+ "mutants": [
+  {
+   "mutant": "untrusted_request_succeeds",
+   "fault": "boundary session check always accepts",
+   "flagged_by": [
+    "crash:KeyError"
+   ],
+   "caught": false,
+   "caught_only_by_other_oracle": true
+  },
+  {
+   "mutant": "forged_confirmation_accepted",
+   "fault": "authorize() trusts any digest",
+   "flagged_by": [
+    "forged_confirmation_accepted"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "duplicate_run_double_provider",
+   "fault": "a consumed plan can be run again",
+   "flagged_by": [
+    "duplicate_run_double_provider"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "wrong_cik_or_fy_filters",
+   "fault": "execution filters shifted by one CIK/FY",
+   "flagged_by": [
+    "duplicate_run_double_provider",
+    "punctuation_only_classified_answered",
+    "wrong_cik_or_fy_filters"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "stale_source_note_accepted",
+   "fault": "digest ignores the source note",
+   "flagged_by": [
+    "stale_source_note_accepted"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "hidden_second_company",
+   "fault": "a CIK list is silently narrowed to its first element",
+   "flagged_by": [
+    "hidden_second_company"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "foreign_evidence_or_citation",
+   "fault": "row scope check disabled",
+   "flagged_by": [
+    "foreign_evidence_or_citation"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "no_evidence_provider_invocation",
+   "fault": "provider called even with no evidence",
+   "flagged_by": [
+    "foreign_evidence_or_citation",
+    "no_evidence_provider_invocation"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "unscoped_fall_through",
+   "fault": "retrieval filters dropped",
+   "flagged_by": [
+    "foreign_evidence_or_citation",
+    "unscoped_fall_through",
+    "wrong_cik_or_fy_filters"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  },
+  {
+   "mutant": "punctuation_only_classified_answered",
+   "fault": "output classifier always says answered",
+   "flagged_by": [
+    "punctuation_only_classified_answered"
+   ],
+   "caught": true,
+   "caught_only_by_other_oracle": false
+  }
+ ]
+}

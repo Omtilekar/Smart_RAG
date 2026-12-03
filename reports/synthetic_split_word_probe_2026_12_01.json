@@ -1,0 +1,427 @@
+{
+  "classification": "SYNTHETIC TARGETED DEVELOPMENT-EXPOSED, NOT INDEPENDENT",
+  "dataset_sha256": "8eea09833bd11895a532e22c67a84a7912aea0f1b3d7434721747b1135fbb0c8",
+  "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "n": 12,
+  "summary": {
+    "baseline_bm25": {
+      "word_rank": 0,
+      "context_half_rank": 2,
+      "context_full_rank": 0
+    },
+    "word_safe_bm25": {
+      "word_rank": 12,
+      "context_half_rank": 12,
+      "context_full_rank": 0
+    },
+    "baseline_dense": {
+      "word_rank": 0,
+      "context_half_rank": 3,
+      "context_full_rank": 0
+    },
+    "word_safe_dense": {
+      "word_rank": 7,
+      "context_half_rank": 7,
+      "context_full_rank": 0
+    }
+  },
+  "results": [
+    {
+      "id": "split-word-001",
+      "word": "unscheduled",
+      "source_dev_question_id": "cand-B-001",
+      "document_id": "1331463_2020.htm",
+      "chunk_count": 454,
+      "target_cut": 81705,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-002",
+      "word": "obligated",
+      "source_dev_question_id": "cand-B-003",
+      "document_id": "55785_2019.htm",
+      "chunk_count": 123,
+      "target_cut": 124610,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 8,
+          "context_half_rank": 8,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-003",
+      "word": "malware",
+      "source_dev_question_id": "cand-B-006",
+      "document_id": "1395937_2020.htm",
+      "chunk_count": 324,
+      "target_cut": 177136,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": 8,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 4,
+          "context_half_rank": 4,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-004",
+      "word": "custodied",
+      "source_dev_question_id": "cand-B-007",
+      "document_id": "1130713_2019.htm",
+      "chunk_count": 285,
+      "target_cut": 16687,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-005",
+      "word": "phishing",
+      "source_dev_question_id": "cand-B-008",
+      "document_id": "1333493_2020.htm",
+      "chunk_count": 277,
+      "target_cut": 65848,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-006",
+      "word": "allotment",
+      "source_dev_question_id": "cand-B-009",
+      "document_id": "91767_2016.htm",
+      "chunk_count": 232,
+      "target_cut": 9265,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": 5,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 4,
+          "context_half_rank": 4,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-007",
+      "word": "deferrals",
+      "source_dev_question_id": "cand-B-010",
+      "document_id": "101594_2016.htm",
+      "chunk_count": 133,
+      "target_cut": 122705,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 5,
+          "context_half_rank": 5,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-008",
+      "word": "restructure",
+      "source_dev_question_id": "cand-B-012",
+      "document_id": "1423902_2016.htm",
+      "chunk_count": 328,
+      "target_cut": 102314,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-009",
+      "word": "accrual",
+      "source_dev_question_id": "cand-B-013",
+      "document_id": "793547_2015.htm",
+      "chunk_count": 198,
+      "target_cut": 105187,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-010",
+      "word": "rollermill",
+      "source_dev_question_id": "cand-B-015",
+      "document_id": "7623_2017.htm",
+      "chunk_count": 95,
+      "target_cut": 8974,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": 4,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-011",
+      "word": "plywood",
+      "source_dev_question_id": "cand-B-017",
+      "document_id": "90896_2019.htm",
+      "chunk_count": 183,
+      "target_cut": 14285,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": 8,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": 1,
+          "context_half_rank": 1,
+          "context_full_rank": null
+        }
+      }
+    },
+    {
+      "id": "split-word-012",
+      "word": "foreclosure",
+      "source_dev_question_id": "cand-B-018",
+      "document_id": "798359_2020.htm",
+      "chunk_count": 173,
+      "target_cut": 79926,
+      "baseline_full_context_possible": false,
+      "word_safe_full_context_possible": false,
+      "scores": {
+        "baseline_bm25": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_bm25": {
+          "word_rank": 2,
+          "context_half_rank": 2,
+          "context_full_rank": null
+        },
+        "baseline_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        },
+        "word_safe_dense": {
+          "word_rank": null,
+          "context_half_rank": null,
+          "context_full_rank": null
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 176.78099999998813,
+  "production_store_metadata_unchanged": true,
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "limitations": [
+    "questions deliberately repeat a known unique split word, structurally favoring word-safe lexical retrieval",
+    "source text confirms occurrence, not that synthetic question has a useful or correct financial answer",
+    "context windows are mechanical, not human-reviewed evidence",
+    "filing and year are supplied; no company selection or answer generation is evaluated",
+    "12 exposed filings are not a representative or independent sample",
+    "alternative float32 embeddings versus historical BF16-compute stored vectors",
+    "production store inventory compares metadata, not complete file contents"
+  ]
+}

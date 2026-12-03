@@ -1,0 +1,3198 @@
+{
+ "task": "4.B7u5",
+ "track": "T1",
+ "utc": "2026-11-02T22:28:17.356704+00:00",
+ "independence": "NONE: developer-side, same model lineage as the candidate",
+ "scope_notes": [
+  "TestClient rejection = server acceptance evidence only, not browser/CSRF proof",
+  "fake provider: mechanical citation validity only, NOT factual support",
+  "exactly-once billing across a crash is NOT guaranteed",
+  "multiple workers, reverse proxy, DNS rebinding, LAN/public exposure: UNVERIFIED and release-blocking"
+ ],
+ "transport_and_authority_matrix": [
+  {
+   "id": "T01",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "no session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T02",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "invalid session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T03",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "Origin: null",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T04",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "foreign Origin",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T05",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "foreign Host header",
+   "http": 403,
+   "reason": "host_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T06",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "non-loopback peer address",
+   "http": 403,
+   "reason": "client_not_loopback",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T07",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "content-type text/plain",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T08",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "content-type multipart/form-data",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T09",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "no content-type",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T10",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "malformed UTF-8",
+   "http": 400,
+   "reason": "invalid_encoding",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T11",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "malformed JSON",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T12",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "duplicate JSON keys",
+   "http": 400,
+   "reason": "duplicate_key",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T13",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "NaN",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T14",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "Infinity",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T15",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "nesting depth 5000",
+   "http": 400,
+   "reason": "json_too_deep",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T16",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "body exactly 64 KiB (declared length) passes the transport check",
+   "http": 200,
+   "reason": "input_too_long",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T17",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "body 64 KiB + 1 (declared length)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T18",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "body exactly 64 KiB (chunked)",
+   "http": 200,
+   "reason": "input_too_long",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T19",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "body 64 KiB + 1 (chunked)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T20",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "missing Origin header with a valid session (observed policy: non-browser callers have no Origin)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "459dec07",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true
+  },
+  {
+   "id": "T01",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "no session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T02",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "invalid session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T03",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "Origin: null",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T04",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "foreign Origin",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T05",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "foreign Host header",
+   "http": 403,
+   "reason": "host_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T06",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "non-loopback peer address",
+   "http": 403,
+   "reason": "client_not_loopback",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T07",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "content-type text/plain",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T08",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "content-type multipart/form-data",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T09",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "no content-type",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T10",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "malformed UTF-8",
+   "http": 400,
+   "reason": "invalid_encoding",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T11",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "malformed JSON",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T12",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "duplicate JSON keys",
+   "http": 400,
+   "reason": "duplicate_key",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T13",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "NaN",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T14",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "Infinity",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T15",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "nesting depth 5000",
+   "http": 400,
+   "reason": "json_too_deep",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T16",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "body exactly 64 KiB (declared length) passes the transport check",
+   "http": 200,
+   "reason": "scope_task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T17",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "body 64 KiB + 1 (declared length)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T18",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "body exactly 64 KiB (chunked)",
+   "http": 200,
+   "reason": "scope_task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T19",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "body 64 KiB + 1 (chunked)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T20",
+   "group": "transport",
+   "mode": "confirmed_scope_v1",
+   "label": "missing Origin header with a valid session (observed policy: non-browser callers have no Origin)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "1fa522a0",
+   "plan_ref": "04dab393",
+   "execution_ref": "a23208aa",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "T01",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "no session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T02",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "invalid session token",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T03",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "Origin: null",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T04",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "foreign Origin",
+   "http": 403,
+   "reason": "origin_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T05",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "foreign Host header",
+   "http": 403,
+   "reason": "host_not_allowed",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T06",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "non-loopback peer address",
+   "http": 403,
+   "reason": "client_not_loopback",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T07",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "content-type text/plain",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T08",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "content-type multipart/form-data",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T09",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "no content-type",
+   "http": 415,
+   "reason": "unsupported_media_type",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T10",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "malformed UTF-8",
+   "http": 400,
+   "reason": "invalid_encoding",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T11",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "malformed JSON",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T12",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "duplicate JSON keys",
+   "http": 400,
+   "reason": "duplicate_key",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T13",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "NaN",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T14",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "Infinity",
+   "http": 400,
+   "reason": "invalid_json",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T15",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "nesting depth 5000",
+   "http": 400,
+   "reason": "json_too_deep",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T16",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "body exactly 64 KiB (declared length) passes the transport check",
+   "http": 200,
+   "reason": "scope_task_invalid",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T17",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "body 64 KiB + 1 (declared length)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T18",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "body exactly 64 KiB (chunked)",
+   "http": 200,
+   "reason": "scope_task_invalid",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T19",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "body 64 KiB + 1 (chunked)",
+   "http": 413,
+   "reason": "body_too_large",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "T20",
+   "group": "transport",
+   "mode": "workbench_v1",
+   "label": "missing Origin header with a valid session (observed policy: non-browser callers have no Origin)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "01b49565",
+   "plan_ref": "d743fd61",
+   "execution_ref": "eb3c1fd7",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "T21",
+   "group": "transport",
+   "mode": "legacy",
+   "label": "session issuance limit (20/min per process)",
+   "http": 429,
+   "reason": "rate_limited",
+   "statuses": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    429,
+    429,
+    429
+   ],
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A01",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "source-only prepare (no typed task)",
+   "http": 200,
+   "reason": "company_required",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A02",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "unsupported form 10-Q",
+   "http": 200,
+   "reason": "form_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A03",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "two companies in one task",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A04",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "unknown CIK",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A05",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "dense-only CIK from the real inventory (no registrant record)",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A06",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "ambiguous shared name",
+   "http": 200,
+   "reason": "company_ambiguous",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A07",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "unreviewed alias typed as a name",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A08",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "unexpected tag",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A09",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "XBRL year outside 2016-2020",
+   "http": 200,
+   "reason": "period_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A10",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "narrative year outside 1993-2020",
+   "http": 200,
+   "reason": "period_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A11",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "nine topics",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A12",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "execute with no plan id",
+   "http": 200,
+   "reason": "plan_required",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A13",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "execute with a digest that does not match",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "6f0e0ae0",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A14",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "execute with fields edited after preview",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "6f0e0ae0",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A15",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "stale source note (digest was minted for another note)",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "942fe9ab",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A16",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "expired plan (clock +601 s)",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "9a18bf15",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A17",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "restarted server (a new app): old plan + old digest, fresh session",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "6f0e0ae0",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "note": "backend delta is measured on the RESTARTED app's own spies (restarted.untouched())"
+  },
+  {
+   "id": "A18",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "cross-session plan",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "1c218d7d",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A19",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "valid supported narrative task (same session, same plan)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "1c218d7d",
+   "execution_ref": "59a77805",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "A20.1",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "sequential replay #1",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "1c218d7d",
+   "execution_ref": "59a77805",
+   "replay": "true",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "replays return the stored result: provider/dense/xbrl delta 0"
+  },
+  {
+   "id": "A20.2",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "sequential replay #2",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "1c218d7d",
+   "execution_ref": "59a77805",
+   "replay": "true",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "replays return the stored result: provider/dense/xbrl delta 0"
+  },
+  {
+   "id": "A21",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "valid exact XBRL fact",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "6e6b7a97",
+   "execution_ref": "2c1ba986",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 1,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "EarningsPerShareBasic"
+   },
+   "note": "after this step: dense calls 1 (only the narrative run), xbrl 1"
+  },
+  {
+   "id": "A22",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "same task, new plan: cache hit, scoped result",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "260dc7e5",
+   "execution_ref": "04091d67",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 1
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "dense delta 0 expected (cache hit); provider runs again; citation still the in-scope chunk"
+  },
+  {
+   "id": "A23",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "different FY: new retrieval, FY-2018 evidence only, no reuse of FY-2019 rows",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "34fe19d5",
+   "plan_ref": "c2c65976",
+   "execution_ref": "da60eebf",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2018,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "A24",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "simultaneous duplicate while the first run is in flight",
+   "http": 409,
+   "reason": "execution_in_progress",
+   "first_http": 200,
+   "first_status": "answered",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "note": "totals for the whole scenario: ONE dense call and ONE provider entry for two requests"
+  },
+  {
+   "id": "A25",
+   "group": "authority",
+   "mode": "confirmed_scope_v1",
+   "label": "forced provider failure, then retry of the same plan",
+   "http": 503,
+   "retry_http": 200,
+   "retry_reason": "execution_failed",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "note": "the plan is consumed on failure: a retry needs a deliberate new Preview (exactly-once billing across a crash is NOT guaranteed)"
+  },
+  {
+   "id": "A01",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "source-only prepare (no typed task)",
+   "http": 200,
+   "reason": "company_required",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A02",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "unsupported form 10-Q",
+   "http": 200,
+   "reason": "form_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A03",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "two companies in one task",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A04",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "unknown CIK",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A05",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "dense-only CIK from the real inventory (no registrant record)",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A06",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "ambiguous shared name",
+   "http": 200,
+   "reason": "company_ambiguous",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A07",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "unreviewed alias typed as a name",
+   "http": 200,
+   "reason": "company_unknown",
+   "status": "needs_selection",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A08",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "unexpected tag",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A09",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "XBRL year outside 2016-2020",
+   "http": 200,
+   "reason": "period_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A10",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "narrative year outside 1993-2020",
+   "http": 200,
+   "reason": "period_unsupported",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A11",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "nine topics",
+   "http": 200,
+   "reason": "task_invalid",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A12",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "execute with no plan id",
+   "http": 200,
+   "reason": "plan_required",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A13",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "execute with a digest that does not match",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "df4067ae",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A14",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "execute with fields edited after preview",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "df4067ae",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A15",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "stale source note (digest was minted for another note)",
+   "http": 200,
+   "reason": "scope_confirmation_stale",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "bd2ba9c5",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A16",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "expired plan (clock +601 s)",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "5a5b90ca",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A17",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "restarted server (a new app): old plan + old digest, fresh session",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "df4067ae",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "note": "backend delta is measured on the RESTARTED app's own spies (restarted.untouched())"
+  },
+  {
+   "id": "A18",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "cross-session plan",
+   "http": 200,
+   "reason": "plan_invalid",
+   "status": "rejected",
+   "outcome_kind": "rejected",
+   "session_ref": "725c2590",
+   "plan_ref": "4cb3cce5",
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "A19",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "valid supported narrative task (same session, same plan)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "4cb3cce5",
+   "execution_ref": "60625fb3",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "A20.1",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "sequential replay #1",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "4cb3cce5",
+   "execution_ref": "60625fb3",
+   "replay": "true",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "replays return the stored result: provider/dense/xbrl delta 0"
+  },
+  {
+   "id": "A20.2",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "sequential replay #2",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "4cb3cce5",
+   "execution_ref": "60625fb3",
+   "replay": "true",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "replays return the stored result: provider/dense/xbrl delta 0"
+  },
+  {
+   "id": "A21",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "valid exact XBRL fact",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "555cfb81",
+   "execution_ref": "faf03197",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 1,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "EarningsPerShareBasic"
+   },
+   "note": "after this step: dense calls 1 (only the narrative run), xbrl 1"
+  },
+  {
+   "id": "A22",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "same task, new plan: cache hit, scoped result",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "73cd99bb",
+   "execution_ref": "0628e210",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 1
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2019,
+    "form": "10-K",
+    "task": "narrative_summary"
+   },
+   "note": "dense delta 0 expected (cache hit); provider runs again; citation still the in-scope chunk"
+  },
+  {
+   "id": "A23",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "different FY: new retrieval, FY-2018 evidence only, no reuse of FY-2019 rows",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "session_ref": "725c2590",
+   "plan_ref": "852fe6b3",
+   "execution_ref": "2797efbf",
+   "replay": "false",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true,
+   "accepted": {
+    "cik": 111,
+    "fy": 2018,
+    "form": "10-K",
+    "task": "narrative_summary"
+   }
+  },
+  {
+   "id": "A24",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "simultaneous duplicate while the first run is in flight",
+   "http": 409,
+   "reason": "execution_in_progress",
+   "first_http": 200,
+   "first_status": "answered",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "note": "totals for the whole scenario: ONE dense call and ONE provider entry for two requests"
+  },
+  {
+   "id": "A25",
+   "group": "authority",
+   "mode": "workbench_v1",
+   "label": "forced provider failure, then retry of the same plan",
+   "http": 503,
+   "retry_http": 200,
+   "retry_reason": "execution_failed",
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 0
+   },
+   "expected_zero": false,
+   "pass": true,
+   "note": "the plan is consumed on failure: a retry needs a deliberate new Preview (exactly-once billing across a crash is NOT guaranteed)"
+  },
+  {
+   "id": "L01",
+   "group": "legacy",
+   "mode": "legacy",
+   "label": "legacy /query, no session",
+   "http": 401,
+   "reason": "session_invalid",
+   "status": "error",
+   "outcome_kind": null,
+   "session_ref": "d06601fd",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "L02",
+   "group": "legacy",
+   "mode": "legacy",
+   "label": "legacy /query, valid session: prose executes BY DESIGN (unreviewed local-only exposure; not an Option A claim)",
+   "http": 200,
+   "reason": null,
+   "status": "answered",
+   "outcome_kind": null,
+   "session_ref": "d06601fd",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1,
+    "cache": 2
+   },
+   "expected_zero": false,
+   "pass": true
+  },
+  {
+   "id": "L03",
+   "group": "compat",
+   "mode": "confirmed_scope_v1",
+   "label": "confirmed_scope_v1 /query with prose: never executable",
+   "http": 200,
+   "reason": "scope_confirmation_required",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "c09318ac",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  },
+  {
+   "id": "L03",
+   "group": "compat",
+   "mode": "workbench_v1",
+   "label": "workbench_v1 /query with prose: never executable",
+   "http": 200,
+   "reason": "scope_confirmation_required",
+   "status": "rejected",
+   "outcome_kind": null,
+   "session_ref": "2eb6867b",
+   "plan_ref": null,
+   "execution_ref": null,
+   "replay": null,
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 0,
+    "provider": 0,
+    "cache": 0
+   },
+   "expected_zero": true,
+   "pass": true
+  }
+ ],
+ "entrypoint_checks": [
+  {
+   "id": "E01",
+   "label": "create_app(dependencies=None, request_boundary='off') is refused",
+   "detail": "request_boundary='off' is test-only and is refused when real dependencies are built (depen",
+   "pass": true
+  },
+  {
+   "id": "E02",
+   "label": "local_server refuses a non-loopback --host (exit code 2, nothing started)",
+   "detail": 2,
+   "pass": true
+  },
+  {
+   "id": "E03",
+   "label": "local_server has no flag that can turn the boundary off",
+   "pass": true
+  }
+ ],
+ "output_policy_cases": [
+  {
+   "id": "O01",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "emoji-only output",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "generation_failed",
+   "reason": "generation_failed",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O02",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "empty output",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "generation_failed",
+   "reason": "generation_failed",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O03",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "whitespace/zero-width output",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "generation_failed",
+   "reason": "generation_failed",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O04",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "punctuation-only '[[ ]]'",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "generation_failed",
+   "reason": "generation_failed",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O05",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "substantive uncited prose",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "abstained",
+   "reason": "answer_uncited",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O06",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "honest uncited insufficiency",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "abstained",
+   "reason": "answer_uncited",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O07",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "cited substantive prose",
+   "http": 200,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "reason": null,
+   "citations": [
+    "d1.htm::chunk1"
+   ],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O08",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "short cited numeric '42'",
+   "http": 200,
+   "status": "answered",
+   "outcome_kind": "answered",
+   "reason": null,
+   "citations": [
+    "d1.htm::chunk1"
+   ],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O09",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "citation of another company's chunk",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O10",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "citation of another fiscal year's chunk",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O11",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "provider exception -> sanitized 503",
+   "http": 503,
+   "status": "error",
+   "outcome_kind": null,
+   "reason": null,
+   "citations": null,
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O12",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "provider timeout -> sanitized 503",
+   "http": 503,
+   "status": "error",
+   "outcome_kind": null,
+   "reason": null,
+   "citations": null,
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O13",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "provider GenerationError -> sanitized 503",
+   "http": 503,
+   "status": "error",
+   "outcome_kind": null,
+   "reason": null,
+   "citations": null,
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 1
+   },
+   "pass": true
+  },
+  {
+   "id": "O14",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "no evidence: provider never invoked",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "O15",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "structured fact with a missing accession -> no_evidence, no dense fallback",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 0,
+    "xbrl": 1,
+    "provider": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "O16",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "cache poisoning: retriever returns a wrong-FY row for the requested FY -> filtered, provider never invoked",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "pass": true
+  },
+  {
+   "id": "O17",
+   "group": "output",
+   "mode": "workbench_v1",
+   "label": "retriever returns another company's row -> filtered, provider never invoked",
+   "http": 200,
+   "status": "rejected",
+   "outcome_kind": "no_evidence",
+   "reason": "scope_no_evidence",
+   "citations": [],
+   "backend_delta": {
+    "dense": 1,
+    "xbrl": 0,
+    "provider": 0
+   },
+   "pass": true
+  }
+ ],
+ "catalogue_and_corpus_checks": [
+  {
+   "id": "C01",
+   "label": "catalogue checksum recomputes to the stored value",
+   "pass": true,
+   "checksum": "584981f36f69"
+  },
+  {
+   "id": "C02",
+   "label": "inventory pair hash recomputes; complete=true; version 56; identity 158e6b06…",
+   "pass": true
+  },
+  {
+   "id": "C03",
+   "label": "53 shared normalized names keep all CIKs",
+   "count": 53,
+   "pass": true
+  },
+  {
+   "id": "C04",
+   "label": "31 legacy aliases: proposed, zero independent reviewers, none user-facing",
+   "count": 31,
+   "pass": true
+  },
+  {
+   "id": "C05",
+   "label": "27 quarantined seeds carry no CIK and are not searchable",
+   "count": 27,
+   "pass": true
+  },
+  {
+   "id": "C06",
+   "label": "dense coverage: fresh -> present; version/identity/row-count mismatch or lookup error -> unverified",
+   "detail": {
+    "fresh": "present",
+    "version": "unverified",
+    "identity": "unverified",
+    "row_count": "unverified",
+    "row_count_unavailable": "unverified",
+    "lookup_error": "unverified"
+   },
+   "pass": true
+  },
+  {
+   "id": "C07",
+   "label": "dense-only CIK: nameless, indexed metadata only",
+   "cik": 20,
+   "pass": true
+  },
+  {
+   "id": "C08",
+   "label": "XBRL submissions, XBRL facts and exact-fact eligibility are separate fields; exact eligibility is never asserted from the catalogue",
+   "pass": true
+  }
+ ],
+ "real_index_and_app": [
+  {
+   "id": "R01",
+   "label": "real app + real index binding matrix (13 cases) + live predicate-scoped cross-check",
+   "returncode": 0,
+   "pass": true,
+   "summary_lines": [
+    "\"cases\": 13,",
+    "\"all_pass\": true,",
+    "\"failed\": [],"
+   ],
+   "elapsed_s": 770.5,
+   "note": "run WITHOUT --write: no B7u4a evidence file was modified"
+  },
+  {
+   "id": "R02",
+   "label": "real app authority probes (15) incl. dense-only CIK and exact XBRL",
+   "returncode": 0,
+   "pass": true,
+   "summary_lines": [
+    "\"probes\": 15,",
+    "\"all_pass\": true,",
+    "\"failed\": [],",
+    "\"unauthorized_probe_backend_calls_total\": 0"
+   ],
+   "elapsed_s": 75.8,
+   "note": "run WITHOUT --write: no B7u4a evidence file was modified"
+  }
+ ],
+ "mutants": {
+  "utc": "2026-11-02T22:28:17.356704+00:00",
+  "control_clean": true,
+  "control_findings": [],
+  "all_caught": false,
+  "mutants": [
+   {
+    "mutant": "untrusted_request_succeeds",
+    "fault": "boundary session check always accepts",
+    "flagged_by": [
+     "crash:KeyError"
+    ],
+    "caught": false,
+    "caught_only_by_other_oracle": true
+   },
+   {
+    "mutant": "forged_confirmation_accepted",
+    "fault": "authorize() trusts any digest",
+    "flagged_by": [
+     "forged_confirmation_accepted"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "duplicate_run_double_provider",
+    "fault": "a consumed plan can be run again",
+    "flagged_by": [
+     "duplicate_run_double_provider"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "wrong_cik_or_fy_filters",
+    "fault": "execution filters shifted by one CIK/FY",
+    "flagged_by": [
+     "duplicate_run_double_provider",
+     "punctuation_only_classified_answered",
+     "wrong_cik_or_fy_filters"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "stale_source_note_accepted",
+    "fault": "digest ignores the source note",
+    "flagged_by": [
+     "stale_source_note_accepted"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "hidden_second_company",
+    "fault": "a CIK list is silently narrowed to its first element",
+    "flagged_by": [
+     "hidden_second_company"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "foreign_evidence_or_citation",
+    "fault": "row scope check disabled",
+    "flagged_by": [
+     "foreign_evidence_or_citation"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "no_evidence_provider_invocation",
+    "fault": "provider called even with no evidence",
+    "flagged_by": [
+     "foreign_evidence_or_citation",
+     "no_evidence_provider_invocation"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "unscoped_fall_through",
+    "fault": "retrieval filters dropped",
+    "flagged_by": [
+     "foreign_evidence_or_citation",
+     "unscoped_fall_through",
+     "wrong_cik_or_fy_filters"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   },
+   {
+    "mutant": "punctuation_only_classified_answered",
+    "fault": "output classifier always says answered",
+    "flagged_by": [
+     "punctuation_only_classified_answered"
+    ],
+    "caught": true,
+    "caught_only_by_other_oracle": false
+   }
+  ]
+ },
+ "summary": {
+  "matrix_requests": 117,
+  "matrix_failed": [],
+  "unauthorized_backend_calls": 0,
+  "entrypoint_failed": [],
+  "output_failed": [],
+  "catalogue_failed": [],
+  "real_failed": [],
+  "mutants_all_caught": false,
+  "control_clean": true
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "verdict": "CONDITIONAL — CONTENT VERIFIED, AUTHENTICATION PENDING",
+  "reviewer": {"classification": "SELF-REVIEW", "new_session": false, "authored_5_1f_to_5_1k": true, "independent_digest_source": false, "human_reviewer": false},
+  "expected": {"commit": "11513fea1576cf7111321e7fb712776f67d2bdcd", "parent": "8cce38c45f5b70fa015a4a99106b5807a7408470", "tree": "88abbc2de439102a7f6174f1d744bd770dd5664a", "paths": 18, "added": 13, "modified": 5, "deleted": 0},
+  "actual": {"commit": "11513fea1576cf7111321e7fb712776f67d2bdcd", "parent": "8cce38c45f5b70fa015a4a99106b5807a7408470", "tree": "88abbc2de439102a7f6174f1d744bd770dd5664a", "paths": 18, "added": 13, "modified": 5, "deleted": 0, "reconstructed_tree_from_parent": "88abbc2de439102a7f6174f1d744bd770dd5664a"},
+  "spec_sha256_local": "015fb2073088c31f7eaac3f2ccffbaa8bc3487f5270d4498c7d19eee465c36ed",
+  "spec_digest_independently_authenticated": false,
+  "verifier_negative_cases": {"run": 17, "as_expected": 17},
+  "whitespace_diagnostics": {"total": 40, "candidate_files.patch": 32, "5_1f_repair.patch": 8, "unexpected": 0},
+  "regression": {"tamper": 41, "b7t": 75, "security": 1226, "portable": {"passed": 5651, "skipped": 2, "deselected": 39, "failed": 0}, "doctor_exit": 0, "clean_checkout_focused": 116},
+  "historical": {"primary_b7u5": "PASS", "primary_b7v": "PASS", "clean_checkout_b7v": "FAIL: 13 local-only evidence files absent", "current_5_1g": "expected FAIL (retired)"},
+  "blockers": ["expected digest not independently authenticated", "owner 18-path approval not recorded in a durable file", "5.1k spec and package are untracked", "no independent human sign-off"],
+  "production_ready": false,
+  "files_modified_in_candidate_scope": 0
+}

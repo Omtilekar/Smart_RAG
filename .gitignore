@@ -130,3 +130,14 @@ results/*
 # Task 3.12 - same mechanism, one small tree/section-navigation result JSON.
 !results/phase3_12/
 !results/phase3_12/*.json
+
+# agent loop / pre-recovery hygiene (P0-01)
+/.archify/
+/agent_work/runs/
+/package-lock.json
+/CLEANUP_REPORTS/cache_deletion_events.jsonl
+/CLEANUP_REPORTS/cleanup_cache_preflight.json
+/CLEANUP_REPORTS/cleanup_deleted_cache_manifest.json
+/project_plan/ChatGPT Image Sep 17, 2026, 09_44_53 PM.png
+/project_plan/architecture.png
+/project_plan/architecture_v2.png

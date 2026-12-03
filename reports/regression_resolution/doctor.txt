@@ -1,0 +1,11 @@
+Required foundation
+  Python.............. PASS 3.11.9 (expected 3.11.x)
+  Virtual env......... PASS
+  pip check........... PASS
+  Core imports........ PASS
+  config.............. PASS (app_env=development, log_level=INFO)
+  storage............. PASS (repo root detected, paths resolve)
+
+Optional capabilities (informational only - absence is not a doctor failure)
+  Local data.......... AVAILABLE
+  CUDA................ AVAILABLE

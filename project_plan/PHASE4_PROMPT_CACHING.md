@@ -14,12 +14,20 @@ has already seen byte-for-byte. It is **not**:
 | Provider-native prompt-prefix caching | OpenRouter -> Anthropic/OpenAI/DeepSeek/Gemini/... | **this task** |
 | Local KV/prefix reuse | Ollama's runner | **this task** (layout only; Ollama does it itself) |
 | Retrieval caching | `src/retrieval/cache.py` (Task 4.13) | no |
-| Response caching (return a stored answer) | - | **not implemented**; never enabled implicitly. OpenRouter's separate response-cache feature is not used. |
+| Semantic answer caching | `src/generation/semantic_cache.py` | Separate opt-in (`SEMANTIC_PROMPT_CACHE_ENABLED=true`); reuses guarded answers for close paraphrases over identical approved evidence. |
 
-The application keeps **no** prompt/answer cache of its own, so there are no
-application cache keys, no staleness, and no cross-user leakage surface to
-manage. The only cache is the provider's, which can only match a
-byte-identical prefix.
+The prompt-prefix feature keeps no application cache. The separate semantic
+answer cache is process-local, bounded to 128 entries with a 15-minute TTL,
+and off by default. It compares query embeddings only when the approved
+evidence, system prompt, retrieval scope, and prompt layout match exactly;
+factual query terms and numbers must also match in order. Retrieval and both evidence
+guards still run on every request, and cached answers pass the output guard
+again. It stores only cited, approved answers, never rejected outputs.
+Each provider/model instance owns its own cache. There is no cross-worker
+sharing or persistent answer storage.
+The default similarity cutoff is 0.98; a local offline Qwen3-Embedding-0.6B
+probe scored 0.990 for one same-fact paraphrase pair. Broader false-hit
+calibration has not been run, so the feature stays opt-in.
 
 ## Request flow
 
@@ -117,6 +125,7 @@ was made**; OpenRouter behaviour is covered by mocked-HTTP tests only.
 | `PROMPT_CACHE_ENABLED` | `false` | true/false | Master switch. Enables the cache-friendly layout and provider-specific request shaping. |
 | `PROMPT_CACHE_PROVIDER_MODE` | `auto` | `auto`, `none`, `automatic`, `explicit_breakpoints` | `auto` detects by model id; others force a strategy; `none` disables provider request shaping. Invalid -> `ConfigError`. |
 | `PROMPT_CACHE_METRICS_ENABLED` | `true` | true/false | Record aggregate counters exposed via `GET /status`. |
+| `SEMANTIC_PROMPT_CACHE_ENABLED` | `false` | true/false | Reuse cited dense answers for close paraphrases over the exact same approved evidence and scope; exposes counters in `GET /status` under `semantic_prompt_cache`. |
 
 ## Observability
 

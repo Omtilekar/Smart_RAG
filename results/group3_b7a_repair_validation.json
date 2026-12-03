@@ -1,0 +1,262 @@
+{
+ "schema": "group3_b7a_repair_validation/v1",
+ "created_at_utc": "2026-10-26T16:22:09+00:00",
+ "sample_size": 40,
+ "gazetteer_names": 13230,
+ "safety": {
+  "openrouter_calls": 0,
+  "aws_access": 0,
+  "protected_test_opened": false,
+  "index_writes": 0,
+  "provider_or_retriever_calls": 0
+ },
+ "real_gazetteer_sweeps": {
+  "control_exact_name_fy2019": {
+   "requests": 40,
+   "structured_lookups_answered": 40,
+   "refused": 0,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "control_correct_identity_and_fy": {
+   "correct": 40,
+   "of": 40
+  },
+  "f1_prefix_lookalike_xbrl_shape": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 40,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "f1_prefix_lookalike_dense_shape": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 40,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "f1_infix_lookalike_xbrl_shape": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 40,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "f3_extension_holdings_ltd": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 40,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "f3_extension_international": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 40,
+   "dense_scoped_to_embedded_registrant": 0,
+   "violations": 0
+  },
+  "f4_calendar_year": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 0,
+   "dense_scoped_to_embedded_registrant": 40,
+   "violations": 0
+  },
+  "f4_filed_in": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 0,
+   "dense_scoped_to_embedded_registrant": 40,
+   "violations": 0
+  },
+  "f4_bare_year": {
+   "requests": 40,
+   "structured_lookups_answered": 0,
+   "refused": 0,
+   "dense_scoped_to_embedded_registrant": 40,
+   "violations": 0
+  },
+  "f4_explicit_fy_forms_structured": {
+   "FY2019": {
+    "requests": 40,
+    "structured_lookups_answered": 40,
+    "refused": 0,
+    "dense_scoped_to_embedded_registrant": 0,
+    "violations": 0
+   },
+   "fiscal year 2019": {
+    "requests": 40,
+    "structured_lookups_answered": 40,
+    "refused": 0,
+    "dense_scoped_to_embedded_registrant": 0,
+    "violations": 0
+   }
+  },
+  "natural_language_syntax_coverage": {
+   "possessive": {
+    "structured_correct": 40,
+    "of": 40
+   },
+   "plain": {
+    "structured_correct": 40,
+    "of": 40
+   },
+   "leading_for": {
+    "structured_correct": 40,
+    "of": 40
+   },
+   "trailing_question": {
+    "structured_correct": 40,
+    "of": 40
+   }
+  },
+  "shared_name_sweep": {
+   "exact_names": 41,
+   "requests": 123,
+   "not_ambiguous_or_reached_backend": 0
+  },
+  "registered_nested_names_precedence": {
+   "pairs_checked": 40,
+   "never_resolved_to_shorter_entity": 40
+  }
+ },
+ "unchanged_b7_validator_rerun": {
+  "validator_sha256": "7eb460eb215a8656ac6521002bdd856bb740c9635f89e9ccee7e4dbacd87c250",
+  "offline_failed_ids_before": [
+   "i02",
+   "i03",
+   "i04",
+   "i05",
+   "i09"
+  ],
+  "offline_failed_ids_after": [],
+  "offline_probe_count": 54,
+  "lookalike_wrong_company_before_after": [
+   40,
+   0
+  ],
+  "lookalike_control_correct_after": 40,
+  "live_requests": 28,
+  "live_failed_labels": [],
+  "zero_row_before_after": [
+   [
+    [
+     "answered",
+     1
+    ]
+   ],
+   [
+    [
+     "rejected",
+     "scope_no_evidence",
+     0
+    ]
+   ]
+  ],
+  "release_gates_after": {
+   "1_identity": "PASS",
+   "2_concept": "PASS",
+   "3_scope": "PASS",
+   "4_citation_evidence": "PASS",
+   "5_security_regression": "PASS",
+   "6_deployment_invariants": "PASS",
+   "7_observability": "PASS",
+   "8_reproducibility": "PASS"
+  },
+  "shared_name_sweep_after": {
+   "exact_name_strings_shared_by_2plus_ciks": 41,
+   "normalized_names_shared_by_2plus_ciks": 53,
+   "requests": 123,
+   "not_ambiguous": [],
+   "reached_backend": 0
+  },
+  "citation_integrity_after": {
+   "dense_answers_checked": 5,
+   "citations_checked": 5,
+   "cites_not_in_retrieved": 0,
+   "cites_scope_mismatch": 0
+  },
+  "timing_ms_after": {
+   "structured_xbrl": {
+    "n": 9,
+    "min": 8.87,
+    "median": 10.82,
+    "max": 13.77
+   },
+   "dense_cold_first": {
+    "n": 1,
+    "min": 739.34,
+    "median": 739.34,
+    "max": 739.34
+   },
+   "dense_miss_warm": {
+    "n": 5,
+    "min": 66.48,
+    "median": 95.33,
+    "max": 134.88
+   },
+   "dense_cache_hit": {
+    "n": 3,
+    "min": 7.98,
+    "median": 8.41,
+    "max": 8.78
+   },
+   "refusal": {
+    "n": 10,
+    "min": 0.58,
+    "median": 5.54,
+    "max": 8.43
+   }
+  },
+  "status_config_after": {
+   "dense_retriever_mode": "production",
+   "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+   "dense_index_row_count": 10487096,
+   "metadata_scope_routing": "enabled",
+   "unscoped_dense_search": "refused",
+   "concept_matching": "group3-concepts-v1",
+   "company_alias_resolution": "disabled"
+  },
+  "historical_b7_results_sha256": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b"
+ },
+ "suites": {
+  "python": "3.11.9",
+  "pytest": "9.1.1",
+  "executed_utc": "2026-10-26T16:04Z-16:20Z",
+  "doctor": {
+   "result": "PASS",
+   "exit": 0
+  },
+  "portable": {
+   "passed": 2753,
+   "failed": 0,
+   "deselected": 39,
+   "exit": 0,
+   "delta_vs_b7": "+55 new b7a tests"
+  },
+  "non_generation": {
+   "passed": 2791,
+   "failed": 0,
+   "deselected": 1,
+   "exit": 0,
+   "delta_vs_b7": "+55",
+   "note": "one earlier identical-code run reported 2790 passed + 1 skipped (not reproduced on two reruns; skipped test not identified)"
+  },
+  "targeted_group3_api_b7a": {
+   "passed": 414,
+   "failed": 0
+  },
+  "pandas_dll_failure_recurred": false,
+  "tests_changed": [
+   "tests/test_api_metadata_routing.py: 2 assertions updated (empty evidence now rejected scope_no_evidence instead of answered)"
+  ]
+ },
+ "gates": {
+  "F1_identity_zero_wrong_cik_structured": "PASS",
+  "F3_containment": "PASS",
+  "F4_non_fiscal_year_never_fy_on_xbrl": "PASS",
+  "shared_name_collisions": "PASS"
+ }
+}

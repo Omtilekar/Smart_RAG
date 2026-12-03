@@ -1,0 +1,1857 @@
+{
+ "branch": "main",
+ "call_graph_tracked_unmodified_hash_only": {
+  "src/api/dependencies.py": {
+   "sha256": "84aef8af41948bf74a7a3f68b6221a33e219e53e576bcf71d0f80df194404a6d"
+  },
+  "src/config.py": {
+   "sha256": "f761e6cfb1e7da9b5b20121761f6b08294b6a1131fe3debf1cd6cede0b5508be"
+  },
+  "src/guards/output.py": {
+   "sha256": "f181de0d92801b0440f84ca2adc9a0c3f48531a8468753ae46ad106278558086"
+  },
+  "src/retrieval/cache.py": {
+   "sha256": "32978992771861748a7038a0c502ecb5f33947b88b967c7fc0363e6625d57503"
+  },
+  "src/retrieval/production.py": {
+   "sha256": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850"
+  },
+  "src/router/aliases.py": {
+   "sha256": "add1349eeda739ed9a9ba0b397d594c206496f93c01a1e14edb4f16884f417ac"
+  },
+  "src/router/concepts.py": {
+   "sha256": "1d50cd31adbb747b379e3e930501675b18efec8d9e5ea42723972f4983f6ebad"
+  },
+  "src/sql/xbrl_lookup.py": {
+   "sha256": "f49d552391381657b86b12667b3f947b7678d6b81ab01291586baa47ef857641"
+  }
+ },
+ "captured_utc": "20261028T061125Z",
+ "dirty_counts": {
+  "??": 195,
+  "D": 69,
+  "M": 14
+ },
+ "excluded_count": 78,
+ "exclusion_policy": "No .env, models, indexes, data/, caches, logs, symlinks, files >5MB, secret-pattern matches, deletions, or unrelated untracked docs/images. Reference files are hashed only.",
+ "files": [
+  {
+   "abs_path_in_content": false,
+   "bytes": 13556,
+   "path": "src/api/app.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "b3eb073713b1654f099058e09d8f83b5533b80e049e6cac3518f1b6de53aa130",
+   "snapshot_relpath": "files/src/api/app.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12522,
+   "path": "src/api/comparison_guard.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "b7f85ce3a48ae6324343f7e1abd2d472ac903e8190e430b5f95c73fe1c5192e3",
+   "snapshot_relpath": "files/src/api/comparison_guard.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 4766,
+   "path": "src/api/schemas.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "c868b58a80d68413fcc08f8b690c7af53b91544d13455646f147fa438273f551",
+   "snapshot_relpath": "files/src/api/schemas.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9094,
+   "path": "src/api/scope.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "b9dd43d83b90a12a95c331439745ee1ac84d92ec8bbd743e7f99d0bb1479c9a3",
+   "snapshot_relpath": "files/src/api/scope.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 16802,
+   "path": "src/api/service.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "8fa37b8130c62499627dabb29faaff68af3b944699ec11b8b1ca25afa7d37164",
+   "snapshot_relpath": "files/src/api/service.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 46158,
+   "path": "src/api/static/app.js",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "9821d1dd3662a1effec9d2b4edd153419d4941bff1fe7ebc57fffd3dbd9d1caa",
+   "snapshot_relpath": "files/src/api/static/app.js",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 23462,
+   "path": "src/api/static/index.html",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "b49e8a92a74d90583c20e0959f76484b24d0d4fa208c67138d13ffdb29b10c72",
+   "snapshot_relpath": "files/src/api/static/index.html",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 41542,
+   "path": "src/api/static/styles.css",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "472a0621f918d3bd37989bc7ab9c4d7f676b913f6ed33d31f2f20a4e1d06ebab",
+   "snapshot_relpath": "files/src/api/static/styles.css",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 16115,
+   "path": "src/generation/minimal.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "95ed29a7b52e6777b76e2f2fd24befa53f9467c8a3280a2bbc46ccece129919f",
+   "snapshot_relpath": "files/src/generation/minimal.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14271,
+   "path": "src/guards/input.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "2fd106b97b47233bc18d7a9afbf3b5eb2dc11f783c22036bd7af2f2ae4b90b42",
+   "snapshot_relpath": "files/src/guards/input.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 19478,
+   "path": "src/router/understanding.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "efc8179ccc1a0703e74911ebcd8479b60fab2f6d891c151d9529c6fff3f8d952",
+   "snapshot_relpath": "files/src/router/understanding.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 15929,
+   "path": "tests/test_api_metadata_routing.py",
+   "rationale": "B7 candidate edit to a tracked file",
+   "sha256": "757e49d67f0a5d6e2931e1a8155bc2ddffeef71474b1fa9aca4ab3b3431bd4aa",
+   "snapshot_relpath": "files/tests/test_api_metadata_routing.py",
+   "state": "tracked_modified"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12865,
+   "path": "configs/group3_b7b_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7712c7616bc2567f35242836648e3e80d3166ea161ca9f89db406353c261f974",
+   "snapshot_relpath": "files/configs/group3_b7b_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1603,
+   "path": "configs/group3_b7c_regression_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ff06cee17854ff981974dad8dc81e6144bdc1e9e5ee230be23db765817b87b95",
+   "snapshot_relpath": "files/configs/group3_b7c_regression_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 57223,
+   "path": "configs/group3_b7d_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "b6022c7179113de7192c37f293269cc71ec95a20ac33361a55e991a1519bc391",
+   "snapshot_relpath": "files/configs/group3_b7d_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 25181,
+   "path": "configs/group3_b7e_regression_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ffcf97adcceb73234f7025241b681243d0fbdf6b22681d05dfea340072b49914",
+   "snapshot_relpath": "files/configs/group3_b7e_regression_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 103439,
+   "path": "configs/group3_b7f_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "1c245ff048e045a3594eb15bcb5b5a07711fafbf6dba2a813a1b06d660251c36",
+   "snapshot_relpath": "files/configs/group3_b7f_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 22937,
+   "path": "configs/group3_b7g_regression_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "4c39a5d51584135d24ca9db6df864bae18cdfb000c95fd6ebe016457758697c4",
+   "snapshot_relpath": "files/configs/group3_b7g_regression_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 113429,
+   "path": "configs/group3_b7h_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "f1f8cb8d20df1b8bf1f3bdea84d36a57a5cb79ee622b8ce787e6c21668ebfa38",
+   "snapshot_relpath": "files/configs/group3_b7h_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 154739,
+   "path": "configs/group3_b7i_holdout_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "36fa20fea89459d815f07c0bb530e6a13e49c7c728f89f638bc4db0fc5f54588",
+   "snapshot_relpath": "files/configs/group3_b7i_holdout_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 847164,
+   "path": "configs/group3_b7j_independent_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "6f19d3191e0c01f51c5fcbec3008f5024d7b3a39c47c3937989cf56b8df96c2a",
+   "snapshot_relpath": "files/configs/group3_b7j_independent_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14739,
+   "path": "configs/group3_b7k_repair_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3c696be738b8a4d118453759f0a91679e9e19359493cef7eb50a129c2980629d",
+   "snapshot_relpath": "files/configs/group3_b7k_repair_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1285188,
+   "path": "configs/group3_b7l_independent_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e43c06fc7fedc02ff0447e23838efb5b9dcef69a53702b3e8443ba7a3a0f55fd",
+   "snapshot_relpath": "files/configs/group3_b7l_independent_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 282383,
+   "path": "configs/group3_b7m_independent_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "073c8914182316c97a8718b046c4e8b9e456815ebcd6651e0d203ab2c9497058",
+   "snapshot_relpath": "files/configs/group3_b7m_independent_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 965166,
+   "path": "configs/group3_b7o_final_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3a262154636b19ec288ee6360dfcb08ecca9eab934b252de976b952d98f386ec",
+   "snapshot_relpath": "files/configs/group3_b7o_final_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 142153,
+   "path": "configs/group3_b7p_expansion_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "4b55fd1598158faf4d8df02d7eec39b372783aa809a3d1a5d4f9ce7530384371",
+   "snapshot_relpath": "files/configs/group3_b7p_expansion_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 743623,
+   "path": "configs/group3_b7q_independent_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "fbba42b3c6ad84916bca39502d5ae9b447feee2e16ed5822c828d7ec54856b6b",
+   "snapshot_relpath": "files/configs/group3_b7q_independent_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 68918,
+   "path": "configs/group3_b7r_development_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "1f42ca8c27ad4bbc8a81f67a1007d8609ce6906f800ab822a486ac0133d5af89",
+   "snapshot_relpath": "files/configs/group3_b7r_development_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1664193,
+   "path": "configs/group3_b7s_independent_challenge_manifest.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9e95ac82890428628b1b5ad7d4c363443d33322e3353c6e822e4d74160d91823",
+   "snapshot_relpath": "files/configs/group3_b7s_independent_challenge_manifest.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 96899,
+   "path": "configs/group3_b7t_remediation_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "941fdd0d9ddb65a1b39ebacb365780d50b91be5d3e6f5f5cd8b84301e797c15b",
+   "snapshot_relpath": "files/configs/group3_b7t_remediation_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8321,
+   "path": "project_plan/GROUP3_B7A_IDENTITY_AND_ABSTENTION_REPAIRS.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "8c8055f3c1d300da1b0a888260e5b18d282802cfbd131d2e8154440dc03e1360",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7A_IDENTITY_AND_ABSTENTION_REPAIRS.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10461,
+   "path": "project_plan/GROUP3_B7B_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "cb794d88cbf0c178f5bd44217d49eb045f04f2b84ce2a150dde60edd7991c1e1",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7B_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9291,
+   "path": "project_plan/GROUP3_B7C_IDENTITY_BOUNDARIES_AND_YEAR_SEMANTICS.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e9c118d9e84dacbbe61227bdc74ddcf0fdfd7b078093d075424f26508e86a6a3",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7C_IDENTITY_BOUNDARIES_AND_YEAR_SEMANTICS.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 13206,
+   "path": "project_plan/GROUP3_B7D_INDEPENDENT_FINAL_RELEASE_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9c89a8971b0beb0020301c8be3e8075c24fe498ab2134dc4a017785dd796d2e6",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7D_INDEPENDENT_FINAL_RELEASE_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10308,
+   "path": "project_plan/GROUP3_B7E_FAIL_CLOSED_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7e76f77d7cd32b09bc6590812029db4936e096d470668d175beed3e4798c4898",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7E_FAIL_CLOSED_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12617,
+   "path": "project_plan/GROUP3_B7F_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e9c927bfed88dfe6bfebb7f6f874bd8ed916a7f256ce32bbdadc599d0b78d260",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7F_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9547,
+   "path": "project_plan/GROUP3_B7G_COORDINATION_PERIOD_AND_EVIDENCE_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d81a0b5c29a320136aee448cd6038ab617d00c066402194f026fd81f965faf7e",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7G_COORDINATION_PERIOD_AND_EVIDENCE_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12382,
+   "path": "project_plan/GROUP3_B7H_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "488c55c819ac92282ef1930669de9e012a6179f52a0663bc81248e027407b6c5",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7H_INDEPENDENT_RELEASE_REVALIDATION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 29624,
+   "path": "project_plan/GROUP3_B7I_ASTRA_ARCHITECTURE_DIAGNOSIS.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "600ab21520127f686d2f58bd2ca58f8198cb6c1f7e92ee72a1290889d49f8543",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7I_ASTRA_ARCHITECTURE_DIAGNOSIS.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3470,
+   "path": "project_plan/GROUP3_B7I_CONFIRMED_SCOPE_IMPLEMENTATION_REPORT.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0cc5576a5c7b60ca17921292a4632cc182f2c0e7b4eada7770d54076dbe60c79",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7I_CONFIRMED_SCOPE_IMPLEMENTATION_REPORT.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9192,
+   "path": "project_plan/GROUP3_B7J_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "548ef2b693e39e6656941ad2932955c659cbbc50ac3ac2f4973dd9b34dcac088",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7J_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8511,
+   "path": "project_plan/GROUP3_B7K_STRICT_FORM_AND_PROPOSAL_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "6c3c2eec865e7b400cf10df71655c8c4be8b986acf18ffdc80e728e6690beb93",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7K_STRICT_FORM_AND_PROPOSAL_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10295,
+   "path": "project_plan/GROUP3_B7L_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "538e17149b42096fd85a1720b68c575f55b89908367cd80f8dd48de1f6e0521d",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7L_INDEPENDENT_CONFIRMED_SCOPE_RELEASE_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10215,
+   "path": "project_plan/GROUP3_B7M_INDEPENDENT_UI_SECURITY_AND_WORKFLOW_VERIFICATION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "be613afb444bab87f074dfbc62b5ab0ea8f1faa51fb833bbd1826ecc918856e6",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7M_INDEPENDENT_UI_SECURITY_AND_WORKFLOW_VERIFICATION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9251,
+   "path": "project_plan/GROUP3_B7N_OUTPUT_INTEGRITY_PROPOSAL_AND_UI_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "60733ecab9c84324daa80a546e62a52a3a69745c50f599feedf021069d7a5269",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7N_OUTPUT_INTEGRITY_PROPOSAL_AND_UI_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9004,
+   "path": "project_plan/GROUP3_B7O_INDEPENDENT_CONFIRMED_SCOPE_FINAL_RELEASE_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "56a3c19e898c67b54fc0395fb002135b2b868062796444076c94e0beb2b5043b",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7O_INDEPENDENT_CONFIRMED_SCOPE_FINAL_RELEASE_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 7878,
+   "path": "project_plan/GROUP3_B7P_PROPOSAL_QUALITY_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3a2274fea77c2e2d767230288b497c86ba9826a01e2c5b5c562e7fed8354e5d1",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7P_PROPOSAL_QUALITY_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10009,
+   "path": "project_plan/GROUP3_B7Q_INDEPENDENT_PROPOSAL_GENERALIZATION_AND_SAFETY_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "253367a625e98e5ea7d1a22bb47662a118b4b3e8f7924e3b0a030fa9e041c3ad",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7Q_INDEPENDENT_PROPOSAL_GENERALIZATION_AND_SAFETY_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14394,
+   "path": "project_plan/GROUP3_B7R_DETERMINISTIC_PROPOSAL_AND_GUARD_REPAIR.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9ad4ecead574f866c87b5fa8cbb29e17a1988a5e4a1fce00a9990f2cc38bad8e",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7R_DETERMINISTIC_PROPOSAL_AND_GUARD_REPAIR.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 18782,
+   "path": "project_plan/GROUP3_B7S_INDEPENDENT_POST_REPAIR_SAFETY_AND_PROPOSAL_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a30d2bcd0373fdae71359827d1201ac2927f62a2f0112ea76548c46d9e157d38",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7S_INDEPENDENT_POST_REPAIR_SAFETY_AND_PROPOSAL_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10517,
+   "path": "project_plan/GROUP3_B7U1_MILESTONE_PROMPT_GAP_ASSESSMENT.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "645099a576933ca6131d64d7d2b07137f054a9329d9c874380fca3158bcc4caf",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U1_MILESTONE_PROMPT_GAP_ASSESSMENT.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14983,
+   "path": "project_plan/GROUP3_B7U1_PILOT_PREPARATION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "30e31dca8aa6270a7d405a2c7b2406c31a4dbbabfba3a1355f6264eb99037faa",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U1_PILOT_PREPARATION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 11178,
+   "path": "project_plan/GROUP3_B7U1_PREFLIGHT_AND_CURRENT_STATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ac3253f27ba7a6c0479e218de3197678b38fb1350afed5b498fafe1d7fd1427a",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U1_PREFLIGHT_AND_CURRENT_STATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10923,
+   "path": "project_plan/GROUP3_B7U1_PRODUCT_CONTRACT.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a5ece980803e8e2a2b64dabfcc3a0b61a4622efcaafa0093c4e8165d35f67a78",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U1_PRODUCT_CONTRACT.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 29730,
+   "path": "project_plan/GROUP3_B7U_EVALUATION_PROTOCOL.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "82d53467cb2048dd3fd5356c5a59a76554accd2d3bc18e62da8d38deedfb68b8",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U_EVALUATION_PROTOCOL.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 23330,
+   "path": "project_plan/GROUP3_B7U_EXTERNAL_RESEARCH.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2f3a90b4dab6c4503a3f6249dc386053886ee9dd1715eef5bd2a93bebd7ed176",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U_EXTERNAL_RESEARCH.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 49757,
+   "path": "project_plan/GROUP3_B7U_ROOT_CAUSE_AND_ARCHITECTURE_DECISION.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "cb6f8dc549d7e4ce4145427972de34e3ff62e9f2506cf29dfc4d2277f7ba1370",
+   "snapshot_relpath": "files/project_plan/GROUP3_B7U_ROOT_CAUSE_AND_ARCHITECTURE_DECISION.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9297,
+   "path": "project_plan/GROUP3_FINAL_VALIDATION_AND_RELEASE_GATE.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a065a6ae252a3c3a54bb15baaeab0bf3a7c922decda2e2bd445b578361478fa3",
+   "snapshot_relpath": "files/project_plan/GROUP3_FINAL_VALIDATION_AND_RELEASE_GATE.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 19807,
+   "path": "prompts/task_4.B7_group3_final_validation_and_release_gate.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "33a35213b4479db5830a8eb1884224220b00be4df5ee2d762cd4f6c6ff0c9f65",
+   "snapshot_relpath": "files/prompts/task_4.B7_group3_final_validation_and_release_gate.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 20131,
+   "path": "prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a7f6d366e3f866c0fd3b12744cad939f018361720e4f9eade61ceee9c9583c6b",
+   "snapshot_relpath": "files/prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 18822,
+   "path": "prompts/task_4.B7b_independent_group3_release_revalidation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ac2a9a3c872b89ebaf1c51a92f05bdd161c2b13401a9374d5934f3fbc5a94b00",
+   "snapshot_relpath": "files/prompts/task_4.B7b_independent_group3_release_revalidation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 18860,
+   "path": "prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d8cd7941b9a09bda7605225eeb7b1d22d18d1d592c58814c38678b112cc57a58",
+   "snapshot_relpath": "files/prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 17080,
+   "path": "prompts/task_4.B7d_independent_group3_final_release_gate.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "158fca8b89d306e4196e50978633dd71a11ef7a72a9e06d85c6c52ad427d1a42",
+   "snapshot_relpath": "files/prompts/task_4.B7d_independent_group3_final_release_gate.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 18005,
+   "path": "prompts/task_4.B7e_fail_closed_identity_temporal_and_evidence_integrity.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "4dbd11b88d96c67a46a5b091cfacf4acd24c08655483c3ec1c44d6d2f99d7f4c",
+   "snapshot_relpath": "files/prompts/task_4.B7e_fail_closed_identity_temporal_and_evidence_integrity.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 17081,
+   "path": "prompts/task_4.B7f_independent_group3_release_revalidation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "8b954f699b3c648648266ff9811530e2fdd68fc1d0fe89f4c6483c2be0c9d4bb",
+   "snapshot_relpath": "files/prompts/task_4.B7f_independent_group3_release_revalidation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 15241,
+   "path": "prompts/task_4.B7g_coordination_unicode_period_and_scope_repair.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9d7d12db1155986a09a9c373a18734699b3fb70851839fea234681cfbb5e7204",
+   "snapshot_relpath": "files/prompts/task_4.B7g_coordination_unicode_period_and_scope_repair.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 15032,
+   "path": "prompts/task_4.B7h_independent_group3_release_revalidation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ea87c85dd03adad93c63bd65769706ba33bb7da066c4db099c7ff44595cc164a",
+   "snapshot_relpath": "files/prompts/task_4.B7h_independent_group3_release_revalidation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 20023,
+   "path": "prompts/task_4.B7i_astra_architecture_only_claude_handoff.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "674473932a8880793d020496e5b81f13c55645bec8e9b518c74bcf57f2c152ad",
+   "snapshot_relpath": "files/prompts/task_4.B7i_astra_architecture_only_claude_handoff.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 36196,
+   "path": "prompts/task_4.B7i_claude_group3_root_cause_implementation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "183681f2f9d17e035e8e596335f937223bfce5dbe8635055c34d862ba4f214aa",
+   "snapshot_relpath": "files/prompts/task_4.B7i_claude_group3_root_cause_implementation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 29077,
+   "path": "prompts/task_4.B7j_independent_confirmed_scope_release_validation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "b822288b712c6fdfd3956703c5ff77f46d54e15a67dcef98a1715fa339ea2145",
+   "snapshot_relpath": "files/prompts/task_4.B7j_independent_confirmed_scope_release_validation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 22620,
+   "path": "prompts/task_4.B7k_strict_form_validation_and_proposal_quality.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2046def1b709c0a6fc8f42ecef297fe1c3477c41aed6f6fb49a6c28e858a017c",
+   "snapshot_relpath": "files/prompts/task_4.B7k_strict_form_validation_and_proposal_quality.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 33401,
+   "path": "prompts/task_4.B7l_independent_confirmed_scope_release_gate.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d4c299e940ba321fa850ce1bd07023ca3424251575094640b9ccec4bc79fe384",
+   "snapshot_relpath": "files/prompts/task_4.B7l_independent_confirmed_scope_release_gate.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 28923,
+   "path": "prompts/task_4.B7m_independent_ui_security_and_workflow_verification.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "6c842b5ba672ac19dae3821633e8898115eb1fa7013e4c6c02c058f2d1079f3d",
+   "snapshot_relpath": "files/prompts/task_4.B7m_independent_ui_security_and_workflow_verification.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 24523,
+   "path": "prompts/task_4.B7n_output_integrity_proposal_and_ui_repair.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "fd623d609a50116c35de356b36a51b20ff463dbb674d9afb0a42057c71bbb193",
+   "snapshot_relpath": "files/prompts/task_4.B7n_output_integrity_proposal_and_ui_repair.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 30283,
+   "path": "prompts/task_4.B7o_independent_confirmed_scope_final_release_gate.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d1c52ce959cc69560ebbe2d267186b2e07726ff889a6dd35f918bfa0ca2e6e3d",
+   "snapshot_relpath": "files/prompts/task_4.B7o_independent_confirmed_scope_final_release_gate.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 37083,
+   "path": "prompts/task_4.B7q_independent_proposal_generalization_and_safety_gate.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "82b98fe590eec036607c35a8f8833f26774972093ee5a8efd3c76127e45e9906",
+   "snapshot_relpath": "files/prompts/task_4.B7q_independent_proposal_generalization_and_safety_gate.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 31993,
+   "path": "prompts/task_4.B7r_deterministic_proposal_defects_and_input_guard_repair.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2d9357b701d9f69abd1616b095b4e3f41d3149c5aa7b9fd01f02465580778c7c",
+   "snapshot_relpath": "files/prompts/task_4.B7r_deterministic_proposal_defects_and_input_guard_repair.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 32759,
+   "path": "prompts/task_4.B7s_independent_post_repair_safety_and_proposal_validation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e055ef905c4a7b8fefb10e752001c0ec60270de74508dc0e3815fdcc9820996d",
+   "snapshot_relpath": "files/prompts/task_4.B7s_independent_post_repair_safety_and_proposal_validation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 20621,
+   "path": "prompts/task_4.B7t_proposal_quality_and_execution_boundary_remediation.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "1eebabb414f6c97bf048204bd564d7d4893338848ba8dfcbd940df9a5130c5f2",
+   "snapshot_relpath": "files/prompts/task_4.B7t_proposal_quality_and_execution_boundary_remediation.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 16776,
+   "path": "prompts/task_4.B7u1_product_contract_and_implementation_plan.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "f23d8d6a8434ebd54923c45ab90295f6281dc8f4d6ce5e0e9e8bdaab60d026f8",
+   "snapshot_relpath": "files/prompts/task_4.B7u1_product_contract_and_implementation_plan.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2909,
+   "path": "prompts/task_4.B7u1_product_contract_and_independent_pilot.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "88d6b97b12d59cf540ae90132783f2325f650d2791e19dc100bef43463cdc6e3",
+   "snapshot_relpath": "files/prompts/task_4.B7u1_product_contract_and_independent_pilot.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12937,
+   "path": "prompts/task_4.B7u1a_owner_decisions_and_candidate_checkpoint.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3b0fdd98dee3569c743aa06fc9e3f242bcd636cf0edf9191527535c7716f59b9",
+   "snapshot_relpath": "files/prompts/task_4.B7u1a_owner_decisions_and_candidate_checkpoint.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3000,
+   "path": "prompts/task_4.B7u2_catalogue_provenance_and_coverage.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9a56caadc5ab1c3b6f1d2d9fb1494d34438b8ac79ec196a99aa249bbc92997e1",
+   "snapshot_relpath": "files/prompts/task_4.B7u2_catalogue_provenance_and_coverage.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3314,
+   "path": "prompts/task_4.B7u3_execution_request_boundary.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "af915ccc063e6c84809e3c295f4c1c398d8b028ac45cc5ea2f28d4b03eb86f1e",
+   "snapshot_relpath": "files/prompts/task_4.B7u3_execution_request_boundary.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3369,
+   "path": "prompts/task_4.B7u4_explicit_task_workbench_and_answer_contract.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "330b9a53109964b74f95d05ec5ecb4524c86136a4d33fc0e8c56e63dac23735f",
+   "snapshot_relpath": "files/prompts/task_4.B7u4_explicit_task_workbench_and_answer_contract.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3258,
+   "path": "prompts/task_4.B7u5_blind_evaluation_and_browser_audit.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "84bfe85200ec40525b17a80c1d8551159a33c1d43f5c0aaf5d7f3d9b3f02d17e",
+   "snapshot_relpath": "files/prompts/task_4.B7u5_blind_evaluation_and_browser_audit.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3278,
+   "path": "prompts/task_4.B7u6_bounded_parser_comparison.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "5122be943cbebd71c353fffa813fb59e9ee521048be878195c1faf139e729fc2",
+   "snapshot_relpath": "files/prompts/task_4.B7u6_bounded_parser_comparison.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 15873,
+   "path": "prompts/task_4.B7u_root_cause_research_and_architecture_redesign.md",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ab351d13c54664b8595494cc6911ef246411e1093be9ba35dcbb23d75b5ea94f",
+   "snapshot_relpath": "files/prompts/task_4.B7u_root_cause_research_and_architecture_redesign.md",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6293,
+   "path": "results/group3_b7a_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "97cbd88b439df05180df1a90d42b52ca03dda4292814b55c964350ef1ae4cde2",
+   "snapshot_relpath": "files/results/group3_b7a_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14655,
+   "path": "results/group3_b7b_independent_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2ec2795c80f04f4e2622650eb8c71fdb4d70fa3a9edafb98e551e7a0197adf3f",
+   "snapshot_relpath": "files/results/group3_b7b_independent_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 15012,
+   "path": "results/group3_b7c_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7785c7e17b8d31ab7f87c19a6e12f482b1446f5baeb6e6909de17910cb03909b",
+   "snapshot_relpath": "files/results/group3_b7c_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 32758,
+   "path": "results/group3_b7d_independent_release_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "b97be50d1908a091c4ba84ead9caca4fd81b5cd4e28272e4a4a2a06b6e4fd26f",
+   "snapshot_relpath": "files/results/group3_b7d_independent_release_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 26271,
+   "path": "results/group3_b7e_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "afb85c678be0f8472248220026e110d2a0944a6cc365c100472e7c4470fd907c",
+   "snapshot_relpath": "files/results/group3_b7e_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 37326,
+   "path": "results/group3_b7f_independent_release_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7e3aa3476af657d44fbdc9e77f23d3460da4b49a2dfa42e99abb2298e33141cf",
+   "snapshot_relpath": "files/results/group3_b7f_independent_release_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 27583,
+   "path": "results/group3_b7g_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d34d9745ee74540363ed50d1aacb084c7d71ba3a6e4d0fbccbc3d2fa01bbf41d",
+   "snapshot_relpath": "files/results/group3_b7g_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 50094,
+   "path": "results/group3_b7h_independent_release_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d93de35dfc739f2992488d01b57d00b466a6beabdc482a0b107c373fddd596f4",
+   "snapshot_relpath": "files/results/group3_b7h_independent_release_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 37340,
+   "path": "results/group3_b7i_baseline_snapshot.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a9ed1c02857b9cf5db56c871eaf501f3d3f2aad99c019576435a62ca276a0cb5",
+   "snapshot_relpath": "files/results/group3_b7i_baseline_snapshot.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12087,
+   "path": "results/group3_b7i_confirmed_scope_baseline.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "6bc79d69f700c56dc20d41c14bd2c9ea01cb4027c71ce2937de74bcebc9392c7",
+   "snapshot_relpath": "files/results/group3_b7i_confirmed_scope_baseline.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9557,
+   "path": "results/group3_b7i_confirmed_scope_replay.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "cb5f02945fd885a28947897a38e5173acc3838d3a17c48c59207b1274bec68ff",
+   "snapshot_relpath": "files/results/group3_b7i_confirmed_scope_replay.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 7070,
+   "path": "results/group3_b7i_confirmed_scope_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9938013e09a03099f5506d140327f66ee38787ac56ae23fb66f1ca0d22f149d9",
+   "snapshot_relpath": "files/results/group3_b7i_confirmed_scope_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1229014,
+   "path": "results/group3_b7j_independent_confirmed_scope_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3035a785007f4f55bc7d9204b788f7de46edac6dfb5cdc90397e8af5495a5542",
+   "snapshot_relpath": "files/results/group3_b7j_independent_confirmed_scope_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5240,
+   "path": "results/group3_b7j_independent_corrections_and_supplement.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0c8196b48119336bbfb38934d8622bd20db7c72123155cfc4a561bce434f8cc4",
+   "snapshot_relpath": "files/results/group3_b7j_independent_corrections_and_supplement.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6111,
+   "path": "results/group3_b7j_independent_real_index_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "38784cd2954789802865e56a30cc143ed81067092c4c5676f2f37ccc49f6b9b9",
+   "snapshot_relpath": "files/results/group3_b7j_independent_real_index_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6110,
+   "path": "results/group3_b7k_real_index_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "8155acc851b0a26094b6a36e93f28a0f4f0b9f5389ab0e01e69b458cb059dbdb",
+   "snapshot_relpath": "files/results/group3_b7k_real_index_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6127,
+   "path": "results/group3_b7k_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "877680f48d6ba0d1e590350b6b1ead37d7ec7b82445ca3c976a6aea6518b8d50",
+   "snapshot_relpath": "files/results/group3_b7k_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1757039,
+   "path": "results/group3_b7l_independent_confirmed_scope_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "91cdcbfd5718ba76a0acc07e7ba584bb9a8d152b7162e18dae3187ad0f10e1ed",
+   "snapshot_relpath": "files/results/group3_b7l_independent_confirmed_scope_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 292,
+   "path": "results/group3_b7l_independent_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "045a6de7631d4cf405b9bdaee34b7acc5bc80f3f4c989c2c5ccdaeaa3c27dfbb",
+   "snapshot_relpath": "files/results/group3_b7l_independent_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1679,
+   "path": "results/group3_b7l_independent_corrections_ledger_addendum_1.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "f479748769a54566a7c6ec1dd739af7b4fd293acd541c2694eff0853ea56be37",
+   "snapshot_relpath": "files/results/group3_b7l_independent_corrections_ledger_addendum_1.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5656,
+   "path": "results/group3_b7l_independent_real_index_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2a17231f946108cc91b18e0e1b3af72e08162c4658f78b01e83a61ac484c0d59",
+   "snapshot_relpath": "files/results/group3_b7l_independent_real_index_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 197,
+   "path": "results/group3_b7m_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "5c143dfe8f356bb68bc3f9bbfee26249ac1bd225ef3e9e57ea5cd19627d73282",
+   "snapshot_relpath": "files/results/group3_b7m_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 452652,
+   "path": "results/group3_b7m_independent_ui_security_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7555a3436c7d2756fc88100f2ede83decc98abfbf44048f6e6e17c1042513202",
+   "snapshot_relpath": "files/results/group3_b7m_independent_ui_security_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5655,
+   "path": "results/group3_b7m_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "57382692d5cebfc18a028a526c180716646dda09bf90354532da8c55e58c04ae",
+   "snapshot_relpath": "files/results/group3_b7m_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 23885,
+   "path": "results/group3_b7m_ui_runtime_evidence.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d26a7b7ba3e792284e9a0ffc55f3e6d1dca8887190153132cefe5a68675041e5",
+   "snapshot_relpath": "files/results/group3_b7m_ui_runtime_evidence.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5658,
+   "path": "results/group3_b7n_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "46986c9481c9ff040c5e94f0e2ec6c0057aa596ab46bec3b88c25fbdff0880db",
+   "snapshot_relpath": "files/results/group3_b7n_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 13388,
+   "path": "results/group3_b7n_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "f36671410f79656f691f00235253d2205b5601d487631e774cac9663068915cf",
+   "snapshot_relpath": "files/results/group3_b7n_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 31958,
+   "path": "results/group3_b7o_browser_runtime_evidence.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e36dad12053655253328e28d15721829844a2db4448bd717c69d8d9cb0c2d7c6",
+   "snapshot_relpath": "files/results/group3_b7o_browser_runtime_evidence.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 218,
+   "path": "results/group3_b7o_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "12a943b9cf57d690855d531648255ec599454bc4b0674b8bbc57a300069a6e79",
+   "snapshot_relpath": "files/results/group3_b7o_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 1441487,
+   "path": "results/group3_b7o_final_independent_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "47913c03521ca4095940c86124535cfbf6eececbd3d5afb51aeca142562123a5",
+   "snapshot_relpath": "files/results/group3_b7o_final_independent_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5656,
+   "path": "results/group3_b7o_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "76db72a81a10e5251fe77d6cc5c6bb4325ae5438f1523de2999a1248f1300c51",
+   "snapshot_relpath": "files/results/group3_b7o_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 185,
+   "path": "results/group3_b7p_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "729a11f806087c741f61b206b5eb6a31cd52cf4909ddc6322379c12a11e682b8",
+   "snapshot_relpath": "files/results/group3_b7p_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5656,
+   "path": "results/group3_b7p_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "b0392ddae70ead5c8ac9008450350a8490eb30d3d344be2baefc3bd099b4f17c",
+   "snapshot_relpath": "files/results/group3_b7p_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 137475,
+   "path": "results/group3_b7p_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "dd469ea00b7d4954be1387b85c135da4ae9aaca01864460ad16c054a8ce6fba3",
+   "snapshot_relpath": "files/results/group3_b7p_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 715180,
+   "path": "results/group3_b7q_independent_proposal_generalization.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "033d7a867939c9cece8ecd10b68524a4c7f6212cd4f7165915a029c55e5c578e",
+   "snapshot_relpath": "files/results/group3_b7q_independent_proposal_generalization.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 4396,
+   "path": "results/group3_b7q_oracle_mutant_and_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ad1f24f428786b2d892a3006303b27f3fd31759d30540e992e04c88c50edb052",
+   "snapshot_relpath": "files/results/group3_b7q_oracle_mutant_and_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5656,
+   "path": "results/group3_b7q_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "3845388522f7df2a339e7e49c184c1643a0d0d76c9d3e68efc23edb1e070a9d5",
+   "snapshot_relpath": "files/results/group3_b7q_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 30725,
+   "path": "results/group3_b7q_ui_runtime_evidence.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2fd3b17a012edcd50b3aa90ae7a3a44bd63f1429e8d142af18066928687c37f1",
+   "snapshot_relpath": "files/results/group3_b7q_ui_runtime_evidence.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 27724,
+   "path": "results/group3_b7r_browser_runtime_evidence.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0469afb1b8ce082599186258c94fd8278bfc0c35ef3997643d4debb2446b88f1",
+   "snapshot_relpath": "files/results/group3_b7r_browser_runtime_evidence.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3696,
+   "path": "results/group3_b7r_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "df00384bd3b17f6bb042f45db98fd2266df4c4f1502bad770853c5aed0e6eca4",
+   "snapshot_relpath": "files/results/group3_b7r_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 914378,
+   "path": "results/group3_b7r_deterministic_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a1b578e8820f4d5bb915f3622cffa107bc05c6d905d34b219cc196efffe98633",
+   "snapshot_relpath": "files/results/group3_b7r_deterministic_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 915630,
+   "path": "results/group3_b7r_deterministic_repair_validation_addendum_1.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2d3f9ed7aef20d4a895656a1820b2f7659c5db74a037d7b39eac6be05d66d11d",
+   "snapshot_relpath": "files/results/group3_b7r_deterministic_repair_validation_addendum_1.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5375,
+   "path": "results/group3_b7r_output_quality_diagnostics.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "5eb80a8891a1b3b0b1ae30f2cf251dff5eaaa5e4025e0d6809faf44664f10f05",
+   "snapshot_relpath": "files/results/group3_b7r_output_quality_diagnostics.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5375,
+   "path": "results/group3_b7r_output_quality_diagnostics_addendum_1.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0c7003ab30a4210718e6d037d975910f35210377952c26ff58ba78a90f0e6680",
+   "snapshot_relpath": "files/results/group3_b7r_output_quality_diagnostics_addendum_1.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 857319,
+   "path": "results/group3_b7r_pre_patch_baseline.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "eeaffcc9c75f3d35d8885c1682521f79af9bd61e7330759122a863fdf9c486ba",
+   "snapshot_relpath": "files/results/group3_b7r_pre_patch_baseline.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5656,
+   "path": "results/group3_b7r_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "40b90e3d10024e6be9534c6d0cf3dda7c1727e4491d299f6131ee39a0bc0e9d8",
+   "snapshot_relpath": "files/results/group3_b7r_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 53501,
+   "path": "results/group3_b7s_browser_runtime_evidence.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "b7f6a05a23fa88680eba1cbda4123039287e3d599637acd19eda7a1090fe0c6c",
+   "snapshot_relpath": "files/results/group3_b7s_browser_runtime_evidence.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2594024,
+   "path": "results/group3_b7s_independent_post_repair_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "793dee52bdec0f7be04d1cab937d5db7e717ebf0da56baa59caa2415c4f83cfb",
+   "snapshot_relpath": "files/results/group3_b7s_independent_post_repair_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6928,
+   "path": "results/group3_b7s_oracle_mutant_and_corrections_ledger.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "288d1cce7d7af45d2f984603f15caccd598fb0ed8bf786554bd582bbfe5b157b",
+   "snapshot_relpath": "files/results/group3_b7s_oracle_mutant_and_corrections_ledger.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 7772,
+   "path": "results/group3_b7s_read_only_smoke.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "def0ecf0b9b3f87d299add44d20cba4009e54d58b45e26630d7355c34cfda337",
+   "snapshot_relpath": "files/results/group3_b7s_read_only_smoke.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 203391,
+   "path": "results/group3_b7t_baseline_pre_patch.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "93dfd6c67e1f717441ba3dcd720d483ded2fb0c1093c3cd30d66137b0197f2d5",
+   "snapshot_relpath": "files/results/group3_b7t_baseline_pre_patch.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2311,
+   "path": "results/group3_b7u1_reproduction_probes.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "cadd079396a87bdf4139baf3e9b56331756231bb3bc0b8f9f6832401f9907d8a",
+   "snapshot_relpath": "files/results/group3_b7u1_reproduction_probes.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 38695,
+   "path": "results/group3_final_validation.json",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "42003ec5e3e4b0ae088dca6607beb9bcd4e0e0f6d8c64b9fc748ffe97f25330b",
+   "snapshot_relpath": "files/results/group3_final_validation.json",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10292,
+   "path": "scripts/replay_group3_b7i_confirmed_scope.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "064128a3a19ebb40292a701e5bea44964cfaede3166c485514b4c298f9fd3a73",
+   "snapshot_relpath": "files/scripts/replay_group3_b7i_confirmed_scope.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 9454,
+   "path": "scripts/smoke_group3_b7i_confirmed_scope.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "f365e51922e8acebbba5b2f6975a0b2694e1f67143c68498d429b55c91a78ee8",
+   "snapshot_relpath": "files/scripts/smoke_group3_b7i_confirmed_scope.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8946,
+   "path": "scripts/supplement_group3_b7j_post_freeze.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c1e37e22205d7ff6043e9932fec469d0956e010c204a2b396471498115ebbdf9",
+   "snapshot_relpath": "files/scripts/supplement_group3_b7j_post_freeze.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 11733,
+   "path": "scripts/validate_group3_b7a_repairs.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "039439bb59a3195d7c3287082f402c9a41582a090e927634998a40612fd08903",
+   "snapshot_relpath": "files/scripts/validate_group3_b7a_repairs.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 34795,
+   "path": "scripts/validate_group3_b7b_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "508ecc992b85115cb98baec837218abea698c0d5f78d8515c7cd4cff4a2a92ea",
+   "snapshot_relpath": "files/scripts/validate_group3_b7b_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 14758,
+   "path": "scripts/validate_group3_b7c_repairs.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0adcf2aab59e29115adeeb0fa670cd4b7064f3d872d3d384df8617fc70e8aad3",
+   "snapshot_relpath": "files/scripts/validate_group3_b7c_repairs.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 58212,
+   "path": "scripts/validate_group3_b7d_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ac20a78755f2e76ee4b732f15858f7c7d417a4589e9a3e8163c4964a6d45fcf7",
+   "snapshot_relpath": "files/scripts/validate_group3_b7d_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 30507,
+   "path": "scripts/validate_group3_b7e_repairs.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "381e7360bb57050c3c905bdb93e6528da123e72a49cc6aa44eb9d73ea6b1bbe2",
+   "snapshot_relpath": "files/scripts/validate_group3_b7e_repairs.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 49322,
+   "path": "scripts/validate_group3_b7f_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "1edcaf29ce1ee213b532379ab2c947639ff2f12621fbde4276e673ec02cac24c",
+   "snapshot_relpath": "files/scripts/validate_group3_b7f_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 25216,
+   "path": "scripts/validate_group3_b7g_repairs.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d4edfa6ec4ce4cf25cebd728b285255a974275e7be4c827e925516dccc3ec21f",
+   "snapshot_relpath": "files/scripts/validate_group3_b7g_repairs.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 57388,
+   "path": "scripts/validate_group3_b7h_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "03193f3bcd9189150b9e6d7c3aaee1d13b989df4c99212a823b54f2c0c660b6a",
+   "snapshot_relpath": "files/scripts/validate_group3_b7h_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 21994,
+   "path": "scripts/validate_group3_b7i_holdout.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0d9fcfafc41a16de4dc7816918b42d80dcb7329083eaec7d0c582a583bfa0b1b",
+   "snapshot_relpath": "files/scripts/validate_group3_b7i_holdout.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3126,
+   "path": "scripts/validate_group3_b7i_live.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "eded0d78060480e770579db9760ddcae191a39da02b125c2bf784bc1e59327d7",
+   "snapshot_relpath": "files/scripts/validate_group3_b7i_live.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 81505,
+   "path": "scripts/validate_group3_b7j_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "08733cf0e11a86b7851a70864b86ddd7932e3ddc93b1d42535c9107be77edb77",
+   "snapshot_relpath": "files/scripts/validate_group3_b7j_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 18575,
+   "path": "scripts/validate_group3_b7k_repair.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c22b7f468935f0ad25dffeddba63c5a2e06a2da67267ded1458fb9d4f6c0d1ec",
+   "snapshot_relpath": "files/scripts/validate_group3_b7k_repair.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 88165,
+   "path": "scripts/validate_group3_b7l_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a2bd0b220945bcafac9a9e74136bfc735fa9ea897ca5032d65850912cc716067",
+   "snapshot_relpath": "files/scripts/validate_group3_b7l_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 53485,
+   "path": "scripts/validate_group3_b7m_independent_ui_security.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7c41d50031bd8c407de08d463fbb20aed4bac287339f31a47a86509740e6fb8d",
+   "snapshot_relpath": "files/scripts/validate_group3_b7m_independent_ui_security.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5103,
+   "path": "scripts/validate_group3_b7n_repairs.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "578a9f28272e0fec10a788bcef521f5486d98b08cd13bc726549674b5f478572",
+   "snapshot_relpath": "files/scripts/validate_group3_b7n_repairs.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": true,
+   "bytes": 76443,
+   "path": "scripts/validate_group3_b7o_final_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "46db85efe9e88fc059ff5ef3f7ebcc4a6426f5d5574b598d5094a9d97b5ed116",
+   "snapshot_relpath": "files/scripts/validate_group3_b7o_final_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 20957,
+   "path": "scripts/validate_group3_b7p_repair.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "d94ec698e4e83e29df51bf93a2e195c9f57c5fcdf3287f07fb7466b4ea940aa8",
+   "snapshot_relpath": "files/scripts/validate_group3_b7p_repair.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 76065,
+   "path": "scripts/validate_group3_b7q_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ddc1127e6bfea619d735620bc78e0e4c91e7e3309b2da39e4ee7953894dc4de0",
+   "snapshot_relpath": "files/scripts/validate_group3_b7q_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 34035,
+   "path": "scripts/validate_group3_b7r_repair.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "62370807c129116d42cac2033608c71c3b1ed17f56c9d2f41bc0b3dfab084db3",
+   "snapshot_relpath": "files/scripts/validate_group3_b7r_repair.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": true,
+   "bytes": 144379,
+   "path": "scripts/validate_group3_b7s_independent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "41619058c99ce7c4bfb915d054815656205db619c4257229cab91d8c65801e69",
+   "snapshot_relpath": "files/scripts/validate_group3_b7s_independent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 19035,
+   "path": "scripts/validate_group3_b7t_remediation.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ed561a08d45f339a2b645dfc05222e6bf4580619ec369cc88ba24007cf092b81",
+   "snapshot_relpath": "files/scripts/validate_group3_b7t_remediation.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 39731,
+   "path": "scripts/validate_group3_final.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7eb460eb215a8656ac6521002bdd856bb740c9635f89e9ccee7e4dbacd87c250",
+   "snapshot_relpath": "files/scripts/validate_group3_final.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 13140,
+   "path": "src/api/identity_boundary.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "4967af8a6b8aa31ebd4a8e068f02a07d375fa4312a83d8ef40ef2eb38f1d02df",
+   "snapshot_relpath": "files/src/api/identity_boundary.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 7972,
+   "path": "src/api/period_intent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "33c4fe9b45f87a50da6b06c47e0db71d5209b861a20d28a35f9bc32fbda1a0d0",
+   "snapshot_relpath": "files/src/api/period_intent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 45535,
+   "path": "src/api/query_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "032c98ee3052673a7ebeb42959f50dafe096d7cf5a8749b8e039fb18f905caef",
+   "snapshot_relpath": "files/src/api/query_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 26464,
+   "path": "src/eval/natural_schema.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "400397304238f29c8838dbb5eb94e69f5aa13721dcb6cdac296f721acdf1f509",
+   "snapshot_relpath": "files/src/eval/natural_schema.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5075,
+   "path": "tests/test_b7a_empty_evidence.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c05bfd9a86b38c1050a74a57665b76701270f582bdce54b7ad2c9f22fc3c0959",
+   "snapshot_relpath": "files/tests/test_b7a_empty_evidence.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8849,
+   "path": "tests/test_b7a_identity_integrity.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e7fd067d27dbb03634fdd2ce3d4fc12ef0de7fd3141e15ab6de0dec70f80d041",
+   "snapshot_relpath": "files/tests/test_b7a_identity_integrity.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8880,
+   "path": "tests/test_b7c_identity_boundaries.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "0bf728065ce0755335dfabd13899d017521308c10563ae99cdd5c8fc0fc42862",
+   "snapshot_relpath": "files/tests/test_b7c_identity_boundaries.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5082,
+   "path": "tests/test_b7c_post_guard_abstention.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "1ce6ead5b99f7b3a43dd11776eb0521f893afbcf89dbdc45657439f508ab4061",
+   "snapshot_relpath": "files/tests/test_b7c_post_guard_abstention.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2740,
+   "path": "tests/test_b7c_year_semantics.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "6bd5001e2b01cfbce3f2ed681e7af96720ae623702eeb4e307cba0ba27d981e5",
+   "snapshot_relpath": "files/tests/test_b7c_year_semantics.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5427,
+   "path": "tests/test_b7e_evidence_scope_integrity.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "085f839d6c01a6a718fed5b3d036b840f813927d803cafc23071e64ac77d5acd",
+   "snapshot_relpath": "files/tests/test_b7e_evidence_scope_integrity.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3538,
+   "path": "tests/test_b7e_guard_abstention.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "da0591843ccb71e07b3da10dfa33f736dd6679f26c3af4de8eff9dd5fb75b9cc",
+   "snapshot_relpath": "files/tests/test_b7e_guard_abstention.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 8454,
+   "path": "tests/test_b7e_identity_grammar.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "87f1679d4b3ec4e69c722041ba3ebe77629cedc0b923757d493b45f3096bc972",
+   "snapshot_relpath": "files/tests/test_b7e_identity_grammar.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 4355,
+   "path": "tests/test_b7e_temporal_intent.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "10629070d4f3004dc22343347a9fddc6a43653d5e173e606e7d046cafa142b42",
+   "snapshot_relpath": "files/tests/test_b7e_temporal_intent.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 7764,
+   "path": "tests/test_b7g_coordination_identity.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "766164046259b139bc4d3b29d6fd8ca576a716dd38b11da52c5565224cb10c51",
+   "snapshot_relpath": "files/tests/test_b7g_coordination_identity.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2930,
+   "path": "tests/test_b7g_evidence_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "33e0338515a6a1675d4d9c428af0e2130342637e9533de5651f039919e73659a",
+   "snapshot_relpath": "files/tests/test_b7g_evidence_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 4512,
+   "path": "tests/test_b7g_period_forms.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "ef3646e5be1dc54c0fcc4039726f50b94e6caa1cf16087cd359c8e6aa9dcc8d5",
+   "snapshot_relpath": "files/tests/test_b7g_period_forms.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2934,
+   "path": "tests/test_b7i_evidence_metadata.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2486139042d100316787baa1605c13d2c89a93a7602c51a691d60b0b0c6c7c66",
+   "snapshot_relpath": "files/tests/test_b7i_evidence_metadata.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5354,
+   "path": "tests/test_b7i_identity_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "7b5e32b9fb2671a91f66ccbf4b3cd65f58d973c2cd846bde781e8892c37d79b0",
+   "snapshot_relpath": "files/tests/test_b7i_identity_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 3008,
+   "path": "tests/test_b7i_input_and_scope.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9d8bb0f46f966d49dc4188b4539bc2808cbff54829e1e38fab092e3007d79fbf",
+   "snapshot_relpath": "files/tests/test_b7i_input_and_scope.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 5060,
+   "path": "tests/test_b7i_period_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c8f08adf400aa6dacc06fbf09450e362b53a438f6ba506dc76a4597174df55e1",
+   "snapshot_relpath": "files/tests/test_b7i_period_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 10845,
+   "path": "tests/test_b7k_proposal_diagnostics.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "e2fd3c83168c372f496250f2491cd3e9d23feae650d656b76e5c7e5cee031ff8",
+   "snapshot_relpath": "files/tests/test_b7k_proposal_diagnostics.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 17364,
+   "path": "tests/test_b7k_strict_form_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "5d291ff09989f6b07d8a0575dbafeaa6e6e7064d4f83b84b57dbf9e02c77b051",
+   "snapshot_relpath": "files/tests/test_b7k_strict_form_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 11574,
+   "path": "tests/test_b7n_output_integrity.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c59c67c61c4dc867da732bb498ef470b093538074171eafe1a2fbf4ef1867883",
+   "snapshot_relpath": "files/tests/test_b7n_output_integrity.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 13902,
+   "path": "tests/test_b7n_proposal_semantics.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a4253d8c00776776b6018edef3eb2cbd7bd9cd4cde19fd783bd1c9785e1f801c",
+   "snapshot_relpath": "files/tests/test_b7n_proposal_semantics.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 6811,
+   "path": "tests/test_b7n_ui_workflow.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "2557f4f8586169d54525893dd5db03b9588508885a74517b1d683e9ce6338555",
+   "snapshot_relpath": "files/tests/test_b7n_ui_workflow.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 17931,
+   "path": "tests/test_b7p_proposal_quality.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "9f8f22cd765dc23189cccd2e21332297423ecdb79ac7c8bc7f876cc71e3856e5",
+   "snapshot_relpath": "files/tests/test_b7p_proposal_quality.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12486,
+   "path": "tests/test_b7r_deterministic_proposal_and_guard.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a0b92ec18ed19abd33508ec3bef7bd4be481cf7a2533d2b4f082eef211954270",
+   "snapshot_relpath": "files/tests/test_b7r_deterministic_proposal_and_guard.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 12262,
+   "path": "tests/test_b7t_proposal_policy.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "a7d87bcb40c552a510e0d14b298aba81797a0fae3cf454d0e979347ce4134d45",
+   "snapshot_relpath": "files/tests/test_b7t_proposal_policy.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 24076,
+   "path": "tests/test_b7u1_natural_schema.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "93a4e325d328d6adb5f7dcead9e2e684e439cac15197c9bd4c8e4040036bd9c1",
+   "snapshot_relpath": "files/tests/test_b7u1_natural_schema.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 30159,
+   "path": "tests/test_confirmed_query_api.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "bc53d6f7a189b2c2407c7acb2fd5c2cb2952ecaafe6de0f34b670fd72001dfc3",
+   "snapshot_relpath": "files/tests/test_confirmed_query_api.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 20051,
+   "path": "tests/test_confirmed_query_contract.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "24fe6fa42403409c5065f78f7b0dffa62fcdbc2b2f98962e2b10d7ed828cc2be",
+   "snapshot_relpath": "files/tests/test_confirmed_query_contract.py",
+   "state": "untracked"
+  },
+  {
+   "abs_path_in_content": false,
+   "bytes": 2031,
+   "path": "tests/test_confirmed_shared_components.py",
+   "rationale": "B7 candidate/validation/doc file or B7u1 deliverable",
+   "sha256": "c9ecf8b0a48ebad8393b2646fc0daf69cb057be10f2c67b4e450cb416654591b",
+   "snapshot_relpath": "files/tests/test_confirmed_shared_components.py",
+   "state": "untracked"
+  }
+ ],
+ "head": "62e23fb7796fdb0da30fcf645055686732532e38",
+ "portability": "Snapshot lives in the git-ignored artifacts/ directory. This manifest is NOT portable to a fresh clone unless that directory is separately preserved.",
+ "reference_hashes_not_copied": {
+  ".env.example": {
+   "bytes": 1784,
+   "sha256": "07d15752f6028bd41db75f53bfa891507640593bb246d9702135eece800e1162"
+  },
+  "Progress.md": {
+   "bytes": 673362,
+   "sha256": "399942c5f08fe259ab3365c6c4924bf144fbd857e29227ee04ccc3b916308c37"
+  },
+  "configs/group3_b7t_remediation_validation.json": {
+   "bytes": 96899,
+   "sha256": "941fdd0d9ddb65a1b39ebacb365780d50b91be5d3e6f5f5cd8b84301e797c15b"
+  },
+  "configs/phase_4_4_full_corpus_vector_index.json": {
+   "bytes": 1301,
+   "sha256": "88d03cbe45905c79c16a30ebce3d1fe359a8f8b20a334ad336c38f61a393fed0"
+  },
+  "results/group3_b7s_independent_post_repair_validation.json": {
+   "bytes": 2594024,
+   "sha256": "793dee52bdec0f7be04d1cab937d5db7e717ebf0da56baa59caa2415c4f83cfb"
+  },
+  "results/group3_b7s_oracle_mutant_and_corrections_ledger.json": {
+   "bytes": 6928,
+   "sha256": "288d1cce7d7af45d2f984603f15caccd598fb0ed8bf786554bd582bbfe5b157b"
+  },
+  "results/group3_b7t_baseline_pre_patch.json": {
+   "bytes": 203391,
+   "sha256": "93dfd6c67e1f717441ba3dcd720d483ded2fb0c1093c3cd30d66137b0197f2d5"
+  }
+ },
+ "schema_version": "group3-b7u1a-checkpoint-v1",
+ "secret_flagged": [],
+ "skipped": [],
+ "snapshot_dir_relative_to_repo": "artifacts/group3_b7u1a_checkpoint/20261028T061125Z"
+}

@@ -1,0 +1,123 @@
+{
+ "text/plain + untrusted origin": {
+  "http": 200,
+  "status": "answered",
+  "route": "dense",
+  "delta": {
+   "dense": 1,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "text/plain + Origin null": {
+  "http": 200,
+  "status": "answered",
+  "route": "dense",
+  "delta": {
+   "dense": 0,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "application/x-www-form-urlencoded + no origin": {
+  "http": 200,
+  "status": "answered",
+  "route": "dense",
+  "delta": {
+   "dense": 0,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "json replay (same digest)": {
+  "http": 200,
+  "status": "answered",
+  "route": "dense",
+  "delta": {
+   "dense": 0,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "digest from another app instance": {
+  "http": 200,
+  "status": "answered",
+  "delta": {
+   "dense": 1,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "execute with no prepare on this instance": {
+  "status": "answered",
+  "delta": {
+   "dense": 1,
+   "provider": 1,
+   "xbrl": 0
+  }
+ },
+ "2MB malformed body": {
+  "http": 200,
+  "status": "rejected",
+  "reason": "scope_task_invalid",
+  "delta": {
+   "dense": 0,
+   "provider": 0,
+   "xbrl": 0
+  }
+ },
+ "duplicate keys accepted by parser?": {
+  "http": 200,
+  "status": "rejected",
+  "reason": "scope_task_invalid"
+ },
+ "output '[[ ]]'": {
+  "status": "answered",
+  "reason": null,
+  "answer": "[[ ]]",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output U+1F600": {
+  "status": "answered",
+  "reason": null,
+  "answer": "\\U0001f600",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output bare 42": {
+  "status": "answered",
+  "reason": null,
+  "answer": "42",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output uncited prose": {
+  "status": "answered",
+  "reason": null,
+  "answer": "The company has many employees",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output punctuation only": {
+  "status": "answered",
+  "reason": null,
+  "answer": "...!?",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output empty": {
+  "status": "rejected",
+  "reason": "generation_failed",
+  "answer": "",
+  "citations": 0,
+  "provider_calls": 1
+ },
+ "output zero-width only": {
+  "status": "rejected",
+  "reason": "generation_failed",
+  "answer": "",
+  "citations": 0,
+  "provider_calls": 1
+ }
+}

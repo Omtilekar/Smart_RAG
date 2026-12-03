@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "audit_date_local": "2026-11-03",
+  "scope": "Read-only source, config, documentation, existing results, AST import scan, Archify inspection",
+  "git": {
+    "branch": "main",
+    "head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+    "dirty_at_start": true,
+    "tracked_prompt_deletions_at_start": 69,
+    "staged_at_start": 0
+  },
+  "evidence_levels": {
+    "static": "Current source/config inspection; runtime not implied",
+    "recorded": "Existing result or report; not rerun in this audit",
+    "tool": "Read-only installed-tool output",
+    "inference": "Conclusion drawn from cited static/recorded evidence"
+  },
+  "tools": {
+    "graphify": {
+      "installed": true,
+      "executed_extraction": false,
+      "reason": "No existing graphify-out/graph.json; extract performs AST plus semantic LLM extraction and writes output. Network/model execution and output outside reports were excluded by the audit request.",
+      "alternative": "Read-only Python ast scan of 122 src Python modules and 162 src.* import statements, followed by call-site tracing"
+    },
+    "archify": {
+      "installed_local_checkout": ".tmp/archify-tools/archify/bin/archify.mjs",
+      "commands_run": ["inspect architecture", "validate architecture"],
+      "candidate": ".archify/architecture-sec-rag-20261025-163440/candidate.json",
+      "candidate_sha256": "c8cc4498a960d0412ffde9cd88218c6ec108d16477e5a45822baa8b4e00df4ad",
+      "validation_ok": true,
+      "content_current": false,
+      "limitation": "Valid legacy-focused diagram omits current request boundary and opt-in prepare/execute/workbench mode"
+    },
+    "new_diagram_renderer": "D2 0.9.0; reports/implementation_audit/architecture_current.d2 -> architecture_current.svg"
+  },
+  "groups": [
+    {
+      "id": 1,
+      "name": "Data and offline build",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "COMPLETE",
+      "tested": "COMPLETE",
+      "verified": "COMPLETE",
+      "production_ready": "PARTIAL",
+      "evidence": ["scripts/normalize_full_corpus.py", "scripts/chunk_full_corpus.py", "src/artifacts/versioning.py", "results/phase_4_1_full_corpus_normalization.json", "results/phase_4_2_full_corpus_chunking.json"],
+      "limitation": "Continuous new-filing refresh and operational recovery unverified"
+    },
+    {
+      "id": 2,
+      "name": "Embedding and vector index",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "COMPLETE",
+      "tested": "COMPLETE",
+      "verified": "COMPLETE",
+      "production_ready": "PARTIAL",
+      "evidence": ["src/api/dependencies.py::_build_production_dense", "src/retrieval/production.py::validate_production_table", "src/config.py::DEFAULT_DENSE_RETRIEVER_MODE", "results/phase_4_4_full_corpus_vector_index_summary.json", "results/phase_4a_production_dense_smoke.json"],
+      "artifact": {"rows": 10487096, "dimensions": 1024, "index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501"},
+      "limitation": "Current dirty-tree startup not rerun; cloud artifact delivery absent"
+    },
+    {
+      "id": 3,
+      "name": "Router and query understanding",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "PARTIAL",
+      "tested": "PARTIAL",
+      "verified": "PARTIAL",
+      "production_ready": "BLOCKED",
+      "evidence": ["src/api/service.py::handle_query", "src/api/scope.py::ScopePolicy", "src/api/query_contract.py::ContractEngine", "src/router/rules.py::classify_intent", "results/group3_b7v_regression_disposition.json"],
+      "limitation": "Legacy prose default; workbench opt-in; 38 proposal-policy failures; ML classifier not live"
+    },
+    {
+      "id": 4,
+      "name": "Retrieval and ranking",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "PARTIAL",
+      "tested": "COMPLETE",
+      "verified": "PARTIAL",
+      "production_ready": "PARTIAL",
+      "evidence": ["src/retrieval/production.py::ProductionDenseRetriever.retrieve", "src/retrieval/filtered.py::build_predicate", "src/crag/confidence.py", "project_plan/PHASE3_EXIT_AUDIT.md", "results/phase_4a_production_dense_smoke.json"],
+      "limitation": "Dense prefilter live; hybrid/rerank deliberately not selected; CRAG not live; current real-use relevance unverified"
+    },
+    {
+      "id": 5,
+      "name": "Structured XBRL and SQL",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "PARTIAL",
+      "tested": "COMPLETE",
+      "verified": "PARTIAL",
+      "production_ready": "PARTIAL",
+      "evidence": ["src/sql/xbrl_lookup.py::XbrlFactIndex", "src/api/service.py::_structured_fact_outcome", "src/api/service.py::execute_authorized", "src/sql/derived.py", "results/phase_4_5_xbrl_serving_export_summary.json"],
+      "limitation": "Exact lookup live; derived calculations are offline; legacy and typed fallback differ"
+    },
+    {
+      "id": 6,
+      "name": "Safety, security and guardrails",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "COMPLETE",
+      "tested": "COMPLETE",
+      "verified": "PARTIAL",
+      "production_ready": "BLOCKED",
+      "evidence": ["src/api/request_boundary.py::RequestBoundaryMiddleware", "src/guards/input.py::check_input", "src/generation/minimal.py::_answer_with_diagnostics", "src/guards/output.py", "results/group3_b7u5_technical_validation.json"],
+      "limitation": "Local session capability is not authentication; factual citation support and network threat model unverified"
+    },
+    {
+      "id": 7,
+      "name": "Caching and performance",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "PARTIAL",
+      "tested": "PARTIAL",
+      "verified": "PARTIAL",
+      "production_ready": "BLOCKED",
+      "evidence": ["src/retrieval/cache.py::CachedRetriever", "src/generation/prompt_cache.py", "src/generation/semantic_cache.py", "src/config.py", "results/phase_4_4_full_corpus_vector_index_summary.json"],
+      "limitation": "Exact cache live; other caches opt-in; no full production load/SLO or broad semantic-cache false-hit study"
+    },
+    {
+      "id": 8,
+      "name": "Evaluation and reliability",
+      "status": "BLOCKED",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "COMPLETE",
+      "tested": "PARTIAL",
+      "verified": "PARTIAL",
+      "production_ready": "BLOCKED",
+      "evidence": ["src/eval/test_access.py", "project_plan/PHASE3_EXIT_AUDIT.md", "results/group3_b7v_regression_disposition.json", "results/group5_5_1a_checkpoint_verification.json", "results/group3_b7v_release_gate_matrix.json"],
+      "limitation": "Protected TEST 0/3, 38 known B7t failures, one extra load flake in 5.1a, independent sign-off absent"
+    },
+    {
+      "id": 9,
+      "name": "API, UI, deployment and operations",
+      "status": "PARTIAL",
+      "confidence": "high",
+      "exists": "COMPLETE",
+      "integrated": "PARTIAL",
+      "tested": "PARTIAL",
+      "verified": "PARTIAL",
+      "production_ready": "BLOCKED",
+      "evidence": ["src/api/app.py::create_app", "src/api/local_server.py::main", "src/api/static/app.js", "Dockerfile", "infra/terraform/main.tf", "results/phase_4_11_deployment_summary.json"],
+      "limitation": "Loopback single-process service only; container and Terraform are deferred historical skeletons, no cloud deployment"
+    }
+  ],
+  "priority_tasks": [
+    {"priority": "P0", "id": "regression_and_independent_review", "report": "remaining_tasks.md#p0--release-blockers"},
+    {"priority": "P0", "id": "real_quality_and_test_gate", "report": "remaining_tasks.md#p0--release-blockers"},
+    {"priority": "P0", "id": "network_auth_and_shared_state", "report": "remaining_tasks.md#p0--release-blockers"},
+    {"priority": "P1", "id": "mode_operator_contract", "report": "remaining_tasks.md#p1--integration-and-correctness"},
+    {"priority": "P1", "id": "replace_deployment_skeleton", "report": "remaining_tasks.md#p1--integration-and-correctness"},
+    {"priority": "P2", "id": "production_performance", "report": "remaining_tasks.md#p2--reliability-and-measurement"},
+    {"priority": "P2", "id": "phase4_test_failure_docs", "report": "remaining_tasks.md#p2--reliability-and-measurement"},
+    {"priority": "P2", "id": "semantic_cache_calibration", "report": "remaining_tasks.md#p2--reliability-and-measurement"}
+  ],
+  "limitations": [
+    "No protected TEST opened or executed",
+    "No index rebuilt or large binary scanned",
+    "No service or real provider started",
+    "No expensive evaluation or full suite rerun",
+    "No network, install, AWS operation, commit, stage, push or tag",
+    "A D2 visual preview PNG remains inside the authorized report directory because deletion was rejected by the execution policy",
+    "Historical result counts are not a fresh validation of the current dirty tree"
+  ]
+}

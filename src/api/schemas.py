@@ -89,6 +89,7 @@ class StatusResponse(BaseModel):
     retrieval_cache: dict[str, bool | int | float | str] | None = None
     retrieval_security: RetrievalSecurityStatusResponse | None = None
     prompt_cache: dict[str, bool | int | float | str | None] | None = None
+    semantic_prompt_cache: dict[str, bool | int | float | str | None] | None = None
 
 
 class PrepareResponse(BaseModel):

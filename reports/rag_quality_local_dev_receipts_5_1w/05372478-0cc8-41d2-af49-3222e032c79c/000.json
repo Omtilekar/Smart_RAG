@@ -1,0 +1,55 @@
+{
+  "at_utc": "2026-11-29T20:26:23.834845+00:00",
+  "authorization_id": "task-5.1w-revised-labels-guard-retrieval-dev-eval-one-attempt",
+  "claims": {
+    "authorization_id": "task-5.1w-revised-labels-guard-retrieval-dev-eval-one-attempt",
+    "bounds": {
+      "max_concurrency": 1,
+      "max_per_question_seconds": 120,
+      "max_questions": 120,
+      "max_retries_per_question": 0,
+      "max_retrieval_backend_calls": 100,
+      "max_total_seconds": 7200
+    },
+    "execution_policy": {
+      "network": false,
+      "protected_test_authorized": false,
+      "provider_calls_authorized": false
+    },
+    "git_head": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+    "implementation_sha256": {
+      "eval_datasets/rag_quality_5_1w/scoring_rules_5_1w_v2.md": "9ab657b646618250e1eb689c64c63e2b101c8813eb25a55722ff044ce887e1cc",
+      "scripts/run_5_1w_local_dev.py": "512eb5c591074bb6fa6459b2ac95f5c7d677bab5ea2b4e3b914520eaddb610e9",
+      "src/api/calculation_intent.py": "c9720adef42ff8fe2f2f4a73d0b4fc2c967257b9f50a91c84fad73a27db321ff",
+      "src/api/query_contract.py": "1a5c766e9e71a7d6c15b2b0b634238603e9bde21bf662ea6026cd664b375df1e",
+      "src/api/scope.py": "434f08e4f2f7a3805e537b7b57bc5c05906a80938b488af53995388c3735b744",
+      "src/api/service.py": "5893316812953c0d30e9d8642146befda6bbaa99a9e49dcb4d328ea5ef6ddc81",
+      "src/eval/contract_harness_5_1w.py": "094d4818d54add3bf3ee83db82563d3f6987afbf8e640b5588ebc6c0cffdc24c",
+      "src/eval/local_session_5_1w.py": "bbbf850b8e16c722eed26a2d1ff0437efa536065836bac05116ca0f4f31c665c",
+      "src/eval/retrieval_runner.py": "d33a3512724363df1fa74fd1941a1a3e9438ff3be2314351dfc85ff5b1cec5b2",
+      "src/eval/scoring_5_1w.py": "246f77e12d2477afad2a023660ca45c4e6cf9599b141041710ca4fabf7cb30ff",
+      "src/guards/input.py": "a70fdc38611527ba75118adb08d82f5889b4c03c2fa604966ced2bc8c48f7db5",
+      "src/retrieval/lexical.py": "c3fe052d7ee105f69810eda63ac27e2a9fd10d3480fd446a79719bd7bd298b88",
+      "src/retrieval/production.py": "78342f560544862a2ccf4b04eea2f955ee43ebb43f0eea636a60c88b7045b850",
+      "src/retrieval/query_scope.py": "48f125c02abef0c460cf54583d2e8694b42722fcc7bb2d2362dd13b4c170fa4c",
+      "src/retrieval/scoped_lexical.py": "2025ba800741983e3e77397ca5f9b2ae77aed9f194006552973c2b80dc08c79c"
+    },
+    "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "index_row_count": 10487096,
+    "inputs_sha256": {
+      "eval_datasets/rag_quality_5_1p/candidate_registry.json": "df5f10d16f300f063c04a22b372ca3660b9f622d0cd0127ebfbb52f4d0dd9454",
+      "eval_datasets/rag_quality_5_1w/candidate_registry.json": "ba3d28dd5f0e35203403645f3610ae1633c54e429b2a4a66adca6502e8e2610b",
+      "eval_datasets/rag_quality_5_1w/label_change_ledger.json": "c57cecdd080631baf65a9170f92dc6398c5313aeb99d8e37d09c0d056eb97c74",
+      "reports/rag_quality_baseline_5_1v/run_manifest.json": "609d44962b59c445ebd63285706e54ac70a5ba01403ae606096b64b64efdd3cd"
+    },
+    "label": "LOCAL DEV - AUTOMATED SILVER / CONTRACT EVALUATION (5.1w)",
+    "working_tree_note": "uncommitted working tree; implementation identified by the file hashes above"
+  },
+  "claims_sha256": "58bd7181974a1ffc5ea62b5bbe3f0f72eb6a2496712427dcc6deb326808a3cac",
+  "independent_authentication": false,
+  "operator_acknowledgment": true,
+  "pid": 34876,
+  "run_id": "05372478-0cc8-41d2-af49-3222e032c79c",
+  "sequence": 0,
+  "state": "CREATED"
+}

@@ -1,0 +1,17 @@
+{
+ "dataset_version": "heldout_candidate_v2_5_1w_label_revision",
+ "ledger_counts": {
+  "ADD_EQUIVALENT_EVIDENCE": 3,
+  "MARK_UNRESOLVED_OWNER_DECISION": 2,
+  "PROPOSED_NOT_APPLIED": 1,
+  "REPLACE_WRONG_SPAN": 1,
+  "SCHEMA_ENRICHMENT_NO_LABEL_CHANGE": 46
+ },
+ "ledger_sha256": "c57cecdd080631baf65a9170f92dc6398c5313aeb99d8e37d09c0d056eb97c74",
+ "parent_registry_digest": "791bcead4bd2d4c5dd2ee7b8b17e38da87a243e5dca2379a79d0f74020911efe",
+ "parent_sha256": "df5f10d16f300f063c04a22b372ca3660b9f622d0cd0127ebfbb52f4d0dd9454",
+ "registry_digest": "ba9bb733ae7af245ac5f2cbb04be9630e61e57b4b82f1f080cca8045dfd9b25e",
+ "registry_sha256": "ba3d28dd5f0e35203403645f3610ae1633c54e429b2a4a66adca6502e8e2610b",
+ "rows": 200,
+ "slice_inventory_sha256": "d0b0a376fa88729bea7a46ca12682e32b162badf6651a1308629a93785b89558"
+}

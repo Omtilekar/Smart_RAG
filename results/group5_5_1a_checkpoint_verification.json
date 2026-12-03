@@ -1,0 +1,118 @@
+{
+ "task": "5.1a",
+ "kind": "checkpoint_verification",
+ "generated_utc": "2026-11-03T02:49:08.554308+00:00",
+ "commit": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+ "parent": "62e23fb7796fdb0da30fcf645055686732532e38",
+ "tree": "11d7e3f8614e170b573ff0f58aa36a1eff4d4ba1",
+ "parent_equals_preflight_head": true,
+ "commits_added_since_preflight_head": 1,
+ "branch": "main",
+ "files_in_commit": 295,
+ "files_expected": 295,
+ "commit_path_set_equals_allow_list": true,
+ "name_status_letters": [
+  "A",
+  "M"
+ ],
+ "blob_bytes_match_preflight_hashes": {
+  "ok": 295,
+  "bad": [],
+  "byte_identical_to_worktree": 128,
+  "identical_after_lf_normalization_only": 165,
+  "note": "core.autocrlf=true stores LF; a file whose worktree bytes are CRLF is identical to its blob only up to line endings"
+ },
+ "b7u5_freeze_reconstructed_from_commit": {
+  "files": 62,
+  "bad": [],
+  "byte_identical": 33,
+  "identical_after_lf_normalization_only": 29,
+  "eol_only_paths": [
+   "configs/group3_company_aliases.json",
+   "configs/group3_dense_coverage_inventory_v1.json",
+   "configs/group3_entity_catalogue_v1.json",
+   "configs/phase_4_4_full_corpus_vector_index.json",
+   "results/phase_4_4_full_corpus_vector_index_summary.json",
+   "src/api/app.py",
+   "src/api/comparison_guard.py",
+   "src/api/dependencies.py",
+   "src/api/identity_boundary.py",
+   "src/api/local_server.py",
+   "src/api/query_contract.py",
+   "src/api/schemas.py",
+   "src/api/scope.py",
+   "src/api/service.py",
+   "src/api/static/app.js",
+   "src/api/static/index.html",
+   "src/api/static/styles.css",
+   "src/api/workbench_catalogue.py",
+   "src/generation/minimal.py",
+   "src/guards/input.py",
+   "src/guards/output.py",
+   "src/retrieval/filtered.py",
+   "src/retrieval/fusion.py",
+   "src/retrieval/hybrid.py",
+   "src/retrieval/reranked.py",
+   "src/retrieval/sparse.py",
+   "src/router/catalogue.py",
+   "src/router/rules.py",
+   "src/sql/xbrl_lookup.py"
+  ],
+  "recorded_combined_sha256": "28ad9cbd4f62cae9b8160d3e857f87ba1921fe78578eb303abdf5bd4670a8fc6",
+  "recomputed_from_manifest_entries": "28ad9cbd4f62cae9b8160d3e857f87ba1921fe78578eb303abdf5bd4670a8fc6",
+  "content_reproduced": true,
+  "byte_exact_combined_digest_reproducible_by_cat_file": false,
+  "note": "worktree hashes remain the authority for the dirty tree; the commit reproduces content up to line endings for the listed files"
+ },
+ "forbidden_paths_in_commit": [],
+ "worktree_after": {
+  "tracked_deleted": 69,
+  "tracked_modified": 2,
+  "untracked": 40
+ },
+ "staged_after": [],
+ "pushed": false,
+ "tagged": false,
+ "tags_added": [],
+ "regression_gates": {
+  "run_before_staging": true,
+  "offline": true,
+  "doctor": "required checks PASS",
+  "b7v_verifier": {
+   "bom": "PASS",
+   "candidate": "PASS",
+   "json": "PASS",
+   "disposition": "PASS",
+   "gates": "PASS",
+   "docs": "PASS"
+  },
+  "full_suite": {
+   "command": "python -m pytest tests -q -p no:cacheprovider -rf (HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1)",
+   "failed": 39,
+   "passed": 5592,
+   "skipped": 3,
+   "duration_s": 840,
+   "known_b7t_failures_in_run": 38,
+   "all_in_tests/test_b7t_proposal_policy.py": true,
+   "extra_failure": "tests/test_msmarco_harness.py::test_local_mini_benchmark_end_to_end (load flake; 27 passed when run alone)",
+   "new_unexplained_failures": 0,
+   "skip_difference_vs_historical_4": "one fewer skip (variable Ollama-dependent test)"
+  }
+ },
+ "invariants": {
+  "scorecard_sha256_prefix_92d432fc": true,
+  "b7u5_worktree_matches_freeze": true,
+  "runtime_source_edits_by_this_task": 0,
+  "protected_test_budget": "0/3",
+  "network_paid_aws_install_model_index_ops": 0,
+  "pushed": false,
+  "tagged": false,
+  "unrelated_dirty_state": "69 tracked deletions, .env.example and Progress.md modifications, and untracked files outside the approved list were left untouched and unstaged"
+ },
+ "disclosures": [
+  "The committed `verify` subcommand failed on first run (IndexError parsing `git show --name-status`, which also prints the message); it was run through an uncommitted wrapper substituting `git diff-tree`, and the committed script was not edited after the commit.",
+  "A first staged-blob audit rejected the already-adjudicated fake canary at scripts/validate_group3_b7s_independent.py:950; the index was cleaned (only this task's paths), the audit was fixed to honor the adjudication list, the manifest regenerated, and staging repeated.",
+  "13 git-ignored evidence files are not in the commit (owner decision); see the manifest."
+ ],
+ "verdict": "GO — local engineering only; no independent validation; no network release"
+}

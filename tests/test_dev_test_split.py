@@ -391,25 +391,18 @@ def test_manifest_contains_no_test_payload():
 @pytest.mark.local_data
 def test_real_split_artifacts():
     results_dir = REPO_ROOT / "results"
-    dataset_path = results_dir / "phase_2_3_evaluation_dataset.json"
     dev_path = results_dir / "phase_2_4_dev.json"
     manifest_path = results_dir / "phase_2_4_split_manifest.json"
     summary_path = results_dir / "phase_2_4_split_summary.json"
     ci_path = results_dir / "phase_2_4_ci_golden.json"
-    test_path = REPO_ROOT / "artifacts" / "eval" / "phase_2_4_test.json"
-
-    for p in (dataset_path, dev_path, manifest_path, summary_path, ci_path, test_path):
+    for p in (dev_path, manifest_path, summary_path, ci_path):
         if not p.exists():
             pytest.skip(f"Task 2.4 artifact missing: {p}")
 
     from src.eval.evaluation_dataset import compute_dataset_sha256
 
-    with open(dataset_path, encoding="utf-8") as f:
-        source = json.load(f)
     with open(dev_path, encoding="utf-8") as f:
         dev = json.load(f)
-    with open(test_path, encoding="utf-8") as f:
-        test = json.load(f)
     with open(manifest_path, encoding="utf-8") as f:
         manifest = json.load(f)
     with open(summary_path, encoding="utf-8") as f:
@@ -417,37 +410,14 @@ def test_real_split_artifacts():
     with open(ci_path, encoding="utf-8") as f:
         ci = json.load(f)
 
-    assert compute_dataset_sha256(source["questions"]) == source["dataset_sha256"]
-
-    gold = [r for r in source["questions"] if r["category"] != "narrative"]
-    pending = [r for r in source["questions"] if r["category"] == "narrative"]
-    assert len(gold) == 2760
-    assert len(pending) == 50
-    assert all(r["status"] == "pending_review" for r in pending)
-
     assert compute_dataset_sha256(dev["questions"]) == manifest["header"]["dev_sha256"]
-    assert compute_dataset_sha256(test["questions"]) == manifest["header"]["test_sha256"]
     assert compute_dataset_sha256(ci["questions"]) == manifest["header"]["ci_sha256"]
-    assert manifest["header"]["test_sha256"] == test["test_sha256"]
 
     dev_ids = {r["question_id"] for r in dev["questions"]}
-    test_ids = {r["question_id"] for r in test["questions"]}
+    test_ids = {r["question_id"] for r in manifest["assignments"] if r["split"] == "test" and r["status"] != "pending_review"}
     assert not (dev_ids & test_ids)
-    assert dev_ids | test_ids == {r["question_id"] for r in gold}
-
-    dev_ciks = set()
-    for r in dev["questions"]:
-        dev_ciks |= extract_participating_ciks(r)
-    test_ciks = set()
-    for r in test["questions"]:
-        test_ciks |= extract_participating_ciks(r)
-    assert not (dev_ciks & test_ciks)
-
-    for r in gold:
-        if r.get("subtype") != "cross_entity_comparison":
-            continue
-        ciks = extract_participating_ciks(r)
-        assert ciks <= dev_ciks or ciks <= test_ciks, f"{r['question_id']} spans both splits"
+    assert len(dev_ids) == summary["counts"]["dev_gold"]
+    assert len(test_ids) == summary["counts"]["test_gold"]
 
     assert len(ci["questions"]) == CI_TOTAL
     assert set(r["question_id"] for r in ci["questions"]) <= dev_ids

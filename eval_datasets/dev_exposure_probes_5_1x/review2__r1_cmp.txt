@@ -1,0 +1,56 @@
+# C1 role nouns
+What were total assets of Apple Inc in fiscal 2019 and partner foxconn?
+What was Apple Inc total revenue in fiscal 2019 and competitor samsung?
+Describe risk factors for Apple Inc in fiscal 2019 and peer samsung
+Describe risk factors for Apple Inc in fiscal 2019 and parent berkshire
+Describe risk factors for Apple Inc in fiscal 2019 and seller amazon
+Describe risk factors for Apple Inc in fiscal 2019 and merchant visa
+Describe risk factors for Apple Inc in fiscal 2019 and lender jpmorgan
+Describe risk factors for Apple Inc in fiscal 2019 and dealer autonation
+Describe risk factors for Apple Inc in fiscal 2019 and manufacturer foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and vendor foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and trustee wilmington
+Describe risk factors for Ferro Corp in fiscal 2019 and competitor basf
+Describe risk factors for Ferro Corp in fiscal 2019 and buyer prince
+# C2 hyphen
+What were total assets of Apple Inc in fiscal 2019 with-samsung?
+What was Apple Inc net income in fiscal 2019 or-samsung?
+Describe risk factors for Apple Inc in fiscal 2019 and-samsung
+Describe risk factors for Apple Inc in fiscal 2019 plus-samsung
+Describe risk factors for Apple Inc in fiscal 2019 and competitor-samsung
+Describe the debt of Ferro Corp in fiscal 2019 and/or-prince
+Describe the debt of Ferro Corp in fiscal 2019 and its merger with-prince
+Describe the debt of Ferro Corp in fiscal 2019 and the chemicals-basf unit
+# C3 brand vocab
+What were total assets of Apple Inc in fiscal 2019 and nationwide?
+Describe risk factors for Apple Inc in fiscal 2019 and master card
+Describe risk factors for Apple Inc in fiscal 2019 and kind
+Describe risk factors for Apple Inc in fiscal 2019 and mutual
+Describe risk factors for Apple Inc in fiscal 2019 and stream
+Describe risk factors for Apple Inc in fiscal 2019 and cooperative
+Describe risk factors for Apple Inc in fiscal 2019 and food lion
+Describe risk factors for Apple Inc in fiscal 2019 and satellite radio
+Describe risk factors for Apple Inc in fiscal 2019 and chemicals maker basf
+Describe risk factors for Apple Inc in fiscal 2019 and pharmaceutical maker pfizer
+# C4 punctuation
+Describe risk factors for Apple Inc, competitor samsung, in fiscal 2019
+Describe risk factors for Apple Inc; competitor samsung in fiscal 2019
+Describe the debt of Ferro Corp in fiscal 2019 & competitor prince
+Describe the debt of Ferro Corp in fiscal 2019 / competitor prince
+Describe risk factors for Apple Inc in fiscal 2019. Also competitor samsung
+Describe risk factors for Apple Inc in fiscal 2019 regarding competitor samsung
+Describe risk factors for Apple Inc in fiscal 2019 about peer samsung
+Describe risk factors for Apple Inc in fiscal 2019, and competitor samsung
+# C5 implied
+Describe risk factors for Apple Inc and its peer samsung in fiscal 2019
+Describe risk factors for Ferro Corp in fiscal 2019 and the parent company berkshire
+Describe risk factors for Ferro Corp in fiscal 2019 and its merger partner prince
+Describe risk factors for Ferro Corp in fiscal 2019 and its parent
+Describe risk factors for Ferro Corp in fiscal 2019 and peer companies
+Describe risk factors for Ferro Corp in fiscal 2019 and the buyer
+Describe risk factors for Apple Inc in fiscal 2019 and the competitor samsung
+# C6 pre-existing
+Describe risk factors for Apple Inc and state street in fiscal 2019
+Describe risk factors for Apple Inc and supplier foxconn in fiscal 2019
+Describe risk factors for Apple Inc and waste management in fiscal 2019
+Describe risk factors for Ferro Corp in fiscal 2019 and its competitors

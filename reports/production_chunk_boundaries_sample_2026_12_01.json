@@ -1,0 +1,86 @@
+{
+  "selection": "eight 5.1v DEV filing slices; not random",
+  "filings": 8,
+  "chunks": 2083,
+  "matching_offsets": 2083,
+  "boundaries": 2075,
+  "invalid_boundaries": 0,
+  "word_splits": 138,
+  "potential_mid_sentence": 1552,
+  "note": "punctuation/lowercase heuristic is not a sentence parser and can misclassify tables and abbreviations",
+  "production_store_metadata_unchanged": true,
+  "records": [
+    {
+      "document_id": "1331463_2020.htm",
+      "chunks": 454,
+      "matching_offsets": 454,
+      "boundaries": 453,
+      "invalid_boundaries": 0,
+      "word_splits": 40,
+      "potential_mid_sentence": 335
+    },
+    {
+      "document_id": "901491_2019.htm",
+      "chunks": 270,
+      "matching_offsets": 270,
+      "boundaries": 269,
+      "invalid_boundaries": 0,
+      "word_splits": 18,
+      "potential_mid_sentence": 194
+    },
+    {
+      "document_id": "55785_2019.htm",
+      "chunks": 123,
+      "matching_offsets": 123,
+      "boundaries": 122,
+      "invalid_boundaries": 0,
+      "word_splits": 7,
+      "potential_mid_sentence": 87
+    },
+    {
+      "document_id": "51644_2020.htm",
+      "chunks": 192,
+      "matching_offsets": 192,
+      "boundaries": 191,
+      "invalid_boundaries": 0,
+      "word_splits": 12,
+      "potential_mid_sentence": 151
+    },
+    {
+      "document_id": "868278_2017.htm",
+      "chunks": 158,
+      "matching_offsets": 158,
+      "boundaries": 157,
+      "invalid_boundaries": 0,
+      "word_splits": 9,
+      "potential_mid_sentence": 119
+    },
+    {
+      "document_id": "1395937_2020.htm",
+      "chunks": 324,
+      "matching_offsets": 324,
+      "boundaries": 323,
+      "invalid_boundaries": 0,
+      "word_splits": 17,
+      "potential_mid_sentence": 241
+    },
+    {
+      "document_id": "1130713_2019.htm",
+      "chunks": 285,
+      "matching_offsets": 285,
+      "boundaries": 284,
+      "invalid_boundaries": 0,
+      "word_splits": 24,
+      "potential_mid_sentence": 214
+    },
+    {
+      "document_id": "1333493_2020.htm",
+      "chunks": 277,
+      "matching_offsets": 277,
+      "boundaries": 276,
+      "invalid_boundaries": 0,
+      "word_splits": 11,
+      "potential_mid_sentence": 211
+    }
+  ]
+}

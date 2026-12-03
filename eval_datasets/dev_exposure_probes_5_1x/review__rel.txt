@@ -1,0 +1,60 @@
+# documentary use - should NOT be refused (company-only narrative)
+What does Apple say about current economic conditions in its 10-K?
+How does Microsoft describe its current credit facility in its 10-K?
+What does Tesla's 10-K say about current employees and hiring?
+What does Netflix's 10-K say about recent accounting pronouncements?
+What does Intel disclose about its current expected credit loss model?
+How does Ford describe its current operations in China?
+What does Amazon's 10-K say about current and former officers indemnification?
+Describe Boeing's to-date progress on the 737 MAX return to service.
+What does Pfizer say about cumulative costs incurred to date on its restructuring?
+What does Walmart's 10-K say about the subsequent year treatment of lease modifications?
+How does JPMorgan describe its current regulatory capital requirements?
+What does Exxon's 10-K say about its current competitive environment?
+What does Nvidia say in its 10-K about current trade restrictions?
+How does Coca-Cola's 10-K describe its present-day bottling system?
+What does Apple say about the impact of new accounting standards in the following year?
+What does Visa disclose about the next fiscal year of its stock repurchase program in its 10-K?
+What does Disney's 10-K say about the latest generation of streaming technology?
+What does Apple say about currently pending litigation in its 10-K?
+What litigation does Microsoft describe as currently pending?
+What does Tesla say about its currently effective shelf registration?
+What does Apple's 10-K say about its current portion of long-term debt?
+How does Netflix describe its current content obligations?
+What does Intel disclose about the current state of its 7nm process?
+What does Ford's 10-K say about current-generation vehicles?
+What does Amazon say about today's competitive landscape in its 10-K?
+What are the recently issued accounting standards described in Apple's 10-K?
+What does Boeing say about recently adopted accounting standards?
+What does Walmart's 10-K say about the most recent fiscal year end?
+# relative wording - should be refused
+What has Apple been doing lately about supply chain?
+What are Tesla's latest risk factors?
+What did Microsoft recently say about cloud growth?
+How has Netflix's strategy changed recently?
+What did Intel announce last month?
+What is Ford's newest strategy for EVs?
+What did Amazon's most recent annual report say about AWS?
+What does Apple's 10-K for the year just ended say about services?
+What did Boeing say in its newly filed 10-K?
+What is the state of Walmart's e-commerce this year?
+What did Nvidia say in its current annual report?
+How did Pfizer's strategy evolve in recent years?
+What risks did Coca-Cola identify over the last couple of years?
+What did Disney say in its 10-K from two years ago?
+What is JPMorgan's present strategy?
+What did Exxon say in its latest-available 10-K?
+What did Apple say about China in its most up to date filing?
+What did Visa report in the last annual filing?
+What is Tesla's 10-K from last year saying about autopilot?
+What did Microsoft say in its prior 10-K about gaming?
+What did Netflix say in the 10-K before last about content?
+What risks does Intel face these days?
+What did Ford say in its newest 10-K?
+What does Amazon's 10-K say right now about AWS margins?
+What did Apple disclose in its fresh 10-K about iPhone?
+What did Apple say in its 10-K filed this past year?
+What did Microsoft say in the past year about Azure?
+What did Tesla say during the past several years about autopilot?
+What did Netflix say in the past few years about password sharing?
+What did Boeing say in recent times about the 737 MAX?

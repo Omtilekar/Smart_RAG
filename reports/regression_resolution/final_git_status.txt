@@ -1,0 +1,208 @@
+ M .env.example
+ M Progress.md
+ M project_plan/PHASE4_PROMPT_CACHING.md
+ D project_plan/task_4.A_production_dense_retriever_integration.md
+ D "prompts/Pre-Phase-0 Repository Audit and Progress.md Update.md"
+ D prompts/data_download.md
+ D prompts/data_validation.md
+ D prompts/data_validation_2.md
+ D "prompts/phase_0_Foundation/phase_0_task_0.0 _git_safety_preflight.md"
+ D prompts/phase_0_Foundation/task_0.10_serving_feasibility_spike.md
+ D prompts/phase_0_Foundation/task_0.11_phase_0_checkup.md
+ D prompts/phase_0_Foundation/task_0.12_phase_0_git_checkpoint.md
+ D prompts/phase_0_Foundation/task_0.1_python_environment.md
+ D prompts/phase_0_Foundation/task_0.2_cuda_gpu_validation.md
+ D prompts/phase_0_Foundation/task_0.3_repository_structure.md
+ D prompts/phase_0_Foundation/task_0.4_dependency_management.md
+ D prompts/phase_0_Foundation/task_0.5_configuration_system.md
+ D prompts/phase_0_Foundation/task_0.6_logging.md
+ D prompts/phase_0_Foundation/task_0.7_storage_abstraction.md
+ D prompts/phase_0_Foundation/task_0.8_basic_automated_tests.md
+ D prompts/phase_0_Foundation/task_0.9_developer_commands.md
+ D "prompts/phase_1_make_it_work_end_to_end/Phase 1 Task Verification \342\200\224 Independent Completion Audit.md"
+ D prompts/phase_1_make_it_work_end_to_end/task_1.10_baseline_metric_runner.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.11_end_to_end_command.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.1_select_development_corpus.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.2_minimal_document_normalization.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.3_minimal_fixed_window_chunker.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.4_baseline_embedding_pipeline.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.5_vector_only_index.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.6_baseline_retriever.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.7_minimal_generation_layer.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.7a_correct_citation_format_compliance.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.8_citation_integrity_smoke.md
+ D prompts/phase_1_make_it_work_end_to_end/task_1.9_200_question_smoke_evaluation.md
+ D "prompts/phase_2/Task 2.1 \342\200\224 XBRL Truth Contract.md"
+ D "prompts/phase_2/Task 2.2 \342\200\224 Freeze Supported Tag Registry.md"
+ D "prompts/phase_2/Task 2.3 \342\200\224 Build the Full Evaluation Dataset.md"
+ D "prompts/phase_2/Task 2.4 \342\200\224 DEV-TEST Split.md"
+ D "prompts/phase_2/Task 2.5 \342\200\224 Evaluation Schema.md"
+ D "prompts/phase_2/Task 2.6 \342\200\224 Metric Unit Tests.md"
+ D "prompts/phase_2/Task 2.7 \342\200\224 MS MARCO Harness Validation.md"
+ D "prompts/phase_2/Task 2.8 \342\200\224 Primary Document Parsing + Inline-XBRL Evidence Alignment.md"
+ D "prompts/phase_2/Task 2.9 \342\200\224 Freeze Chunk Metadata Schema.md"
+ D prompts/phase_2/task_2.10_config_hashing_and_artifact_versioning.md
+ D prompts/phase_2/task_2.11_evaluation_run_logging.md
+ D prompts/phase_2/task_2.12_independent_benchmark_validation.md
+ D prompts/phase_2/task_2.13_cross_model_agreement_study.md
+ D prompts/phase_2/task_2.13_phase2_exit_resolution.md
+ D prompts/phase_3/task_3.1_capture_trusted_baseline.md
+ D prompts/phase_3/task_3.2_chunking_ablation.md
+ D prompts/phase_3/task_3.3_embedding_model_benchmark.md
+ D prompts/phase_3/task_3.4_lancedb_bm25_fts_baseline.md
+ D prompts/phase_3/task_3.5_rrf_hybrid_fusion.md
+ D prompts/phase_3/task_3.99_phase3_autonomous_execution_loop.md
+ D prompts/phase_3/task_3.99_phase3_controlled_execution_loop.md
+ D prompts/phase_4/task_4.10_fastapi_service.md
+ D prompts/phase_4/task_4.11_defer_aws_and_add_readiness_gate.md
+ D prompts/phase_4/task_4.11_deployment.md
+ D prompts/phase_4/task_4.12_local_rag_web_ui_and_project_showcase.md
+ D prompts/phase_4/task_4.12a_deeper_architecture_visualization.md
+ D prompts/phase_4/task_4.12b_claude_style_chat_ui_and_architecture_nav.md
+ D prompts/phase_4/task_4.13_exact_retrieval_cache.md
+ D prompts/phase_4/task_4.14_rag_poisoning_and_indirect_prompt_injection_defense.md
+ D prompts/phase_4/task_4.1_full_corpus_normalization.md
+ D prompts/phase_4/task_4.2_full_corpus_chunking.md
+ D prompts/phase_4/task_4.3_document_full_corpus_embedding_completion.md
+ D prompts/phase_4/task_4.4_full_corpus_vector_index.md
+ D prompts/phase_4/task_4.5_loop_complete_tasks_4.5_and_4.6.md
+ D prompts/phase_4/task_4.7_input_guardrails.md
+ D prompts/phase_4/task_4.8_context_guardrails.md
+ D prompts/phase_4/task_4.9_output_guardrails.md
+ D prompts/phase_4/task_4.A1_group2_archify_sync_git_release.md
+ D prompts/task_4.B1_query_understanding_audit_and_extraction.md
+ D prompts/task_4.B2_production_metadata_filter_routing.md
+ D prompts/task_4.B3_router_classifier_bakeoff.md
+ D prompts/task_4.B4_deterministic_router_concept_matching.md
+ D prompts/task_4.B5_safe_company_alias_resolution.md
+ D prompts/task_4.B6_safety_gated_production_routing_integration.md
+ D prompts/task_4.B7_group3_final_validation_and_release_gate.md
+ D prompts/task_4.B7a_identity_integrity_and_abstention_repairs.md
+ D prompts/task_4.B7b_independent_group3_release_revalidation.md
+ D prompts/task_4.B7c_identity_boundaries_and_year_semantics_repair.md
+ D prompts/task_4.B7d_independent_group3_final_release_gate.md
+ D prompts/task_4.B7e_fail_closed_identity_temporal_and_evidence_integrity.md
+ D prompts/task_4.B7f_independent_group3_release_revalidation.md
+ D prompts/task_4.B7g_coordination_unicode_period_and_scope_repair.md
+ D prompts/task_4.B7h_independent_group3_release_revalidation.md
+ D prompts/task_4.B7i_astra_architecture_only_claude_handoff.md
+ D prompts/task_4.B7i_claude_group3_root_cause_implementation.md
+ D prompts/task_4.B7j_independent_confirmed_scope_release_validation.md
+ D prompts/task_4.B7k_strict_form_validation_and_proposal_quality.md
+ D prompts/task_4.B7l_independent_confirmed_scope_release_gate.md
+ D prompts/task_4.B7m_independent_ui_security_and_workflow_verification.md
+ D prompts/task_4.B7n_output_integrity_proposal_and_ui_repair.md
+ D prompts/task_4.B7o_independent_confirmed_scope_final_release_gate.md
+ D prompts/task_4.B7q_independent_proposal_generalization_and_safety_gate.md
+ D prompts/task_4.B7r_deterministic_proposal_defects_and_input_guard_repair.md
+ D prompts/task_4.B7s_independent_post_repair_safety_and_proposal_validation.md
+ D prompts/task_4.B7t_proposal_quality_and_execution_boundary_remediation.md
+ D prompts/task_4.B7u1_product_contract_and_implementation_plan.md
+ D prompts/task_4.B7u1_product_contract_and_independent_pilot.md
+ D prompts/task_4.B7u1a_owner_decisions_and_candidate_checkpoint.md
+ D prompts/task_4.B7u2_catalogue_provenance_and_coverage.md
+ D prompts/task_4.B7u2a_bounded_dense_metadata_coverage_verification.md
+ D prompts/task_4.B7u3_execution_request_boundary.md
+ D prompts/task_4.B7u3a_request_boundary_hardening_and_browser_verification.md
+ D prompts/task_4.B7u4_explicit_task_workbench_and_answer_contract.md
+ D prompts/task_4.B7u4a_real_index_binding_and_cross_mode_regression_closure.md
+ D prompts/task_4.B7u5_blind_evaluation_and_browser_audit.md
+ D prompts/task_4.B7u6_bounded_parser_comparison.md
+ D prompts/task_4.B7u_root_cause_research_and_architecture_redesign.md
+ D prompts/task_4.B7v_group3_engineering_closure_and_release_handoff.md
+ D prompts/task_5.1_hybrid_natural_language_assistant_phase_plan.md
+ D prompts/task_5.1a_reviewed_git_checkpoint.md
+ M src/api/app.py
+ M src/api/dependencies.py
+ M src/api/query_contract.py
+ M src/api/schemas.py
+ M src/api/static/architecture-diagram.html
+ M src/api/static/project-data.js
+ M src/config.py
+ M src/generation/minimal.py
+ M src/guards/input.py
+ M tests/test_api_dependencies.py
+ M tests/test_b7t_proposal_policy.py
+?? .archify/README.md
+?? .archify/architecture-sec-rag-20261014-120000/candidate.json
+?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.browser-check.json
+?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize-summary.json
+?? .archify/architecture-sec-rag-20261014-120000/review-2/sec-rag-architecture.finalize.json
+?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.browser-check.json
+?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.delivery.json
+?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize-summary.json
+?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.finalize.json
+?? .archify/architecture-sec-rag-20261014-120000/sec-rag-architecture.html
+?? .archify/architecture-sec-rag-20261014-prompt-cache/candidate.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/finalize.out.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.browser-check.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.delivery.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize-summary.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.finalize.json
+?? .archify/architecture-sec-rag-20261014-prompt-cache/sec-rag-architecture.html
+?? .archify/architecture-sec-rag-20261025-163440/candidate.json
+?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.browser-check.json
+?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize-summary.json
+?? .archify/architecture-sec-rag-20261025-163440/review-2/sec-rag-architecture.finalize.json
+?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.browser-check.json
+?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.delivery.json
+?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize-summary.json
+?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.finalize.json
+?? .archify/architecture-sec-rag-20261025-163440/sec-rag-architecture.html
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.dark.png
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.1440x900.light.png
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.dark.png
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.2048x1320.light.png
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.html
+?? .archify/architecture-sec-rag-20261025-163440/visual-check/sec-rag-architecture.visual-check.json
+?? CLEANUP_ANALYSIS.md
+?? CLEANUP_REPORTS/cache_deletion_events.jsonl
+?? CLEANUP_REPORTS/cleanup_additional_candidates.md
+?? CLEANUP_REPORTS/cleanup_cache_preflight.json
+?? CLEANUP_REPORTS/cleanup_deleted_cache_manifest.json
+?? CLEANUP_REPORTS/cleanup_execution_report.md
+?? CLEANUP_REPORTS/cleanup_existing_69_deletions.md
+?? CLEANUP_REPORTS/cleanup_postvalidation.json
+?? CLEANUP_REPORTS/cleanup_prompt_deletion_proposal.md
+?? CLEANUP_REPORTS/cleanup_prompt_retention_report.md
+?? CLEANUP_REPORTS/cleanup_prompt_review.json
+?? "project_plan/ChatGPT Image Sep 17, 2026, 09_44_53 PM.png"
+?? project_plan/architecture.d2
+?? project_plan/architecture.png
+?? project_plan/architecture.svg
+?? project_plan/architecture_v2.d2
+?? project_plan/architecture_v2.png
+?? project_plan/architecture_v2.svg
+?? project_report.md
+?? prompts/task_5.1e_codex_graphify_archify_implementation_audit.md
+?? prompts/task_5.1f_regression_resolution_and_independent_review.md
+?? reports/implementation_audit/architecture_current.d2
+?? reports/implementation_audit/architecture_current.md
+?? reports/implementation_audit/architecture_current.svg
+?? reports/implementation_audit/architecture_preview.png
+?? reports/implementation_audit/audit_evidence.json
+?? reports/implementation_audit/completed_capabilities.md
+?? reports/implementation_audit/dependency_graph.md
+?? reports/implementation_audit/executive_summary.md
+?? reports/implementation_audit/nine_group_status_matrix.md
+?? reports/implementation_audit/old_vs_current_roadmap.md
+?? reports/implementation_audit/remaining_tasks.md
+?? reports/regression_resolution/b7v_verifier.txt
+?? reports/regression_resolution/baseline_failures.md
+?? reports/regression_resolution/baseline_pytest.txt
+?? reports/regression_resolution/doctor.txt
+?? reports/regression_resolution/failure_index.json
+?? reports/regression_resolution/failure_root_causes.md
+?? reports/regression_resolution/final_git_status.txt
+?? reports/regression_resolution/independent_review_handoff.md
+?? reports/regression_resolution/portable_pytest.txt
+?? reports/regression_resolution/portable_pytest_pre_final_delta.txt
+?? reports/regression_resolution/regression_manifest.json
+?? reports/regression_resolution/regression_results.md
+?? reports/regression_resolution/related_pytest.txt
+?? reports/regression_resolution/repair_summary.md
+?? reports/regression_resolution/security_invariants.md
+?? reports/regression_resolution/targeted_pytest.txt
+?? results/group5_5_1a_checkpoint_verification.json
+?? src/generation/semantic_cache.py
+?? tests/test_semantic_prompt_cache.py

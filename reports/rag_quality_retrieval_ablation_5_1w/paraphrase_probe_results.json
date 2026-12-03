@@ -1,0 +1,824 @@
+{
+ "addendum_sha256": "7219b157d99c64ba572ff68e3e846956bc25c958d18e9f92b67a512d4de05af1",
+ "meta": {
+  "command": "paraphrase",
+  "elapsed_s": 8.1,
+  "git_head": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+  "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "index_row_count": 10487096,
+  "label": "LOCAL DEV - AUTOMATED SILVER - EXPERIMENT",
+  "original_registry_sha256": "df5f10d16f300f063c04a22b372ca3660b9f622d0cd0127ebfbb52f4d0dd9454",
+  "protected_test_opened": false,
+  "provider_calls": 0,
+  "python": "3.11.9",
+  "revised_registry_sha256": "ba3d28dd5f0e35203403645f3610ae1633c54e429b2a4a66adca6502e8e2610b",
+  "store_inventory_unchanged": true
+ },
+ "questions_sha256": "1977a54a25dcfef06fe97861defcb2dc293ee2c46e97d4741b78159122013e37",
+ "rows": [
+  {
+   "clean_query": "Is the on the hook for debt that the other Home Loan Banks issue, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "Is the Federal Home Loan Bank of Boston on the hook for debt that the other Home Loan Banks issue, according to its fiscal 2020 10-K?",
+   "source": "cand-B-001",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    }
+   }
+  },
+  {
+   "clean_query": "Papa John's , roughly how many countries outside the U.S. has it sought trademark protection in for its main pizza logo?",
+   "pattern": "B_varied_narrative",
+   "question": "In Papa John's fiscal 2019 annual report, roughly how many countries outside the U.S. has it sought trademark protection in for its main pizza logo?",
+   "source": "cand-B-002",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 5,
+     "recall@10": 1.0,
+     "rr": 0.2
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "hybrid_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "rerank_dense_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    }
+   }
+  },
+  {
+   "clean_query": "How many plants make tissue and professional products versus its diapers and other personal-care goods, per ?",
+   "pattern": "B_varied_narrative",
+   "question": "How many plants make Kimberly-Clark's tissue and professional products versus its diapers and other personal-care goods, per the fiscal 2019 10-K?",
+   "source": "cand-B-003",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 5,
+     "recall@10": 1.0,
+     "rr": 0.2
+    },
+    "dense_clean": {
+     "first_rank": 8,
+     "recall@10": 1.0,
+     "rr": 0.125
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    },
+    "rerank_dense_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    }
+   }
+  },
+  {
+   "clean_query": "which purchased business added revenue in the comparison period through September 2019?",
+   "pattern": "B_varied_narrative",
+   "question": "In Interpublic's fiscal 2020 10-K, which purchased business added revenue in the comparison period through September 2019?",
+   "source": "cand-B-004",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    },
+    "dense_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    }
+   }
+  },
+  {
+   "clean_query": "What evidence does say it must have before making claims in its ads, per ?",
+   "pattern": "B_varied_narrative",
+   "question": "What evidence does ProPhase Labs say it must have before making claims in its ads, per its fiscal 2017 annual report?",
+   "source": "cand-B-005",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    }
+   }
+  },
+  {
+   "clean_query": "How large is the patient population in which entinostat has been tested in oncology studies, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "How large is the patient population in which entinostat has been tested in oncology studies, according to Syndax's fiscal 2020 10-K?",
+   "source": "cand-B-006",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    },
+    "dense_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "dense_raw": {
+     "first_rank": 5,
+     "recall@10": 1.0,
+     "rr": 0.2
+    },
+    "hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    }
+   }
+  },
+  {
+   "clean_query": "After its divestitures, which operations does tZERO still run, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "After its divestitures, which operations does tZERO still run, according to Overstock's fiscal 2019 10-K?",
+   "source": "cand-B-007",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": 10,
+     "recall@10": 1.0,
+     "rr": 0.1
+    },
+    "dense_raw": {
+     "first_rank": 7,
+     "recall@10": 1.0,
+     "rr": 0.14285714285714285
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "How many years have biggest insurance partners been working with it, per ?",
+   "pattern": "B_varied_narrative",
+   "question": "How many years have eHealth's biggest insurance partners been working with it, per its fiscal 2020 10-K?",
+   "source": "cand-B-008",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 5,
+     "recall@10": 1.0,
+     "rr": 0.2
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": 7,
+     "recall@10": 1.0,
+     "rr": 0.14285714285714285
+    },
+    "hybrid_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "rerank_dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    }
+   }
+  },
+  {
+   "clean_query": "What accounting hit could take if a business it bought underperforms, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "What accounting hit could Sonoco take if a business it bought underperforms, according to its fiscal 2016 annual report?",
+   "source": "cand-B-009",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": 9,
+     "recall@10": 1.0,
+     "rr": 0.1111111111111111
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 10,
+     "recall@10": 1.0,
+     "rr": 0.1
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "Has collected any money yet from its royalty interest, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "Has US Energy Corp collected any money yet from its royalty interest, according to its fiscal 2016 10-K?",
+   "source": "cand-B-010",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 9,
+     "recall@10": 1.0,
+     "rr": 0.1111111111111111
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    }
+   }
+  },
+  {
+   "clean_query": "When will the last U.S. dollar LIBOR tenors be discontinued, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "When will the last U.S. dollar LIBOR tenors be discontinued, according to Hines Global REIT's fiscal 2020 10-K?",
+   "source": "cand-B-011",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    }
+   }
+  },
+  {
+   "clean_query": "How much does each WES preferred unit earn in distributions every three months, according to ?",
+   "pattern": "B_varied_narrative",
+   "question": "How much does each WES preferred unit earn in distributions every three months, according to Western Gas Equity Partners' fiscal 2016 10-K?",
+   "source": "cand-B-012",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    },
+    "dense_clean": {
+     "first_rank": 1,
+     "recall@10": 1.0,
+     "rr": 1.0
+    },
+    "dense_raw": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    },
+    "hybrid_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "rerank_dense_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    }
+   }
+  },
+  {
+   "clean_query": "What was staff size at the end of 2015, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "What was Navigators Group Inc's staff size at the end of 2015, according to its fiscal 2015 Form 10-K?",
+   "source": "cand-B-013",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "How big was workforce at year-end 2018, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "How big was Tribune Media Co's workforce at year-end 2018, according to its fiscal 2018 Form 10-K?",
+   "source": "cand-B-016",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": 9,
+     "recall@10": 1.0,
+     "rr": 0.1111111111111111
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "What headcount did disclose at the close of 2016 ?",
+   "pattern": "B_employee_count_template",
+   "question": "What headcount did Consumer Portfolio Services Inc disclose at the close of 2016 in its fiscal 2016 Form 10-K?",
+   "source": "cand-B-026",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "How many people worked for at the end of 2015, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "How many people worked for Geo Group Inc at the end of 2015, according to its fiscal 2015 Form 10-K?",
+   "source": "cand-B-031",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": 10,
+     "recall@10": 1.0,
+     "rr": 0.1
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 4,
+     "recall@10": 1.0,
+     "rr": 0.25
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 6,
+     "recall@10": 1.0,
+     "rr": 0.16666666666666666
+    }
+   }
+  },
+  {
+   "clean_query": "What was total personnel count in March 2016, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "What was Deckers Outdoor Corp's total personnel count in March 2016, according to its fiscal 2016 Form 10-K?",
+   "source": "cand-B-037",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "How many workers did have at the end of 2020, per ?",
+   "pattern": "B_employee_count_template",
+   "question": "How many workers did Alamo Group Inc have at the end of 2020, per its fiscal 2020 Form 10-K?",
+   "source": "cand-B-041",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    }
+   }
+  },
+  {
+   "clean_query": "What was the size of global workforce at the end of 2016, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "What was the size of Belden Inc.'s global workforce at the end of 2016, according to its fiscal 2016 Form 10-K?",
+   "source": "cand-B-047",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "rerank_dense_clean": {
+     "first_rank": 10,
+     "recall@10": 1.0,
+     "rr": 0.1
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 10,
+     "recall@10": 1.0,
+     "rr": 0.1
+    }
+   }
+  },
+  {
+   "clean_query": "How many people did employ in early February 2018, according to ?",
+   "pattern": "B_employee_count_template",
+   "question": "How many people did Shoe Carnival Inc employ in early February 2018, according to its fiscal 2018 Form 10-K?",
+   "source": "cand-B-049",
+   "variants": {
+    "bm25_clean": {
+     "first_rank": 2,
+     "recall@10": 1.0,
+     "rr": 0.5
+    },
+    "dense_clean": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "dense_raw": {
+     "first_rank": null,
+     "recall@10": 0.0,
+     "rr": 0.0
+    },
+    "hybrid_clean": {
+     "first_rank": 4,
+     "recall@10": 1.0,
+     "rr": 0.25
+    },
+    "rerank_dense_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    },
+    "rerank_hybrid_clean": {
+     "first_rank": 3,
+     "recall@10": 1.0,
+     "rr": 0.3333333333333333
+    }
+   }
+  }
+ ],
+ "summary": {
+  "bm25_clean": {
+   "hits@10": 10,
+   "mrr": 0.16055555555555553,
+   "n": 20,
+   "recall@10": 0.5,
+   "rows_lost_vs_dense_raw": 2
+  },
+  "dense_clean": {
+   "hits@10": 12,
+   "mrr": 0.3718055555555555,
+   "n": 20,
+   "recall@10": 0.6,
+   "rows_lost_vs_dense_raw": 1
+  },
+  "dense_raw": {
+   "hits@10": 7,
+   "mrr": 0.11317460317460315,
+   "n": 20,
+   "recall@10": 0.35,
+   "rows_lost_vs_dense_raw": 0
+  },
+  "hybrid_clean": {
+   "hits@10": 9,
+   "mrr": 0.2958333333333333,
+   "n": 20,
+   "recall@10": 0.45,
+   "rows_lost_vs_dense_raw": 2
+  },
+  "rerank_dense_clean": {
+   "hits@10": 13,
+   "mrr": 0.36416666666666664,
+   "n": 20,
+   "recall@10": 0.65,
+   "rows_lost_vs_dense_raw": 1
+  },
+  "rerank_hybrid_clean": {
+   "hits@10": 13,
+   "mrr": 0.37166666666666665,
+   "n": 20,
+   "recall@10": 0.65,
+   "rows_lost_vs_dense_raw": 2
+  }
+ }
+}

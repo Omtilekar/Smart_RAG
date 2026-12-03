@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "historical_receipt_unchanged": true,
+  "outputs_sha256": {
+    "contract_results.jsonl": "b704e6ea9609c5d06249838ec5a7c6203ed94f9a8dc76609a56af46deec51d76",
+    "retrieval_results.jsonl": "d18562ef96494f19bda968c3fdfe60188f48f4eb3cdd14ba2ee08b38a265e72e"
+  },
+  "production_store_unchanged": true,
+  "question_counts": {
+    "contract_authorized": 70,
+    "contract_executed": 70,
+    "retrieval_authorized": 50,
+    "retrieval_executed": 50
+  },
+  "receipt_state": "COMPLETED",
+  "run_id": "d1779935-7494-4a39-b159-bd9b55fc8a94"
+}

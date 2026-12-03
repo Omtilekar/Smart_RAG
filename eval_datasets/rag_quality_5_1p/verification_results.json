@@ -1,0 +1,123 @@
+{
+  "contamination": {
+    "counts": {
+      "answer_leakage": 0,
+      "cik_overlap": 0,
+      "exact": 0,
+      "near_duplicate": 20,
+      "normalized": 0,
+      "triple_overlap": 0
+    },
+    "findings": {
+      "answer_leakage": [],
+      "cik_overlap": [],
+      "exact": [],
+      "near_duplicate": [
+        {
+          "question_id": "cand-C-006",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-C-007",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-C-008",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-C-009",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-C-010",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-001",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-002",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-003",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-004",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-005",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-006",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-007",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-008",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-009",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-010",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-011",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-012",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-013",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-014",
+          "similarity": 1.0
+        },
+        {
+          "question_id": "cand-E-015",
+          "similarity": 1.0
+        }
+      ],
+      "normalized": [],
+      "triple_overlap": []
+    },
+    "historical_text_count": 7365,
+    "near_threshold": 0.8
+  },
+  "errors": [],
+  "evidence_record_count": 200,
+  "exact_fact": {
+    "conflicts": 0,
+    "independently_corroborated": 0,
+    "rows": 50,
+    "same_source_consistency_passed": 50
+  },
+  "heldout_retrieval_performed": false,
+  "missing_evidence": {
+    "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT": 15,
+    "UNKNOWN_ABSENCE": 10
+  },
+  "production_sources": "DuckDB read_only=True; immutable chunk Parquet read only; production LanceDB not opened",
+  "protected_test_opened": false,
+  "provider_calls": 0,
+  "row_count": 200,
+  "scoring_gate_unchanged": true,
+  "scoring_specification_sha256": "c48cc6b7902e79dcf5049a4b83e8ecc061249440bc360980751b9331ea25dcaf",
+  "verification_policy_version": "automated_evidence_5_1p_v1"
+}

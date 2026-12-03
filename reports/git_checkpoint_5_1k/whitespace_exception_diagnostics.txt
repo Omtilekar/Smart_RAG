@@ -1,0 +1,79 @@
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:9: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:65: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:102: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:106: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:160: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:161: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:168: trailing whitespace.
+++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:951: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1007: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1044: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1048: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1107: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1108: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1111: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1112: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1135: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1136: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1143: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1148: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1152: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1156: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1157: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1164: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1165: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1170: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1172: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1180: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1181: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1198: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1199: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1206: trailing whitespace.
++ 
+reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch:1207: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:6: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:62: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:99: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:103: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:157: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:158: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:165: trailing whitespace.
++ 
+reports/versioned_candidate/5_1f_repair.patch:165: new blank line at EOF.

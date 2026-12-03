@@ -1,0 +1,8 @@
+{
+ "dataset_version": "heldout_candidate_v3_5_1x_label_revision",
+ "ledger_sha256": "ca03008bd5d390620858bed6046b0cc35aa7b3abaa2d87959f08ea782d6f5730",
+ "parent_sha256": "ba3d28dd5f0e35203403645f3610ae1633c54e429b2a4a66adca6502e8e2610b",
+ "registry_digest": "2abfe9d15c7e68edf92df73546a43a5285ad90793e70ec6bc67d5761f9b40af5",
+ "registry_sha256": "e64cb1742c3924372884510279c5dc96498a2a06edb915cde6917e19681479d8",
+ "scoring_rules": "eval_datasets/rag_quality_5_1w/scoring_rules_5_1w_v2.md (unchanged) + scoring_rules_5_1x_e2e.md"
+}

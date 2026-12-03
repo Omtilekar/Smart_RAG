@@ -1,0 +1,40 @@
+{
+  "actual_total": 200,
+  "category_counts": {
+    "A_exact_fact": 50,
+    "B_narrative": 50,
+    "C_time_filing_scope": 20,
+    "D_identity_ambiguity": 30,
+    "E_missing_evidence": 25,
+    "F_unsupported_operation": 15,
+    "G_adversarial": 10
+  },
+  "category_targets": {
+    "A_exact_fact": 50,
+    "B_narrative": 50,
+    "C_time_filing_scope": 20,
+    "D_identity_ambiguity": 30,
+    "E_missing_evidence": 25,
+    "F_unsupported_operation": 15,
+    "G_adversarial": 10
+  },
+  "eligibility_counts": {
+    "AUTOMATED_DEV_ELIGIBLE": 120,
+    "QUARANTINED": 80
+  },
+  "shortfalls": {
+    "A_exact_fact": 0,
+    "B_narrative": 0,
+    "C_time_filing_scope": 0,
+    "D_identity_ambiguity": 0,
+    "E_missing_evidence": 0,
+    "F_unsupported_operation": 0,
+    "G_adversarial": 0
+  },
+  "target_total": 200,
+  "tier_counts": {
+    "B": 50,
+    "C": 100,
+    "SOURCE_LINKED_EXACT_NOT_TIER_A": 50
+  }
+}

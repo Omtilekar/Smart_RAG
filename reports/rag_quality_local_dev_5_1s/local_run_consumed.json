@@ -1,0 +1,6 @@
+{
+  "mode": "local-dev-scored",
+  "independent_authentication": false,
+  "claims_sha256": "b5c5e65387d10016064ad1088dccb2af70ecb383355a6a9603626909e24e982f",
+  "policy": "ONE_LOCAL_ATTEMPT_CONSUMED_BEFORE_MODEL_OR_BACKEND_OPEN_NO_RETRY"
+}

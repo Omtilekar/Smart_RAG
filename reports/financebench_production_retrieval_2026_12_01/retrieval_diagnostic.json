@@ -1,0 +1,1381 @@
+{
+  "benchmark": "FinanceBench open-source 150",
+  "source_sha256": "7a1c81789e0fd2f1c37057a7ec0097756d726b05e7228e68e57db8e18c54fd0b",
+  "scope": "retrieval-only; candidate filing identity unverified; not end-to-end",
+  "classification_counts": {
+    "no_same_label_filing": 26,
+    "outside_corpus_year": 75,
+    "unsupported_form": 38,
+    "candidate_scope_unverified": 11
+  },
+  "per_question_classification": [
+    {
+      "id": "financebench_id_03029",
+      "doc_name": "3M_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 66740,
+      "year": 2018,
+      "identity_basis": "source_accession_in_submissions"
+    },
+    {
+      "id": "financebench_id_04672",
+      "doc_name": "3M_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 66740,
+      "year": 2018,
+      "identity_basis": "source_accession_in_submissions"
+    },
+    {
+      "id": "financebench_id_00499",
+      "doc_name": "3M_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01226",
+      "doc_name": "3M_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01865",
+      "doc_name": "3M_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00807",
+      "doc_name": "3M_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_00941",
+      "doc_name": "3M_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_01858",
+      "doc_name": "3M_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_02987",
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 718877,
+      "year": 2019,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_07966",
+      "doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 718877,
+      "year": 2019,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_04735",
+      "doc_name": "ADOBE_2015_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2015,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_07507",
+      "doc_name": "ADOBE_2016_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2016,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_03856",
+      "doc_name": "ADOBE_2017_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2017,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_00438",
+      "doc_name": "ADOBE_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00591",
+      "doc_name": "ADOBE_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01319",
+      "doc_name": "AES_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00540",
+      "doc_name": "AES_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_10420",
+      "doc_name": "AES_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_06655",
+      "doc_name": "AMAZON_2017_10K",
+      "status": "no_same_label_filing",
+      "cik": 1018724,
+      "year": 2017,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_08135",
+      "doc_name": "AMAZON_2017_10K",
+      "status": "no_same_label_filing",
+      "cik": 1018724,
+      "year": 2017,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_08286",
+      "doc_name": "AMAZON_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 1018724,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_03882",
+      "doc_name": "AMCOR_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 1748790,
+      "year": 2020,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_01935",
+      "doc_name": "AMCOR_2022_8K_dated-2022-07-01",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_00799",
+      "doc_name": "AMCOR_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_01079",
+      "doc_name": "AMCOR_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_01148",
+      "doc_name": "AMCOR_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_00684",
+      "doc_name": "AMCOR_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_01936",
+      "doc_name": "AMCOR_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_01928",
+      "doc_name": "AMCOR_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01930",
+      "doc_name": "AMCOR_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_03069",
+      "doc_name": "AMD_2015_10K",
+      "status": "no_same_label_filing",
+      "cik": 2488,
+      "year": 2015,
+      "identity_basis": "source_accession_in_submissions"
+    },
+    {
+      "id": "financebench_id_00222",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00995",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01198",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00917",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01279",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00563",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00757",
+      "doc_name": "AMD_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00476",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01028",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00723",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00720",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01351",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01964",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01981",
+      "doc_name": "AMERICANEXPRESS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_05718",
+      "doc_name": "AMERICANWATERWORKS_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 1410636,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_04254",
+      "doc_name": "AMERICANWATERWORKS_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_00070",
+      "doc_name": "AMERICANWATERWORKS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_02608",
+      "doc_name": "BESTBUY_2017_10K",
+      "status": "no_same_label_filing",
+      "cik": 764478,
+      "year": 2017,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_04417",
+      "doc_name": "BESTBUY_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 764478,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_00685",
+      "doc_name": "BESTBUY_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_01077",
+      "doc_name": "BESTBUY_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_01275",
+      "doc_name": "BESTBUY_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_00288",
+      "doc_name": "BESTBUY_2024Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_00460",
+      "doc_name": "BESTBUY_2024Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_01902",
+      "doc_name": "BESTBUY_2024Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_04660",
+      "doc_name": "BLOCK_2016_10K",
+      "status": "no_same_label_filing",
+      "cik": 1512673,
+      "year": 2016,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_03838",
+      "doc_name": "BLOCK_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1512673,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_07661",
+      "doc_name": "BLOCK_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1512673,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_10285",
+      "doc_name": "BOEING_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 12927,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_00517",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01091",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00678",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01290",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00464",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00494",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00585",
+      "doc_name": "BOEING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_03473",
+      "doc_name": "COCACOLA_2017_10K",
+      "status": "no_same_label_filing",
+      "cik": 21344,
+      "year": 2017,
+      "identity_basis": "source_accession_in_submissions"
+    },
+    {
+      "id": "financebench_id_09724",
+      "doc_name": "COCACOLA_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_06272",
+      "doc_name": "COCACOLA_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_10130",
+      "doc_name": "CORNING_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 24741,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_02981",
+      "doc_name": "CORNING_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_01346",
+      "doc_name": "CORNING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00005",
+      "doc_name": "CORNING_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_04209",
+      "doc_name": "COSTCO_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_05915",
+      "doc_name": "CVSHEALTH_2018_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 64803,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_00790",
+      "doc_name": "CVSHEALTH_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01107",
+      "doc_name": "CVSHEALTH_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01244",
+      "doc_name": "CVSHEALTH_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00839",
+      "doc_name": "FOOTLOCKER_2022_8K_dated_2022-08-19",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_00822",
+      "doc_name": "FOOTLOCKER_2022_8K_dated-2022-05-20",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_04103",
+      "doc_name": "GENERALMILLS_2019_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 40704,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_03471",
+      "doc_name": "GENERALMILLS_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 40704,
+      "year": 2020,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_04854",
+      "doc_name": "GENERALMILLS_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 40704,
+      "year": 2020,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_10136",
+      "doc_name": "GENERALMILLS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00956",
+      "doc_name": "JOHNSON_JOHNSON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00669",
+      "doc_name": "JOHNSON_JOHNSON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00711",
+      "doc_name": "JOHNSON_JOHNSON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00651",
+      "doc_name": "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01484",
+      "doc_name": "JOHNSON_JOHNSON_2022Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01488",
+      "doc_name": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_01490",
+      "doc_name": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_01491",
+      "doc_name": "JOHNSON_JOHNSON_2023_8K_dated-2023-08-30",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_01487",
+      "doc_name": "JOHNSON_JOHNSON_2023Q2_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00299",
+      "doc_name": "JPMORGAN_2021Q1_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_02119",
+      "doc_name": "JPMORGAN_2021Q1_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_00206",
+      "doc_name": "JPMORGAN_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00394",
+      "doc_name": "JPMORGAN_2022Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_02049",
+      "doc_name": "JPMORGAN_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_10499",
+      "doc_name": "KRAFTHEINZ_2019_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1637459,
+      "year": 2019,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_04412",
+      "doc_name": "LOCKHEEDMARTIN_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 936468,
+      "year": 2020,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_03031",
+      "doc_name": "LOCKHEEDMARTIN_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_03718",
+      "doc_name": "LOCKHEEDMARTIN_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_04171",
+      "doc_name": "MGMRESORTS_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 789570,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_03849",
+      "doc_name": "MGMRESORTS_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 789570,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_01254",
+      "doc_name": "MGMRESORTS_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00382",
+      "doc_name": "MGMRESORTS_2022Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01911",
+      "doc_name": "MGMRESORTS_2022Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01912",
+      "doc_name": "MGMRESORTS_2022Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00407",
+      "doc_name": "MGMRESORTS_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_04700",
+      "doc_name": "MICROSOFT_2016_10K",
+      "status": "no_same_label_filing",
+      "cik": 789019,
+      "year": 2016,
+      "identity_basis": "unique_name_candidate"
+    },
+    {
+      "id": "financebench_id_00552",
+      "doc_name": "MICROSOFT_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_04458",
+      "doc_name": "NETFLIX_2015_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1065280,
+      "year": 2015,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_03282",
+      "doc_name": "NETFLIX_2017_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1065280,
+      "year": 2017,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity"
+    },
+    {
+      "id": "financebench_id_04302",
+      "doc_name": "NIKE_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 320187,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_03531",
+      "doc_name": "NIKE_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 320187,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_04080",
+      "doc_name": "NIKE_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_01163",
+      "doc_name": "NIKE_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_00080",
+      "doc_name": "PAYPAL_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_04980",
+      "doc_name": "PEPSICO_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_01009",
+      "doc_name": "PEPSICO_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00735",
+      "doc_name": "PEPSICO_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01328",
+      "doc_name": "PEPSICO_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_03620",
+      "doc_name": "PEPSICO_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_04481",
+      "doc_name": "PEPSICO_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_01482",
+      "doc_name": "PEPSICO_2023_8K_dated-2023-05-05",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_00705",
+      "doc_name": "PEPSICO_2023_8K_dated-2023-05-30",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_00882",
+      "doc_name": "PEPSICO_2023_8K_dated-2023-05-30",
+      "status": "unsupported_form",
+      "form": "8k"
+    },
+    {
+      "id": "financebench_id_01474",
+      "doc_name": "PEPSICO_2023Q1_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_01476",
+      "doc_name": "PEPSICO_2023Q1_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00302",
+      "doc_name": "PFIZER_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_00702",
+      "doc_name": "PFIZER_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_02416",
+      "doc_name": "PFIZER_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_00283",
+      "doc_name": "Pfizer_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_00724",
+      "doc_name": "Pfizer_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_02419",
+      "doc_name": "Pfizer_2023Q2_10Q",
+      "status": "unsupported_form",
+      "form": "10q"
+    },
+    {
+      "id": "financebench_id_00746",
+      "doc_name": "ULTABEAUTY_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_00521",
+      "doc_name": "ULTABEAUTY_2023_10K",
+      "status": "outside_corpus_year",
+      "period": "2023"
+    },
+    {
+      "id": "financebench_id_00601",
+      "doc_name": "ULTABEAUTY_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00603",
+      "doc_name": "ULTABEAUTY_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00605",
+      "doc_name": "ULTABEAUTY_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00606",
+      "doc_name": "ULTABEAUTY_2023Q4_EARNINGS",
+      "status": "unsupported_form",
+      "form": "Earnings"
+    },
+    {
+      "id": "financebench_id_00859",
+      "doc_name": "VERIZON_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_02024",
+      "doc_name": "VERIZON_2021_10K",
+      "status": "outside_corpus_year",
+      "period": "2021"
+    },
+    {
+      "id": "financebench_id_00216",
+      "doc_name": "VERIZON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00215",
+      "doc_name": "VERIZON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_00566",
+      "doc_name": "VERIZON_2022_10K",
+      "status": "outside_corpus_year",
+      "period": "2022"
+    },
+    {
+      "id": "financebench_id_06247",
+      "doc_name": "WALMART_2018_10K",
+      "status": "no_same_label_filing",
+      "cik": 104169,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_04784",
+      "doc_name": "WALMART_2019_10K",
+      "status": "no_same_label_filing",
+      "cik": 104169,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link"
+    },
+    {
+      "id": "financebench_id_06741",
+      "doc_name": "WALMART_2020_10K",
+      "status": "no_same_label_filing",
+      "cik": 104169,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link"
+    }
+  ],
+  "candidate_count": 11,
+  "executed": 11,
+  "errors": 0,
+  "scorable_passages": 0,
+  "retrieval_metrics": null,
+  "results": [
+    {
+      "id": "financebench_id_04735",
+      "doc_name": "ADOBE_2015_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2015,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.8120000000053551,
+      "result_count": 10,
+      "returned_documents": [
+        "796343_2015.htm"
+      ],
+      "returned_chunk_uids": [
+        "8c0e324ce53fc10ea94ae890ba0c0029542fc14ed30512d078c4428e618ac68a",
+        "985ae4be4d551619d65bc8a1226a34fae0f83022ec94a3c9b74dcfd73d01f384",
+        "f34576e57cce524aa48629529bd47177b9cbf50f6f1a9d30379363488587ff54",
+        "3bb50be010384d2ac855c201a0c503fd8aac3150b2cb83535e0d866efc1cb96f",
+        "06088a7ea547c974ef3f5c96c3fe8eddaef3b0182c92a837c3dac372f57c3f15",
+        "d7c3b82c45ae684fde2fc95b1f779ea1c5cc4b06d33ae3881aea61e7b628ed50",
+        "50a1ff5ce39e10514abc040779a8f8739867b6c352181c838ea9a050b961361c",
+        "c1c88e97f77bd716151990990e3b3d9f2cae16bf94c044a51d917cc810cbb7a1",
+        "309c99a200118aab299f1ae7168eaf284a59574e75df392e509e37fcd22603bd",
+        "747865841ef31cbd03eb0d8a151a060c6052ab3276a54f19fd686efdf6922d7d"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_07507",
+      "doc_name": "ADOBE_2016_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2016,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.10999999998603016,
+      "result_count": 10,
+      "returned_documents": [
+        "796343_2016.htm"
+      ],
+      "returned_chunk_uids": [
+        "4779b6e7f1c96b6d9e82bba65e5a1b688341385046f5371f2edc8dbd0bb50434",
+        "618c1ac1ef6ca97fc82c305543b7807cc1836e63308070db4e5236d160b0dab8",
+        "3d9b8b43e9cbfa717686158cd1b2c052294f552cef0288495e02f4741b5b3a28",
+        "caff1843d69efd3a0051f35f1db59bbe23481d998694e1d2f85d120a0abc4fad",
+        "8bab30877a2daf67dbf3e78f8f5d088d43a1ab0881e9ac9d5c0b18b1661f4c2c",
+        "26971736a677a08b7004d9dc38e4fddebe19e80d5f78a5b7ab40e85b3aabaf49",
+        "6a34773bb7c099cddfb873f4601f752305b9801a53bf76f077d67802089b74ef",
+        "15f8e25765cc6d1e1996321b3dec38d429fe6d731fb6c28849221a36532c46f7",
+        "81fac84325cb82d741b89dde6aacb88f5c4e8cc973aa657b20de26bb4a11604e",
+        "09aae34f5a6fed56f12becb81d140232ebb7d27a689aa8a8e981124e56070b69"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_03856",
+      "doc_name": "ADOBE_2017_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 796343,
+      "year": 2017,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.14000000001396984,
+      "result_count": 10,
+      "returned_documents": [
+        "796343_2017.htm"
+      ],
+      "returned_chunk_uids": [
+        "06925d7134488ad1289cc6f0b1487ed09458fa9d29fcf1e80ab2850492dd8e71",
+        "ab204d5d9c1500340bb6c699b6b650580bdbaf5f4dac88e34e74d539721daa5e",
+        "04d71dbc309fa4c2648e30130b7dfd1967115f52f07841a8e857074e6680ceef",
+        "c2af924950bff3e1903810432a49423d7dc1a03c66815e799d76c9e510dd91b1",
+        "f94a455ce02da80b185eee2472eae00d1ff04fbc5961f22521c3cf1803f9e2c2",
+        "812c6b4cb68078b8e75582d99e0610afa13631498b3830b1c781c4d6aa6e8dd1",
+        "8af7e0d98312eb320920d81792bf0eed45aae89c52432495ff03431671b1c0e7",
+        "365a9b24b0f238fa4e530df70a7df02cff5a9e8965a9fe1284bc8604c7e8dff7",
+        "01862f3ef2622c941ff7e008c695cc14915491aba8400c35e6123972807e5d29",
+        "1a1a95a4abed197cdece96fe14e04c93d4eecc43a4fad3b23d5ad10461f74c96"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_03838",
+      "doc_name": "BLOCK_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1512673,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.15599999998812564,
+      "result_count": 10,
+      "returned_documents": [
+        "1512673_2020.htm"
+      ],
+      "returned_chunk_uids": [
+        "21c123d898d465b498f43c34cf689a0cfc86aef7cb38bcb36d5714ee797f8bf7",
+        "b6d4c814aab608cd8f2c274a12c910a24e431356f641a5f6b908bd224cafda59",
+        "641bb16b144c882139988d262c83fe1a8e3619c8303ea68e3d877863ba60c1e6",
+        "1ccb33da96e476884fd90193cd546cabe531dc4121cbeac1c672f1c952b414f4",
+        "9b370cef63db453b7a97bc6dadd7fc0c4c08064d711735672b590179afa4fe92",
+        "db33d3c29da6d9ba06c42da6abb9652c5e2c5c1f7668cfb34fd757e049bed8e8",
+        "2ec1430d3e70cab30a84521867fe98225ab96ebef5f16700f3af3ff7fe480d08",
+        "66d8d16862a0e65b560af12b7b25d3b71f0a1cd8e55c6c2da5438eb2fa85d425",
+        "dba39b0f3a93f2ddd1cd2cb7d1675458a147d328a4cddc4e515ac70ada678209",
+        "8949501f77eb87d920ed04c55e12b34adb6d405701502d85410fe063eaeee3b4"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_07661",
+      "doc_name": "BLOCK_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1512673,
+      "year": 2020,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.07800000000861473,
+      "result_count": 10,
+      "returned_documents": [
+        "1512673_2020.htm"
+      ],
+      "returned_chunk_uids": [
+        "c89cf41dd99682a6dc3cb1d24a2762ffb5e8139ed1b40363e68b1864161e8a84",
+        "9c75a64a035bbe61bd14a11a1b2f70e5158c3d0c324c77eb0d724d674ecf2f42",
+        "e0f232f83e60aa24f561efce851e27c1353478f2ec2bcdea18c0a76c0f9f3d90",
+        "66415ae504d42c16d3ab2e973ac27246e392a8ea001c737e597f4b46bea891f1",
+        "60cd90babc2e80cdd1424c4ef46bc6a12c8d40d26f85f999d76eafd8faf5f61f",
+        "83db4d1eaafbb5cdfebe9b440451da77069a2e659fdb077d2aaf64373433ebba",
+        "1d43b39da30d6fed6be678f2e79304ffc8c22a65a7c71ccd65ca3cedd027bb9f",
+        "a47102e7e29e61456d59920b2121b03a996949bfd0b32c1c6fc605c265f799d7",
+        "f96716d5b8283c7b4adc10319260f3a14b95b68729f5cecca08594bcab35a6aa",
+        "477baebd949c1484504027bf6f4973addc8b5adb073ceb4d5b53d0ba38afc13b"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_05915",
+      "doc_name": "CVSHEALTH_2018_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 64803,
+      "year": 2018,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.09400000001187436,
+      "result_count": 10,
+      "returned_documents": [
+        "64803_2018.htm"
+      ],
+      "returned_chunk_uids": [
+        "9a12ddc5b2c0d3c31d352eb95fa83792d9f3ca636db48a39f998a05c9f848859",
+        "72f250f0fb2f4b558a83357999d3c8659d33ca0d1b0994526fb5a471fc2cfd7a",
+        "ce123c5c586f42807cf90506f9303ea165c8db130f02ec484b020a8b13a86c55",
+        "7efd8357a64fd8ade7d4cfb5de611bfa310f1db5e19b240af8fe2d128645999e",
+        "9ae7bfee83fb22365ad4f8eefe23ba1842e3a241edf35199936a19068015b601",
+        "6f52b5f6d808e26fc061ac0d61583003c69328d6752889632e50280db2aa3602",
+        "050c355c1153bf49870cd10817d440593986d9d00f88f704949dc67b0ae4d1ca",
+        "2300e83eecaf2409609de666a9c0f649807cef1d2e86e1e361f7e5d05ada3d81",
+        "49145e30ffb57113313baa32142252793f5d23eb233ce4c73a66371a954da7a3",
+        "8d99d9f3718c44b5ae4e7c344b093f12da3122db5e88f6cda3b4481270def4b0"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_04103",
+      "doc_name": "GENERALMILLS_2019_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 40704,
+      "year": 2019,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.125,
+      "result_count": 10,
+      "returned_documents": [
+        "40704_2019.htm"
+      ],
+      "returned_chunk_uids": [
+        "548469baac6e6d20faad8baa4f6b570df039832202b933e685af08f8de8f6b3b",
+        "60217047f39a8f113ce7070566ccdcada758e99c6c895d7d1c34aa48fa03be56",
+        "dd0b344121ff5ab2b71b94c80408d6df2a21e0a3db6fa5f839467df13ad1c6ec",
+        "f1ddde9f54644651bd11224832e85a54cd6f1ef97c163fea667ef642f4225d5a",
+        "4a5df1dfd4753043a1d5a18a8137c0851108b67b58bb9863a8bfd2f3a2fd2b99",
+        "6bd97b1412cf2ce80922b724339f503238c5e5949d38eda35fcbcbdb0e26fbec",
+        "e179fc2dabc9df4a5611b40ae5465e83159294865ccf8c42953742713edfb473",
+        "b2dfbc232a9697c8f0eb74287d22b52410fe543d10b0d712903439ea64712ced",
+        "7a37228d6a47fb38ce5b545517bcec2f280ed2c36c4337c4d65c57311ef5e4e6",
+        "ed19e4d0fa9802615cb7e00dcf3ccafe206ed95e9360be1653a27595c636d5c4"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_10499",
+      "doc_name": "KRAFTHEINZ_2019_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1637459,
+      "year": 2019,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.09399999998277053,
+      "result_count": 10,
+      "returned_documents": [
+        "1637459_2019.htm"
+      ],
+      "returned_chunk_uids": [
+        "8e65409d0bd13fb3231dcb00560e0021a0739525e0590a092c1dc862a038d8be",
+        "5b2dcb7bf65027c9c810c61137fbe0ec79d9bf4aaf68bc60c556dea76b72b3e9",
+        "ec04eabcbd99f15e56210483296232a1675a792cc4879360eac0a778216dc683",
+        "edf8efd44e4d99792dac0aa1526deb3b5f02b58122c44bc77aeedb7700179bcd",
+        "0a112d4ce4a14e3996f3fb59dbfd967f295a7a56183210228f87d49c7b02409a",
+        "fc13fde2e6cef0e3e715108a96996b3e71eb05a9e27fa154acdcfd42dd5e8d3f",
+        "8fbc96fda85255d6856bee6da3833d3429403878acf7f5ac9e541c2d21e0c23c",
+        "c7ae17cb2f47954484e90c3b0e8c62a8c9fa85d2935733d77fd0fd70e7ecb684",
+        "d6d53dc9068b08c35ef4a26b38206d8d6167a5227665369e9cdfdb4cfa550a8d",
+        "4863c257cd3e6da3c3be245d36ee1e31d4f6ef6009dff901f32d8118b911878a"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_04412",
+      "doc_name": "LOCKHEEDMARTIN_2020_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 936468,
+      "year": 2020,
+      "identity_basis": "unique_name_candidate",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.09400000001187436,
+      "result_count": 10,
+      "returned_documents": [
+        "936468_2020.htm"
+      ],
+      "returned_chunk_uids": [
+        "0ae1e5aed5de1975a287e744eee3c01fdebc092559da6d64cd892a6fff4933f0",
+        "08d71176ebb6f7c11db732121e19bc77d9e8ccddc397e40c507182a50007953a",
+        "08a61ba5df24f1d3161acd8e1c0260ac1881054069d68eb0dad7ebf8e13bfb28",
+        "424c662c6f5b785d9ce03e2837e92d00b0d0d9d6bbdeff4b2f822276a50247ba",
+        "91897dbaa29aa186d613d0396b937c4e21aa64cfbd5773c28a543a6da34d0b7b",
+        "7673294cc7d7aecaf8446f2ea1e058b4d439fb263ac2f9dbb4f02d9479f9999f",
+        "8ad7e09eff73be0503be8d1f8baee20db1469e2544f6e8b487a5fe8aeea6ab98",
+        "188fe789390a6269f1445d6d91c4bf0143b2cacea55bbbbee17cf2a3cd7022e4",
+        "fef94af2f4dc9c22a0377dfb590eeb4a0df805db129389febabd29731978c008",
+        "a83794e453cf59b43f582e8d08d8ba886f2c5d218e2c42d5a59a61302d869db3"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_04458",
+      "doc_name": "NETFLIX_2015_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1065280,
+      "year": 2015,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 2,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.10899999999674037,
+      "result_count": 10,
+      "returned_documents": [
+        "1065280_2015.htm"
+      ],
+      "returned_chunk_uids": [
+        "2985d7f82fc3a80e085bb16a45443e753983a61e3e501444a0b9c36ec0988916",
+        "9448a799310a9fa6eed8c6f760d66025e57b055b6abf16c47c39c3a60d0b4a48",
+        "912908c836ea932358f69c35d1acf9fbb96843f11dc052fc7e949696a5ff4ec5",
+        "14bbb22512ace08b8ca0d26aa83f8d20ecc9b78c28b0a115dcf0792a4ccc7ec2",
+        "3d59110419773dcb4d8cc201b840469044f0a18019025b7eb84005d1f93d42d6",
+        "126dacabe0603d26ef932b5aeebf27c7cfab96f8a78709d2ab1702a1af58ee17",
+        "f4fb7092b7ba743355e0925e063cfadf932ea964220e7a9ca32c396e9530bc9f",
+        "c43158760ab163747f79ac7e142cfe1d0b106f280cdd0c975f9e668c0fee09b9",
+        "829df1e0c47c59ba00e796d1bd76a30e0cc7816d56db0789ec8b5a8582afb989",
+        "99508b0937fa687eae4608c364ac3a77b464fa09e36e06c0577d82c434505409"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    },
+    {
+      "id": "financebench_id_03282",
+      "doc_name": "NETFLIX_2017_10K",
+      "status": "candidate_scope_unverified",
+      "cik": 1065280,
+      "year": 2017,
+      "identity_basis": "cik_in_source_link",
+      "full_reference_evidence_items": 1,
+      "full_reference_evidence_aligned": 0,
+      "scope_warning": "same CIK/year label is not verified filing/accession identity",
+      "score_status": "UNSCORABLE_REFERENCE_EVIDENCE_NOT_ALIGNED",
+      "latency_s": 0.09399999998277053,
+      "result_count": 10,
+      "returned_documents": [
+        "1065280_2017.htm"
+      ],
+      "returned_chunk_uids": [
+        "3db1afa2034f013af230af765bed1afb4327799f24677d58681f054d05be0180",
+        "4b3a668f24120778edeb8556f1f66a8884a2e367421b3af1003788343613ba19",
+        "e6f954a99f1b387ea387ad7185e497d662ff723c3e32de011593bbd9336f64d9",
+        "1034533a621bee34ea82a59832ae816487eff431f36c2b90275bc62c8497461e",
+        "91391a277cd0686c03b8c3b1c91740514d04dbfcc013ed5584bfd00429519738",
+        "31454650b6831d858be795849ec8b4100ad8b4dcc5ef2eb0c6187f56f2221385",
+        "5bf5313e8b9fdadae477f36e0c95e500d31659061d99d95e27136cc75429c201",
+        "73e29e3c1109adce91b14c53aabf649ec36b40fe82d9ee9d71be49d7cfe08cc4",
+        "7fd2c31d550d772fe230eb2c2578c0bbd89d87ed8b37b59082f0e8aa20b0b711",
+        "83fbbded93c0910b1dbfc158a6bfd263972a0ba73d297ffbe2efac0f0b80d720"
+      ],
+      "error": null,
+      "actual_ranking": "bm25_clean"
+    }
+  ],
+  "filtered_ranking": "bm25_clean",
+  "production_index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "row_count": 10487096,
+  "production_store_metadata_unchanged": true,
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "limitations": [
+    "same-label candidate filings are not accession-verified",
+    "full reference excerpts were not aligned to source bodies; passage metrics unavailable",
+    "FinanceBench has been exposed to project development; no independence claim",
+    "not an end-to-end workbench evaluation",
+    "store inventory compares paths, sizes and mtimes, not file contents"
+  ]
+}

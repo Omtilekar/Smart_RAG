@@ -161,6 +161,7 @@ const REASON_GUIDANCE = {
   scope_fiscal_year_unsupported: "That period is not supported. Supported: one fiscal year (1993–2020 narrative, 2016–2020 XBRL fact) or any available year (narrative only). Quarters, calendar years, filing years and ranges are not supported.",
   scope_form_type_unsupported: "Only annual 10-K filings are supported.",
   scope_multi_value_unsupported: "Only one company and one period per task is supported.",
+  scope_calculation_unsupported: "This needs a calculation (a ratio, margin, return or growth rate) that this tool does not run. Ask for the reported figures one at a time instead.",
   scope_form_required: "Choose the filing form. Only annual 10-K filings are supported; nothing is selected for you.",
   scope_task_required: "Choose a task and fill in its topics or concept.",
   scope_execution_unavailable: "The production executor is not available, so nothing was run.",

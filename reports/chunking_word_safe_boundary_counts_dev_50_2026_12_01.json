@@ -1,0 +1,259 @@
+{
+  "documents": 50,
+  "boundaries": 11734,
+  "original_word_splits": 750,
+  "original_word_splits_inside_labeled_spans": 0,
+  "source_content_mismatch_docs": 0,
+  "per_document": [
+    {
+      "id": "cand-B-001",
+      "boundaries": 453,
+      "original_word_splits": 40
+    },
+    {
+      "id": "cand-B-002",
+      "boundaries": 269,
+      "original_word_splits": 18
+    },
+    {
+      "id": "cand-B-003",
+      "boundaries": 122,
+      "original_word_splits": 7
+    },
+    {
+      "id": "cand-B-004",
+      "boundaries": 191,
+      "original_word_splits": 12
+    },
+    {
+      "id": "cand-B-005",
+      "boundaries": 157,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-006",
+      "boundaries": 323,
+      "original_word_splits": 17
+    },
+    {
+      "id": "cand-B-007",
+      "boundaries": 284,
+      "original_word_splits": 24
+    },
+    {
+      "id": "cand-B-008",
+      "boundaries": 276,
+      "original_word_splits": 11
+    },
+    {
+      "id": "cand-B-009",
+      "boundaries": 231,
+      "original_word_splits": 12
+    },
+    {
+      "id": "cand-B-010",
+      "boundaries": 132,
+      "original_word_splits": 7
+    },
+    {
+      "id": "cand-B-011",
+      "boundaries": 204,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-012",
+      "boundaries": 327,
+      "original_word_splits": 33
+    },
+    {
+      "id": "cand-B-013",
+      "boundaries": 197,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-014",
+      "boundaries": 222,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-015",
+      "boundaries": 94,
+      "original_word_splits": 6
+    },
+    {
+      "id": "cand-B-016",
+      "boundaries": 355,
+      "original_word_splits": 25
+    },
+    {
+      "id": "cand-B-017",
+      "boundaries": 182,
+      "original_word_splits": 11
+    },
+    {
+      "id": "cand-B-018",
+      "boundaries": 172,
+      "original_word_splits": 12
+    },
+    {
+      "id": "cand-B-019",
+      "boundaries": 215,
+      "original_word_splits": 10
+    },
+    {
+      "id": "cand-B-020",
+      "boundaries": 366,
+      "original_word_splits": 16
+    },
+    {
+      "id": "cand-B-021",
+      "boundaries": 204,
+      "original_word_splits": 5
+    },
+    {
+      "id": "cand-B-022",
+      "boundaries": 414,
+      "original_word_splits": 15
+    },
+    {
+      "id": "cand-B-023",
+      "boundaries": 208,
+      "original_word_splits": 16
+    },
+    {
+      "id": "cand-B-024",
+      "boundaries": 312,
+      "original_word_splits": 13
+    },
+    {
+      "id": "cand-B-025",
+      "boundaries": 291,
+      "original_word_splits": 17
+    },
+    {
+      "id": "cand-B-026",
+      "boundaries": 187,
+      "original_word_splits": 12
+    },
+    {
+      "id": "cand-B-027",
+      "boundaries": 166,
+      "original_word_splits": 14
+    },
+    {
+      "id": "cand-B-028",
+      "boundaries": 199,
+      "original_word_splits": 18
+    },
+    {
+      "id": "cand-B-029",
+      "boundaries": 331,
+      "original_word_splits": 27
+    },
+    {
+      "id": "cand-B-030",
+      "boundaries": 180,
+      "original_word_splits": 17
+    },
+    {
+      "id": "cand-B-031",
+      "boundaries": 364,
+      "original_word_splits": 26
+    },
+    {
+      "id": "cand-B-032",
+      "boundaries": 216,
+      "original_word_splits": 20
+    },
+    {
+      "id": "cand-B-033",
+      "boundaries": 267,
+      "original_word_splits": 26
+    },
+    {
+      "id": "cand-B-034",
+      "boundaries": 162,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-035",
+      "boundaries": 155,
+      "original_word_splits": 11
+    },
+    {
+      "id": "cand-B-036",
+      "boundaries": 343,
+      "original_word_splits": 25
+    },
+    {
+      "id": "cand-B-037",
+      "boundaries": 258,
+      "original_word_splits": 8
+    },
+    {
+      "id": "cand-B-038",
+      "boundaries": 52,
+      "original_word_splits": 4
+    },
+    {
+      "id": "cand-B-039",
+      "boundaries": 305,
+      "original_word_splits": 28
+    },
+    {
+      "id": "cand-B-040",
+      "boundaries": 468,
+      "original_word_splits": 32
+    },
+    {
+      "id": "cand-B-041",
+      "boundaries": 162,
+      "original_word_splits": 8
+    },
+    {
+      "id": "cand-B-042",
+      "boundaries": 217,
+      "original_word_splits": 14
+    },
+    {
+      "id": "cand-B-043",
+      "boundaries": 285,
+      "original_word_splits": 16
+    },
+    {
+      "id": "cand-B-044",
+      "boundaries": 224,
+      "original_word_splits": 13
+    },
+    {
+      "id": "cand-B-045",
+      "boundaries": 204,
+      "original_word_splits": 9
+    },
+    {
+      "id": "cand-B-046",
+      "boundaries": 141,
+      "original_word_splits": 6
+    },
+    {
+      "id": "cand-B-047",
+      "boundaries": 214,
+      "original_word_splits": 16
+    },
+    {
+      "id": "cand-B-048",
+      "boundaries": 154,
+      "original_word_splits": 8
+    },
+    {
+      "id": "cand-B-049",
+      "boundaries": 147,
+      "original_word_splits": 10
+    },
+    {
+      "id": "cand-B-050",
+      "boundaries": 132,
+      "original_word_splits": 10
+    }
+  ]
+}

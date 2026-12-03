@@ -1,0 +1,17 @@
+# Capabilities confirmed in the current code
+
+“Confirmed” here means source integration plus an existing test or result receipt. It does **not** mean this audit reran a live service, validated factual answers, or approved release.
+
+| Capability | Integration and evidence | Limit |
+|---|---|---|
+| Resumable full-corpus normalization/chunking | `scripts/normalize_full_corpus.py`, `scripts/chunk_full_corpus.py`; `results/phase_4_1_full_corpus_normalization.json`, `results/phase_4_2_full_corpus_chunking.json` (91,086 filings, 10,487,096 chunks). | New-filing refresh not independently established. |
+| Production Qwen3 dense binding | `src/api/dependencies.py::_build_production_dense`, `src/retrieval/production.py::validate_production_table`; `results/phase_4_4_full_corpus_vector_index_summary.json` (10,487,096 rows, 1024-d, identity `158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501`), `results/phase_4a_production_dense_smoke.json`. | Current process not started; index/machine-specific performance remains open. |
+| Deterministic CIK/FY scoped dense search | `src/api/scope.py::ScopePolicy`, `src/retrieval/production.py::ProductionDenseRetriever.retrieve`, `src/api/service.py::execute_authorized`; `project_plan/GROUP3_B7U4A_REAL_INDEX_AND_CROSS_MODE_REPORT.md`. | Workbench typed path is opt-in; legacy prose can be refused or routed differently. |
+| Exact XBRL fact route | `src/sql/xbrl_lookup.py::XbrlFactIndex.lookup`, `src/api/service.py::_structured_fact_outcome`; `results/phase_4_5_xbrl_serving_export_summary.json`, `results/group3_b7u5_technical_validation.json`. | Typed missing fact rejects; legacy can fall back to dense. |
+| Ordered evidence and output guards | `src/generation/minimal.py::_answer_with_diagnostics` calls row-scope check, `RetrievalSecurityGuard.filter`, `check_dense_context`, provider, `check_dense_output`; tests in `tests/test_context_guards.py`, `tests/test_citation_integrity.py`, `tests/test_b7u4_output_contract.py`. | Mechanical citation checks, not factual entailment. |
+| Exact retrieval cache with identity | `src/retrieval/cache.py::CachedRetriever`, `src/api/dependencies.py::build_production_dependencies`; `results/phase_4_13_retrieval_cache_smoke.json`. | Per-process, TTL; no shared cache/load test. |
+| Local FastAPI and UI | `src/api/app.py::create_app`, `src/api/static/`, `src/api/local_server.py`; `results/group3_b7u5_browser_traces.jsonl`, `results/group3_b7u5_technical_validation.json`. | One developer-authored headless Chromium/fake backend setup. |
+| Workbench confirmation boundary | `src/api/query_contract.py::ContractEngine`, `src/api/request_boundary.py::PlanStore`, `src/api/service.py::execute_authorized`; B7u5 report records 117/117 technical requests, zero unauthorized backend calls in tested cases, 32/32 browser scenarios. | Independent sign-off absent; 38 proposal-policy tests still fail. |
+| Evaluation harness and frozen experimental decisions | `src/eval/`, `src/eval/test_access.py`, `project_plan/PHASE3_EXIT_AUDIT.md` (19 ablation rows, dense-only/no-rerank selected). | Phase 3 DEV scope is not a current full-corpus quality evaluation; protected TEST unused. |
+
+Recorded counts are scoped to their cited runs. The 5.1a checkpoint receipt (`results/group5_5_1a_checkpoint_verification.json`) confirms the Git reference but also reports 39 total failures in its full-suite run, including the 38 known B7t failures and one load flake.

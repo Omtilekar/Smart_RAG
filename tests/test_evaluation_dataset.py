@@ -3,8 +3,8 @@
 Portable unit tests use small synthetic EligibleFact-shaped fixtures (duck
 typed - only .adsh/.cik/.company/.tag/.fiscal_year/.ddate/.qtrs/.uom/.value
 are required) and a fixed Provenance - no DB, no network. A separate
-local_data(+model+gpu for narrative)-marked test validates the real
-tracked dataset artifact.
+local_data-marked test validates the real DEV split without opening the
+unsplit parent dataset, which contains protected TEST questions.
 """
 
 from __future__ import annotations
@@ -371,7 +371,7 @@ def test_fiscal_year_window_constants():
 
 # =================================================================== real-data (local_data)
 
-DATASET_PATH = "results/phase_2_3_evaluation_dataset.json"
+DATASET_PATH = "results/phase_2_4_dev.json"
 
 
 @pytest.mark.local_data
@@ -410,7 +410,7 @@ def test_real_dataset_schema_and_provenance():
         assert q["status"] == "pending_review"
 
     recomputed_hash = compute_dataset_sha256(questions)
-    assert recomputed_hash == d["dataset_sha256"]
+    assert recomputed_hash == d["dev_sha256"]
 
     check_no_leakage(questions)
     check_no_duplicate_questions(questions)

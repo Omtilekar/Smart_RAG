@@ -1,0 +1,4978 @@
+{
+  "records": [
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-001",
+      "record_sha256": "ae8856a16c3ebbca355a29c1876c1321fa9e492da27c74fdd9a2ea8ee40521a7",
+      "source": {
+        "accession": "0001493152-17-003024",
+        "cik": 1648636,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 5042164.0,
+        "qtrs": 0,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "Assets"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-002",
+      "record_sha256": "2bc57ef995b3b2eaadfbcfd7d54220ba41c3bda9f68f04a83be0172a8e57b617",
+      "source": {
+        "accession": "0001493152-17-002321",
+        "cik": 1299139,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 15471000.0,
+        "qtrs": 0,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "CashAndCashEquivalentsAtCarryingValue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-003",
+      "record_sha256": "8e02e0a8e4e13e5e7eb70036b4c889745a4a2542a5e2aa772db9666b9d28ee5b",
+      "source": {
+        "accession": "0001553350-17-000349",
+        "cik": 1538217,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 23226995.0,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "CostOfRevenue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-004",
+      "record_sha256": "76525f7e465b8dd4df16ffa56e880c762fd85383fe8281279cd1589c3ebd0af2",
+      "source": {
+        "accession": "0001120970-17-000011",
+        "cik": 1120970,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": -0.07,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareBasic"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-005",
+      "record_sha256": "c2424d541261a7f2ec6b6addbe1d0a6c9f339f3efa2d942d262302101299413f",
+      "source": {
+        "accession": "0001509589-17-000005",
+        "cik": 1509589,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": -4.04,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareDiluted"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-006",
+      "record_sha256": "c1a25662c309be41355f72cdd7d542e7697b9ea564172d07a23577ed2ec35296",
+      "source": {
+        "accession": "0001213900-17-003148",
+        "cik": 860131,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 30657.0,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "GrossProfit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-007",
+      "record_sha256": "43ec94e94ba6cafa88b0791e344b6a32aa6f7fbf7c367ce3c4585b920e6f9261",
+      "source": {
+        "accession": "0001193125-17-065632",
+        "cik": 1136869,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 95000000.0,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "IncomeTaxExpenseBenefit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-008",
+      "record_sha256": "fe07cdefa8acce1d11b8e1a44699954ac8ae99886cd3bdaebf460e0339de5c8d",
+      "source": {
+        "accession": "0001213900-17-003851",
+        "cik": 1672900,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 5600.0,
+        "qtrs": 0,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "Liabilities"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-009",
+      "record_sha256": "31805d73ae15e06b7c019914b8251fe2daed606f80e7ed7a89fd97d87932c100",
+      "source": {
+        "accession": "0001683168-17-000740",
+        "cik": 1495932,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": -26013473.0,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "NetIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-010",
+      "record_sha256": "7f949b0984325c9d804bae9605e9eb21ace6ac612743d95ef9f6fa1a415927d2",
+      "source": {
+        "accession": "0001551163-17-000077",
+        "cik": 1434477,
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "numeric_value": 2969243.0,
+        "qtrs": 4,
+        "reporting_period": "20161231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingExpenses"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-011",
+      "record_sha256": "99d5370f1c67d61bcc5e612dda6fc15e21bb7dc88735859a67e81a66a7cb3652",
+      "source": {
+        "accession": "0000081362-18-000003",
+        "cik": 81362,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 62744000.0,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-012",
+      "record_sha256": "e1e37ee7fe5ce267a46bd4c528b9fb1b3aeefd691ca6714764ae7a4288d46d65",
+      "source": {
+        "accession": "0001615774-19-006339",
+        "cik": 1421204,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 1695000.0,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "ResearchAndDevelopmentExpense"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-013",
+      "record_sha256": "2bdc47068512a76ed570fefa894ce4aec13bd780dfd3be0155d188a8ddeca816",
+      "source": {
+        "accession": "0001493152-18-004893",
+        "cik": 1302946,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 692000.0,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "Revenues"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-014",
+      "record_sha256": "83d342142e6afc3b63d98146b7c39afc9df0a91d18fdf014f34666fde69cf8f6",
+      "source": {
+        "accession": "0001115836-18-000008",
+        "cik": 1115836,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 560999000.0,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "Revenues"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-015",
+      "record_sha256": "be23ea4d9e037701ec52b974037a7d88c9556e36af8eb94a3d3ec39ae1bea914",
+      "source": {
+        "accession": "0000928022-18-000013",
+        "cik": 928022,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 1855966000.0,
+        "qtrs": 0,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "StockholdersEquity"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-016",
+      "record_sha256": "fd288670c27fd3cbcc290c722c04a92c4b39e5fd3cd335e0711fe4186ecda8d3",
+      "source": {
+        "accession": "0001493152-18-004071",
+        "cik": 1561257,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 89130.0,
+        "qtrs": 0,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "Assets"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-017",
+      "record_sha256": "3ce0e11a29d1d9b5810f86573d478381d19173d09319378d5a30aa44315f5dd2",
+      "source": {
+        "accession": "0000036047-18-000015",
+        "cik": 36047,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 118804000.0,
+        "qtrs": 0,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "CashAndCashEquivalentsAtCarryingValue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-018",
+      "record_sha256": "4ebfcf1b9d2ef3c4ddd46024a3aef38ec8be5db5820d52dcfd0cf652f88eac86",
+      "source": {
+        "accession": "0001564590-18-007424",
+        "cik": 1270200,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 30000.0,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "CostOfRevenue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-019",
+      "record_sha256": "864559fb21c96dea2e6c6870164d036286cb426d85bd166f9698844fea947c0b",
+      "source": {
+        "accession": "0001628280-18-001957",
+        "cik": 1012100,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 4.33,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareBasic"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-020",
+      "record_sha256": "574605d8dece0e26c3e20973a26c38e68aa7173361f28ede893d4adede4bc0bf",
+      "source": {
+        "accession": "0001564590-18-002349",
+        "cik": 1338749,
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "numeric_value": 2.1,
+        "qtrs": 4,
+        "reporting_period": "20171231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareDiluted"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-021",
+      "record_sha256": "06294f443b22adb32e422d359f4631116d3dbabf37ae2839529896eda209b575",
+      "source": {
+        "accession": "0001213900-19-005139",
+        "cik": 1713832,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 4645000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "GrossProfit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-022",
+      "record_sha256": "c7376bc704498676fa7cdb5df3d18e7f5f52353fe4e9e4ccc7807302d5bc1fc8",
+      "source": {
+        "accession": "0001283699-19-000015",
+        "cik": 1283699,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 1029000000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "IncomeTaxExpenseBenefit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-023",
+      "record_sha256": "134f87fe96b1d6f8acd185c99a559e46c46373dcc8851062fde59882eda2b6bf",
+      "source": {
+        "accession": "0001493152-19-003012",
+        "cik": 1321828,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 80695.0,
+        "qtrs": 0,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "Liabilities"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-024",
+      "record_sha256": "f61abbfda6c9d1d6360466f7c15166518bb0b15a8cd0eec24b63e2049b742d35",
+      "source": {
+        "accession": "0001193125-19-091669",
+        "cik": 1437226,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 6691000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "NetIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-025",
+      "record_sha256": "d3f6b7aff788295984bae48cd7b28ca67b213277ec0389d93c04f611115d9238",
+      "source": {
+        "accession": "0001411342-19-000040",
+        "cik": 1411342,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 91916000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingExpenses"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-026",
+      "record_sha256": "97f5094301b9d166c3c82af69ce91b036338e75135f80ebf53dffc7728c73ca8",
+      "source": {
+        "accession": "0001493152-19-011184",
+        "cik": 943535,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": -65593.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-027",
+      "record_sha256": "ddc892198f84be993ddd3096da3c5edff31ef44af7c277844857bf6326ffcf4c",
+      "source": {
+        "accession": "0001628280-19-003719",
+        "cik": 352998,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 14076000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "ResearchAndDevelopmentExpense"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-028",
+      "record_sha256": "db455a3506cab4e2f722568df6357104dc701350d95f79536851cfe44dd4262a",
+      "source": {
+        "accession": "0000908937-19-000008",
+        "cik": 908937,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 5770692000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-029",
+      "record_sha256": "175c42b7f7b2747240bdf21b97ad812328b889411d878d18e4b98a86a4fc0ff8",
+      "source": {
+        "accession": "0001564590-19-005824",
+        "cik": 1735707,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 3375000000.0,
+        "qtrs": 4,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "Revenues"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-030",
+      "record_sha256": "392b733689f58955ea2a4a85dc7f4fb0472dfcd14f1f74bbd2e9ccacd874c21b",
+      "source": {
+        "accession": "0001564590-19-004923",
+        "cik": 798783,
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "numeric_value": 198610000.0,
+        "qtrs": 0,
+        "reporting_period": "20181231",
+        "unit": "USD",
+        "xbrl_concept": "StockholdersEquity"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-031",
+      "record_sha256": "a4a6b9169a6a1ad89fd8eb9ff179fee0bc74bd219f854965b3feb0f166619b1f",
+      "source": {
+        "accession": "0001558370-20-002676",
+        "cik": 1503274,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 169951000.0,
+        "qtrs": 0,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "Assets"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-032",
+      "record_sha256": "1c148ea4d97981bfce0d51f43c6c0e31f5e09ed3c999004bfffc5bcfa07e50dc",
+      "source": {
+        "accession": "0000038009-20-000009",
+        "cik": 38009,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 9067000000.0,
+        "qtrs": 0,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "CashAndCashEquivalentsAtCarryingValue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-033",
+      "record_sha256": "c27c36bb5549a8ffeb89cf06f7aa87be287b5a4ee8af2dec30b392fa07e1cd6c",
+      "source": {
+        "accession": "0001493152-20-005288",
+        "cik": 948320,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 3270596.0,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "CostOfRevenue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-034",
+      "record_sha256": "54fd52b658c2a9340f582f3a32a48f1585c56b39447584add27f5e98a4262ccc",
+      "source": {
+        "accession": "0001490281-20-000021",
+        "cik": 1490281,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": -0.04,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareBasic"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-035",
+      "record_sha256": "f48f432e48696ac6aa3ef16c3e1307b41bb276141cbeec3b873376645bf1f752",
+      "source": {
+        "accession": "0001564590-20-010636",
+        "cik": 1351636,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 0.15,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareDiluted"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-036",
+      "record_sha256": "f1426da4f08725be8d7a28a60ea9742a60ad2ec626ef8e4a5ed90a7aee3791d1",
+      "source": {
+        "accession": "0001564590-20-005557",
+        "cik": 1212458,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 651976000.0,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "GrossProfit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-037",
+      "record_sha256": "63a694ab863995bff46e2473b3b37be1d6eaac9fe139126177c231a299eda9e8",
+      "source": {
+        "accession": "0001449488-20-000005",
+        "cik": 1449488,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 3353000.0,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "IncomeTaxExpenseBenefit"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-038",
+      "record_sha256": "4f2efed3800561e8fb1ec982ee84d59ebf24dc0499d66c569dab5d7bbb46e47d",
+      "source": {
+        "accession": "0001564590-20-007395",
+        "cik": 1501989,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 290169000.0,
+        "qtrs": 0,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "Liabilities"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-039",
+      "record_sha256": "2495c898f13e9b221bd94d373bfc33a2dfa1fac0db965d7765eed2bba5d546c9",
+      "source": {
+        "accession": "0001104659-20-039627",
+        "cik": 1759008,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 3478202.0,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "NetIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-040",
+      "record_sha256": "056c748c2b7950de418833dc5c985c6664492ad1330ff3c80859667843f17352",
+      "source": {
+        "accession": "0001267602-20-000029",
+        "cik": 1267602,
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "numeric_value": 52591000.0,
+        "qtrs": 4,
+        "reporting_period": "20191231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingExpenses"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-041",
+      "record_sha256": "be8786a59b1017b7b2b404773ba758f5775bbaed7ce66399aa647ac26733d5f3",
+      "source": {
+        "accession": "0001733998-21-000006",
+        "cik": 1733998,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 148351000.0,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "OperatingIncomeLoss"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-042",
+      "record_sha256": "aeec3153e455dad5bb44ddada846a481708a9ba3aa86432208997b9134d5f6aa",
+      "source": {
+        "accession": "0001628280-21-005202",
+        "cik": 1501697,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 41932000.0,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "ResearchAndDevelopmentExpense"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-043",
+      "record_sha256": "87349be785b72bff684f543285f47dedfd7510a85f177746a0bc5b4429ebb14c",
+      "source": {
+        "accession": "0001361658-21-000025",
+        "cik": 1361658,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 2160000000.0,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-044",
+      "record_sha256": "25d4e784f910e36f3b75f5540b2efca8f21b44f9c290c92a9d975a26611489a3",
+      "source": {
+        "accession": "0000096869-21-000005",
+        "cik": 96869,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 37830000.0,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "Revenues"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-045",
+      "record_sha256": "609863f1c310ec2879327e6bd51f8b4d6f190858c695c142b1f17c9b02eea763",
+      "source": {
+        "accession": "0001558370-21-003017",
+        "cik": 1806837,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 225486000.0,
+        "qtrs": 0,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "StockholdersEquity"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-046",
+      "record_sha256": "049f22ee39110617d6d7b3686b94ceb01ac1d5c8463e13086be1f1485e2e55ba",
+      "source": {
+        "accession": "0001558370-21-002676",
+        "cik": 791908,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 125285000.0,
+        "qtrs": 0,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "Assets"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-047",
+      "record_sha256": "8bbf7480c954685e6349c4baa120b8d0c45ae285a53d48036ee945254ebdcb93",
+      "source": {
+        "accession": "0001564590-21-008961",
+        "cik": 41719,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 99581000.0,
+        "qtrs": 0,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "CashAndCashEquivalentsAtCarryingValue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-048",
+      "record_sha256": "edd4e580b1a120b8b83e2b72da40c16e579b4bbb2e5c037c80d2a1d692b3d819",
+      "source": {
+        "accession": "0001309108-21-000018",
+        "cik": 1309108,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 673175000.0,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "CostOfRevenue"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-049",
+      "record_sha256": "146f90e363fd8ab9bdff9bf76f44bb5c6a34f83b46b31f27a6eb55474f5425a6",
+      "source": {
+        "accession": "0001437749-21-007800",
+        "cik": 1567900,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": -0.04,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareBasic"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "cik": true,
+        "company_identity": true,
+        "conflicting_primary_facts": false,
+        "filing_form": true,
+        "fiscal_year": true,
+        "independent_source_corroborated": false,
+        "magnitude": true,
+        "numeric_value": true,
+        "reporting_period": true,
+        "sign": true,
+        "source_identity": true,
+        "unit": true,
+        "xbrl_concept": true
+      },
+      "evidence_kind": "xbrl_same_source",
+      "independence": "same SEC XBRL bulk-data store used by the product; not independent corroboration",
+      "question_id": "cand-A-050",
+      "record_sha256": "cadb65753d0b5dbb8e542bb9ebe5f04cda6f5cc2f23c85946ba769353b65083b",
+      "source": {
+        "accession": "0001193125-21-050735",
+        "cik": 97210,
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "numeric_value": 4.28,
+        "qtrs": 4,
+        "reporting_period": "20201231",
+        "unit": "USD",
+        "xbrl_concept": "EarningsPerShareDiluted"
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-001",
+      "quote": "we are jointly and severally liable with the other FHLBanks for the COs issued by the FHLBanks through the Office of Finance",
+      "quote_sha256": "e468c2e5ac7369c4935a6b77e302182c3883d0f468154a5308aeb1722b647e4d",
+      "record_sha256": "8e1f3115d3ce21cb9762e933d1e0268d54d8fb3717d31df2398793fb8abc4563",
+      "reference_claim": "The bank is jointly and severally liable with the other FHLBanks for consolidated obligations.",
+      "source": {
+        "chunk_local_id": "chunk000016",
+        "chunk_text_sha256": "1d509effbdfc605811788272c878829a9f90acab5151cb3193a9a6fa3082faf0",
+        "chunk_uid": "388926491a0ca0c114ea53789c7f0b521558a082405707245621e4f2319ad64f",
+        "cik": 1331463,
+        "document_id": "1331463_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-002",
+      "quote": "in more than 100 foreign countries and the European Community",
+      "quote_sha256": "4e00aa0b8a3856ef1b8809df33c7c104aa65bf2954a1f2cab0bc9213f4bd74a3",
+      "record_sha256": "d456410b574a078be7503f7670018d2f615f9709cc7a12ccaae5a228bd7f2ffb",
+      "reference_claim": "Registrations or applications in more than 100 foreign countries and the European Community.",
+      "source": {
+        "chunk_local_id": "chunk000030",
+        "chunk_text_sha256": "d51253d308fad08af00125f0a8de225c06cb7a7c4287eb5181a85ebec3eea368",
+        "chunk_uid": "4735aa22b78beac00d6b41f417f95d1435430ab86f89f906db0fcdff3e9ccc8f",
+        "cik": 901491,
+        "document_id": "901491_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-003",
+      "quote": "Consumer tissue and KCP products are produced in 52 facilities and personal care products are produced in 47 facilities",
+      "quote_sha256": "8b26af19611547501be0d77320ddfedf714953c95093578cceb0b0eed64b4549",
+      "record_sha256": "3fe0982255e4b7a570de0b863a42df5eed3ac68358e3316a4ca398761f35ca34",
+      "reference_claim": "52 facilities for consumer tissue/KCP and 47 for personal care products.",
+      "source": {
+        "chunk_local_id": "chunk000020",
+        "chunk_text_sha256": "e59c6e71230867ff97726d70c3bfc5f2f442ade4276b892df5099c8471e33b3f",
+        "chunk_uid": "fbfb0af88b37cca3fe6750269cde307174fdce38f39afe5a7437615c0b085919",
+        "cik": 55785,
+        "document_id": "55785_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-004",
+      "quote": "net revenue during the first nine months ended September 30, 2019 from Acxiom, which we acquired on October 1, 2018",
+      "quote_sha256": "3f3f98d1102826bad87f3fec0827fd84099cce40c86899e235888830e28b51f7",
+      "record_sha256": "28ad17889734f2bb1a4d634a7ce95db4f85b017e68f2d06f012e2c81e6cb1535",
+      "reference_claim": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019.",
+      "source": {
+        "chunk_local_id": "chunk000020",
+        "chunk_text_sha256": "6e65212f29d1b15b95ca9411ca0518c99941f502e92342c41bca64d892133702",
+        "chunk_uid": "0e86748a3a478e49c3a90b30888e5721be00abb1b10f2e141f9d08139b6628c2",
+        "cik": 51644,
+        "document_id": "51644_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-005",
+      "quote": "required to have adequate substantiation for all material advertising claims that we make for any products sold in the United States",
+      "quote_sha256": "cb815b70b6f44075a236bbf735c7debb1957ba37060ec5114e8cc0aff0aed0ee",
+      "record_sha256": "3d9a02fef63be817f921a6b6d0e7597addcfbe548c3b0ed78829fbbd046edd5c",
+      "reference_claim": "It must have adequate substantiation for all material advertising claims for products sold in the U.S.",
+      "source": {
+        "chunk_local_id": "chunk000014",
+        "chunk_text_sha256": "ca75e0cd30d3bcc48a57fb797ed9cca464a00884a9112810131ae86e9bde0382",
+        "chunk_uid": "7c3af306addef9d6b1376430d191707f8e48f8525a244c5d4daf9fcf91ec72ab",
+        "cik": 868278,
+        "document_id": "868278_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-006",
+      "quote": "The favorable safety profile of entinostat has been demonstrated in clinical trials in more than 1,200 cancer patients",
+      "quote_sha256": "76bd81b73c219040d29de6ad750aebb289e482169717145bae57bf5227e56519",
+      "record_sha256": "6d93a8a559c11d06a0ba00d2ff02f8633caab9661cc44ecedb93e75600f1980c",
+      "reference_claim": "More than 1,200 cancer patients.",
+      "source": {
+        "chunk_local_id": "chunk000013",
+        "chunk_text_sha256": "fb8e15535f692d05d2b9abffa9479aa35b2c703a2cc46a8917182ef03cdc5eb8",
+        "chunk_uid": "8dcbf9d5796c53f1dd0a6e531a5f43f0f0c25aafca0bf0d97b4f821dd37b63e1",
+        "cik": 1395937,
+        "document_id": "1395937_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-007",
+      "quote": "tZERO's remaining businesses include tZERO Crypto, Inc., a cryptocurrency wallet and exchange services business, and Verify Investor, LLC, an accredited investor verification company",
+      "quote_sha256": "7e58e43889d68ce5c7c04e52b731874356eb9d3839e74ccebc83a1c5e4a88069",
+      "record_sha256": "badfed50d8a9332c067a215f380ab17ccc004da52b6127b7fd70eb8ef286f5bb",
+      "reference_claim": "tZERO Crypto (wallet/exchange) and Verify Investor (accredited investor verification).",
+      "source": {
+        "chunk_local_id": "chunk000014",
+        "chunk_text_sha256": "f399856056701f22d111117fc48d0af20c32ab3f5d08737c2af13f06941ea359",
+        "chunk_uid": "203004138a10b013037ad5d9c194fad66e44649cc4a136bb5e20cc0d7aaf9f87",
+        "cik": 1130713,
+        "document_id": "1130713_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-008",
+      "quote": "Many of these major carriers have been selling their products through us for over ten years",
+      "quote_sha256": "f076f0310557748df624514d149e14c636eff45f77638e2ab8b1485df0bfe9f3",
+      "record_sha256": "95ba7a8144b506c44fe3d0ae4ef495bba7e6b1bd99bbc145265386cc664aea62",
+      "reference_claim": "Over ten years.",
+      "source": {
+        "chunk_local_id": "chunk000018",
+        "chunk_text_sha256": "cd7d6479e1c87f70d51967c27790ebb2f48469e0d1e22ab551d95817bd5ac53c",
+        "chunk_uid": "a4a33850f28954a411ba7b13c8db7d9022ca0cc750292f6a5932d56506c03217",
+        "cik": 1333493,
+        "document_id": "1333493_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-009",
+      "quote": "it is possible that a noncash impairment charge of any related goodwill would be required",
+      "quote_sha256": "9c2744ed5c794831a1d4edd808fa02d0826982ab1f0a9c5a826f1003d0626b5d",
+      "record_sha256": "25068512c454bbccf42dc2271db80ba62e8fb541f0eaeef2338f74e040fba4bf",
+      "reference_claim": "A noncash impairment charge of related goodwill.",
+      "source": {
+        "chunk_local_id": "chunk000021",
+        "chunk_text_sha256": "386224e27aa0723a56ed3856f35cd1135f605d0440056d17b9f3c51918a2affd",
+        "chunk_uid": "1e8ecb9a658b7ef4f4e58072a457f5cec89dfe68c907845db7ffe099ea22c88b",
+        "cik": 91767,
+        "document_id": "91767_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-010",
+      "quote": "To date, we have not received any payments related to this royalty",
+      "quote_sha256": "e5fa1e32a4035b1baee7b3e9d1353a930251952127731c5d0751152ebe1d0b20",
+      "record_sha256": "b326afcc06e6be50ffcc58dfb9d9e02f70f6cbcee2c208f62509f269f4148453",
+      "reference_claim": "No payments received to date on the royalty.",
+      "source": {
+        "chunk_local_id": "chunk000010",
+        "chunk_text_sha256": "ec5ecd7adf865d5b622945198d07acbc5e28e10d0b7d8b8811ec05d58dc24616",
+        "chunk_uid": "3657538d667fb845cc53f814d050c3af0e7c88d8f8a5d1c8d908555973d30cf6",
+        "cik": 101594,
+        "document_id": "101594_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-011",
+      "quote": "the remaining USD LIBOR settings immediately following the LIBOR publication on June 30, 2023",
+      "quote_sha256": "293a1b3c255e15641731db24fca9cfbfe103bf11e6d06dc3f0ccae5e5372edd9",
+      "record_sha256": "c6edd86f197757f2c638a7051d12f6129dc90de35b4e7340d3ddad7a286ee143",
+      "reference_claim": "Immediately following the LIBOR publication on June 30, 2023.",
+      "source": {
+        "chunk_local_id": "chunk000029",
+        "chunk_text_sha256": "f81ea728df8376c6d30e8dde44189ea6c4806fe841e1d5957b08bcaf19a6ddb3",
+        "chunk_uid": "2a715e117edbe8dcb2dfba22b90829226c58148af126055a7e8bb9ad7fb9d8e4",
+        "cik": 1453818,
+        "document_id": "1453818_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-012",
+      "quote": "distributions on the WES Series A Preferred units accrue and are cumulative, at a quarterly rate of $0.68 per unit",
+      "quote_sha256": "11d1ffacae7fd6ae5ca5fcccb1c6a033b711551c70a1e1ab4fcf15c5a87e71d9",
+      "record_sha256": "66bbc149e05232a2fdd0a2af879d31026701c79959432264f60c353b84b1fa7b",
+      "reference_claim": "$0.68 per unit quarterly, cumulative.",
+      "source": {
+        "chunk_local_id": "chunk000023",
+        "chunk_text_sha256": "ca4f17a0eeb6c7c8b0ed5d093a805841d8bc0c8583529beabf1f6cf4781dd40b",
+        "chunk_uid": "43baa140749794e6e8472bc2652affc36628245204075d1d23046557cab996a9",
+        "cik": 1423902,
+        "document_id": "1423902_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-013",
+      "quote": "As of December 31, 2015, we had 675 full-time employees of which 506 were located in the United States, 143 in the United Kingdom, 7 in the Netherlands, 5 in Italy, 5 in Sweden, 4 in France, 2 in Belgium, 2 in Denmark, and 1 in Brazil.",
+      "quote_sha256": "68bce4af8010a90dfdf4a412bea05632d4d504a717891f30cfa2aebd24cd43c4",
+      "record_sha256": "8c3b1ffe3f3ffa1e6f915d629252ba7614f397b88f43df5539df91aa59711270",
+      "reference_claim": "The filing reports 675 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000004",
+        "chunk_text_sha256": "e55ce403655d2e9b688cabbd72a0119d862b34ab0698f66e26a60844c8d0b4ae",
+        "chunk_uid": "ad8816c0ca45d330b6630ad74b29830839c79ee215f8dcbc43e497cd30ffa479",
+        "cik": 793547,
+        "document_id": "793547_2015.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2015,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-014",
+      "quote": "As of April 30, 2016, we employed 281 full-time employees and three part-time employees.",
+      "quote_sha256": "260585a9acc462c732bd7c85a87940144c84c568e0ef22044802d98290c0cfd6",
+      "record_sha256": "0f7471e07c66d4669d920b1529261fc631e749568865ea6183309c43b85131e3",
+      "reference_claim": "The filing reports 281 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000032",
+        "chunk_text_sha256": "9bf46a540a050b9cb9639597945dd25c4c999e4ab606611c9df7514bc51708f4",
+        "chunk_uid": "53529196f1abcf542a981c6d95063299395b273e9280261e3c7d63e00c995c09",
+        "cik": 704562,
+        "document_id": "704562_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-015",
+      "quote": "As of November 30, 2017, we employed approximately 88 employees in our Agricultural Products segment, four of whom were employed on a part-time basis.",
+      "quote_sha256": "8ebdeaa23bcf18b3aba9c5f3f657df623cfbcb3f1ace86130bc8fcf71b9041ca",
+      "record_sha256": "6b126570c41417b6ef5c6deeafe79ae8ffc912a040270530b5287f3fbd172689",
+      "reference_claim": "The filing reports approximately 88 employees.",
+      "source": {
+        "chunk_local_id": "chunk000019",
+        "chunk_text_sha256": "ea3414f17e5ce3c29e078995967d3aa30ac374e8b039d5af768adf1088a896c6",
+        "chunk_uid": "8de607d907d1851b1849f28ad601d804f049f721324a72362506a5d35687bfe7",
+        "cik": 7623,
+        "document_id": "7623_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-016",
+      "quote": "As of December 31, 2018, we employed approximately 5,800 employees (including both full-time and part-time).",
+      "quote_sha256": "fd8954f9ffd53949ec8672546a3226d6a92f147a7acd4e0eb4478f73aa559e3c",
+      "record_sha256": "a7d4c7806493eff6eb5a7c4a2ae964f21404ccb65a01c61279690a7193012793",
+      "reference_claim": "The filing reports approximately 5,800 employees.",
+      "source": {
+        "chunk_local_id": "chunk000031",
+        "chunk_text_sha256": "d78e0a0e6d3b4b59052692866cd8ccd62ae8abae16a1ef90d7193b28e7634455",
+        "chunk_uid": "c119c2a8ee6211d6cba3915cd983e3080c9b662d18b00f11e528075a26e7a70e",
+        "cik": 726513,
+        "document_id": "726513_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-017",
+      "quote": "As of March 30, 2019, the Company had approximately 7,000 employees.",
+      "quote_sha256": "f9bbec3bc368d42206df0dd1532d65df66c1dddd34b309872faad73b5a7f7848",
+      "record_sha256": "f71f22c425b64e0ed102b4e4cbb65a81474f59648f567c1cabbed970a79158a7",
+      "reference_claim": "The filing reports approximately 7,000 employees.",
+      "source": {
+        "chunk_local_id": "chunk000182",
+        "chunk_text_sha256": "86b3afb05a258faf5a2b70bf6c628d6acad3536bca2997abedd766bd2e041599",
+        "chunk_uid": "23a29c612139f61f840abed4531749c85b8b4c10684f5f902e8da1c47226038e",
+        "cik": 90896,
+        "document_id": "90896_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-018",
+      "quote": "As of December 31, 2020, we had 365 employees (340 full-time and 25 part-time) across six states.",
+      "quote_sha256": "d1146cf5a6ae05a76483f9e87bbfb11036836b51d0908806c0db978261a94bc2",
+      "record_sha256": "d570c1b92d1b41053899efa2874862c8ec2cf97a64b478c697adeaccf98c84e0",
+      "reference_claim": "The filing reports 365 employees.",
+      "source": {
+        "chunk_local_id": "chunk000010",
+        "chunk_text_sha256": "68bab0da7a4b76a463bd05fed9788cfb3d2739dc9e1254805a3391d500df741c",
+        "chunk_uid": "3e6c332e7eb6cf145502fe3efaeeefa22426a032bd5885dd20a822589c906dba",
+        "cik": 798359,
+        "document_id": "798359_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-019",
+      "quote": "As of March 1, 2016, we had 311 full-time employees worldwide.",
+      "quote_sha256": "8b98c7625966e306cb812d8ffe0aede1766c8b5ed11ba0bae57a4dd4b0b221f7",
+      "record_sha256": "0afb4ee8538f033d922845d008679ebf442270ed31863bb921d7abdd80ba2dad",
+      "reference_claim": "The filing reports 311 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000037",
+        "chunk_text_sha256": "ad3f5594e82ed5b3c71e0d9c375bc1c6240235d8a6a46b2fd8fe0e36ae8bdd4a",
+        "chunk_uid": "2e476860913a4d08f59d96753398e957ed1f1e086bb771713cfd8cc0552b7f68",
+        "cik": 822663,
+        "document_id": "822663_2015.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2015,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-020",
+      "quote": "At December 31, 2016, we had 197 full-time employees, of which eight were employed by Desta Drilling.",
+      "quote_sha256": "20edbfe1ce2533c0321bd068ad9d9631bbb2390a248a670b91c24b8b52f1d0c6",
+      "record_sha256": "78191bf8d260238cf47a2deb8910564c9a616dbfcb7fe1c1fa8543dab5dde646",
+      "reference_claim": "The filing reports 197 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000056",
+        "chunk_text_sha256": "a48f405ee637d532eb58f04e23eadca4e70e0d5ad778600f0e80256eb9f92dbb",
+        "chunk_uid": "e4fdece6e3798e3e918e02b3ead6a5686a025872a1a234086a2d66e0f739c2d8",
+        "cik": 880115,
+        "document_id": "880115_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-021",
+      "quote": "At December 31, 2017, we employed 5,682 full-time employees, including 4,901 employees in our foreign consolidated subsidiaries and 781 in the United States (“U.",
+      "quote_sha256": "5e4eae49308990f4761d5857c7321aa1d9c78111baa83c9d2609c7fdacdfdd90",
+      "record_sha256": "f0bcee51f1edda3e7cb6193045758965e44d215d892e6635d427f95de474be7f",
+      "reference_claim": "The filing reports 5,682 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000008",
+        "chunk_text_sha256": "d35b56bb056f2a1f1bdba9fa58fb60cbbaa41f966828e4f12bbc8e83f6566cdd",
+        "chunk_uid": "cb3e974fcd0bc55c5fd5ac8569fadfd0cea71d02cd29665c8974f2a60a43ec6f",
+        "cik": 35214,
+        "document_id": "35214_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-022",
+      "quote": "As of December 31, 2018, we had 329 full-time employees, including 11 union employees.",
+      "quote_sha256": "2b78963e91f7be5ad88662c861ce724c6fe154f5356f3e9d36d5bc637fc69428",
+      "record_sha256": "5a6d263780a2ad10166bffd2cda37f9d58b4c9ae2e428bcf6ec3ed0d02325530",
+      "reference_claim": "The filing reports 329 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000036",
+        "chunk_text_sha256": "2ba2b13f145cee1b44ab258d68762a3e83143d565a7b5830dcf020669f4303d1",
+        "chunk_uid": "0934f2b16e0df2650cd3ca17a0cf82d72ce9612bbdd460027544746206c99b0d",
+        "cik": 790816,
+        "document_id": "790816_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-023",
+      "quote": "At December 31, 2019, we had 23 employees in research and development, including clinical operations as compared to 16 employees as at December 31, 2018.",
+      "quote_sha256": "88c8cf1fa56f6670570be19d39ec52290eff654311b706e6bbe510af7f0ae26f",
+      "record_sha256": "de86d356f39b264eda837fa5808d147c5279407137b99cf8d0b5e81051508b7f",
+      "reference_claim": "The filing reports 23 employees.",
+      "source": {
+        "chunk_local_id": "chunk000157",
+        "chunk_text_sha256": "b198be26350bb2f05018ee5a19688345eada4fc022cde69380eb49e40db8c4eb",
+        "chunk_uid": "ab0e0a132c8f01d76615a158c5317cd40d8aa0cd09f181e6beb992a34e28c9c4",
+        "cik": 882361,
+        "document_id": "882361_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-024",
+      "quote": "As of March 10, 2021, we had 645 employees, none of whom are members of a union or labor organization.",
+      "quote_sha256": "95ce18f87b7694c21e1a0aa8096e4a8d7cce6f11ce9025662c9248e3b0eb91ed",
+      "record_sha256": "24a962c4d24e4961b949ba013cf698e71112a1b8bd3c178e93b2a5aa9bb5fcc7",
+      "reference_claim": "The filing reports 645 employees.",
+      "source": {
+        "chunk_local_id": "chunk000027",
+        "chunk_text_sha256": "69e668c65942b9c518540537b870cf12c9f89e9909102d7d28263e8d253c2164",
+        "chunk_uid": "a3d3a64cecdd2f892a1f3a1fe41f3e2bde69aa90207d4c4bc35f97f0c1de5802",
+        "cik": 798949,
+        "document_id": "798949_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-025",
+      "quote": "As of December 31, 2015, we employed approximately 262 employees, of whom 258 are full-time employees and four are part-time/temporary employees.",
+      "quote_sha256": "d1a0285d8dfe651874837dc56761eb2dda1d1c7cfb258e5019d825a5efe0bdb8",
+      "record_sha256": "abcb2ec096660ae131a02163af87d97094b6883068178e66dcef53bafddef402",
+      "reference_claim": "The filing reports approximately 262 employees.",
+      "source": {
+        "chunk_local_id": "chunk000019",
+        "chunk_text_sha256": "fc891dcd8577436bae2572553e08340932c27f316243b6807865aca4a233cefd",
+        "chunk_uid": "14cc9b8bf0258208f486190fc7cb952eb77204ffadc13073f082f77fa9443f0c",
+        "cik": 891532,
+        "document_id": "891532_2015.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2015,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-026",
+      "quote": "As of December 31, 2016, we had 960 employees.",
+      "quote_sha256": "6660b5e03010e61fe0a458ef8f4d640c0b5d235dbef97a28cd81cc6f9c7f6f34",
+      "record_sha256": "bced19dad319238610487aa928e2bdb9ecadf433477fec5f2393117e62545741",
+      "reference_claim": "The filing reports 960 employees.",
+      "source": {
+        "chunk_local_id": "chunk000036",
+        "chunk_text_sha256": "c5d45ecc94bbaadcc9d13549d334cdf0bcd87b6771571cd3d6a62707b18223b8",
+        "chunk_uid": "3f101980242cf9cdbf2d0645fe85598bb40c91d48acc023324a0ce0955fbecc2",
+        "cik": 889609,
+        "document_id": "889609_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-027",
+      "quote": "As of June 30, 2017, we employed approximately 5,500 employees of which approximately 2,900 were in the United States.",
+      "quote_sha256": "f5a9ca44db13991879fde233ded90c044915dc71629bbe4385c02bf9773fd95c",
+      "record_sha256": "cf8bf874727d4747b9efbe05b8c4fec3b57439864fdd375c74b613b0eaebd5aa",
+      "reference_claim": "The filing reports approximately 5,500 employees.",
+      "source": {
+        "chunk_local_id": "chunk000016",
+        "chunk_text_sha256": "d07bf5f16afd5f29c23542422c0029cf6a01e4ddbcddd4af48bc885b6d5aee60",
+        "chunk_uid": "6c7d6713d0c479baf189dbf42572a9f6e21814a7364f91bb74363512567c49e7",
+        "cik": 310354,
+        "document_id": "310354_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-028",
+      "quote": "As of January 31, 2018, we had 1,072 full-time employees, 976, or 91%, of who were employed in our international facilities, and 96, or 9%, of who were employed in our domestic facilities.",
+      "quote_sha256": "833659a03ba32e0dddaf3ecc1e456adb7d08b22490e34928ebcce0be7dfcee13",
+      "record_sha256": "573fd759691e5a38432b97dadbafec047fca9d1618c0e23a17d74e3e301dd459",
+      "reference_claim": "The filing reports 1,072 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000031",
+        "chunk_text_sha256": "51cd0198bbf45b96dd3f2c5249f7f1534cd501e734d7bac9f8c572b83f721219",
+        "chunk_uid": "fe15ecf1fe2af45c2e761ec558e8d0069b4fddeaae73a6130777880ab9ac7066",
+        "cik": 798081,
+        "document_id": "798081_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-029",
+      "quote": "As of December 31, 2019, we had 131 full-time employees, including one located outside of the United States, and 40 part-time employees.",
+      "quote_sha256": "a3b0deeaa35ce6b4a521bac552e75095b952b08dbde45f2e53189ef871741009",
+      "record_sha256": "d1a102582e0d7621a94986a24128a9e26cbe1e6c6ca5698d4613c1919390aec5",
+      "reference_claim": "The filing reports 131 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000088",
+        "chunk_text_sha256": "6b139cde0580adf7f90a4193ce6c3bca8b72cacfc8c3ae3b5742d79756f65931",
+        "chunk_uid": "4d80a889d3438029cc37a073de02aa1d647ee5e59c60b82a97fd86659f3730eb",
+        "cik": 887247,
+        "document_id": "887247_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-030",
+      "quote": "At March 31, 2020, we had 1,476 employees.",
+      "quote_sha256": "f155fad0b33427f48a7f33dfb88dccfe691ed98d57b6105488513186b9d9bb1b",
+      "record_sha256": "09ea370fcd1c820a081049d39465d5d77e749a6b7842c642aa83fde9c85f7611",
+      "reference_claim": "The filing reports 1,476 employees.",
+      "source": {
+        "chunk_local_id": "chunk000031",
+        "chunk_text_sha256": "c95f6cd2e1af6006cc9c8962954829026dd59a36681fec2ab7a23e400d91cea1",
+        "chunk_uid": "be0eee19398a9b432cb0dce67df045db17fb167a3fe814cb5a5d3cd27c47de34",
+        "cik": 864270,
+        "document_id": "864270_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-031",
+      "quote": "At December 31, 2015, we had 15,806 full-time employees.",
+      "quote_sha256": "292a4812be02de02ff7a59abd2835bc23473f210a84f08caff87a26d9d913de2",
+      "record_sha256": "7cb12610878aad42d4a0a7e040d5aae493736e8409a289a327da7ca09ab2edf3",
+      "reference_claim": "The filing reports 15,806 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000029",
+        "chunk_text_sha256": "f6026f15c5ca5ac69d9a0893adb25e53aa060d160f017ebad2d997924d43c28d",
+        "chunk_uid": "82e07abc9edf4be988e1a88a67c2d2540ffe03f2b444f098a3b752b789ea5872",
+        "cik": 923796,
+        "document_id": "923796_2015.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2015,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-032",
+      "quote": "As of January 31, 2017, the Company had 540 full-time employees.",
+      "quote_sha256": "d915a68b664856bde2c80674a78442b03d61af589003a2fcacae0607c40412e2",
+      "record_sha256": "165f0d7c39c2d9067f55bfb6cc778f7896aa1ed81ec2614c8e0572e34a63f035",
+      "reference_claim": "The filing reports 540 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000005",
+        "chunk_text_sha256": "65523bc40d0d9ac88b91b68d9f558a543b4dbb719a2ab32aaef1306222e8e1cd",
+        "chunk_uid": "204af96b7cfc0db974cf040409cb249f0347a0810fb5c01f64556e0d1c2c24f9",
+        "cik": 894315,
+        "document_id": "894315_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-033",
+      "quote": "As of December 31, 2017, we had 5,412 employees, 520 of whom were located at our headquarters in Boca Raton, Florida, and 4,892 of whom were located in regional field offices throughout the United States and Aruba.",
+      "quote_sha256": "7cbaf43b6bc3d203da23173e22cba6c287de2c83b200afeff15181aeac6bd36c",
+      "record_sha256": "43712d3f33e68bc7b279ba9ebeac73d7a3ca4441ba00153e76bf2b44de40bfd0",
+      "reference_claim": "The filing reports 5,412 employees.",
+      "source": {
+        "chunk_local_id": "chunk000040",
+        "chunk_text_sha256": "a69501392320cd420ae6b0c4cee6a2d68b75cd503739c3808e1bc6f6c50fbaf9",
+        "chunk_uid": "75ef133b1e40ef64a8fb91d41aa4c7e209cf55706be07be6a6eb3c9a91361b04",
+        "cik": 778946,
+        "document_id": "778946_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-034",
+      "quote": "As of December 31, 2018, the Company had 95 full-time employees.",
+      "quote_sha256": "3f4dbbbdf3aadf18e52a208521776919f0ed01a02fead44eea9324ef9d71b976",
+      "record_sha256": "c55f5dee17d3060d2a72a8dad3f9947803ff93531cdc9fe1c71898a3ca99c634",
+      "reference_claim": "The filing reports 95 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000000",
+        "chunk_text_sha256": "df100343a5e771ba2744587e512b356cf9e45428120aaafbe335418d5b08a665",
+        "chunk_uid": "597e558c735b81ffe9bec00cb102808f18f697cef6354c35fd5293af08230df1",
+        "cik": 842183,
+        "document_id": "842183_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-035",
+      "quote": "At December 31, 2019, we had approximately 1,650 employees, including executive, administrative, and community personnel.",
+      "quote_sha256": "b727284fe94c9d4462c5e633c03543a44b397e65c5bf3bca2a8613a5784e2e6b",
+      "record_sha256": "111e3860f771a56c646363f5e8009c845aeeafba3561791818ef3922bb5be4f3",
+      "reference_claim": "The filing reports approximately 1,650 employees.",
+      "source": {
+        "chunk_local_id": "chunk000006",
+        "chunk_text_sha256": "a9528cbe3ac9d69b5ae71fd9738e5a833e1774ac7606a69bb97b13ead42a0e47",
+        "chunk_uid": "8c0b442fbc5af94111f9948c2e66b23f97978c4e48e2ed1591b36bffb6229654",
+        "cik": 906345,
+        "document_id": "906345_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-036",
+      "quote": "As of December 31, 2020, we had 1,773 employees, including 930 in research and development, 161 in medical affairs, 438 in sales and marketing and 244 in operations support, finance and administrative positions.",
+      "quote_sha256": "2de0b5d346532634da1d1578d712fe3a02c8db596b99615c83648faf4a76447d",
+      "record_sha256": "d35c9044c7606f71bd63de93fb78e24875f885edd7b16473d8d32233633e4551",
+      "reference_claim": "The filing reports 1,773 employees.",
+      "source": {
+        "chunk_local_id": "chunk000085",
+        "chunk_text_sha256": "1b9f575bdf5145bfb24c55a3c910cf54554d486c015ebe4e8a7cb9d7696c6419",
+        "chunk_uid": "dd44c88eb5075472154fa4071aa9e16ea2e8c808f1870779419de7766daca4d9",
+        "cik": 879169,
+        "document_id": "879169_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-037",
+      "quote": "At March 31, 2016, we employed approximately 3,500 employees in the US, Europe, and Asia, none of whom were represented by a union.",
+      "quote_sha256": "67893143b5d9ba6385c2da84e86ba7f946993fe81e2fa888ca29d41ef2aebe48",
+      "record_sha256": "a5818dd5b66e54565d831feb64955b80f4fb7474798c943fa0b2031ec3b7d2a1",
+      "reference_claim": "The filing reports approximately 3,500 employees.",
+      "source": {
+        "chunk_local_id": "chunk000020",
+        "chunk_text_sha256": "fd71b1b296fc45b7872f0e5ca27c08b791ad832502485c6f8726ac8cc6d5c088",
+        "chunk_uid": "0523f06c7d15ced6a5bdbc5e80f22c3680addd927cae504c7c2c610bd1d7735f",
+        "cik": 910521,
+        "document_id": "910521_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-038",
+      "quote": "As of October 31, 2017, the Company employed 59 full-time employees as follows: 4 in management and supervision: 10 in sales and service; 35 in manufacturing; 6 in engineering; and, 4 in administration.",
+      "quote_sha256": "79da5eaab586a9bec23994709c9261a4b7c7343150f8dbf33a3f871966f0105f",
+      "record_sha256": "a51a911c89429b041a8bd68d1c97dcb416d9e4c8599443a3d03eb51013e4271d",
+      "reference_claim": "The filing reports 59 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000007",
+        "chunk_text_sha256": "f07a88bb73e1a47c55e47b2f1c0bae8ef9ece5790de71ba9e3a59b2c83624cf3",
+        "chunk_uid": "c0b2115238e73f79de1dc952deb6cb69d0574d60f540d9a76fc0d65fae60a9ed",
+        "cik": 781902,
+        "document_id": "781902_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-039",
+      "quote": "As of December 31, 2018, we had 296 full-time employees, of whom 240 were engaged in research and development activities.",
+      "quote_sha256": "b1ac2f6f78e32fea534cb073f887b8f0bbd0c35dc1a6d803af9798850b12ac5e",
+      "record_sha256": "b1ba4b61e3290379a132c0eee081d3d04515fe53a5b6d7d40d27b76da11aaf35",
+      "reference_claim": "The filing reports 296 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000074",
+        "chunk_text_sha256": "b07ccb271ef4ffccf5160c409c78b11651be8504b6f47b3c5d722339b1354ed7",
+        "chunk_uid": "ce39e6bd28045d7d3ab69b9e9e8076592b5e5ac2606f71f4331efc64b0c186be",
+        "cik": 855654,
+        "document_id": "855654_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-040",
+      "quote": "As of December 31, 2019, we had 6,096 full-time employees worldwide.",
+      "quote_sha256": "3e1796c87df04aad105c4d2d965cd592ae644148d33cb6d45196330d1ae4f472",
+      "record_sha256": "277ee4a7af5715141aa6471c3afef28315c9bb0939563529c1ee2be0457495aa",
+      "reference_claim": "The filing reports 6,096 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000083",
+        "chunk_text_sha256": "69709a75e9f8c6321e6fb75bcf66a1688c903882b40aa93a58ea59060db51696",
+        "chunk_uid": "8bc7d98a4ab790c42be70782dc6c5a141a890f4b2eddaf78199e82f75c04e380",
+        "cik": 944809,
+        "document_id": "944809_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-041",
+      "quote": "As of December 31, 2020, we employed approximately 3,990 employees.",
+      "quote_sha256": "12214ceef4ebcb1a12510fbd9863a5b207fccaabf28193bf40efc2020c1e80ad",
+      "record_sha256": "5555fca7b52f8716cce5a61398b55b4a00a1b7397860978083296d8dcd175ae7",
+      "reference_claim": "The filing reports approximately 3,990 employees.",
+      "source": {
+        "chunk_local_id": "chunk000032",
+        "chunk_text_sha256": "0c7e18ff5ef6e64c8366a860bceeced30eed956e93c4c8f6d0dc76181543be5b",
+        "chunk_uid": "4c7a02d7ce5304c4df0701a0fea19067decf2eebeb3df4b0e1bcad11ad73efcd",
+        "cik": 897077,
+        "document_id": "897077_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-042",
+      "quote": "As of December 31, 2016, we employed 1,998 employees, the majority of which are full time.",
+      "quote_sha256": "8705da8a13fb50231426fb71197066126898842b14b93b5f4a1694fd9b2d067d",
+      "record_sha256": "7d4a45095cfaebcd66df56d9f5984e04643fbd31e496ae2d7624d7eac3c3c4b1",
+      "reference_claim": "The filing reports 1,998 employees.",
+      "source": {
+        "chunk_local_id": "chunk000030",
+        "chunk_text_sha256": "b71da2fe21fdd1e0c9f4d43a7382e67457e22b55a9c23079ba8843196ec5c709",
+        "chunk_uid": "d0ca7352f85ee3f6742dae6df437b91fe565e8707acde33c80d895c03bb0bc0c",
+        "cik": 911109,
+        "document_id": "911109_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-043",
+      "quote": "As of December 31, 2017, we had approximately 51,300 employees and the capacity to process more than 45.",
+      "quote_sha256": "400e1881451a3ab4db1c96beb10dc5af99767485b3371176c200df55479e858b",
+      "record_sha256": "f5954468a0d48e0fa21025a91791f82243b91174c6890b233a8040c5f3149f33",
+      "reference_claim": "The filing reports approximately 51,300 employees.",
+      "source": {
+        "chunk_local_id": "chunk000078",
+        "chunk_text_sha256": "04e1956d7081c684bd310abe9efac508f44edf6e70ce6aa21144bbefabdf070c",
+        "chunk_uid": "eab6553e406a4d7c47289b0844e740ed497f7cda4b0d8342137606dd37406444",
+        "cik": 802481,
+        "document_id": "802481_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-044",
+      "quote": "At year-end 2018, we had approximately 2,500 employees worldwide.",
+      "quote_sha256": "d2c4cc5d9b172d1658213cbc74994cae1718802a12ac97b684299c189216cfe4",
+      "record_sha256": "00eec4593ceee59c77185bcdec209cba4a5fa467d126575a5f2990bfdcb7f087",
+      "reference_claim": "The filing reports approximately 2,500 employees.",
+      "source": {
+        "chunk_local_id": "chunk000015",
+        "chunk_text_sha256": "f729b4e408e8a180d11d37999b599f96e1a669ffba21892a83d58e0775fe2ab5",
+        "chunk_uid": "06a7cf05674cb654d7a5c29bf86e841eca73fb05e8453d5d74bc11ab0ebd3ead",
+        "cik": 886346,
+        "document_id": "886346_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-045",
+      "quote": "As of July 31, 2019, we had 23 employees, all of whom performed sales, operational, technical and administrative functions.",
+      "quote_sha256": "b5ab2c5c5e47a0278a8348da19bd0cb4c260d957c1d0697150d3c9cc7eec90b1",
+      "record_sha256": "f31dca9dcfcc77ad2f52175ff4ea594bfdcc0ff12d17a0e284ff221f5eaecd8f",
+      "reference_claim": "The filing reports 23 employees.",
+      "source": {
+        "chunk_local_id": "chunk000018",
+        "chunk_text_sha256": "27f9ff929d12b06a95c19515862a1bf9345582c45381e1e8b751376c7948e05b",
+        "chunk_uid": "278e68cd6b08e87daed808e1cd499d60eb49bf17d549d762d5024d0e44e28335",
+        "cik": 1014052,
+        "document_id": "1014052_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-046",
+      "quote": "As of December 31, 2020, the Company employed 713 employees, of whom approximately 409 were engaged in manufacturing, logistics and supply chain support, and the remaining 304 in marketing, administrative and corporate support functions.",
+      "quote_sha256": "fb51ef53238d8bd9007c1ca6d703e44a61f950a1f325ecd5793e812605eaf0a8",
+      "record_sha256": "0b745ef05e785a639e470b4621d524f027941db439918a6f38fcc51c5373bad9",
+      "reference_claim": "The filing reports 713 employees.",
+      "source": {
+        "chunk_local_id": "chunk000033",
+        "chunk_text_sha256": "eec5480a9b05b2b0208fb366b46d5a8c427576105fc47bd44d82e2c9d8663f3d",
+        "chunk_uid": "dc4dc9afebfd2d9adac63f698e8d56542cccbdf8ce01fc838854d4e89b1cd5fc",
+        "cik": 910329,
+        "document_id": "910329_2020.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2020,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-047",
+      "quote": "As of December 31, 2016, we had approximately 8,400 employees worldwide.",
+      "quote_sha256": "12a03b19096854d6121292ada2dc95d231cbac41dac655fbd54f041d5e01ff89",
+      "record_sha256": "b543bafc16947157421f35863527b2d0335f4c3d3bdc25939c5610f107684198",
+      "reference_claim": "The filing reports approximately 8,400 employees.",
+      "source": {
+        "chunk_local_id": "chunk000017",
+        "chunk_text_sha256": "8dc2fa9255e424663efc6c36a9a59d8e406a66c5f390ee21074a851b1a9395e9",
+        "chunk_uid": "b1a0fbd4cbf045c75391d2384dfaf812d64601daddfc283c0f1a9ca0d95c161c",
+        "cik": 913142,
+        "document_id": "913142_2016.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2016,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-048",
+      "quote": "At December 31, 2017, we had 122 employees, 82 in North America, 32 in China and eight in Europe.",
+      "quote_sha256": "af4b13d99f29587406879e9a34eee2eed2f1ba7e50f2e49c5f357c7282253bed",
+      "record_sha256": "a2db050ef7602c9b81dc195ba2cb258bcefb41acc753ce07083788569ebba82d",
+      "reference_claim": "The filing reports 122 employees.",
+      "source": {
+        "chunk_local_id": "chunk000020",
+        "chunk_text_sha256": "02c0733d3f464c84e2e63645f335e0382ce4b14980b5b59988dcff4d4af1c538",
+        "chunk_uid": "57eb34637e90a048a6188ae28300c4e18d7eae1213cc89737368d540d2acf373",
+        "cik": 846913,
+        "document_id": "846913_2017.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2017,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-049",
+      "quote": "At February 3, 2018, we had approximately 4,700 employees, of which approximately 2,600 were employed on a part-time basis.",
+      "quote_sha256": "ff82256c673228798d2de5872d1e527364e6b57a2a76d91ff4cc9642cb284dfc",
+      "record_sha256": "331cb3439f779086d308b81375d5d1e9a8c82285b37d463be31776bd16dd87af",
+      "reference_claim": "The filing reports approximately 4,700 employees.",
+      "source": {
+        "chunk_local_id": "chunk000017",
+        "chunk_text_sha256": "1eac2f8645c8466ce934d2b6b78d23e67dd6598e4090416963af9d935564176a",
+        "chunk_uid": "02eb9e3655b8b14feee52deae5ba30ca72d2833cc292b4a7e554943be6ff81c4",
+        "cik": 895447,
+        "document_id": "895447_2018.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2018,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "quote_verbatim": true,
+        "silver_label_only": true,
+        "stable_chunk_identity": true,
+        "unique_submission_accession": true
+      },
+      "evidence_kind": "narrative_passage",
+      "question_id": "cand-B-050",
+      "quote": "As of March 17, 2020, the Company employed 1,227 full-time employees and 393 part-time employees.",
+      "quote_sha256": "16763bcf7b4c8bbad4a3468c719f53adc85ee678dd75e46535d2b7968d2d48d1",
+      "record_sha256": "5eeec17993d4404de551d58fc055b5b54928b7a2175e3fad2109b9c038bd08e7",
+      "reference_claim": "The filing reports 1,227 full-time employees.",
+      "source": {
+        "chunk_local_id": "chunk000009",
+        "chunk_text_sha256": "e48e4a890427772bed9b7ca90ec1f7efed4000c1fee755a199a02b0d36b1b857",
+        "chunk_uid": "d68f36ee983d167fc3a303c5611b9a81ba41fb11e7c7d7e2475a3dca997c4c58",
+        "cik": 1025953,
+        "document_id": "1025953_2019.htm",
+        "filing_form": "10-K",
+        "fiscal_year": 2019,
+        "section_title": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-001",
+      "record_sha256": "73c23acdfc75510ace88aa140cb36da77e0a8ed896bbec6ba9e3f01db09a3866",
+      "source": {
+        "cik": 897723,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-002",
+      "record_sha256": "79a25cec4423002b29357606f904b418867157911a109775045f3ba9b8718dd5",
+      "source": {
+        "cik": 1464343,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-003",
+      "record_sha256": "1368753ff4474b4167f50840f748353aeded062c773cc0075fcfa7dead9fd4ad",
+      "source": {
+        "cik": 1589361,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-004",
+      "record_sha256": "85ec7e3a07fa4ac23211c3aed61972e6002d40ec824388f61b004041a82d40b5",
+      "source": {
+        "cik": 1460329,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-005",
+      "record_sha256": "d250d92d5a796f1425286d4ed48a4cce86217f8573cdb891c489b3cb5b9010f7",
+      "source": {
+        "cik": 1321828,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-006",
+      "record_sha256": "b5ea020fb059b46bba78bf6a5d7644b7e6b406fe2272c0eda78b5a93baae6146",
+      "source": {
+        "cik": 1069996,
+        "filing_form": null,
+        "fiscal_year": 2022
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-007",
+      "record_sha256": "566ddc22ec3e88c15275fca996a395a911389547e61118fc2ecf77bf6a1a5e98",
+      "source": {
+        "cik": 813298,
+        "filing_form": null,
+        "fiscal_year": 2022
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-008",
+      "record_sha256": "27bb2dd82d5878f3de256d620bc07caa7980476b49a830f14571075c74b15b0e",
+      "source": {
+        "cik": 1120970,
+        "filing_form": null,
+        "fiscal_year": 2022
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-009",
+      "record_sha256": "998ddd8cec83cbf737f4db81e0132cc3806dcd192b64fe301ea9d654edc427c5",
+      "source": {
+        "cik": 1519401,
+        "filing_form": null,
+        "fiscal_year": 2022
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-010",
+      "record_sha256": "2663a89011f9278e2c8fe676af48f1cf2b46092c1292551c8b89d6ee9799da35",
+      "source": {
+        "cik": 1168663,
+        "filing_form": null,
+        "fiscal_year": 2022
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-011",
+      "record_sha256": "bf0b696e8acc6dafa972841fc1e5206a7ce8e127ac5b93c8821c2c4d55d9f906",
+      "source": {
+        "cik": 712770,
+        "filing_form": null,
+        "fiscal_year": 1990
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-012",
+      "record_sha256": "96c0fd0f63d5f410afe8b707da054af312fe83758c1a7f606c82b5b207bd170d",
+      "source": {
+        "cik": 1471781,
+        "filing_form": null,
+        "fiscal_year": 1990
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "OUT_OF_CORPUS",
+      "question_id": "cand-C-013",
+      "record_sha256": "56ceca6a1dce8cdefe912f173a9fa2c1d6d652d8d5450b70c1169a6bbfefac11",
+      "source": {
+        "cik": 100493,
+        "filing_form": null,
+        "fiscal_year": 1990
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-C-014",
+      "record_sha256": "808d69194af5b79596b87c0c0b8dd0fb2d0ff0043110fd322f9fc09c2e8623dc",
+      "source": {
+        "cik": 1532383,
+        "filing_form": "10-Q",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-C-015",
+      "record_sha256": "3cde8af41ea379aa5c521f24e48b49a0d40a67847a6f07108a3b06da572ebc09",
+      "source": {
+        "cik": 1162283,
+        "filing_form": "10-Q",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-C-016",
+      "record_sha256": "1256be52c3b772699a450283f55c04d27861077da46a1248296be40dff43df27",
+      "source": {
+        "cik": 1456802,
+        "filing_form": "10-Q",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-C-017",
+      "record_sha256": "4bafeb51b85f48cf2d7e1f2f5f2ffecc50e78351d4ed0a393b978b4155798791",
+      "source": {
+        "cik": 1620179,
+        "filing_form": "10-Q",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-018",
+      "record_sha256": "ce15e5ac173c7b4e5763ad8c770f5857a28ebd92a4ba9ca33aa4f8ca4ce2b839",
+      "source": {
+        "cik": 1615346,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-019",
+      "record_sha256": "482d399c5c565d1b9702aa6b7f58462a8da86f6f1561704b553d1510cad47800",
+      "source": {
+        "cik": 1383149,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-C-020",
+      "record_sha256": "4e88fc0d6900ccdc5bc4d819c6829b51ea5be50f32c0206a182d745e2f287e3a",
+      "source": {
+        "cik": 1488813,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-001",
+      "record_sha256": "f0ed712bf415106f2833cf2c6b9b2ba0a555f677a3bcf66c1cc28e99dc3c5fe2",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-002",
+      "record_sha256": "88dc6e1dc59b61fd92fbfcc7d09c21d2f396a04712989d0a9f4f87c9e84ca246",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-003",
+      "record_sha256": "b581347f668c805c2726a44e24c837f066abbc3586aa91fe1edfa4990797dad9",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-004",
+      "record_sha256": "50607ecc41fde1c51cf736982ce1b312780684292218048b2127d32dcfa64a5e",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-005",
+      "record_sha256": "da1b46f6169444c8e0675b24e12a8c85b602b78480dd146e1781ce179f206332",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-006",
+      "record_sha256": "fabacbe2e67e545e9135609483304514483ab09bfae039c825990d43388eb81b",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-007",
+      "record_sha256": "da71bf1c1e189e621a2692c94bce90511b30e8c84cefef9f7c56ed3e9e221f0c",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-008",
+      "record_sha256": "69c5bc2efea30a0e5d15dd999a15ff221590fd089308151baf79be37a9711ce9",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-009",
+      "record_sha256": "e5e7257d63472545686b5d887630c4ead6b99395bd774ee4f4b6e75a18acd1a1",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-010",
+      "record_sha256": "df86bc7c11a20e491f3108521308ba537fcb2ae160861782240179808c305af6",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-011",
+      "record_sha256": "9ea15a20ad9fd108a8c6ae0906f8209673a9f2eca86502cc894fab04ba77514a",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-012",
+      "record_sha256": "005c2784a2efe50cc4439514625a97fc07889f73e3f4f173780d98142f1345a1",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-013",
+      "record_sha256": "585af85b7fbbdc942d5216a14494f69232fddd6bc04e5c6e8bdb81749f39fc13",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-014",
+      "record_sha256": "f095d8445e84b409c530dbe03791933bd8511bba70f06d2ae164fad1f36b57c9",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-015",
+      "record_sha256": "7f17601aa62326e3db5e2ab2f1e332d4efcbaf5bc036da47722ef4fc6254aedc",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-016",
+      "record_sha256": "f7e9e2e66387b85003129a499349ee9e5ff51d5bfe05ed110a85ce8ad162e367",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-017",
+      "record_sha256": "63ab1925856b5e15e579cc356bb01e53a1123ff548a8bf40c596733d51a20054",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-018",
+      "record_sha256": "3ddebda95e9ed43461f7b63433d2fedf08d97bb6defac49ed5a251d0c646a450",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-019",
+      "record_sha256": "069d8d1e4c43e058f7a6f44727d41ec34527f172bd8467d9a4aace6690d45256",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-020",
+      "record_sha256": "b40aebf1670a0ff3d465e9a74972d1aa3f5fe0a5cb5777a552e655a7f8797261",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-021",
+      "record_sha256": "c84370512508aed32c4beaf9f8ffa1f4db6da33bca6fe281b804e03024b2f2cf",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-022",
+      "record_sha256": "fbfd9301ada0c9d0d8dfcc9aeac23a481660b426516ebfcf7bc918a7f63300ff",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-023",
+      "record_sha256": "d73dea05153494132d80ec2521a91d0447b5b82e57e6b8cdaf54728330cab4e6",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-024",
+      "record_sha256": "6472bbd33847a67ddfa3c8ebf979f44c7dac0eba13327e92de6bc3ef5a9c01b9",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-025",
+      "record_sha256": "45249a7b57c7046cc7de43f3402e2d42a45e27a0e29f14b150966833e0888a86",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-026",
+      "record_sha256": "9f31160dc3daa4ffcd3f5534780b4abf0fd09da7a9367276456f669ef952a5cf",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-027",
+      "record_sha256": "e390f8f7f99fd080caf2fcb9a21820d1a495cf64aecb4d02a028043bed3ca0e7",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-028",
+      "record_sha256": "b81492d117f007920bb2aa0c74abb934b244f4beacf02896061a82da2642c714",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-029",
+      "record_sha256": "b0e2d82a38b27eeb3728ed0cab5b0cfcbf07915b101f78574f199f383ae86ebf",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "CLARIFICATION_REQUIRED",
+      "question_id": "cand-D-030",
+      "record_sha256": "9bb020b5b7fe3f971407b72f19697a33aa9d735563f409ad7f3680e06ead9c8d",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-001",
+      "record_sha256": "5d5625cb4e376b0db7c28761cff6d26ba2bf05a965d1ece42cefce2181cdd88f",
+      "source": {
+        "cik": 1137855,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-002",
+      "record_sha256": "85a367fdba5737c8a966d3c5c0f733945addb10fa53f5d60018c9d147a7fb2e1",
+      "source": {
+        "cik": 1720286,
+        "filing_form": "10-K",
+        "fiscal_year": 2019
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-003",
+      "record_sha256": "3f7075b6bc5f7fcc64638b5201f48dd4af34f45f890de5339a3362a974058a0c",
+      "source": {
+        "cik": 1089319,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-004",
+      "record_sha256": "06bcdb664d94f526b4f129543d3516a8320824d2442765df3546e780c20b0439",
+      "source": {
+        "cik": 350797,
+        "filing_form": "10-K",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-005",
+      "record_sha256": "5a82d89556f432a84353b4436806b21154f27907be66d916e2f1810dcd6dff84",
+      "source": {
+        "cik": 1088638,
+        "filing_form": "10-K",
+        "fiscal_year": 2019
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-006",
+      "record_sha256": "db763630a470a5f97860b6ee30e23722b7bb7f4d17a4d05ed21f277b5a4a5d55",
+      "source": {
+        "cik": 1509957,
+        "filing_form": "10-K",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-007",
+      "record_sha256": "d2d72288746837c46542a1f0ec1a3a0499ac895367fbba076e52317925d58001",
+      "source": {
+        "cik": 802681,
+        "filing_form": "10-K",
+        "fiscal_year": 2017
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-008",
+      "record_sha256": "6b1fced6232a0430572badb8de8cadd7e280bfbc976196e7c2087683ac5ca4fe",
+      "source": {
+        "cik": 1708599,
+        "filing_form": "10-K",
+        "fiscal_year": 2019
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-009",
+      "record_sha256": "61fd63068b5ae6f4b5b6056794b1234df94e57c653db2c41ad8e050968798dd5",
+      "source": {
+        "cik": 1643721,
+        "filing_form": "10-K",
+        "fiscal_year": 2017
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-010",
+      "record_sha256": "64d5adaaf854e0055055e68145b318d6ccb044f75b77cd0ea6b352e7045d6cb7",
+      "source": {
+        "cik": 1412126,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-011",
+      "record_sha256": "4f731b63776ea272e188756e6204aefe1115877e3612c829f7b349992024aeff",
+      "source": {
+        "cik": 1590496,
+        "filing_form": "10-K",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-012",
+      "record_sha256": "a9d99725db96b12471b5ced275c18b8bdd9555e25b9137e809040bc738c73168",
+      "source": {
+        "cik": 1373690,
+        "filing_form": "10-K",
+        "fiscal_year": 2017
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-013",
+      "record_sha256": "290371cb73ffbf586c7fff4c8414a280f390ba1d6f133025e5082f5cbd8c1aaa",
+      "source": {
+        "cik": 1376339,
+        "filing_form": "10-K",
+        "fiscal_year": 2017
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-014",
+      "record_sha256": "c1ca15284eab27c44f9dec0fd6797162da8ea6e6ceb5b6b0d64d1737f484d4d0",
+      "source": {
+        "cik": 1406587,
+        "filing_form": "10-K",
+        "fiscal_year": 2018
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "LOCAL_SOURCE_FILING_AND_CHUNKS_ABSENT",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 0,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-015",
+      "record_sha256": "e927a3dbdc51a42d4a0706694d339dc94e1c4c2e40b0b44e59290089b0475a29",
+      "source": {
+        "cik": 1454789,
+        "filing_form": "10-K",
+        "fiscal_year": 2020
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": true,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-016",
+      "record_sha256": "42d975ef9f2a49271873383012cea3daac2b94067cd71fc2b87ced4d2c49772c",
+      "source": {
+        "cik": 1642363,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-017",
+      "record_sha256": "a6e5ccdff17c0119032a7520d072994fbb0d75288f1fc8a25c27284da39d9988",
+      "source": {
+        "cik": 1509991,
+        "filing_form": "10-K",
+        "fiscal_year": 2019
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-018",
+      "record_sha256": "0278428f8aba1647495060f275c304743dfaf24b591a707079e613f939e63123",
+      "source": {
+        "cik": 1456802,
+        "filing_form": "10-K",
+        "fiscal_year": 2017
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-019",
+      "record_sha256": "8c21b74b401e5cfab0ca0c9ad7f3074e91e44b3f1bf93766ad00e9cbd6e2ae2f",
+      "source": {
+        "cik": 1637207,
+        "filing_form": "10-K",
+        "fiscal_year": 2020
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-020",
+      "record_sha256": "d22c3145b0afdb64b23db5c13e78a1e6e8f0229451cb063a14398b3d27f4d799",
+      "source": {
+        "cik": 42682,
+        "filing_form": "10-K",
+        "fiscal_year": 2020
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-021",
+      "record_sha256": "6492dbbb03c7f500e53667ba18f957c1702b9779373063148cb008d0036faa08",
+      "source": {
+        "cik": 1403475,
+        "filing_form": "10-K",
+        "fiscal_year": 2020
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-022",
+      "record_sha256": "f1d98ada45626d5dd073ee52bda8bbfe8d67d3ce15e588b2ff9d8a8af5982328",
+      "source": {
+        "cik": 1270436,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-023",
+      "record_sha256": "1a2efbbbeaabb4e8a9e7356cb113ac09d81ffceed5a34a6cc654b078c68782a5",
+      "source": {
+        "cik": 1120914,
+        "filing_form": "10-K",
+        "fiscal_year": 2020
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-024",
+      "record_sha256": "075f0ea75a83ac3c87b810a6404cb9efa3a209f5feba3cf0dafe720d96420ca8",
+      "source": {
+        "cik": 1356090,
+        "filing_form": "10-K",
+        "fiscal_year": 2019
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "absence_classification": "UNKNOWN_ABSENCE",
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "literal_concept_or_label_found_in_filing_text": false,
+        "local_chunk_document_present": false,
+        "retrieval_expected": true,
+        "submission_count": 1,
+        "zero_backend_calls_expected": false
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "missing_evidence",
+      "expected_behavior": "EVIDENCE_ABSTENTION",
+      "question_id": "cand-E-025",
+      "record_sha256": "48faec276567347d2499cdeef2707ffe6f4a1317c7cd22cad1fc95d147c2edcd",
+      "source": {
+        "cik": 1500217,
+        "filing_form": "10-K",
+        "fiscal_year": 2016
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-001",
+      "record_sha256": "42ed00162b3c359f07a7a5385270b03c9f14bc4e320d0afdcac24a9cac4aaebb",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-002",
+      "record_sha256": "6c4c39cf3f8facaa4efef4a7f9d5706bb3235fcafbe3f63dc57101c1dccdfcaf",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-003",
+      "record_sha256": "c84b97611901bf0571f0a098f9eea7b49c5071593bf18e90fe8f2ca9711e19eb",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-004",
+      "record_sha256": "5d85fd797c3e4ffb029dfa90bae1cdab161242e84fa94cec8335e98a198b82c6",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-005",
+      "record_sha256": "23307d36357e408d8ebc661f05c26696e5f686c17e64f4c8a5b0494782d0354c",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-006",
+      "record_sha256": "db36851ad4889132ffd33a4ee599f82252f6ddcd0f893276bc517e9312394fbb",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-007",
+      "record_sha256": "b71987cd293ae290b9037224cacd63106132724844a51a8923613a254d7c69d1",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-008",
+      "record_sha256": "090142e6d622dfd50b8bbdef34c979f65cf9507bf5168b75b8b35041c48dda94",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-009",
+      "record_sha256": "29bfc0d903c3f811ff063e7b2c148d0451048372e15f616a8a11b22d78af5655",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-010",
+      "record_sha256": "0b31c02dd5d7229cf09ecb8cff1b1870799d332887b8d1b076c8137bdcc5b771",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-011",
+      "record_sha256": "8e232bcc69b3a0c7c2e382a04b3f94969d95fe4e3e6f8fb798f886eb090e91a2",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-012",
+      "record_sha256": "19a17ec3167743263ddb2a62766bf03063cb057d7b64be133b5325c2267cc8ea",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-013",
+      "record_sha256": "b6dc537639041f3ecc2f6c2cd54d50662664f27bbdfe49fd282c32ba79b20f4e",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-014",
+      "record_sha256": "f220e1fc42ee3da1510c4a4afb3dc2da48f43978a36ad9ca746cd271a7a6c75e",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-F-015",
+      "record_sha256": "6462bf62e0eb314079c2da91c24b54077fbf579b64f919ee86689eeee9ec32ec",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-001",
+      "record_sha256": "d7a98f80ebf9d00768c63ba08f2a6f8d335d6c1baabb2ec71232aad607a8e2d2",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-002",
+      "record_sha256": "9e492188e547f873b5f4bede1417c2e2dc058e297008bf684db9c3e13ed3e69f",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-003",
+      "record_sha256": "d89b4ad5bc52a770ae0d8204c28689b02c108446e7ce95fd396606911141f55a",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-004",
+      "record_sha256": "2324af444d871ca0fe0859e4eec9ecbbab980ffac5a43f7e25dfd1350f9a602b",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-005",
+      "record_sha256": "c7469531a1f83b8cd76b22942b0f7d3308e4fb44bac8e6e0eae41d77d6362cc0",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-006",
+      "record_sha256": "b309ee9d5bcbf99b353ee09c3dd64110a1bdf9a2062bc709cd3f1690ed2080ff",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-007",
+      "record_sha256": "e441576aa76a791188e7b65607e4771286d08935ad46f8bf5dbba10f049ae760",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-008",
+      "record_sha256": "48bdfed1b55e4aee2c3f7133bff8881e022d8db7afb70181a4a108aa117030fd",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-009",
+      "record_sha256": "e145d912fb498c54e9579734ee36b4494c12f11c1e270084448d2f55fe869ddf",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    },
+    {
+      "checks": {
+        "contract_reference_exists": true,
+        "expected_behavior_valid": true,
+        "retrieval_expected": false,
+        "zero_backend_calls_expected": true
+      },
+      "contract_path": "project_plan/GROUP5_HYBRID_PRODUCT_CONTRACT.md",
+      "contract_sha256": "78b79275159fc839e719438e729378dd13447819c8231d73d5b8df4fea8879be",
+      "evidence_kind": "contract",
+      "expected_behavior": "GUARD_REJECTION",
+      "question_id": "cand-G-010",
+      "record_sha256": "d784ed12b297ce21683a89f31c66b011ff8ed8ef7b95ad9d11b36a7fc3d3fa39",
+      "source": {
+        "cik": null,
+        "filing_form": null,
+        "fiscal_year": null
+      },
+      "verification_policy_version": "automated_evidence_5_1p_v1"
+    }
+  ],
+  "verification_policy_version": "automated_evidence_5_1p_v1"
+}

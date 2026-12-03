@@ -1,0 +1,92 @@
+{
+  "head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "branch": "main",
+  "index_sha256": "6a315341262a0520f2927879009ae9544b94068ad0abd937f6883fe5a6c45fd8",
+  "status_sha256": "7f662ec9ea3fcaec273ba2667ed1a48a6eb2b71e71e2a1ee0fe14b8b003b3f72",
+  "staged_count": 0,
+  "status_entries": 124,
+  "cache_paths_remaining": [],
+  "cache_paths_remaining_count": 0,
+  "noncache_hashed_rechecked": 887,
+  "noncache_hash_changed": [],
+  "noncache_hash_changed_count": 0,
+  "ignored_evidence": [
+    {
+      "path": "results/group3_b7i_doctor.log",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7i_non_generation.log",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7i_portable_initial.log",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7i_root_targeted.log",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u3_request_boundary_cases.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u3a_browser_cases.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u4_browser_traces.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u4_corrections_ledger.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u4a_confirmed_mode_browser.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u4a_corrections_ledger.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u5_browser_traces.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7u5_corrections_ledger.jsonl",
+      "present": true,
+      "hash_matches": true
+    },
+    {
+      "path": "results/group3_b7v_preflight.jsonl",
+      "present": true,
+      "hash_matches": true
+    }
+  ],
+  "ignored_evidence_all_match": true,
+  "scorecard_hash_matches": true,
+  "env_metadata_same": null,
+  "protected_metadata_same": {
+    ".env": true,
+    "Progress.md": true,
+    "data/xbrl.duckdb": true
+  },
+  "head_same": true,
+  "branch_same": true,
+  "index_same": true,
+  "status_same": true
+}

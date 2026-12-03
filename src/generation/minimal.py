@@ -10,6 +10,8 @@ Phase 1 baseline).
 from __future__ import annotations
 
 import logging
+import hashlib
+import json
 import numbers
 import time
 import unicodedata
@@ -24,6 +26,7 @@ from src.logging_utils import get_logger, log_event
 
 from .citations import parse_citations
 from .provider import GenerationError, GenerationProvider, GenerationRequest, ProviderResponse
+from .semantic_cache import SemanticPromptCache
 
 _log = get_logger(__name__)
 
@@ -188,10 +191,11 @@ class MinimalGenerator:
     (RETRIEVAL_K) and the vector-only path - no reranking, no routing."""
 
     def __init__(self, retriever, provider: GenerationProvider, retrieval_security_guard: RetrievalSecurityGuard | None = None,
-                 *, cache_friendly_prompt: bool = False):
+                 *, cache_friendly_prompt: bool = False, semantic_cache: SemanticPromptCache | None = None):
         self._retriever = retriever
         self._provider = provider
         self._cache_friendly_prompt = cache_friendly_prompt
+        self.semantic_cache = semantic_cache
         self._retrieval_security_guard = retrieval_security_guard or RetrievalSecurityGuard()
 
     @property
@@ -256,8 +260,23 @@ class MinimalGenerator:
         # Task 4.14a - runs strictly AFTER the retrieval-security and
         # context guards, so only guard-approved evidence is ever laid out
         # as a cacheable prefix.
+        context = _format_context(retrieved)
+        cache_scope = None
+        cache_vector = None
+        if self.semantic_cache is not None:
+            cache_scope = hashlib.sha256(json.dumps(
+                [SYSTEM_PROMPT, context, dict(retrieval_filters or {}), evidence_year_window,
+                 self._cache_friendly_prompt], sort_keys=True,
+            ).encode("utf-8")).hexdigest()
+            cached, cache_vector = self.semantic_cache.lookup(cache_scope, question)
+            if cached is not None:
+                cached_text, cached_citations = cached
+                if check_dense_output(cached_text, cached_citations,
+                                      supplied_chunk_ids={r.chunk_id for r in retrieved}).allowed:
+                    return GenerationResult(cached_text, cached_citations), None, retrieval_ms
+
         user_prompt, prefix_len = build_user_prompt(
-            question, _format_context(retrieved), cache_friendly=self._cache_friendly_prompt,
+            question, context, cache_friendly=self._cache_friendly_prompt,
         )
         request = GenerationRequest(
             system_prompt=SYSTEM_PROMPT, user_prompt=user_prompt, temperature=0.0,
@@ -294,4 +313,6 @@ class MinimalGenerator:
             return result, provider_response, retrieval_ms
 
         result = GenerationResult(answer=text, citations=citations)
+        if self.semantic_cache is not None and cache_scope is not None:
+            self.semantic_cache.store(cache_scope, question, cache_vector, text, citations)
         return result, provider_response, retrieval_ms

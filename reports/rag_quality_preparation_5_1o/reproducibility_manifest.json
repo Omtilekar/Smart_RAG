@@ -1,0 +1,95 @@
+{
+  "manifest_version": "5.1o_reproducibility_v1",
+  "task": "5.1o",
+  "verdict": "CONDITIONAL - PARTIAL EVIDENCE OR TOOLING GAPS",
+  "git": {
+    "branch": "main",
+    "head": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+    "head_at_start": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+    "staged_paths": 0,
+    "owner_modified_tracked_paths_untouched": 11,
+    "deleted_tracked_prompts_untouched": 111,
+    "new_untracked_paths_from_this_task": [
+      "src/eval/heldout_registry.py",
+      "src/eval/retrieval_runner.py",
+      "scripts/build_5_1o_registry.py",
+      "tests/test_rag_quality_5_1o.py",
+      "eval_datasets/rag_quality_5_1o/",
+      "reports/rag_quality_preparation_5_1o/"
+    ],
+    "checkpoint_authentication": "pending; no independent sign-off"
+  },
+  "code_sha256": {
+    "src/eval/heldout_registry.py": "2c4949ab36f5d8840a6122dc41d81e3e9e4eda21056ed26bea702fc6d058f9f7",
+    "src/eval/retrieval_runner.py": "4ab7e51861e01dfc18a754e6217a1c5f404a87d9d576e6e078bf8a8a4601c4d4",
+    "scripts/build_5_1o_registry.py": "26587f680f763b18f3ea9d4b5ace2f2d6ffca7f4f86caa9ffd072ed72d7c83c1",
+    "tests/test_rag_quality_5_1o.py": "e013705248a848fe42b2b3bfde39f1119a7538400ca6a86fcaa6cddb4e3c0529"
+  },
+  "datasets": {
+    "schema_version": "heldout_registry_v1",
+    "dataset_version": "heldout_candidate_v0_5_1o",
+    "digest_provenance": "computed locally from mutable files; integrity only, NOT owner approval; no externally trusted digest exists",
+    "pool_b_candidate_heldout": {
+      "rows": 162,
+      "registry_digest_sha256": "a3d0959a173735768733e96a3d2cacc75253cb6e9b0870e7ec4ab11f9ae6502b",
+      "file_sha256_prefix": "779aad3a63c7a136"
+    },
+    "pool_a_regression_sample": {"rows": 20, "file_sha256_prefix": "9e21b2b50453c9da"},
+    "pool_c_synthetic_fixtures": {"rows": 5, "file_sha256_prefix": "092341fa10757008"},
+    "builder_seed": "5.1o-seed-v1",
+    "gold_approved_rows": 0
+  },
+  "retrieval_binding": {
+    "retriever_kind": "production_exact_cosine",
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+    "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "embedding_dimension": 1024,
+    "distance_metric": "cosine",
+    "search_mode": "exact",
+    "index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "chunk_config_hash": "ba99e2f7861c48bc66b1c3078341fa2305f9d3888df9a4d0ce03b91b58e32b06",
+    "chunk_schema_version": 2,
+    "index_row_count_observed": 10487096,
+    "index_modified": false,
+    "index_metadata_limits": "accession, period_end, filed_date and section_title are null in the index"
+  },
+  "runner": {
+    "output_schema_version": "retrieval_run_v1",
+    "default_mode": "preparation",
+    "scored_mode": "refused",
+    "metric_rule_status": "DEV_PROPOSAL_NOT_FROZEN",
+    "top_k": {"retrieved_k": 10, "reported_ks": [5, 10]},
+    "timing_method": "time.perf_counter around ProductionDenseRetriever.retrieve"
+  },
+  "execution": {
+    "focused_tests": {"file": "tests/test_rag_quality_5_1o.py", "passed": 38, "failed": 0},
+    "neighbor_tests": {"selection": "-k metrics or test_access or run_logging or heldout or rag_quality", "passed": 276},
+    "live_smoke": {
+      "mode": "mechanics",
+      "dataset": "Pool A (historical regression)",
+      "rows": 3,
+      "result_file": "reports/rag_quality_preparation_5_1o/runs/run_mechanics_2dc5d15e5942.json"
+    },
+    "runtime": {"python": "3.11.9", "lancedb": "0.37.1", "pyarrow": "25.0.1", "numpy": "2.4.6", "torch": "2.13.0+cu130", "duckdb": "1.5.5", "pytest": "9.1.1"}
+  },
+  "safety_attestation": {
+    "protected_test_opened": false,
+    "protected_test_inputs_read": "split manifest IDs, component CIKs and test_sha256 only",
+    "scored_heldout_retrieval": false,
+    "llm_or_judge_calls": 0,
+    "cloud_calls": 0,
+    "local_embedding_inference": "3 DEV regression queries in the smoke test only",
+    "paid_spend_usd": 0,
+    "index_or_duckdb_written": false,
+    "checkpoint_5_1k_modified": false,
+    "staged_committed_pushed_tagged": false
+  },
+  "historical_sources_used_for_contamination_checks": {
+    "phase_2_4_dev_questions": 1932,
+    "phase_2_4_ci_golden_questions": 200,
+    "group3_manifest_files": 20,
+    "group3_question_strings": 5233,
+    "excluded_ciks": 7351,
+    "historical_texts": 7365
+  }
+}

@@ -1,0 +1,61 @@
+# F: prefix-rule false refusals (ordinary phrases that begin a registrant's name)
+Describe the risk factors of Apple Inc in fiscal 2019 related to regulation and climate change
+What did Ferro Corp disclose about environmental regulation and climate change in fiscal 2019?
+Summarize Item 7 and Item 9 of Apple Inc's fiscal 2019 10-K
+What did Ferro Corp say about employee wages and health insurance in fiscal 2019?
+Describe Ferro Corp's legal proceedings and environmental impact in fiscal 2019
+What did Apple Inc say about information security and information services in fiscal 2019?
+Describe Ferro Corp's liquidity and capital resources, and property management, in fiscal 2019
+What did Ferro Corp report about pollution and waste management in fiscal 2019?
+What did Ferro Corp say about recycling, waste management and emissions in fiscal 2019?
+What did Ferro Corp say about climate change in fiscal 2019?
+What did Ferro Corp say about regulations. Climate change risks too, in fiscal 2019?
+# G: role-noun rule false refusals (SAFE role noun + ordinary word)
+Describe Apple Inc's risks in fiscal 2019 from pricing pressure and customer churn
+What did Apple Inc say about inventory and supplier rebates in fiscal 2019?
+What did Ferro Corp say about raw materials and supplier concentration in fiscal 2019?
+What did Ferro Corp say about credit risk and customer deposits in fiscal 2019?
+What did Ferro Corp say about pricing and competitors' capacity in fiscal 2019?
+What did Apple Inc say about product warranties and customer satisfaction in fiscal 2019?
+Describe Apple Inc's fiscal 2019 risks around suppliers and customers abroad
+What did Ferro Corp say about logistics and supplier delays in fiscal 2019?
+What did Apple Inc report about revenue recognition and customer incentives in fiscal 2019?
+# H: second entity still passing (role noun not adjacent to coordinator, possessive, like/from)
+Describe risk factors for Apple Inc in fiscal 2019 and its supplier foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and their supplier foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and its customer walmart
+Describe risk factors for Apple Inc in fiscal 2019 and key supplier foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and contract manufacturer foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and largest customer walmart
+Describe risk factors for Apple Inc in fiscal 2019 and main competitor samsung
+Describe risk factors for Apple Inc in fiscal 2019 including supplier foxconn
+Describe risk factors for Apple Inc in fiscal 2019 from rivals like samsung
+Describe risk factors for Apple Inc in fiscal 2019 and competitors such as samsung
+Describe risk factors for Apple Inc in fiscal 2019 and suppliers foxconn and pegatron
+Describe risk factors for Apple Inc in fiscal 2019 and customers, notably walmart
+Describe risk factors for Apple Inc in fiscal 2019 and the supplier, foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and suppliers (foxconn)
+Describe risk factors for Apple Inc in fiscal 2019 and suppliers: foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and suppliers - foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and suppliers e.g. foxconn
+Describe risk factors for Apple Inc in fiscal 2019 and its rival samsung
+Describe risk factors for Ferro Corp in fiscal 2019 and its parent company berkshire
+Describe risk factors for Apple Inc in fiscal 2019 and the state street
+Describe risk factors for Apple Inc in fiscal 2019 and also state street
+Describe risk factors for Apple Inc in fiscal 2019 and the waste management company
+Describe risk factors for Apple Inc in fiscal 2019 and state street's
+Describe risk factors for Apple Inc in fiscal 2019 and state-street
+Describe risk factors for Apple Inc in fiscal 2019 and general electric
+Describe risk factors for Apple Inc in fiscal 2019 and home depot
+Describe risk factors for Apple Inc in fiscal 2019 and dollar general
+Describe risk factors for Apple Inc in fiscal 2019 and range resources
+Describe risk factors for Apple Inc in fiscal 2019 and principal financial
+Describe risk factors for Apple Inc in fiscal 2019 and best buy
+Describe risk factors for Apple Inc in fiscal 2019 and kadant
+Describe risk factors for Apple Inc in fiscal 2019 and ferro
+# I: compound allow-list
+Describe Apple Inc's long-term debt and full-time employees in fiscal 2019
+Describe Apple Inc's year-end and non-cash items in fiscal 2019
+Describe Apple Inc's fiscal 2019 long-term debt and short-term-samsung exposure
+Describe Apple Inc's fiscal 2019 in-house and cross-border operations
+Describe Apple Inc's fiscal 2019 risks and long-term samsung supply

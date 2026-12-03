@@ -1,0 +1,11 @@
+# Task 5.1i summary
+
+**Verdict: CONDITIONAL — ANCHOR OR REVIEW REQUIRED.** Candidate `group5_5_1i_candidate_v1` contains nine candidate paths and is reconstructible from the 5.1a commit plus the supplied text patch and canonical specification/manifest. The verifier rejects the six reproduced 5.1h mutations against a supplied fixed digest, verifies the fixed path set, source/config/support hashes, package, modes, path safety and actual baseline HEAD, and fails closed for the unanchored legacy 5.1g identity. The bounded ZAP suggestion defect is fixed.
+
+Live targeted tests: **75 passed**. Security-focused tests: **1,226 passed**. Integrity tests: **19 passed**. Clean reconstruction: **PASS**, with **96** targeted tests passing in that worktree. Final live portable suite: **5,631 passed, 2 skipped, 39 deselected**, no failures. Historical B7u5/B7v live verification and four frozen evidence hashes are unchanged. Branch and HEAD remain `main` / `8cce38c45f5b70fa015a4a99106b5807a7408470`; nothing is staged.
+
+Preflight status contained 16 modified, 111 deleted and 110 untracked paths; final status contained 16 modified, 111 deleted and 131 untracked paths, including the new 5.1i reports and two new candidate files. No pre-existing status path disappeared. The 111 historical deletions and unrelated dirty changes remain outside the proposed staging scope.
+
+The canonical specification's provisional SHA-256 is `d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b`. It is author-generated in this mutable workspace and is **not independent proof of authenticity**. Independent technical review and human sign-off are pending. Protected TEST and production/network release are not ready. The verifier expects the 5.1a baseline as checked-out HEAD; after a future commit, reconstruct from that commit's package in a detached baseline worktree.
+
+Next: arrange an eligible independent reviewer to authenticate the specification digest or a later authorized Git object, inspect the scoped changes and rerun the package. The exact 16-path future staging proposal is in [candidate boundary](candidate_boundary.md); this task did not stage or commit. Full runtime index/database identity, real-browser/index integration, factual quality and the historical MS MARCO load flake remain outside these tests.

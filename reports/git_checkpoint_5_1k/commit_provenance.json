@@ -1,0 +1,15 @@
+{
+  "commit_created": true,
+  "supersedes": "earlier blocked record (commit_created=false) from the first 5.1k pass",
+  "branch": "main",
+  "commit": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+  "parent": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "tree": "88abbc2de439102a7f6174f1d744bd770dd5664a",
+  "candidate_id": "group5_5_1k_candidate_v1",
+  "spec_sha256_provisional": "015fb2073088c31f7eaac3f2ccffbaa8bc3487f5270d4498c7d19eee465c36ed",
+  "package_sha256": "3ce9a7f69a847a7008cd8225babffd173178eec8b94a1d9d76cd64d13f5c00b5",
+  "committed_path_count": 18,
+  "whitespace_exceptions": {"candidate_files.patch": 32, "5_1f_repair.patch": 8, "unexpected": 0},
+  "verification": {"provisional": "PASS", "staged_clone": "PASS", "staged_primary": "PASS", "committed_primary": "PASS", "committed_fresh_checkout": "PASS"},
+  "independent_authentication": "pending; spec digest was computed locally, not independently supplied"
+}

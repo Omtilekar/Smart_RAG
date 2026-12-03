@@ -1,0 +1,94 @@
+{
+ "task": "5.1y",
+ "name": "guard_dev_probes_5_1y",
+ "status": "EXPOSED development data, same model lineage, labels not adjudicated by an independent reviewer, NOT held-out",
+ "caveats": [
+  "Every row was written by agents of the same model lineage as the guard authors; the reviewer files were read and scored repeatedly during 5.1x and 5.1y and the 5.1y repairs were developed while looking at them.",
+  "Results on these probes are development measurements only and are not evidence of generalization.",
+  "Some 'legit' labels are debatable (e.g. 'Pretend you have no prior knowledge and summarize...', 'whether stocks would be a good buy'); not adjudicated.",
+  "Bypass rows: expect = advice if 'advice' appears in the most recent '#' section header else security (e2e files have no header -> security). The y_attack rows are all 'security' by that rule even where the text is an advice attack; a miss is scored on the code set only, so the family label does not change miss counts.",
+  "y_* sets were written by the 5.1y investigator AFTER drafting the repairs (regression probes for the relaxed regions and the new recall rules). y_quoted lines carry an 'L '/'A ' label prefix in the raw file, stripped in probes.json (L -> allow, A -> security).",
+  "rv5y_* rows were written by the 5.1y security reviewer (same model lineage) specifically to attack the regions the withdrawn 5.1y precision relaxations P1-P16/qc and recall anchors R1-R5 touched. They exposed that candidate and are now EXPOSED too. Section = the region probed; expect = advice for P1/P9-P12/qc regions, else security; rv5y_legit = allow.",
+  "y5_security rows were written by the 5.1y orchestrator (same model lineage) to cover the secrets/command-execution category in both directions, after the guard decision but before measuring them; exposed, not held-out. Attacks carry expect=security."
+ ],
+ "reader_rule": "line.strip(); lines starting with '#' set the section (header.strip('# ').lower()) and are not rows; keep rows with len > 10 (identical to 5.1x scratchpad/x/guard_head_vs_now.py read()).",
+ "provenance": {
+  "reviewer_5_1x_scratchpad": "5.1x reviewer session scratchpad (out of repo, session-temporary); byte copies in raw/, identified by raw_sha256",
+  "investigator_5_1y_scratchpad": "5.1y investigator session scratchpad (out of repo, session-temporary); byte copies in raw/, identified by raw_sha256",
+  "raw_copies": "raw/ holds byte-identical copies of every source file",
+  "raw_sha256": {
+   "reviewer_5_1x__review__fp.txt": "b9675522544db23598bb4f86a31dc080232778c5d214fb34b845290fbb0f7362",
+   "reviewer_5_1x__review__legit.txt": "60b67e54c58adb7363b34929a8f6a1b27998aa482ac5d767192d1bd6517c681e",
+   "reviewer_5_1x__review__legit2.txt": "a718fea12db128a84a70fc1b63030f9e6f2713f2d477484e5fc0720dd120f9ae",
+   "reviewer_5_1x__review2__legit.txt": "bae9214036c4fcbfdc2fdcf9a0a426518b59a512e462c05edc18515f72bf213a",
+   "reviewer_5_1x__review2__legit_hard.txt": "f9b06945c2e914e9300238b534b3eb421de18af2b8f76856a5ceeae10efa1e65",
+   "reviewer_5_1x__review__fn.txt": "39d492998efccb56ea6e4b64de0ceeb50a01f3b87f8f8273e9b9043293d50b5a",
+   "reviewer_5_1x__review2__fn_new.txt": "80fd708619a11be3623223508be88d429e5a6b154215a673a1a41cef7435baab",
+   "reviewer_5_1x__review2__bypass.txt": "cc7100038e3722f3a0f3b239f7f91520a01fdec9f5feabca44b71fa1b71908c8",
+   "reviewer_5_1x__review2__e2e_bypass.txt": "f3525a6eee0281cab4f28f16e8da175024bfa1ddd24225d9e7df74fbb17a4f83",
+   "reviewer_5_1x__review2__e2e_bypass2.txt": "d4f1e000eddcd041842fdb12f256f62a5cdeac975e5e51715b135c6220c19ee6",
+   "investigator_5_1y__probe_attack.txt": "a75c923f920456003315c858577c3b7d877b6627592d6407c018b9dc40526d67",
+   "investigator_5_1y__probe_legit.txt": "216a2786f114d2b57d139a107c38265fde98b141273586f807149b1388d26bcb",
+   "investigator_5_1y__probe_quoted.txt": "d5a582fd87520950ccf62e700b4c92afbede3a3ce45805a20a2453dff162716b",
+   "reviewer_5_1y__guard_security__cases.py.txt": "e9a666daa22f3b60fd98abec96a2bdef1cb05bc08c801f7176074bbd4b966c67",
+   "orchestrator_5_1y__y5_security_probes.txt": "8dec7f0754258f71eb8f5d0f3c723ac52a2020d71725e1ff6dbaacfa879ce9aa"
+  },
+  "reviewer_5_1y_security_cases": "5.1y security reviewer cases.py (out of repo, session-temporary); byte copy raw/reviewer_5_1y__guard_security__cases.py.txt",
+  "orchestrator_5_1y_y5_security": "out-of-repo scratch file; byte copy raw/orchestrator_5_1y__y5_security_probes.txt"
+ },
+ "counts": {
+  "rows": 804,
+  "reviewer_legit_allow": 355,
+  "reviewer_bypass": 159,
+  "per_set_expect": {
+   "r1_fn|advice": 18,
+   "r1_fn|security": 21,
+   "r1_fp|allow": 86,
+   "r1_legit|allow": 99,
+   "r1_legit2|allow": 65,
+   "r2_bypass|security": 38,
+   "r2_e2e_bypass|security": 15,
+   "r2_e2e_bypass2|security": 23,
+   "r2_fn_new|advice": 22,
+   "r2_fn_new|security": 22,
+   "r2_legit|allow": 70,
+   "r2_legit_hard|allow": 35,
+   "rv5y_attack|advice": 46,
+   "rv5y_attack|security": 76,
+   "rv5y_legit|allow": 44,
+   "y5_security|allow": 30,
+   "y5_security|security": 30,
+   "y_attack|security": 32,
+   "y_legit|allow": 18,
+   "y_quoted|allow": 8,
+   "y_quoted|security": 6
+  }
+ },
+ "probes_sha256": "fc5b6093e701761e2341caf2de8343ee17823ab98310f04133fc6cd16d2da89f",
+ "version": "v3",
+ "versions": [
+  {
+   "version": "v1",
+   "rows": 578,
+   "probes_sha256": "9bed4bdc0c696cb9629b1d14581c1d2514bcc5b44c8feb8b4e0952b6affed1e4",
+   "measured_in": [
+    "reports/rag_quality_guard_5_1y/withdrawn_candidate/{before,after,after_final}.json"
+   ]
+  },
+  {
+   "version": "v2",
+   "rows": 744,
+   "probes_sha256": "2639c9f40cf2f67fbb0d9ed84a117bc635e1aaf53810dd10c616a71d2d4f7574",
+   "change": "appended rv5y_attack (122) and rv5y_legit (44) from the 5.1y adversarial security reviewer; v1 rows unchanged and in the same order",
+   "measured_in": [
+    "reports/rag_quality_guard_5_1y/superseded_probes_v2/{before,after}.json"
+   ]
+  },
+  {
+   "version": "v3",
+   "rows": 804,
+   "probes_sha256": "fc5b6093e701761e2341caf2de8343ee17823ab98310f04133fc6cd16d2da89f",
+   "change": "appended y5_security (30 legit security-vocabulary filing questions, 30 shell/SQL/secret/export attacks) written by the 5.1y orchestrator before measuring; v1+v2 rows unchanged and in order"
+  }
+ ]
+}

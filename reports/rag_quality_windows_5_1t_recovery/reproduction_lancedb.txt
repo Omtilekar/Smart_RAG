@@ -1,0 +1,55 @@
+{"python": "3.11.9", "windows": "Windows-10-10.0.26300-SP0", "policy": "WindowsProactorEventLoopPolicy"}
+{"event": "socket.connect", "family": 2, "type": 1, "address": ["127.0.0.1", 49956]}
+  File "<string>", line 16, in <module>
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Om\Codes\RAG\.venv\Lib\site-packages\lancedb\__init__.py", line 18, in <module>
+    from .db import AsyncConnection, DBConnection, LanceDBConnection
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Om\Codes\RAG\.venv\Lib\site-packages\lancedb\db.py", line 34, in <module>
+    from lancedb.background_loop import LOOP
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Om\Codes\RAG\.venv\Lib\site-packages\lancedb\background_loop.py", line 39, in <module>
+    LOOP = BackgroundEventLoop()
+  File "C:\Om\Codes\RAG\.venv\Lib\site-packages\lancedb\background_loop.py", line 19, in __init__
+    self._start()
+  File "C:\Om\Codes\RAG\.venv\Lib\site-packages\lancedb\background_loop.py", line 22, in _start
+    self.loop = asyncio.new_event_loop()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 810, in new_event_loop
+    return get_event_loop_policy().new_event_loop()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 699, in new_event_loop
+    return self._loop_factory()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\windows_events.py", line 315, in __init__
+    super().__init__(proactor)
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 639, in __init__
+    self._make_self_pipe()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 784, in _make_self_pipe
+    self._ssock, self._csock = socket.socketpair()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 641, in socketpair
+    csock.connect((addr, port))
+  File "<string>", line 9, in observe
+
+BenchmarkError: network disabled for local benchmark
+
+STDERR:
+Exception ignored in: <function BaseEventLoop.__del__ at 0x00000254C4D779C0>
+Traceback (most recent call last):
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 695, in __del__
+    self.close()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 696, in close
+    self._close_self_pipe()
+  File "C:\Users\omtil\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 776, in _close_self_pipe
+    self._ssock.close()
+    ^^^^^^^^^^^
+AttributeError: 'ProactorEventLoop' object has no attribute '_ssock'

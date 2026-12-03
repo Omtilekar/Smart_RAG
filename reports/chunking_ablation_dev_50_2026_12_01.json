@@ -1,0 +1,3893 @@
+{
+  "classification": "EXPOSED DEV; exploratory; no independence",
+  "dataset_sha256": "3811b99d3411abe77c4765fc33e8fca8eb96b379b64ae393b3d6e33773541e82",
+  "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "selection": "50 preselected exposed 5.1v narrative cases",
+  "baseline": "production indexed 256 BGE-token fixed, no overlap; scoped BM25 with Qwen dense ties",
+  "alternative": "section-aware BGE 256-token windows, ~64 token overlap, prefer sentence endings in final 25%, expand word edges",
+  "scoring": "same >=50% character overlap by evidence group; excludes historical chunk UID credit for fairness",
+  "same_query": true,
+  "baseline_vector_precision": "historical BF16 compute float32 stored",
+  "alternative_vector_precision": "fresh float32 Qwen",
+  "n": 50,
+  "summary": {
+    "baseline": {
+      "n": 50,
+      "recall_at_5": 0.9,
+      "recall_at_10": 0.96,
+      "full_coverage_at_10": 48,
+      "mrr_at_10": 0.7321666666666666
+    },
+    "alternative": {
+      "n": 50,
+      "recall_at_5": 0.86,
+      "recall_at_10": 0.98,
+      "full_coverage_at_10": 49,
+      "mrr_at_10": 0.7591111111111113
+    }
+  },
+  "results": [
+    {
+      "question_id": "cand-B-001",
+      "cik": 1331463,
+      "fiscal_year": 2020,
+      "document_id": "1331463_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 454,
+      "alternative_chunk_count": 679,
+      "alternative_total_chunk_characters": 805960,
+      "source_body_characters": 591292,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.5629999999946449,
+      "alternative_chunking_s": 0.32800000000861473,
+      "alternative_query_and_partial_encoding_s": 0.6410000000032596,
+      "alternative_returned_spans": [
+        [
+          21327,
+          22534
+        ],
+        [
+          154926,
+          156055
+        ],
+        [
+          155762,
+          156939
+        ],
+        [
+          58012,
+          59129
+        ],
+        [
+          118066,
+          119331
+        ],
+        [
+          430616,
+          431742
+        ],
+        [
+          473848,
+          475122
+        ],
+        [
+          306122,
+          307422
+        ],
+        [
+          310991,
+          312175
+        ],
+        [
+          88862,
+          89921
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-002",
+      "cik": 901491,
+      "fiscal_year": 2019,
+      "document_id": "901491_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 270,
+      "alternative_chunk_count": 401,
+      "alternative_total_chunk_characters": 479034,
+      "source_body_characters": 354332,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0779999999795109,
+      "alternative_chunking_s": 0.15600000001722947,
+      "alternative_query_and_partial_encoding_s": 0.5940000000118744,
+      "alternative_returned_spans": [
+        [
+          42900,
+          44076
+        ],
+        [
+          41824,
+          43173
+        ],
+        [
+          30632,
+          31863
+        ],
+        [
+          225431,
+          226639
+        ],
+        [
+          37975,
+          39281
+        ],
+        [
+          0,
+          1105
+        ],
+        [
+          2755,
+          4037
+        ],
+        [
+          27408,
+          28824
+        ],
+        [
+          332897,
+          334131
+        ],
+        [
+          35608,
+          37147
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-003",
+      "cik": 55785,
+      "fiscal_year": 2019,
+      "document_id": "55785_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 123,
+      "alternative_chunk_count": 184,
+      "alternative_total_chunk_characters": 220437,
+      "source_body_characters": 165463,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.10899999999674037,
+      "alternative_chunking_s": 0.0629999999946449,
+      "alternative_query_and_partial_encoding_s": 0.7179999999934807,
+      "alternative_returned_spans": [
+        [
+          28377,
+          29209
+        ],
+        [
+          0,
+          1328
+        ],
+        [
+          143858,
+          145143
+        ],
+        [
+          1839,
+          3170
+        ],
+        [
+          989,
+          2126
+        ],
+        [
+          142204,
+          143325
+        ],
+        [
+          33920,
+          35200
+        ],
+        [
+          143038,
+          144172
+        ],
+        [
+          42517,
+          43670
+        ],
+        [
+          34872,
+          36105
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-004",
+      "cik": 51644,
+      "fiscal_year": 2020,
+      "document_id": "51644_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 192,
+      "alternative_chunk_count": 287,
+      "alternative_total_chunk_characters": 344175,
+      "source_body_characters": 254467,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.10999999998603016,
+      "alternative_query_and_partial_encoding_s": 0.6410000000032596,
+      "alternative_returned_spans": [
+        [
+          45096,
+          46309
+        ],
+        [
+          25809,
+          27117
+        ],
+        [
+          244058,
+          245066
+        ],
+        [
+          243304,
+          244297
+        ],
+        [
+          28621,
+          29650
+        ],
+        [
+          55527,
+          56728
+        ],
+        [
+          33315,
+          34660
+        ],
+        [
+          192706,
+          193854
+        ],
+        [
+          171684,
+          172546
+        ],
+        [
+          23922,
+          25164
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-005",
+      "cik": 868278,
+      "fiscal_year": 2017,
+      "document_id": "868278_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 158,
+      "alternative_chunk_count": 242,
+      "alternative_total_chunk_characters": 270225,
+      "source_body_characters": 200734,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.062000000005355105,
+      "alternative_chunking_s": 0.09399999998277053,
+      "alternative_query_and_partial_encoding_s": 0.5309999999881256,
+      "alternative_returned_spans": [
+        [
+          17747,
+          18975
+        ],
+        [
+          18622,
+          19726
+        ],
+        [
+          41145,
+          42581
+        ],
+        [
+          19414,
+          20691
+        ],
+        [
+          42197,
+          43584
+        ],
+        [
+          40345,
+          41473
+        ],
+        [
+          16742,
+          18084
+        ],
+        [
+          5044,
+          6284
+        ],
+        [
+          39577,
+          40707
+        ],
+        [
+          125314,
+          126450
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-006",
+      "cik": 1395937,
+      "fiscal_year": 2020,
+      "document_id": "1395937_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 324,
+      "alternative_chunk_count": 489,
+      "alternative_total_chunk_characters": 573826,
+      "source_body_characters": 422503,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.1870000000053551,
+      "alternative_query_and_partial_encoding_s": 0.5309999999881256,
+      "alternative_returned_spans": [
+        [
+          14037,
+          15094
+        ],
+        [
+          13206,
+          14372
+        ],
+        [
+          105341,
+          106741
+        ],
+        [
+          126117,
+          127601
+        ],
+        [
+          270567,
+          271941
+        ],
+        [
+          383604,
+          384776
+        ],
+        [
+          115154,
+          116464
+        ],
+        [
+          260970,
+          261976
+        ],
+        [
+          15378,
+          16473
+        ],
+        [
+          261700,
+          262626
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-007",
+      "cik": 1130713,
+      "fiscal_year": 2019,
+      "document_id": "1130713_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 285,
+      "alternative_chunk_count": 432,
+      "alternative_total_chunk_characters": 505828,
+      "source_body_characters": 371757,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.10899999999674037,
+      "alternative_chunking_s": 0.15600000001722947,
+      "alternative_query_and_partial_encoding_s": 0.6099999999860302,
+      "alternative_returned_spans": [
+        [
+          18715,
+          19659
+        ],
+        [
+          19346,
+          20610
+        ],
+        [
+          17699,
+          18975
+        ],
+        [
+          304636,
+          305788
+        ],
+        [
+          331540,
+          332573
+        ],
+        [
+          228606,
+          229638
+        ],
+        [
+          212788,
+          214103
+        ],
+        [
+          15218,
+          16503
+        ],
+        [
+          84863,
+          85968
+        ],
+        [
+          81388,
+          82601
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-008",
+      "cik": 1333493,
+      "fiscal_year": 2020,
+      "document_id": "1333493_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 277,
+      "alternative_chunk_count": 418,
+      "alternative_total_chunk_characters": 524239,
+      "source_body_characters": 386206,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.17199999999138527,
+      "alternative_query_and_partial_encoding_s": 0.5160000000032596,
+      "alternative_returned_spans": [
+        [
+          26111,
+          27438
+        ],
+        [
+          25048,
+          26481
+        ],
+        [
+          123543,
+          124851
+        ],
+        [
+          39247,
+          40561
+        ],
+        [
+          51220,
+          52698
+        ],
+        [
+          52300,
+          53710
+        ],
+        [
+          14897,
+          16319
+        ],
+        [
+          144508,
+          145812
+        ],
+        [
+          359555,
+          360709
+        ],
+        [
+          289847,
+          291227
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-009",
+      "cik": 91767,
+      "fiscal_year": 2016,
+      "document_id": "91767_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 232,
+      "alternative_chunk_count": 350,
+      "alternative_total_chunk_characters": 415062,
+      "source_body_characters": 306726,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.11000000001513399,
+      "alternative_chunking_s": 0.139999999984866,
+      "alternative_query_and_partial_encoding_s": 0.5620000000053551,
+      "alternative_returned_spans": [
+        [
+          29143,
+          30435
+        ],
+        [
+          49529,
+          50790
+        ],
+        [
+          155353,
+          156808
+        ],
+        [
+          38636,
+          40070
+        ],
+        [
+          230915,
+          232276
+        ],
+        [
+          222262,
+          223588
+        ],
+        [
+          68714,
+          69981
+        ],
+        [
+          131414,
+          132707
+        ],
+        [
+          30104,
+          31519
+        ],
+        [
+          53339,
+          54669
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-010",
+      "cik": 101594,
+      "fiscal_year": 2016,
+      "document_id": "101594_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 133,
+      "alternative_chunk_count": 200,
+      "alternative_total_chunk_characters": 232929,
+      "source_body_characters": 172246,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.07899999999790452,
+      "alternative_query_and_partial_encoding_s": 0.5939999999827705,
+      "alternative_returned_spans": [
+        [
+          12451,
+          13831
+        ],
+        [
+          124421,
+          125398
+        ],
+        [
+          14512,
+          15755
+        ],
+        [
+          21474,
+          22897
+        ],
+        [
+          11630,
+          12754
+        ],
+        [
+          147749,
+          149109
+        ],
+        [
+          15448,
+          16779
+        ],
+        [
+          71368,
+          72672
+        ],
+        [
+          125091,
+          126439
+        ],
+        [
+          110770,
+          112079
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-011",
+      "cik": 1453818,
+      "fiscal_year": 2020,
+      "document_id": "1453818_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 205,
+      "alternative_chunk_count": 311,
+      "alternative_total_chunk_characters": 365265,
+      "source_body_characters": 270064,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.5780000000086147,
+      "alternative_returned_spans": [
+        [
+          38024,
+          39033
+        ],
+        [
+          38716,
+          39943
+        ],
+        [
+          39625,
+          40855
+        ],
+        [
+          188009,
+          189020
+        ],
+        [
+          186558,
+          187593
+        ],
+        [
+          187374,
+          188232
+        ],
+        [
+          42998,
+          44218
+        ],
+        [
+          37134,
+          38296
+        ],
+        [
+          42194,
+          43318
+        ],
+        [
+          185753,
+          186847
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-012",
+      "cik": 1423902,
+      "fiscal_year": 2016,
+      "document_id": "1423902_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 328,
+      "alternative_chunk_count": 487,
+      "alternative_total_chunk_characters": 571888,
+      "source_body_characters": 421757,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09299999999348074,
+      "alternative_chunking_s": 0.20399999999790452,
+      "alternative_query_and_partial_encoding_s": 0.6570000000065193,
+      "alternative_returned_spans": [
+        [
+          30819,
+          31975
+        ],
+        [
+          237421,
+          238612
+        ],
+        [
+          236427,
+          237723
+        ],
+        [
+          10905,
+          12033
+        ],
+        [
+          238294,
+          239514
+        ],
+        [
+          29877,
+          31134
+        ],
+        [
+          247550,
+          248806
+        ],
+        [
+          235654,
+          236775
+        ],
+        [
+          248531,
+          249806
+        ],
+        [
+          241399,
+          242488
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-013",
+      "cik": 793547,
+      "fiscal_year": 2015,
+      "document_id": "793547_2015.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 198,
+      "alternative_chunk_count": 299,
+      "alternative_total_chunk_characters": 353024,
+      "source_body_characters": 261607,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.10899999999674037,
+      "alternative_query_and_partial_encoding_s": 0.6719999999913853,
+      "alternative_returned_spans": [
+        [
+          237513,
+          238689
+        ],
+        [
+          5496,
+          6850
+        ],
+        [
+          252037,
+          253158
+        ],
+        [
+          236782,
+          237801
+        ],
+        [
+          133305,
+          134395
+        ],
+        [
+          33804,
+          35145
+        ],
+        [
+          252883,
+          254027
+        ],
+        [
+          120801,
+          122181
+        ],
+        [
+          254478,
+          255586
+        ],
+        [
+          255317,
+          256537
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-014",
+      "cik": 704562,
+      "fiscal_year": 2016,
+      "document_id": "704562_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 223,
+      "alternative_chunk_count": 336,
+      "alternative_total_chunk_characters": 395248,
+      "source_body_characters": 291530,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09299999999348074,
+      "alternative_chunking_s": 0.11000000001513399,
+      "alternative_query_and_partial_encoding_s": 0.6560000000172295,
+      "alternative_returned_spans": [
+        [
+          42394,
+          43226
+        ],
+        [
+          284770,
+          285894
+        ],
+        [
+          275675,
+          276792
+        ],
+        [
+          283004,
+          284283
+        ],
+        [
+          281198,
+          282343
+        ],
+        [
+          276543,
+          277566
+        ],
+        [
+          261928,
+          262985
+        ],
+        [
+          278005,
+          279338
+        ],
+        [
+          101324,
+          102797
+        ],
+        [
+          110781,
+          111591
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-015",
+      "cik": 7623,
+      "fiscal_year": 2017,
+      "document_id": "7623_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 95,
+      "alternative_chunk_count": 146,
+      "alternative_total_chunk_characters": 160793,
+      "source_body_characters": 120861,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.046999999991385266,
+      "alternative_query_and_partial_encoding_s": 0.7340000000258442,
+      "alternative_returned_spans": [
+        [
+          91202,
+          92377
+        ],
+        [
+          26379,
+          27190
+        ],
+        [
+          90332,
+          91509
+        ],
+        [
+          107958,
+          108998
+        ],
+        [
+          25318,
+          26714
+        ],
+        [
+          92104,
+          93350
+        ],
+        [
+          106360,
+          107548
+        ],
+        [
+          49875,
+          50969
+        ],
+        [
+          93976,
+          95231
+        ],
+        [
+          50630,
+          51979
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-016",
+      "cik": 726513,
+      "fiscal_year": 2018,
+      "document_id": "726513_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          10
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.1
+      },
+      "baseline_chunk_count": 356,
+      "alternative_chunk_count": 527,
+      "alternative_total_chunk_characters": 631947,
+      "source_body_characters": 466186,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.14000000001396984,
+      "alternative_chunking_s": 0.21900000001187436,
+      "alternative_query_and_partial_encoding_s": 0.5780000000086147,
+      "alternative_returned_spans": [
+        [
+          93468,
+          94682
+        ],
+        [
+          312488,
+          313680
+        ],
+        [
+          412841,
+          414127
+        ],
+        [
+          413753,
+          415184
+        ],
+        [
+          411872,
+          413144
+        ],
+        [
+          124030,
+          125185
+        ],
+        [
+          414787,
+          416083
+        ],
+        [
+          123239,
+          124352
+        ],
+        [
+          409959,
+          411161
+        ],
+        [
+          42195,
+          43516
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-017",
+      "cik": 90896,
+      "fiscal_year": 2019,
+      "document_id": "90896_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 183,
+      "alternative_chunk_count": 273,
+      "alternative_total_chunk_characters": 327657,
+      "source_body_characters": 243566,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.1090000000258442,
+      "alternative_query_and_partial_encoding_s": 0.7810000000172295,
+      "alternative_returned_spans": [
+        [
+          242328,
+          243566
+        ],
+        [
+          224643,
+          225899
+        ],
+        [
+          231763,
+          233023
+        ],
+        [
+          225569,
+          226724
+        ],
+        [
+          56827,
+          58163
+        ],
+        [
+          22226,
+          23359
+        ],
+        [
+          77658,
+          78851
+        ],
+        [
+          160225,
+          161512
+        ],
+        [
+          159342,
+          160554
+        ],
+        [
+          763,
+          2070
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-018",
+      "cik": 798359,
+      "fiscal_year": 2020,
+      "document_id": "798359_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "baseline_chunk_count": 173,
+      "alternative_chunk_count": 262,
+      "alternative_total_chunk_characters": 306049,
+      "source_body_characters": 226374,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0779999999795109,
+      "alternative_chunking_s": 0.09400000001187436,
+      "alternative_query_and_partial_encoding_s": 0.75,
+      "alternative_returned_spans": [
+        [
+          94848,
+          95881
+        ],
+        [
+          222518,
+          223579
+        ],
+        [
+          220067,
+          221110
+        ],
+        [
+          212880,
+          214124
+        ],
+        [
+          221680,
+          222781
+        ],
+        [
+          220848,
+          222022
+        ],
+        [
+          51414,
+          52618
+        ],
+        [
+          37307,
+          38567
+        ],
+        [
+          38210,
+          39564
+        ],
+        [
+          192790,
+          194001
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-019",
+      "cik": 822663,
+      "fiscal_year": 2015,
+      "document_id": "822663_2015.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 216,
+      "alternative_chunk_count": 320,
+      "alternative_total_chunk_characters": 374424,
+      "source_body_characters": 278562,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.10899999999674037,
+      "alternative_query_and_partial_encoding_s": 0.7029999999795109,
+      "alternative_returned_spans": [
+        [
+          47287,
+          48467
+        ],
+        [
+          46456,
+          47612
+        ],
+        [
+          85356,
+          86446
+        ],
+        [
+          268872,
+          270044
+        ],
+        [
+          3745,
+          5033
+        ],
+        [
+          267924,
+          269168
+        ],
+        [
+          238595,
+          239941
+        ],
+        [
+          195119,
+          196178
+        ],
+        [
+          262492,
+          263617
+        ],
+        [
+          191517,
+          192626
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-020",
+      "cik": 880115,
+      "fiscal_year": 2016,
+      "document_id": "880115_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 367,
+      "alternative_chunk_count": 548,
+      "alternative_total_chunk_characters": 669268,
+      "source_body_characters": 492929,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.10899999999674037,
+      "alternative_chunking_s": 0.21900000001187436,
+      "alternative_query_and_partial_encoding_s": 0.5780000000086147,
+      "alternative_returned_spans": [
+        [
+          77385,
+          78043
+        ],
+        [
+          76502,
+          77695
+        ],
+        [
+          351887,
+          353227
+        ],
+        [
+          388944,
+          390073
+        ],
+        [
+          312889,
+          314090
+        ],
+        [
+          13431,
+          14483
+        ],
+        [
+          14138,
+          15468
+        ],
+        [
+          18111,
+          19429
+        ],
+        [
+          195342,
+          196392
+        ],
+        [
+          233014,
+          234071
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-021",
+      "cik": 35214,
+      "fiscal_year": 2017,
+      "document_id": "35214_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 205,
+      "alternative_chunk_count": 309,
+      "alternative_total_chunk_characters": 365059,
+      "source_body_characters": 270782,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.10899999999674037,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.6559999999881256,
+      "alternative_returned_spans": [
+        [
+          45677,
+          47038
+        ],
+        [
+          11658,
+          12878
+        ],
+        [
+          46688,
+          47768
+        ],
+        [
+          73298,
+          74549
+        ],
+        [
+          216913,
+          218164
+        ],
+        [
+          249473,
+          250672
+        ],
+        [
+          261692,
+          262881
+        ],
+        [
+          231717,
+          233023
+        ],
+        [
+          242174,
+          243502
+        ],
+        [
+          104278,
+          105538
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-022",
+      "cik": 790816,
+      "fiscal_year": 2018,
+      "document_id": "790816_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 415,
+      "alternative_chunk_count": 622,
+      "alternative_total_chunk_characters": 729086,
+      "source_body_characters": 536272,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09299999999348074,
+      "alternative_chunking_s": 0.26600000000325963,
+      "alternative_query_and_partial_encoding_s": 0.6090000000258442,
+      "alternative_returned_spans": [
+        [
+          47425,
+          48864
+        ],
+        [
+          46488,
+          47772
+        ],
+        [
+          497846,
+          498988
+        ],
+        [
+          506099,
+          507414
+        ],
+        [
+          238383,
+          239566
+        ],
+        [
+          504267,
+          505495
+        ],
+        [
+          20889,
+          22050
+        ],
+        [
+          519254,
+          520549
+        ],
+        [
+          126162,
+          127472
+        ],
+        [
+          498626,
+          499877
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-023",
+      "cik": 882361,
+      "fiscal_year": 2019,
+      "document_id": "882361_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "baseline_chunk_count": 209,
+      "alternative_chunk_count": 316,
+      "alternative_total_chunk_characters": 361794,
+      "source_body_characters": 267488,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.6409999999741558,
+      "alternative_returned_spans": [
+        [
+          202895,
+          203965
+        ],
+        [
+          203662,
+          204991
+        ],
+        [
+          190945,
+          192165
+        ],
+        [
+          188148,
+          189395
+        ],
+        [
+          204634,
+          206066
+        ],
+        [
+          38698,
+          40058
+        ],
+        [
+          258168,
+          259263
+        ],
+        [
+          200646,
+          201800
+        ],
+        [
+          199897,
+          200959
+        ],
+        [
+          227965,
+          229126
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-024",
+      "cik": 798949,
+      "fiscal_year": 2020,
+      "document_id": "798949_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 313,
+      "alternative_chunk_count": 469,
+      "alternative_total_chunk_characters": 565961,
+      "source_body_characters": 417013,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.1870000000053551,
+      "alternative_query_and_partial_encoding_s": 0.6570000000065193,
+      "alternative_returned_spans": [
+        [
+          35958,
+          37349
+        ],
+        [
+          407727,
+          408863
+        ],
+        [
+          169656,
+          170791
+        ],
+        [
+          415277,
+          416551
+        ],
+        [
+          6729,
+          8080
+        ],
+        [
+          301741,
+          303099
+        ],
+        [
+          195338,
+          196190
+        ],
+        [
+          214952,
+          215994
+        ],
+        [
+          63530,
+          64835
+        ],
+        [
+          331341,
+          332299
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-025",
+      "cik": 891532,
+      "fiscal_year": 2015,
+      "document_id": "891532_2015.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 292,
+      "alternative_chunk_count": 434,
+      "alternative_total_chunk_characters": 503891,
+      "source_body_characters": 372318,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.14100000000325963,
+      "alternative_chunking_s": 0.21799999999348074,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          23897,
+          25255
+        ],
+        [
+          24951,
+          26171
+        ],
+        [
+          238596,
+          239828
+        ],
+        [
+          208847,
+          209963
+        ],
+        [
+          94551,
+          95574
+        ],
+        [
+          66880,
+          68053
+        ],
+        [
+          229448,
+          230618
+        ],
+        [
+          342788,
+          343940
+        ],
+        [
+          301885,
+          303043
+        ],
+        [
+          230307,
+          231324
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-026",
+      "cik": 889609,
+      "fiscal_year": 2016,
+      "document_id": "889609_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 188,
+      "alternative_chunk_count": 283,
+      "alternative_total_chunk_characters": 337721,
+      "source_body_characters": 250215,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.10999999998603016,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          50044,
+          51168
+        ],
+        [
+          140796,
+          141998
+        ],
+        [
+          240892,
+          242010
+        ],
+        [
+          142492,
+          143470
+        ],
+        [
+          226782,
+          228001
+        ],
+        [
+          141632,
+          142738
+        ],
+        [
+          152047,
+          153111
+        ],
+        [
+          139686,
+          141118
+        ],
+        [
+          151039,
+          152295
+        ],
+        [
+          145847,
+          146875
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-027",
+      "cik": 310354,
+      "fiscal_year": 2017,
+      "document_id": "310354_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          null
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 0.0,
+        "full_coverage_at_10": false,
+        "mrr_at_10": 0.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          10
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.1
+      },
+      "baseline_chunk_count": 167,
+      "alternative_chunk_count": 249,
+      "alternative_total_chunk_characters": 287947,
+      "source_body_characters": 214622,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.09399999998277053,
+      "alternative_query_and_partial_encoding_s": 0.6559999999881256,
+      "alternative_returned_spans": [
+        [
+          167838,
+          168883
+        ],
+        [
+          180469,
+          181490
+        ],
+        [
+          168563,
+          169655
+        ],
+        [
+          120622,
+          121674
+        ],
+        [
+          68873,
+          69850
+        ],
+        [
+          161737,
+          162977
+        ],
+        [
+          181230,
+          182433
+        ],
+        [
+          121382,
+          122487
+        ],
+        [
+          153249,
+          154293
+        ],
+        [
+          23660,
+          24955
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-028",
+      "cik": 798081,
+      "fiscal_year": 2018,
+      "document_id": "798081_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 200,
+      "alternative_chunk_count": 298,
+      "alternative_total_chunk_characters": 349211,
+      "source_body_characters": 258516,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0629999999946449,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.6400000000139698,
+      "alternative_returned_spans": [
+        [
+          41671,
+          42818
+        ],
+        [
+          203359,
+          204309
+        ],
+        [
+          211003,
+          212201
+        ],
+        [
+          202714,
+          203611
+        ],
+        [
+          140662,
+          141841
+        ],
+        [
+          223146,
+          224253
+        ],
+        [
+          210176,
+          211260
+        ],
+        [
+          223948,
+          225078
+        ],
+        [
+          211853,
+          213057
+        ],
+        [
+          201969,
+          202974
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-029",
+      "cik": 887247,
+      "fiscal_year": 2019,
+      "document_id": "887247_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 332,
+      "alternative_chunk_count": 497,
+      "alternative_total_chunk_characters": 604682,
+      "source_body_characters": 445211,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09400000001187436,
+      "alternative_chunking_s": 0.25,
+      "alternative_query_and_partial_encoding_s": 0.6099999999860302,
+      "alternative_returned_spans": [
+        [
+          118396,
+          119693
+        ],
+        [
+          117412,
+          118712
+        ],
+        [
+          433374,
+          434547
+        ],
+        [
+          436610,
+          437802
+        ],
+        [
+          440117,
+          441195
+        ],
+        [
+          435742,
+          436910
+        ],
+        [
+          300663,
+          301851
+        ],
+        [
+          428399,
+          429481
+        ],
+        [
+          432511,
+          433650
+        ],
+        [
+          311717,
+          312856
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-030",
+      "cik": 864270,
+      "fiscal_year": 2020,
+      "document_id": "864270_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 181,
+      "alternative_chunk_count": 274,
+      "alternative_total_chunk_characters": 328010,
+      "source_body_characters": 242837,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07899999999790452,
+      "alternative_chunking_s": 0.09299999999348074,
+      "alternative_query_and_partial_encoding_s": 0.5940000000118744,
+      "alternative_returned_spans": [
+        [
+          229433,
+          230781
+        ],
+        [
+          40056,
+          41244
+        ],
+        [
+          228450,
+          229734
+        ],
+        [
+          98232,
+          99365
+        ],
+        [
+          40915,
+          42394
+        ],
+        [
+          99029,
+          100268
+        ],
+        [
+          88047,
+          89302
+        ],
+        [
+          144612,
+          145923
+        ],
+        [
+          38212,
+          39622
+        ],
+        [
+          230455,
+          231703
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-031",
+      "cik": 923796,
+      "fiscal_year": 2015,
+      "document_id": "923796_2015.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 365,
+      "alternative_chunk_count": 542,
+      "alternative_total_chunk_characters": 658906,
+      "source_body_characters": 486124,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.11000000001513399,
+      "alternative_chunking_s": 0.25,
+      "alternative_query_and_partial_encoding_s": 0.6089999999967404,
+      "alternative_returned_spans": [
+        [
+          41099,
+          42379
+        ],
+        [
+          441570,
+          442780
+        ],
+        [
+          382309,
+          383501
+        ],
+        [
+          445106,
+          446440
+        ],
+        [
+          446099,
+          447291
+        ],
+        [
+          368669,
+          369923
+        ],
+        [
+          477662,
+          478722
+        ],
+        [
+          10264,
+          11670
+        ],
+        [
+          375696,
+          376729
+        ],
+        [
+          219276,
+          220341
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-032",
+      "cik": 894315,
+      "fiscal_year": 2016,
+      "document_id": "894315_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 217,
+      "alternative_chunk_count": 327,
+      "alternative_total_chunk_characters": 381403,
+      "source_body_characters": 281922,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.10899999999674037,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          6333,
+          7481
+        ],
+        [
+          154545,
+          155677
+        ],
+        [
+          169190,
+          170220
+        ],
+        [
+          139580,
+          140947
+        ],
+        [
+          4551,
+          5857
+        ],
+        [
+          205390,
+          206710
+        ],
+        [
+          127544,
+          128683
+        ],
+        [
+          266060,
+          267175
+        ],
+        [
+          269466,
+          270686
+        ],
+        [
+          169929,
+          170906
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-033",
+      "cik": 778946,
+      "fiscal_year": 2017,
+      "document_id": "778946_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 268,
+      "alternative_chunk_count": 403,
+      "alternative_total_chunk_characters": 477924,
+      "source_body_characters": 352376,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.15599999998812564,
+      "alternative_query_and_partial_encoding_s": 0.5940000000118744,
+      "alternative_returned_spans": [
+        [
+          53959,
+          55064
+        ],
+        [
+          20195,
+          21514
+        ],
+        [
+          325639,
+          326911
+        ],
+        [
+          338455,
+          339587
+        ],
+        [
+          191612,
+          192661
+        ],
+        [
+          247087,
+          248390
+        ],
+        [
+          282613,
+          283916
+        ],
+        [
+          235346,
+          236640
+        ],
+        [
+          14556,
+          15874
+        ],
+        [
+          54738,
+          55942
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-034",
+      "cik": 842183,
+      "fiscal_year": 2018,
+      "document_id": "842183_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 163,
+      "alternative_chunk_count": 252,
+      "alternative_total_chunk_characters": 289200,
+      "source_body_characters": 213878,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.10899999999674037,
+      "alternative_query_and_partial_encoding_s": 0.5929999999934807,
+      "alternative_returned_spans": [
+        [
+          720,
+          1983
+        ],
+        [
+          0,
+          971
+        ],
+        [
+          204528,
+          205790
+        ],
+        [
+          205497,
+          206675
+        ],
+        [
+          211766,
+          212810
+        ],
+        [
+          9042,
+          10322
+        ],
+        [
+          201132,
+          202291
+        ],
+        [
+          200220,
+          201430
+        ],
+        [
+          148058,
+          149173
+        ],
+        [
+          110037,
+          111286
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-035",
+      "cik": 906345,
+      "fiscal_year": 2019,
+      "document_id": "906345_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 156,
+      "alternative_chunk_count": 239,
+      "alternative_total_chunk_characters": 283280,
+      "source_body_characters": 209492,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0779999999795109,
+      "alternative_chunking_s": 0.09400000001187436,
+      "alternative_query_and_partial_encoding_s": 0.5939999999827705,
+      "alternative_returned_spans": [
+        [
+          191249,
+          192322
+        ],
+        [
+          8618,
+          9371
+        ],
+        [
+          7766,
+          8989
+        ],
+        [
+          197325,
+          198602
+        ],
+        [
+          190405,
+          191555
+        ],
+        [
+          192040,
+          193311
+        ],
+        [
+          196391,
+          197661
+        ],
+        [
+          16050,
+          17084
+        ],
+        [
+          14982,
+          16380
+        ],
+        [
+          26289,
+          27713
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-036",
+      "cik": 879169,
+      "fiscal_year": 2020,
+      "document_id": "879169_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          9
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.1111111111111111
+      },
+      "baseline_chunk_count": 344,
+      "alternative_chunk_count": 522,
+      "alternative_total_chunk_characters": 615894,
+      "source_body_characters": 451333,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.14000000001396984,
+      "alternative_chunking_s": 0.21899999998277053,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          416660,
+          417568
+        ],
+        [
+          415699,
+          416959
+        ],
+        [
+          425915,
+          427095
+        ],
+        [
+          409195,
+          410416
+        ],
+        [
+          271632,
+          272855
+        ],
+        [
+          410835,
+          411926
+        ],
+        [
+          419059,
+          420158
+        ],
+        [
+          274259,
+          275591
+        ],
+        [
+          107095,
+          108426
+        ],
+        [
+          424979,
+          426219
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-037",
+      "cik": 910521,
+      "fiscal_year": 2016,
+      "document_id": "910521_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 259,
+      "alternative_chunk_count": 383,
+      "alternative_total_chunk_characters": 470346,
+      "source_body_characters": 347311,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.23499999998603016,
+      "alternative_chunking_s": 0.1870000000053551,
+      "alternative_query_and_partial_encoding_s": 0.6410000000032596,
+      "alternative_returned_spans": [
+        [
+          216242,
+          217361
+        ],
+        [
+          28030,
+          29402
+        ],
+        [
+          29067,
+          30395
+        ],
+        [
+          21311,
+          22561
+        ],
+        [
+          327286,
+          328543
+        ],
+        [
+          267251,
+          268471
+        ],
+        [
+          319694,
+          320892
+        ],
+        [
+          88704,
+          90072
+        ],
+        [
+          67205,
+          68703
+        ],
+        [
+          107985,
+          109084
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-038",
+      "cik": 781902,
+      "fiscal_year": 2017,
+      "document_id": "781902_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 53,
+      "alternative_chunk_count": 80,
+      "alternative_total_chunk_characters": 90352,
+      "source_body_characters": 69361,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0779999999795109,
+      "alternative_chunking_s": 0.0470000000204891,
+      "alternative_query_and_partial_encoding_s": 0.6400000000139698,
+      "alternative_returned_spans": [
+        [
+          10055,
+          11223
+        ],
+        [
+          9041,
+          10362
+        ],
+        [
+          67464,
+          68614
+        ],
+        [
+          43031,
+          44388
+        ],
+        [
+          68284,
+          69237
+        ],
+        [
+          41953,
+          43377
+        ],
+        [
+          45367,
+          46398
+        ],
+        [
+          64239,
+          65420
+        ],
+        [
+          62668,
+          63685
+        ],
+        [
+          44025,
+          45365
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-039",
+      "cik": 855654,
+      "fiscal_year": 2018,
+      "document_id": "855654_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 306,
+      "alternative_chunk_count": 457,
+      "alternative_total_chunk_characters": 553109,
+      "source_body_characters": 405852,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.20399999999790452,
+      "alternative_query_and_partial_encoding_s": 0.6560000000172295,
+      "alternative_returned_spans": [
+        [
+          97982,
+          99254
+        ],
+        [
+          383584,
+          384701
+        ],
+        [
+          386819,
+          388042
+        ],
+        [
+          231632,
+          232897
+        ],
+        [
+          379910,
+          381084
+        ],
+        [
+          189046,
+          190198
+        ],
+        [
+          384365,
+          385488
+        ],
+        [
+          230673,
+          231988
+        ],
+        [
+          382633,
+          383915
+        ],
+        [
+          393149,
+          394164
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-040",
+      "cik": 944809,
+      "fiscal_year": 2019,
+      "document_id": "944809_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 469,
+      "alternative_chunk_count": 696,
+      "alternative_total_chunk_characters": 840841,
+      "source_body_characters": 617420,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.3279999999795109,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          108730,
+          109954
+        ],
+        [
+          516298,
+          517345
+        ],
+        [
+          107876,
+          109031
+        ],
+        [
+          515559,
+          516610
+        ],
+        [
+          334321,
+          335393
+        ],
+        [
+          533508,
+          534734
+        ],
+        [
+          333599,
+          334655
+        ],
+        [
+          346394,
+          347729
+        ],
+        [
+          477728,
+          478826
+        ],
+        [
+          401091,
+          402421
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-041",
+      "cik": 897077,
+      "fiscal_year": 2020,
+      "document_id": "897077_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 163,
+      "alternative_chunk_count": 247,
+      "alternative_total_chunk_characters": 292647,
+      "source_body_characters": 217497,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.10899999999674037,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          42879,
+          44039
+        ],
+        [
+          211308,
+          212606
+        ],
+        [
+          203366,
+          204369
+        ],
+        [
+          41922,
+          43230
+        ],
+        [
+          198472,
+          199470
+        ],
+        [
+          212299,
+          213502
+        ],
+        [
+          204022,
+          205364
+        ],
+        [
+          210616,
+          211619
+        ],
+        [
+          202537,
+          203700
+        ],
+        [
+          185172,
+          186259
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-042",
+      "cik": 911109,
+      "fiscal_year": 2016,
+      "document_id": "911109_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 218,
+      "alternative_chunk_count": 324,
+      "alternative_total_chunk_characters": 385909,
+      "source_body_characters": 286596,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09299999999348074,
+      "alternative_chunking_s": 0.10999999998603016,
+      "alternative_query_and_partial_encoding_s": 0.5780000000086147,
+      "alternative_returned_spans": [
+        [
+          244420,
+          245520
+        ],
+        [
+          43220,
+          44542
+        ],
+        [
+          187139,
+          188429
+        ],
+        [
+          170538,
+          171686
+        ],
+        [
+          42188,
+          43504
+        ],
+        [
+          91031,
+          92217
+        ],
+        [
+          254863,
+          256124
+        ],
+        [
+          247838,
+          249014
+        ],
+        [
+          169668,
+          170907
+        ],
+        [
+          248698,
+          249990
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-043",
+      "cik": 802481,
+      "fiscal_year": 2017,
+      "document_id": "802481_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          4
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.25
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          5
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.2
+      },
+      "baseline_chunk_count": 286,
+      "alternative_chunk_count": 423,
+      "alternative_total_chunk_characters": 497221,
+      "source_body_characters": 367948,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.17199999999138527,
+      "alternative_query_and_partial_encoding_s": 0.5939999999827705,
+      "alternative_returned_spans": [
+        [
+          348580,
+          349802
+        ],
+        [
+          316887,
+          317905
+        ],
+        [
+          296965,
+          298168
+        ],
+        [
+          299294,
+          300594
+        ],
+        [
+          195775,
+          196875
+        ],
+        [
+          349416,
+          350606
+        ],
+        [
+          323082,
+          324187
+        ],
+        [
+          39898,
+          40993
+        ],
+        [
+          38787,
+          40189
+        ],
+        [
+          317640,
+          318759
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-044",
+      "cik": 886346,
+      "fiscal_year": 2018,
+      "document_id": "886346_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 225,
+      "alternative_chunk_count": 341,
+      "alternative_total_chunk_characters": 403319,
+      "source_body_characters": 297218,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09399999998277053,
+      "alternative_chunking_s": 0.14000000001396984,
+      "alternative_query_and_partial_encoding_s": 0.5629999999946449,
+      "alternative_returned_spans": [
+        [
+          119395,
+          120659
+        ],
+        [
+          19445,
+          20809
+        ],
+        [
+          120281,
+          121542
+        ],
+        [
+          17522,
+          18901
+        ],
+        [
+          114733,
+          115971
+        ],
+        [
+          239258,
+          240479
+        ],
+        [
+          247823,
+          248919
+        ],
+        [
+          248609,
+          249765
+        ],
+        [
+          205391,
+          206678
+        ],
+        [
+          117553,
+          118797
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-045",
+      "cik": 1014052,
+      "fiscal_year": 2019,
+      "document_id": "1014052_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 205,
+      "alternative_chunk_count": 310,
+      "alternative_total_chunk_characters": 344667,
+      "source_body_characters": 255250,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.125,
+      "alternative_chunking_s": 0.1090000000258442,
+      "alternative_query_and_partial_encoding_s": 0.6720000000204891,
+      "alternative_returned_spans": [
+        [
+          25854,
+          26841
+        ],
+        [
+          130325,
+          131482
+        ],
+        [
+          129658,
+          130643
+        ],
+        [
+          119435,
+          120516
+        ],
+        [
+          120274,
+          121136
+        ],
+        [
+          46258,
+          47532
+        ],
+        [
+          24873,
+          26205
+        ],
+        [
+          241427,
+          242537
+        ],
+        [
+          47212,
+          48412
+        ],
+        [
+          98938,
+          100116
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-046",
+      "cik": 910329,
+      "fiscal_year": 2020,
+      "document_id": "910329_2020.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          6
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.16666666666666666
+      },
+      "baseline_chunk_count": 142,
+      "alternative_chunk_count": 218,
+      "alternative_total_chunk_characters": 261309,
+      "source_body_characters": 193547,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.07800000000861473,
+      "alternative_chunking_s": 0.10999999998603016,
+      "alternative_query_and_partial_encoding_s": 0.6410000000032596,
+      "alternative_returned_spans": [
+        [
+          113939,
+          114925
+        ],
+        [
+          175605,
+          176719
+        ],
+        [
+          174899,
+          175906
+        ],
+        [
+          172596,
+          173668
+        ],
+        [
+          6154,
+          7111
+        ],
+        [
+          44026,
+          45444
+        ],
+        [
+          163029,
+          164180
+        ],
+        [
+          113142,
+          114284
+        ],
+        [
+          144069,
+          145393
+        ],
+        [
+          149891,
+          151085
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-047",
+      "cik": 913142,
+      "fiscal_year": 2016,
+      "document_id": "913142_2016.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          3
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.3333333333333333
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 215,
+      "alternative_chunk_count": 322,
+      "alternative_total_chunk_characters": 389592,
+      "source_body_characters": 288505,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.09299999999348074,
+      "alternative_chunking_s": 0.125,
+      "alternative_query_and_partial_encoding_s": 0.625,
+      "alternative_returned_spans": [
+        [
+          24857,
+          26168
+        ],
+        [
+          257914,
+          258975
+        ],
+        [
+          256094,
+          257318
+        ],
+        [
+          257025,
+          258232
+        ],
+        [
+          25770,
+          26868
+        ],
+        [
+          272785,
+          274042
+        ],
+        [
+          197836,
+          198811
+        ],
+        [
+          103656,
+          104895
+        ],
+        [
+          271881,
+          273119
+        ],
+        [
+          285970,
+          287116
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-048",
+      "cik": 846913,
+      "fiscal_year": 2017,
+      "document_id": "846913_2017.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          8
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.125
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          9
+        ],
+        "recall_at_5": 0.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.1111111111111111
+      },
+      "baseline_chunk_count": 155,
+      "alternative_chunk_count": 234,
+      "alternative_total_chunk_characters": 270645,
+      "source_body_characters": 201413,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.11000000001513399,
+      "alternative_chunking_s": 0.09299999999348074,
+      "alternative_query_and_partial_encoding_s": 0.6559999999881256,
+      "alternative_returned_spans": [
+        [
+          157253,
+          158536
+        ],
+        [
+          156316,
+          157577
+        ],
+        [
+          88773,
+          89780
+        ],
+        [
+          179724,
+          180888
+        ],
+        [
+          158219,
+          159487
+        ],
+        [
+          178770,
+          179967
+        ],
+        [
+          153854,
+          154871
+        ],
+        [
+          6559,
+          7705
+        ],
+        [
+          25287,
+          26720
+        ],
+        [
+          161031,
+          162053
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-049",
+      "cik": 895447,
+      "fiscal_year": 2018,
+      "document_id": "895447_2018.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          2
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 0.5
+      },
+      "baseline_chunk_count": 148,
+      "alternative_chunk_count": 225,
+      "alternative_total_chunk_characters": 265227,
+      "source_body_characters": 197614,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0629999999946449,
+      "alternative_chunking_s": 0.07800000000861473,
+      "alternative_query_and_partial_encoding_s": 0.6870000000053551,
+      "alternative_returned_spans": [
+        [
+          165037,
+          166121
+        ],
+        [
+          23883,
+          25370
+        ],
+        [
+          124077,
+          125212
+        ],
+        [
+          177684,
+          178991
+        ],
+        [
+          167510,
+          168574
+        ],
+        [
+          89092,
+          90206
+        ],
+        [
+          128134,
+          129248
+        ],
+        [
+          89857,
+          91123
+        ],
+        [
+          139154,
+          140475
+        ],
+        [
+          195220,
+          196489
+        ]
+      ]
+    },
+    {
+      "question_id": "cand-B-050",
+      "cik": 1025953,
+      "fiscal_year": 2019,
+      "document_id": "1025953_2019.htm",
+      "evidence_groups": 1,
+      "baseline": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "alternative": {
+        "groups": 1,
+        "first_ranks": [
+          1
+        ],
+        "recall_at_5": 1.0,
+        "recall_at_10": 1.0,
+        "full_coverage_at_10": true,
+        "mrr_at_10": 1.0
+      },
+      "baseline_chunk_count": 133,
+      "alternative_chunk_count": 201,
+      "alternative_total_chunk_characters": 232012,
+      "source_body_characters": 173296,
+      "alternative_chunks_encoded": 10,
+      "baseline_retrieval_s": 0.0779999999795109,
+      "alternative_chunking_s": 0.062000000005355105,
+      "alternative_query_and_partial_encoding_s": 0.5940000000118744,
+      "alternative_returned_spans": [
+        [
+          11002,
+          12080
+        ],
+        [
+          7248,
+          8527
+        ],
+        [
+          160623,
+          161696
+        ],
+        [
+          49219,
+          50485
+        ],
+        [
+          161472,
+          162348
+        ],
+        [
+          45653,
+          46870
+        ],
+        [
+          48224,
+          49564
+        ],
+        [
+          151409,
+          152831
+        ],
+        [
+          13730,
+          14980
+        ],
+        [
+          172287,
+          173296
+        ]
+      ]
+    }
+  ],
+  "production_store_metadata_unchanged": true,
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "limitations": [
+    "developer-exposed cases are not a representative independent sample",
+    "automated silver evidence labels, not independently reviewed",
+    "gold filing provided to retrieval, not end-to-end",
+    "PDF tables not restored",
+    "only top-10 lexical candidate groups encoded to break ties, not full alternative index",
+    "timings include different startup and on-demand preprocessing, not comparable as production latency",
+    "metadata inventory not content hash"
+  ]
+}

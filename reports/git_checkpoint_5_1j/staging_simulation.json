@@ -1,0 +1,11 @@
+{
+  "isolated_worktree": "C:\\Om\\Codes\\RAG\\.tmp\\checkpoint_5_1j_simulation",
+  "before_exit_code": 0,
+  "before_stdout": "PASS: contents match supplied digest; authenticity depends on independent anchor\n",
+  "staged_count": 16,
+  "staged_scope_exact": true,
+  "after_exit_code": 1,
+  "after_stdout": "Git tracked state changed: scripts/verify_group5_5_1g_candidate.py\nGit tracked state changed: scripts/verify_group5_5_1i_candidate.py\nGit tracked state changed: tests/test_group5_5_1g_candidate.py\nGit tracked state changed: tests/test_group5_5_1i_candidate.py\nGit tracked state changed: reports/versioned_candidate/5_1f_repair.patch\nGit tracked state changed: reports/versioned_candidate/group5_5_1g_candidate_v1.json\n",
+  "after_stderr": "",
+  "no_commit_created": true
+}

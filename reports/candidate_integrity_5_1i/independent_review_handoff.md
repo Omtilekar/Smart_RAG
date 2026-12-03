@@ -1,0 +1,11 @@
+# Independent review handoff
+
+**Status: PENDING.** This is author-side implementation and verification. The 5.1h and 5.1i work occurred in the same Codex workflow; none of it establishes independent technical review or independent human sign-off. Protected TEST and production/network release are not ready.
+
+An eligible reviewer outside this agent workflow should review the exact 16-path proposal in [candidate boundary](candidate_boundary.md), examine the ZAP correction and both verifier/test diffs, reproduce all mutation cases, and reconstruct in a fresh baseline worktree using [reconstruction instructions](candidate_reconstruction.md). Confirm that no unrelated dirty work is included, and separately review local-only B7v attestation dependencies and the unevaluated runtime index/database. The old 5.1g verifier deliberately refuses to approve its unanchored current candidate.
+
+For an independent anchor, the owner can arrange review of the exact candidate package and record its canonical specification digest through an authenticated channel independent of this mutable workspace, or authorize a later path-specific Git checkpoint and have an eligible reviewer authenticate the resulting commit/tree and derive the digest from it. A digest generated or stored beside the candidate is only a provisional comparison value. Candidate checkpoint, protected TEST, and deployment each remain separate decisions. Proposed staging paths are listed individually in the boundary report; do not stage the 111 pre-existing prompt deletions or other unrelated files.
+
+Use independently trusted tooling to check the verifier's own LF-normalized hash against the authenticated specification before running it; candidate-controlled verification code cannot prove its own authenticity.
+
+Remaining limitations: the uppercase-name fix is a bounded heuristic; browser/index integration tests are opt-in; the historical MS MARCO full-load flake is not resolved; runtime index/database identity and factual quality were not independently established; full isolated B7v attestation needs separately supplied local evidence. The verifier requires the parent commit as checked-out HEAD, so verify a future committed package from a detached baseline worktree.

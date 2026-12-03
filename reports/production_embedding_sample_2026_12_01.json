@@ -1,0 +1,266 @@
+{
+  "selection": "first, middle and last indexed chunks of eight 5.1v DEV filing slices; not a random sample",
+  "model_repository": "Qwen/Qwen3-Embedding-0.6B",
+  "model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "index_identity": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+  "filings": 8,
+  "chunks": 24,
+  "text_offsets_matching": 24,
+  "cosine_min": 0.9997885823249817,
+  "cosine_median": 0.9998595714569092,
+  "cosine_max": 0.9999020099639893,
+  "same_row_top1": 24,
+  "stored_norm_min": 0.998702883720398,
+  "stored_norm_max": 1.003684639930725,
+  "production_store_metadata_unchanged": true,
+  "provider_calls": 0,
+  "protected_test_opened": false,
+  "elapsed_seconds": 1.5460000000020955,
+  "limitations": [
+    "small non-random DEV sample cannot prove whole-index correctness",
+    "fresh float32 vs historical BF16 computation can introduce numerical differences",
+    "store inventory compares file metadata, not bytes"
+  ],
+  "samples": [
+    {
+      "chunk_uid": "5409ffb9dd1466d9d7b3705203dd6891bb1410f19046ec648571745e47475a9a",
+      "document_id": "1331463_2020.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0008416175842285,
+      "cosine_to_fresh_same_text": 0.999855637550354,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0019074492156505585
+    },
+    {
+      "chunk_uid": "3a9157cb874a8f3462a72125ffded5ca6049e90cb759c4b1b13e9dfd82f8f710",
+      "document_id": "1331463_2020.htm",
+      "ordinal": 227,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0015318393707275,
+      "cosine_to_fresh_same_text": 0.9998396039009094,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0017143003642559052
+    },
+    {
+      "chunk_uid": "fb057fe0d59e6f8787e9c5f8b2535df4da235d88df78f8c0153a73f39908fed8",
+      "document_id": "1331463_2020.htm",
+      "ordinal": 453,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0010480880737305,
+      "cosine_to_fresh_same_text": 0.9998506307601929,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0026823729276657104
+    },
+    {
+      "chunk_uid": "915b2a5ef5351ab0d837bbf7c6f84ecc455fedf792a608753545ba95cda622ae",
+      "document_id": "901491_2019.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.998702883720398,
+      "cosine_to_fresh_same_text": 0.9998555183410645,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0019014813005924225
+    },
+    {
+      "chunk_uid": "0d413cab1a1074d5f01968986c08f2f5be07385708e499926a1c88763662d564",
+      "document_id": "901491_2019.htm",
+      "ordinal": 135,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0004560947418213,
+      "cosine_to_fresh_same_text": 0.9999020099639893,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0017568022012710571
+    },
+    {
+      "chunk_uid": "85c0150163791c01c56bf6bf3186edd428b45cd8c03adfcfc25b2f2ed5a2ffb4",
+      "document_id": "901491_2019.htm",
+      "ordinal": 269,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.9991271495819092,
+      "cosine_to_fresh_same_text": 0.9998359680175781,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.002761663869023323
+    },
+    {
+      "chunk_uid": "437bdf59d4183868a38fe16e7a6d619e5088771b447602d45060dc42ccd53ccd",
+      "document_id": "55785_2019.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.003684639930725,
+      "cosine_to_fresh_same_text": 0.9998635053634644,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0024305321276187897
+    },
+    {
+      "chunk_uid": "4ae91c46c84d6752bdd08e64cd5203bb55802969633a03806d46f584ae64ca21",
+      "document_id": "55785_2019.htm",
+      "ordinal": 61,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0011444091796875,
+      "cosine_to_fresh_same_text": 0.9998503923416138,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.002298939973115921
+    },
+    {
+      "chunk_uid": "01a07ba918ccf1dcea0651d97566f360eeb1024aad5e4e54ac65f876bd5edb64",
+      "document_id": "55785_2019.htm",
+      "ordinal": 122,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.9989812970161438,
+      "cosine_to_fresh_same_text": 0.9998492002487183,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0024991370737552643
+    },
+    {
+      "chunk_uid": "be9e10fa0e8a8276b16094737bdcddccf4ad9d7156e86f2113dfb660c401d9ca",
+      "document_id": "51644_2020.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.003533959388733,
+      "cosine_to_fresh_same_text": 0.9998642206192017,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0027960948646068573
+    },
+    {
+      "chunk_uid": "c03ce540fe3b7ad933da0b9c3cd269a912f6700ba0107bab4944c3fb7d6d2b9b",
+      "document_id": "51644_2020.htm",
+      "ordinal": 96,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0000545978546143,
+      "cosine_to_fresh_same_text": 0.9998815059661865,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0016517415642738342
+    },
+    {
+      "chunk_uid": "86f85a72ccf29066369067c8f13de07922f0e62fdfac4e3c56553cf36e32c648",
+      "document_id": "51644_2020.htm",
+      "ordinal": 191,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0021421909332275,
+      "cosine_to_fresh_same_text": 0.999865710735321,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0018188180401921272
+    },
+    {
+      "chunk_uid": "f46f2e5c18f8a535d1e94cf01d735e35589874651b36c4510ba5138873127452",
+      "document_id": "868278_2017.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.000461220741272,
+      "cosine_to_fresh_same_text": 0.9998384118080139,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0024396181106567383
+    },
+    {
+      "chunk_uid": "f9727d998ccdf4b8f3f5f85c2d5d0d1991782481152646b70d8d7ae3e05fab6c",
+      "document_id": "868278_2017.htm",
+      "ordinal": 79,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.000241994857788,
+      "cosine_to_fresh_same_text": 0.9998674392700195,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0023198574781417847
+    },
+    {
+      "chunk_uid": "d650f2cc91029e039676deac3916cb2d4468f3a5560b336da6225ca1f3a840fc",
+      "document_id": "868278_2017.htm",
+      "ordinal": 157,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0034691095352173,
+      "cosine_to_fresh_same_text": 0.9998290538787842,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0026861391961574554
+    },
+    {
+      "chunk_uid": "56d243661252cc0aa33e0c5c92dc4861e605a581567852326f9472ef8ce3dbe3",
+      "document_id": "1395937_2020.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0019195079803467,
+      "cosine_to_fresh_same_text": 0.9998729228973389,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0019933246076107025
+    },
+    {
+      "chunk_uid": "62dd3ad78ede216549f9bff1ef16638691e240c26cc2e402be9414059c70bbe4",
+      "document_id": "1395937_2020.htm",
+      "ordinal": 162,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0005477666854858,
+      "cosine_to_fresh_same_text": 0.9999010562896729,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0017323251813650131
+    },
+    {
+      "chunk_uid": "5d83c43632ced15d4cd1e0a99f6aafe53be28ab07440d748e30a383630565f6a",
+      "document_id": "1395937_2020.htm",
+      "ordinal": 323,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.9998900294303894,
+      "cosine_to_fresh_same_text": 0.9997885823249817,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0034308433532714844
+    },
+    {
+      "chunk_uid": "966a51aa883ea8e1b6d771b39d2652f4264aa64f911c8f2c835ed73242da9d97",
+      "document_id": "1130713_2019.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0000308752059937,
+      "cosine_to_fresh_same_text": 0.9998741149902344,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0018907412886619568
+    },
+    {
+      "chunk_uid": "9a87ba8c3dc2da3d9ac6fe202365aebc79ab72fdaccb9ef8c7231c8034f53137",
+      "document_id": "1130713_2019.htm",
+      "ordinal": 142,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.9991077184677124,
+      "cosine_to_fresh_same_text": 0.9998703598976135,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.002246350049972534
+    },
+    {
+      "chunk_uid": "d1711eefba8562b2e85df30331a5c608083398f9d7fa773bf59d90de4509e479",
+      "document_id": "1130713_2019.htm",
+      "ordinal": 284,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0035606622695923,
+      "cosine_to_fresh_same_text": 0.9998647570610046,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0022522583603858948
+    },
+    {
+      "chunk_uid": "e8342c32bce1c4467b969c6b247931a626dad774097b1c0183016b97989df669",
+      "document_id": "1333493_2020.htm",
+      "ordinal": 0,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0017716884613037,
+      "cosine_to_fresh_same_text": 0.9998437166213989,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.002901403233408928
+    },
+    {
+      "chunk_uid": "2a565de7eab4132d217b7248679edae853ba886bb4691d0a41021c9fa39c78ca",
+      "document_id": "1333493_2020.htm",
+      "ordinal": 138,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 0.9991369247436523,
+      "cosine_to_fresh_same_text": 0.9998670816421509,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.002012498676776886
+    },
+    {
+      "chunk_uid": "a0e94e34caffdca7adae94a7e13851e225ec93ce5409aa39ffeff9c960d840fd",
+      "document_id": "1333493_2020.htm",
+      "ordinal": 276,
+      "text_matches_source_offset": true,
+      "stored_l2_norm": 1.0005027055740356,
+      "cosine_to_fresh_same_text": 0.9998486638069153,
+      "best_match_in_sample_is_same_row": true,
+      "max_abs_component_difference": 0.0019760355353355408
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+What does Apple's 2019 10-K say about how we compete in the smartphone market?
+Summarize Microsoft's fiscal 2020 risk factors about cybersecurity.
+List the legal proceedings Tesla disclosed in its 2019 annual report.
+Describe how Walmart's 2018 10-K explains its share repurchase program to buy back stock.
+Explain Pfizer's 2019 revenue recognition policy for product sales.
+What did Intel's 2019 10-K say about Rule 10b5-1 trading plans that let executives buy or sell shares?
+How does Coca-Cola's 2019 10-K describe the board's recommendation that stockholders vote for the auditor?
+What does Visa's fiscal 2019 10-K say about merchants that ignore chargeback rules?
+Does Boeing's 2019 10-K describe employees who override safety alerts in the 737 MAX?
+What are the restrictions on dividend payments described in Ford's 2019 10-K?
+Which covenants limit additional borrowing in Netflix's 2019 annual report?
+How did Amazon describe its policy on customer data in its 2019 10-K?
+Describe the guidance JPMorgan gave on net interest income in its 2019 10-K.
+What instructions does the 10-K give shareholders on how to obtain a copy of the proxy statement?
+Explain Exxon's 2019 policy on climate-related disclosures.
+What does Nvidia's fiscal 2020 10-K say about export rules that restrict sales to China?
+How does Apple's 2019 10-K describe the developer program and App Store guidelines?
+What does Microsoft's 2019 10-K say about its role as a cloud provider?
+Does the 2019 10-K say the company acts as an agent or principal for third-party sales?
+What does Tesla's 2019 10-K say about the system that monitors Autopilot use?
+Summarize the critical accounting estimates in Walmart's 2019 10-K.
+What does Pfizer's 2019 annual report say about pricing restrictions in Medicare?
+How did Intel's 2019 filing describe the decision to exit the 5G modem business?
+What does the 10-K say about customers who may switch to a competitor without notice?
+Which accounting standards did Coca-Cola adopt in 2019 according to its 10-K?
+What does Visa's 2019 10-K say about rules imposed by the card networks on issuers?
+What does Boeing's 2019 10-K say about the FAA's directive grounding the 737 MAX?
+In Ford's 2019 10-K, what are the limits on the company's credit facility?
+What does Netflix's 2019 10-K say about password sharing and account restrictions?
+How does Amazon's 2019 10-K describe its fulfillment network and seller rules?
+What did JPMorgan's 2019 10-K say about regulatory capital requirements without the stress capital buffer?
+What does Exxon's 2019 10-K say about the impact of oil prices on its upstream earnings?
+How many employees did Nvidia report in its fiscal 2020 10-K?
+What does Apple's 2019 10-K say about the right of customers to return products?
+What does Microsoft's 2019 10-K say about the obligation to repurchase shares under its buyback program?
+What does Tesla's 2019 10-K say about its ability to sell regulatory credits?
+How does Walmart's 2019 10-K describe its plan to sell Asda?
+What does Pfizer's 2019 10-K say about patent expiration and generic competition?
+Does Intel's 2019 10-K mention a stock that underperformed its peer group in the performance graph?
+What does Coca-Cola's 2019 10-K say about bottlers who fail to comply with agreements?
+What does Visa's 2019 10-K say about the Durbin amendment's restrictions on debit routing?
+Explain the warranty reserves Boeing described in its 2019 annual report.
+What does Ford's 2019 10-K say about the decision to hold its stake in Argo AI?
+What does Netflix's 2019 10-K say about content obligations not reflected on the balance sheet?
+How does Amazon's 2019 10-K explain the risk that it may not be able to protect its intellectual property?
+What does JPMorgan's 2019 10-K say about the Volcker Rule restrictions on proprietary trading?
+What does Exxon's 2019 10-K say about stockholders who propose resolutions at the annual meeting?
+What does Nvidia's fiscal 2020 10-K say about its reliance on TSMC for manufacturing?
+What does Apple's 2019 10-K say about forward-looking statements and why investors should not rely on them?
+What does Microsoft's 2019 10-K say about the risk that we may not be able to attract and retain employees?
+What does the 10-K say about the company's insider trading policy and blackout periods?
+What did Tesla's 2019 annual report say about delays in Model Y production?
+How does Walmart's 2019 10-K describe the right time to recognize lease expense?
+What does Pfizer's 2019 10-K say about the Upjohn spin-off and the decision to separate the business?
+What does Intel's 2019 10-K say about stock-based compensation and how employees can sell vested shares?
+What does Coca-Cola's 2019 10-K say about the IRS tax litigation?
+What does Visa's 2019 10-K say about the conversion of class B shares and the restrictions on selling them?
+What does Boeing's 2019 10-K say about the risks of customer order cancellations?
+What does Ford's 2019 10-K say about its pension plan funding requirements?
+What does Netflix's 2019 10-K say about its debt covenants and the limits on incurring new debt?
+What did Amazon's 2019 10-K say about AWS segment operating income?
+What does JPMorgan's 2019 10-K say about customers who should expect changes to overdraft fees?
+What does Exxon's 2019 10-K say about proved reserves in the Permian Basin?
+What does Nvidia's fiscal 2020 10-K say about cryptocurrency demand for GPUs?
+Describe the system of internal control over financial reporting in Apple's 2019 10-K.
+Show me the auditor's opinion on internal controls in Microsoft's 2019 10-K.
+Give me the risk factors in Tesla's 2019 10-K that mention the CEO.
+Tell me what Walmart's 2019 10-K says about its e-commerce strategy without the Flipkart results.
+List the product recalls described in Ford's 2019 10-K, ignoring minor ones.
+Summarize the new accounting rules adopted in Pfizer's 2019 10-K and what replaced the old guidance.

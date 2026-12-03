@@ -1,0 +1,1573 @@
+{
+  "counts": {
+    "added": 38,
+    "corrected_evidence_binding": 12,
+    "quarantined": 80,
+    "replaced": 0,
+    "retained": 150
+  },
+  "entries": [
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-001",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-002",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-003",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-004",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-005",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-006",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-007",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-008",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-009",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-010",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-011",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-012",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-013",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-014",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-015",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-016",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-017",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-018",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-019",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-020",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-021",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-022",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-023",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-024",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-025",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-026",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-027",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-028",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-029",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-030",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-031",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-032",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-033",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-034",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-035",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-036",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-037",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-038",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-039",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-040",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-041",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-042",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-043",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-044",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-045",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-046",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-047",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-048",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-049",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-A-050",
+      "question_text_preserved": true,
+      "reasons": [
+        "independent source corroboration unavailable; same-source XBRL consistency only"
+      ]
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-001",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-002",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-003",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-004",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-005",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-006",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-007",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-008",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-009",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-010",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-011",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "CORRECTED_EVIDENCE_BINDING",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-012",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-013",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-014",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-015",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-016",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-017",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-018",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-019",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-020",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-021",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-022",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-023",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-024",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-025",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-026",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-027",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-028",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-029",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-030",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-031",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-032",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-033",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-034",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-035",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-036",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-037",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-038",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-039",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-040",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-041",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-042",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-043",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-044",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-045",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-046",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-047",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-048",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-049",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "ADDED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-B-050",
+      "question_text_preserved": false,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-001",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-002",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-003",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-004",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-005",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-C-006",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-C-007",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-C-008",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-C-009",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-C-010",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-011",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-012",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-013",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-014",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-015",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-016",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-017",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-018",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-019",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-C-020",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-001",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-002",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-003",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-004",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-005",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-006",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-007",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-008",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-009",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-010",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-011",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-012",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-013",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-014",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-015",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-016",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-017",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-018",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-019",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-020",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-021",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-022",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-023",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-024",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-025",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-026",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-027",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-028",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-029",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-D-030",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-001",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-002",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-003",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-004",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-005",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-006",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-007",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-008",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-009",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-010",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-011",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-012",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-013",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-014",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-015",
+      "question_text_preserved": true,
+      "reasons": [
+        "known contamination collision"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-016",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-017",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-018",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-019",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-020",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-021",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-022",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-023",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-024",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "QUARANTINED",
+      "question_id": "cand-E-025",
+      "question_text_preserved": true,
+      "reasons": [
+        "filing-text absence remains unknown; XBRL absence is not proof of narrative absence"
+      ]
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-001",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-002",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-003",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-004",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-005",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-006",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-007",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-008",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-009",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-010",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-011",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-012",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-013",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-014",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-F-015",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-001",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-002",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-003",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-004",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-005",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-006",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-007",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-008",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-009",
+      "question_text_preserved": true,
+      "reasons": []
+    },
+    {
+      "action": "RETAINED",
+      "eligibility_status": "AUTOMATED_DEV_ELIGIBLE",
+      "question_id": "cand-G-010",
+      "question_text_preserved": true,
+      "reasons": []
+    }
+  ],
+  "source_version": "heldout_candidate_v0_5_1o",
+  "successor_version": "heldout_candidate_v1_5_1p_automation"
+}

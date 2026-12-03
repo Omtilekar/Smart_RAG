@@ -396,7 +396,7 @@ class ContractEngine:
         if not reasons and source is not None and self.source_advice(source):
             reasons.append("advice_request_detected")
         for t in (parsed or {}).get("topics") or []:
-            d = check_input(t, max_length=MAX_TOPIC_CHARS, require_domain_signal=False)
+            d = check_input(t, max_length=MAX_TOPIC_CHARS, require_domain_signal=False, screen_sql=False)   # 5.1w: typed topics are literal data
             if not d.allowed:
                 reasons.append(d.reason_code)
                 break

@@ -178,3 +178,52 @@ def test_build_production_dependencies_leaves_retriever_unwrapped_when_cache_dis
 
     assert built["retriever"] is base_retriever
     assert deps.status_snapshot()["retrieval_cache"]["enabled"] is False
+
+
+def test_semantic_prompt_cache_uses_the_loaded_dev_embedding_model(monkeypatch, tmp_path):
+    import dataclasses
+    import numpy as np
+    import src.api.dependencies as deps_module
+
+    model = object()
+    monkeypatch.setattr(deps_module, "load_model", lambda device: model)
+    _mock_everything_except_load_model_and_device(monkeypatch, deps_module, tmp_path)
+    recorded = {}
+    def fake_retriever(model, table):
+        return types.SimpleNamespace(_model=model, _encode_fn=lambda given_model, texts, batch_size:
+                                     recorded.update(model=given_model, texts=texts) or np.array([[1.0, 0.0]]))
+    monkeypatch.setattr(deps_module, "BaselineRetriever", fake_retriever)
+    monkeypatch.setattr(deps_module, "MinimalGenerator",
+                        lambda retriever, provider, **kwargs: recorded.update(kwargs) or types.SimpleNamespace(**kwargs))
+    settings = dataclasses.replace(_fake_settings("cpu"), semantic_prompt_cache_enabled=True)
+    deps = deps_module.build_production_dependencies(settings)
+    cache = recorded["semantic_cache"]
+    cache.lookup("scope", "What was revenue?")
+
+    assert recorded["model"] is model
+    assert recorded["texts"] == ["What was revenue?"]
+    assert deps.status_snapshot()["semantic_prompt_cache"]["enabled"] is True
+
+
+def test_semantic_prompt_cache_uses_the_loaded_production_embedding_model(monkeypatch, tmp_path):
+    import dataclasses
+    import numpy as np
+    import src.api.dependencies as deps_module
+
+    _mock_everything_except_load_model_and_device(monkeypatch, deps_module, tmp_path)
+    model, spec = object(), object()
+    recorded = {}
+    base = types.SimpleNamespace(_model=model, _spec=spec, _encode_fn=lambda s, m, texts, batch_size:
+                                 recorded.update(spec=s, model=m, texts=texts) or np.array([[1.0, 0.0]]))
+    monkeypatch.setattr(deps_module, "_build_production_dense",
+                        lambda settings, storage: (base, _FakeTable(), {}, {"dense_retriever_mode": "production"}))
+    monkeypatch.setattr(deps_module, "QueryUnderstandingExtractor", lambda *args, **kwargs: object())
+    monkeypatch.setattr(deps_module, "MinimalGenerator",
+                        lambda retriever, provider, **kwargs: types.SimpleNamespace(**kwargs))
+
+    settings = dataclasses.replace(_fake_settings("cpu"), dense_retriever_mode="production",
+                                   semantic_prompt_cache_enabled=True)
+    deps = deps_module.build_production_dependencies(settings)
+    deps.generator.semantic_cache.lookup("scope", "What was revenue?")
+
+    assert recorded == {"spec": spec, "model": model, "texts": ["What was revenue?"]}

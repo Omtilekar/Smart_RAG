@@ -1,0 +1,28 @@
+{
+ "written_before_ablation": true,
+ "task": "5.1w retrieval comparison on 50 DEV narrative rows (development-exposed; same authoring lineage)",
+ "baseline": "dense_raw (production ProductionDenseRetriever, CIK+FY pre-filter, raw question, k=10)",
+ "variants": {
+  "dense_clean": "dense filtered search on scope_cleaned_query (company name, form label and FY phrase removed only because the filter already enforces them)",
+  "dense_clean_dates": "as dense_clean, also removing as-of / year-end dates (diagnostic: dates also occur in answer sentences)",
+  "bm25_clean": "Okapi BM25 (k1=1.2, b=0.75, fixed) over the full filtered slice, cleaned query",
+  "hybrid_clean": "RRF (k=60, fixed) of dense_clean and bm25_clean over the full filtered slice",
+  "hybrid_raw": "RRF of dense on raw question and BM25 on raw question (isolates lexical gain without cleanup)",
+  "rerank_hybrid_clean": "cross-encoder/ms-marco-MiniLM-L6-v2 (pinned 233902d2) reorders the top-50 of hybrid_clean, cleaned query",
+  "rerank_dense_clean": "same cross-encoder over the top-50 of dense_clean",
+  "dense_clean_alt_instruction": "DIAGNOSTIC ONLY: task-specific Qwen3 instruction; changes the frozen embedding identity, so it is not adoptable in this task"
+ },
+ "primary_metric": "passage Recall@10 on REVISED labels with v2 rules, macro over 50 rows",
+ "adoption_rule": {
+  "a_min_gain": "Recall@10 >= baseline + 0.10 absolute (>= 5 rows)",
+  "b_no_varied_regression": "Recall@10 on B_varied_narrative (12 rows) >= baseline",
+  "c_mrr": "MRR >= baseline",
+  "d_latency": "warm per-query p95 <= 1.0 s",
+  "e_scope": "every returned chunk carries the requested CIK and fiscal year (checked per row; any violation aborts)",
+  "f_selection": "among variants passing a-e (excluding diagnostic-only variants), choose the one with the fewest added components whose Recall@10 is within 0.04 of the best passing variant; tie-break by MRR",
+  "g_original_labels": "the chosen variant must not be worse than baseline on ORIGINAL labels with v1 rules",
+  "h_gates": "adoption into production additionally requires the existing scope/security/retrieval regression tests to pass"
+ },
+ "component_counts": {"dense_clean": 1, "dense_clean_dates": 1, "bm25_clean": 1, "hybrid_clean": 2, "hybrid_raw": 1, "rerank_dense_clean": 2, "rerank_hybrid_clean": 3},
+ "overfitting_disclosure": "Variants and fixed parameters were chosen from the 5.1v diagnosis on these same 50 rows; 38/50 rows share one template. Any gain is DEV evidence only and needs confirmation on new held-out rows."
+}

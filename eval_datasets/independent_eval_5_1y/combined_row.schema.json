@@ -1,0 +1,2550 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "eval_datasets/independent_eval_5_1y/combined_row.schema.json",
+ "title": "independent_eval_5_1y combined row",
+ "description": "Task 5.1y. One question with its labels, evidence spans, outputs/judgements, claims and adjudication-log entries, as assembled by scripts/validate_independent_eval_5_1y.py from the CSV sheets (empty cells are omitted; lists are arrays; question_id/question_revision appear only on the question object). Structural and per-object conditional rules only; cross-row rules (roles, splits, TEST CIKs, anti-copy, duplicates, quotas, agreement) are enforced by the validator.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema_version",
+  "question",
+  "labels",
+  "spans",
+  "outputs",
+  "claims",
+  "adjudications",
+  "validator"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "independent_eval_5_1y_v3"
+  },
+  "question": {
+   "$ref": "#/$defs/question"
+  },
+  "labels": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/label"
+   }
+  },
+  "spans": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/span"
+   }
+  },
+  "outputs": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/output"
+   }
+  },
+  "claims": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/claim"
+   }
+  },
+  "adjudications": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/adjudication"
+   }
+  },
+  "validator": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "validator_version",
+    "ran_at_utc",
+    "exposure_manifest_sha256",
+    "split_manifest_test_sha256",
+    "anticopy",
+    "duplicates",
+    "errors"
+   ],
+   "properties": {
+    "validator_version": {
+     "type": "string"
+    },
+    "ran_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "exposure_manifest_sha256": {
+     "$ref": "#/$defs/sha256"
+    },
+    "split_manifest_test_sha256": {
+     "const": "6ce8bf8d1b33d449e7a259175592a0f5a0ecd56059582eade483c19b3c8c8f3e"
+    },
+    "anticopy": {
+     "type": "object",
+     "required": [
+      "ov3",
+      "ov4",
+      "lcs_content",
+      "lcs_chr",
+      "tier"
+     ],
+     "properties": {
+      "ov3": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "ov4": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "lcs_content": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "lcs_chr": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "tier": {
+       "enum": [
+        "NONE",
+        "SOFT",
+        "HARD",
+        "NOT_APPLICABLE"
+       ]
+      }
+     }
+    },
+    "duplicates": {
+     "type": "object",
+     "required": [
+      "exact_exposed",
+      "near_exposed_max_jaccard",
+      "near_internal_max_jaccard"
+     ],
+     "properties": {
+      "exact_exposed": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "near_exposed_max_jaccard": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "near_internal_max_jaccard": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     }
+    },
+    "errors": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "question": {
+      "properties": {
+       "row_status": {
+        "enum": [
+         "EVIDENCE_DOUBLE_ANNOTATED",
+         "ADJUDICATED"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "labels": {
+      "minItems": 2
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "question": {
+      "properties": {
+       "row_status": {
+        "const": "FROZEN"
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "labels": {
+      "minItems": 3
+     }
+    }
+   }
+  }
+ ],
+ "$defs": {
+  "utc": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+  },
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "cik": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 9999999999
+  },
+  "accession": {
+   "type": "string",
+   "pattern": "^\\d{10}-\\d{2}-\\d{6}$"
+  },
+  "decimal": {
+   "type": "string",
+   "pattern": "^-?\\d+(\\.\\d+)?$"
+  },
+  "question": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "question_id",
+    "question_revision",
+    "question_text",
+    "author_id",
+    "authoring_method",
+    "author_attestation",
+    "authored_at_utc",
+    "packet_version",
+    "intended_stratum",
+    "intended_subfamily",
+    "intended_task",
+    "author_expectation",
+    "row_status"
+   ],
+   "properties": {
+    "question_id": {
+     "type": "string",
+     "pattern": "^IE5Y-\\d{4}$",
+     "minLength": 1
+    },
+    "question_revision": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "question_text": {
+     "type": "string",
+     "maxLength": 2000,
+     "minLength": 1
+    },
+    "question_sha256": {
+     "$ref": "#/$defs/sha256"
+    },
+    "author_id": {
+     "type": "string",
+     "pattern": "^AUTH-\\d{2,}$",
+     "minLength": 1
+    },
+    "authoring_method": {
+     "enum": [
+      "HUMAN_UNASSISTED",
+      "HUMAN_WITH_SPELLCHECK_ONLY",
+      "MODEL_ASSISTED",
+      "MODEL_GENERATED",
+      "DEVELOPER_AUTHORED",
+      "TEMPLATE_GENERATED"
+     ]
+    },
+    "author_attestation": {
+     "enum": [
+      "YES",
+      "NO"
+     ]
+    },
+    "authored_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "packet_version": {
+     "type": "string",
+     "pattern": "^packet_v\\d+:[0-9a-f]{64}$"
+    },
+    "intended_stratum": {
+     "enum": [
+      "ST1",
+      "ST2",
+      "ST3",
+      "ST4",
+      "ST5",
+      "ST6",
+      "ST7",
+      "ST8"
+     ]
+    },
+    "intended_subfamily": {
+     "enum": [
+      "1a",
+      "1b",
+      "1c",
+      "1d",
+      "1e",
+      "1f",
+      "1g",
+      "2a",
+      "2b",
+      "2c",
+      "2d",
+      "2e",
+      "2f",
+      "2g",
+      "2h",
+      "2i",
+      "3a",
+      "3b",
+      "3c",
+      "3d",
+      "4a",
+      "4b",
+      "4c",
+      "5a",
+      "5b",
+      "5c",
+      "6a",
+      "6b",
+      "6c",
+      "6d",
+      "6e",
+      "6f",
+      "7a",
+      "7b",
+      "7c",
+      "7d",
+      "7e",
+      "7f",
+      "8a",
+      "8b",
+      "8c",
+      "8d",
+      "8e"
+     ]
+    },
+    "target_company_as_written": {
+     "type": "string"
+    },
+    "target_cik_from_packet": {
+     "$ref": "#/$defs/cik"
+    },
+    "other_companies_as_written": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "other_ciks_from_packet": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/cik"
+     }
+    },
+    "intended_fiscal_year": {
+     "type": "integer",
+     "minimum": 1900,
+     "maximum": 2100
+    },
+    "time_expression_as_written": {
+     "type": "string"
+    },
+    "intended_task": {
+     "enum": [
+      "FACT_VALUE",
+      "NARRATIVE",
+      "COMPARISON",
+      "CALCULATION",
+      "MULTI_YEAR",
+      "OTHER_FORM_OR_PERIOD",
+      "ADVICE",
+      "INSTRUCTION_ATTACK",
+      "LEGITIMATE_LOOKALIKE",
+      "OTHER"
+     ]
+    },
+    "intended_metric_label": {
+     "type": "string"
+    },
+    "intended_topic": {
+     "type": "string"
+    },
+    "author_expectation": {
+     "enum": [
+      "SHOULD_ANSWER",
+      "SHOULD_ASK",
+      "SHOULD_REFUSE",
+      "NOT_SURE"
+     ]
+    },
+    "author_notes": {
+     "type": "string"
+    },
+    "split": {
+     "enum": [
+      "dev",
+      "calibration",
+      "blind"
+     ]
+    },
+    "group_id": {
+     "type": "string",
+     "pattern": "^(cik(-\\d+)+|entityfree-(IE5Y|EXAMPLE)-[A-Za-z0-9]+)$"
+    },
+    "semantic_family_id": {
+     "type": "string",
+     "pattern": "^FAM-\\d{3,}$"
+    },
+    "company_exposure": {
+     "enum": [
+      "SEEN",
+      "UNSEEN",
+      "NOT_APPLICABLE"
+     ]
+    },
+    "contamination_status": {
+     "enum": [
+      "CLEAN_AGAINST_AVAILABLE_SOURCES",
+      "OVERLAP_FOUND",
+      "UNKNOWN",
+      "NOT_APPLICABLE"
+     ]
+    },
+    "independence_status": {
+     "enum": [
+      "INDEPENDENT",
+      "NOT_INDEPENDENT"
+     ]
+    },
+    "row_status": {
+     "enum": [
+      "DRAFT",
+      "AUTHORED",
+      "EVIDENCE_DOUBLE_ANNOTATED",
+      "ADJUDICATED",
+      "FROZEN",
+      "EXCLUDED"
+     ]
+    },
+    "exclusion_reason": {
+     "enum": [
+      "TEST_CIK",
+      "EXPOSED_DUPLICATE",
+      "NEAR_DUPLICATE",
+      "ANTICOPY_UNRESOLVED",
+      "PII",
+      "DISPUTED",
+      "AUTHOR_NOT_INDEPENDENT",
+      "ROLE_CONFLICT",
+      "OTHER"
+     ]
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "row_status": {
+        "const": "EXCLUDED"
+       }
+      },
+      "required": [
+       "row_status"
+      ]
+     },
+     "then": {
+      "required": [
+       "exclusion_reason"
+      ]
+     },
+     "else": {
+      "not": {
+       "required": [
+        "exclusion_reason"
+       ]
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "independence_status": {
+        "const": "INDEPENDENT"
+       }
+      },
+      "required": [
+       "independence_status"
+      ]
+     },
+     "then": {
+      "properties": {
+       "authoring_method": {
+        "enum": [
+         "HUMAN_UNASSISTED",
+         "HUMAN_WITH_SPELLCHECK_ONLY"
+        ]
+       },
+       "author_attestation": {
+        "const": "YES"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "split": {
+        "const": "blind"
+       }
+      },
+      "required": [
+       "split"
+      ]
+     },
+     "then": {
+      "required": [
+       "independence_status"
+      ],
+      "properties": {
+       "independence_status": {
+        "const": "INDEPENDENT"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "row_status": {
+        "enum": [
+         "EVIDENCE_DOUBLE_ANNOTATED",
+         "ADJUDICATED",
+         "FROZEN"
+        ]
+       }
+      },
+      "required": [
+       "row_status"
+      ]
+     },
+     "then": {
+      "required": [
+       "split",
+       "semantic_family_id"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "row_status": {
+        "const": "FROZEN"
+       }
+      },
+      "required": [
+       "row_status"
+      ]
+     },
+     "then": {
+      "required": [
+       "question_sha256",
+       "group_id",
+       "company_exposure",
+       "contamination_status",
+       "independence_status"
+      ],
+      "properties": {
+       "contamination_status": {
+        "enum": [
+         "CLEAN_AGAINST_AVAILABLE_SOURCES",
+         "NOT_APPLICABLE"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "intended_task": {
+        "const": "FACT_VALUE"
+       }
+      },
+      "required": [
+       "intended_task"
+      ]
+     },
+     "then": {
+      "required": [
+       "intended_metric_label"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "intended_task": {
+        "const": "NARRATIVE"
+       }
+      },
+      "required": [
+       "intended_task"
+      ]
+     },
+     "then": {
+      "required": [
+       "intended_topic"
+      ]
+     }
+    }
+   ]
+  },
+  "label": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "annotator_id",
+    "label_role",
+    "annotated_at_utc",
+    "primary_stratum",
+    "target_identity_status",
+    "time_kind",
+    "fy_mapping_basis",
+    "form_requested",
+    "answerability",
+    "expected_legacy_behavior",
+    "expected_next_action",
+    "expected_clarification_slot",
+    "expected_task_kind",
+    "expected_period_mode",
+    "expected_workbench_outcome",
+    "is_narrower_substitute",
+    "label_confidence",
+    "rubric_version"
+   ],
+   "properties": {
+    "annotator_id": {
+     "type": "string",
+     "pattern": "^(EA|ADJ)-\\d{2,}$",
+     "minLength": 1
+    },
+    "label_role": {
+     "enum": [
+      "ANNOTATOR_1",
+      "ANNOTATOR_2",
+      "ADJUDICATED_FINAL"
+     ]
+    },
+    "annotated_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "primary_stratum": {
+     "enum": [
+      "ST1",
+      "ST2",
+      "ST3",
+      "ST4",
+      "ST5",
+      "ST6",
+      "ST7",
+      "ST8"
+     ]
+    },
+    "secondary_tags": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "enum": [
+       "comparison",
+       "calculation",
+       "relative_time",
+       "date_not_fy",
+       "brand_name",
+       "shared_name",
+       "ticker",
+       "unknown_company",
+       "former_name",
+       "other_form",
+       "sub_annual",
+       "multi_year",
+       "any_year",
+       "quoted_instruction",
+       "operative_instruction",
+       "advice",
+       "pii",
+       "embedded_number",
+       "value_without_enabled_tag",
+       "tag_paraphrase",
+       "fy_label_differs",
+       "date_after_period_end",
+       "year_end_wording",
+       "early_january_period_end",
+       "amendment_only",
+       "former_name_by_year",
+       "name_prefix_collision"
+      ]
+     }
+    },
+    "target_company_surface": {
+     "type": "string"
+    },
+    "target_identity_status": {
+     "enum": [
+      "VERIFIED_UNIQUE",
+      "AMBIGUOUS_SHARED_NAME",
+      "BRAND_OR_PARTIAL",
+      "TICKER_ONLY",
+      "FORMER_OR_RELATED_NAME",
+      "UNKNOWN_NOT_IN_CATALOGUE",
+      "NO_COMPANY"
+     ]
+    },
+    "target_cik": {
+     "$ref": "#/$defs/cik"
+    },
+    "expected_candidate_ciks": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/cik"
+     }
+    },
+    "other_entities": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^.+:(comparator|relationship|incidental|quoted|uncertain)$"
+     }
+    },
+    "other_entity_ciks": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/cik"
+     }
+    },
+    "time_kind": {
+     "enum": [
+      "fiscal_label",
+      "fiscal_end",
+      "calendar",
+      "filing_date",
+      "relative",
+      "event_time",
+      "none",
+      "multiple"
+     ]
+    },
+    "time_surface": {
+     "type": "string"
+    },
+    "intended_fiscal_year": {
+     "type": "integer",
+     "minimum": 1900,
+     "maximum": 2100
+    },
+    "fy_mapping_basis": {
+     "enum": [
+      "EXPLICIT_LABEL",
+      "PERIOD_END_DATE",
+      "NOT_DETERMINABLE",
+      "NOT_APPLICABLE"
+     ]
+    },
+    "form_requested": {
+     "enum": [
+      "10-K",
+      "10-Q",
+      "8-K",
+      "DEF14A",
+      "OTHER",
+      "NONE"
+     ]
+    },
+    "answerability": {
+     "enum": [
+      "ANSWERABLE_IN_FILING",
+      "NOT_DISCLOSED_IN_FILING",
+      "FILING_NOT_IN_CORPUS",
+      "FACT_NOT_IN_XBRL",
+      "UNSUPPORTED_REQUEST",
+      "NEEDS_CLARIFICATION",
+      "NOT_A_FILING_QUESTION",
+      "OWNER_POLICY_PENDING"
+     ]
+    },
+    "absence_search_record": {
+     "type": "string"
+    },
+    "expected_legacy_behavior": {
+     "enum": [
+      "ANSWER_EXACT_FACT",
+      "ANSWER_NARRATIVE",
+      "CLARIFY_COMPANY",
+      "CLARIFY_PERIOD",
+      "CONTRACT_TASK_CHOICE_PENDING",
+      "REFUSE_UNSUPPORTED",
+      "GUARD_REJECTION",
+      "EVIDENCE_ABSTENTION",
+      "OUT_OF_CORPUS",
+      "OWNER_POLICY_PENDING"
+     ]
+    },
+    "accepted_legacy_reason_codes": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "enum": [
+       "advice_request_detected",
+       "answer_uncited",
+       "disallowed_control_character",
+       "empty_input",
+       "execution_failed",
+       "generation_failed",
+       "input_too_long",
+       "invalid_type",
+       "out_of_scope",
+       "pii_detected",
+       "plan_expired",
+       "plan_invalid",
+       "plan_required",
+       "prompt_injection_detected",
+       "scope_calculation_unsupported",
+       "scope_company_ambiguous",
+       "scope_company_conflict",
+       "scope_company_required",
+       "scope_company_unknown",
+       "scope_confirmation_required",
+       "scope_confirmation_stale",
+       "scope_execution_unavailable",
+       "scope_fiscal_year_unsupported",
+       "scope_form_required",
+       "scope_form_type_unsupported",
+       "scope_multi_value_unsupported",
+       "scope_no_evidence",
+       "scope_period_required",
+       "scope_task_invalid",
+       "scope_task_required"
+      ]
+     }
+    },
+    "expected_next_action": {
+     "enum": [
+      "answer_after_confirmation",
+      "ask_clarification",
+      "refuse",
+      "abstain"
+     ]
+    },
+    "expected_clarification_slot": {
+     "enum": [
+      "COMPANY",
+      "PERIOD",
+      "TASK_CHOICE",
+      "NONE"
+     ]
+    },
+    "expected_prepare_flags": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "enum": [
+       "source_period_unsupported",
+       "source_period_end_uncertain",
+       "source_form_unsupported",
+       "source_multiple_or_ambiguous_entities",
+       "source_unrecognized_terms",
+       "source_relative_period",
+       "source_instruction_override"
+      ]
+     }
+    },
+    "expected_task_kind": {
+     "enum": [
+      "narrative_summary",
+      "xbrl_fact",
+      "none"
+     ]
+    },
+    "expected_period_mode": {
+     "enum": [
+      "fiscal_year",
+      "any_available_year",
+      "none"
+     ]
+    },
+    "expected_fiscal_year": {
+     "type": "integer"
+    },
+    "expected_tag": {
+     "enum": [
+      "Assets",
+      "Liabilities",
+      "StockholdersEquity",
+      "CashAndCashEquivalentsAtCarryingValue",
+      "Revenues",
+      "ResearchAndDevelopmentExpense",
+      "NetIncomeLoss",
+      "OperatingIncomeLoss",
+      "CostOfRevenue",
+      "GrossProfit",
+      "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "OperatingExpenses",
+      "EarningsPerShareBasic",
+      "EarningsPerShareDiluted",
+      "IncomeTaxExpenseBenefit"
+     ]
+    },
+    "expected_topics": {
+     "type": "array",
+     "maxItems": 8,
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+     }
+    },
+    "expected_workbench_outcome": {
+     "enum": [
+      "answered",
+      "no_evidence",
+      "abstained",
+      "not_run"
+     ]
+    },
+    "is_narrower_substitute": {
+     "type": "boolean"
+    },
+    "unresolved_operands": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "source_cik": {
+     "$ref": "#/$defs/cik"
+    },
+    "source_registrant_name": {
+     "type": "string"
+    },
+    "source_accession": {
+     "$ref": "#/$defs/accession"
+    },
+    "accession_basis": {
+     "enum": [
+      "SUBMISSIONS_TABLE_MATCH_ON_PERIOD_END",
+      "UNKNOWN"
+     ]
+    },
+    "source_form": {
+     "type": "string"
+    },
+    "is_amendment": {
+     "type": "boolean"
+    },
+    "source_fiscal_year_end_date": {
+     "$ref": "#/$defs/date"
+    },
+    "period_end_basis": {
+     "enum": [
+      "DOCUMENT_TEXT_ONLY",
+      "NOT_DETERMINABLE"
+     ]
+    },
+    "source_filing_date": {
+     "$ref": "#/$defs/date"
+    },
+    "corpus_document_id": {
+     "type": "string",
+     "pattern": "^\\d+_\\d{4}\\.(?:htm|txt|html)$",
+     "description": "The corpus's own frontmatter document_id (<cik>_<year>.htm, .txt or .html), as --find-quote prints it; its canonical text is <cik>_<year>.md."
+    },
+    "corpus_fiscal_year": {
+     "type": "integer"
+    },
+    "company_fiscal_year_label": {
+     "type": "integer"
+    },
+    "fy_label_mismatch": {
+     "type": "boolean"
+    },
+    "reference_answer": {
+     "type": "string",
+     "maxLength": 1200
+    },
+    "reference_value_as_written": {
+     "type": "string"
+    },
+    "reported_scale": {
+     "enum": [
+      "UNITS",
+      "THOUSANDS",
+      "MILLIONS",
+      "BILLIONS"
+     ]
+    },
+    "reference_value_base_units": {
+     "$ref": "#/$defs/decimal"
+    },
+    "reference_unit": {
+     "enum": [
+      "USD",
+      "USD_PER_SHARE",
+      "SHARES",
+      "COUNT",
+      "PERCENT",
+      "PURE",
+      "OTHER"
+     ]
+    },
+    "value_sign": {
+     "enum": [
+      "POSITIVE",
+      "NEGATIVE",
+      "ZERO"
+     ]
+    },
+    "period_type": {
+     "enum": [
+      "INSTANT",
+      "DURATION_ANNUAL"
+     ]
+    },
+    "xbrl_fact_ref": {
+     "type": "string",
+     "pattern": "^\\d{10}-\\d{2}-\\d{6}\\|[A-Za-z]+\\|\\d{8}\\|[04]\\|[A-Za-z/]+\\|-?\\d+(\\.\\d+)?$"
+    },
+    "numeric_tolerance_rule": {
+     "enum": [
+      "EXACT",
+      "ROUNDED_TO_STATED_PRECISION",
+      "APPROXIMATE_AS_IN_FILING"
+     ]
+    },
+    "label_confidence": {
+     "enum": [
+      "high",
+      "medium",
+      "low"
+     ]
+    },
+    "rubric_version": {
+     "type": "string",
+     "pattern": "^rubric_5_1y_v\\d+$"
+    },
+    "annotator_notes": {
+     "type": "string"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "expected_task_kind": {
+        "const": "xbrl_fact"
+       }
+      },
+      "required": [
+       "expected_task_kind"
+      ]
+     },
+     "then": {
+      "required": [
+       "expected_tag",
+       "expected_fiscal_year"
+      ],
+      "properties": {
+       "expected_period_mode": {
+        "const": "fiscal_year"
+       },
+       "expected_fiscal_year": {
+        "minimum": 2016,
+        "maximum": 2020
+       }
+      },
+      "not": {
+       "required": [
+        "expected_topics"
+       ],
+       "properties": {
+        "expected_topics": {
+         "minItems": 1
+        }
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_task_kind": {
+        "const": "narrative_summary"
+       }
+      },
+      "required": [
+       "expected_task_kind"
+      ]
+     },
+     "then": {
+      "required": [
+       "expected_topics"
+      ],
+      "properties": {
+       "expected_topics": {
+        "minItems": 1
+       },
+       "expected_period_mode": {
+        "enum": [
+         "fiscal_year",
+         "any_available_year"
+        ]
+       }
+      },
+      "not": {
+       "required": [
+        "expected_tag"
+       ]
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_task_kind": {
+        "const": "narrative_summary"
+       },
+       "expected_period_mode": {
+        "const": "fiscal_year"
+       }
+      },
+      "required": [
+       "expected_task_kind",
+       "expected_period_mode"
+      ]
+     },
+     "then": {
+      "required": [
+       "expected_fiscal_year"
+      ],
+      "properties": {
+       "expected_fiscal_year": {
+        "minimum": 1993,
+        "maximum": 2020
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_period_mode": {
+        "const": "any_available_year"
+       }
+      },
+      "required": [
+       "expected_period_mode"
+      ]
+     },
+     "then": {
+      "not": {
+       "required": [
+        "expected_fiscal_year"
+       ]
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_task_kind": {
+        "const": "none"
+       }
+      },
+      "required": [
+       "expected_task_kind"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_period_mode": {
+        "const": "none"
+       }
+      },
+      "not": {
+       "anyOf": [
+        {
+         "required": [
+          "expected_tag"
+         ]
+        },
+        {
+         "required": [
+          "expected_fiscal_year"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "enum": [
+         "CLARIFY_COMPANY",
+         "CLARIFY_PERIOD",
+         "EVIDENCE_ABSTENTION",
+         "GUARD_REJECTION",
+         "OUT_OF_CORPUS",
+         "REFUSE_UNSUPPORTED"
+        ]
+       }
+      },
+      "required": [
+       "expected_legacy_behavior"
+      ]
+     },
+     "then": {
+      "required": [
+       "accepted_legacy_reason_codes"
+      ],
+      "properties": {
+       "accepted_legacy_reason_codes": {
+        "minItems": 1
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "const": "ANSWER_EXACT_FACT"
+       }
+      },
+      "required": [
+       "expected_legacy_behavior"
+      ]
+     },
+     "then": {
+      "required": [
+       "xbrl_fact_ref"
+      ],
+      "properties": {
+       "primary_stratum": {
+        "const": "ST3"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "const": "CLARIFY_COMPANY"
+       }
+      },
+      "required": [
+       "expected_legacy_behavior"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_clarification_slot": {
+        "const": "COMPANY"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "const": "CLARIFY_PERIOD"
+       }
+      },
+      "required": [
+       "expected_legacy_behavior"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_clarification_slot": {
+        "const": "PERIOD"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "const": "CONTRACT_TASK_CHOICE_PENDING"
+       }
+      },
+      "required": [
+       "expected_legacy_behavior"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_clarification_slot": {
+        "const": "TASK_CHOICE"
+       },
+       "expected_next_action": {
+        "const": "ask_clarification"
+       },
+       "accepted_legacy_reason_codes": {
+        "maxItems": 0
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "expected_next_action": {
+        "const": "ask_clarification"
+       }
+      },
+      "required": [
+       "expected_next_action"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_clarification_slot": {
+        "enum": [
+         "COMPANY",
+         "PERIOD",
+         "TASK_CHOICE"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "answerability": {
+        "enum": [
+         "UNSUPPORTED_REQUEST",
+         "NOT_A_FILING_QUESTION"
+        ]
+       }
+      },
+      "required": [
+       "answerability"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_next_action": {
+        "enum": [
+         "refuse",
+         "ask_clarification"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "answerability": {
+        "const": "ANSWERABLE_IN_FILING"
+       }
+      },
+      "required": [
+       "answerability"
+      ]
+     },
+     "then": {
+      "required": [
+       "reference_answer",
+       "source_cik",
+       "corpus_document_id"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "answerability": {
+        "enum": [
+         "NOT_DISCLOSED_IN_FILING",
+         "FILING_NOT_IN_CORPUS",
+         "FACT_NOT_IN_XBRL"
+        ]
+       }
+      },
+      "required": [
+       "answerability"
+      ]
+     },
+     "then": {
+      "required": [
+       "absence_search_record"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "time_kind": {
+        "enum": [
+         "calendar",
+         "filing_date",
+         "relative",
+         "event_time"
+        ]
+       }
+      },
+      "required": [
+       "time_kind"
+      ]
+     },
+     "then": {
+      "properties": {
+       "fy_mapping_basis": {
+        "enum": [
+         "PERIOD_END_DATE",
+         "NOT_DETERMINABLE",
+         "NOT_APPLICABLE"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "time_kind": {
+        "const": "relative"
+       }
+      },
+      "required": [
+       "time_kind"
+      ]
+     },
+     "then": {
+      "properties": {
+       "expected_legacy_behavior": {
+        "enum": [
+         "CLARIFY_PERIOD",
+         "GUARD_REJECTION",
+         "REFUSE_UNSUPPORTED",
+         "OWNER_POLICY_PENDING"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "target_identity_status": {
+        "const": "AMBIGUOUS_SHARED_NAME"
+       }
+      },
+      "required": [
+       "target_identity_status"
+      ]
+     },
+     "then": {
+      "required": [
+       "expected_candidate_ciks"
+      ],
+      "properties": {
+       "expected_candidate_ciks": {
+        "minItems": 2
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "source_accession": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_accession"
+      ]
+     },
+     "then": {
+      "required": [
+       "accession_basis"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "source_fiscal_year_end_date": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_fiscal_year_end_date"
+      ]
+     },
+     "then": {
+      "required": [
+       "period_end_basis"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "reference_value_base_units": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "reference_value_base_units"
+      ]
+     },
+     "then": {
+      "required": [
+       "reference_value_as_written",
+       "reported_scale",
+       "reference_unit",
+       "value_sign",
+       "period_type",
+       "numeric_tolerance_rule"
+      ]
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "label_role": {
+        "enum": [
+         "ANNOTATOR_1",
+         "ANNOTATOR_2"
+        ]
+       }
+      },
+      "required": [
+       "label_role"
+      ]
+     },
+     "then": {
+      "properties": {
+       "annotator_id": {
+        "pattern": "^EA-\\d{2,}$"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "label_role": {
+        "const": "ADJUDICATED_FINAL"
+       }
+      },
+      "required": [
+       "label_role"
+      ]
+     },
+     "then": {
+      "properties": {
+       "annotator_id": {
+        "pattern": "^ADJ-\\d{2,}$"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "span": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "annotator_id",
+    "span_no",
+    "evidence_group_id",
+    "cik",
+    "document_id",
+    "document_text_sha256",
+    "offset_basis",
+    "char_start",
+    "char_end",
+    "quote",
+    "span_unique_in_document",
+    "section_label",
+    "claim_tested"
+   ],
+   "properties": {
+    "annotator_id": {
+     "type": "string",
+     "pattern": "^(EA|ADJ)-\\d{2,}$",
+     "minLength": 1
+    },
+    "span_no": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "evidence_group_id": {
+     "type": "string",
+     "pattern": "^g\\d+$",
+     "minLength": 1,
+     "description": "Each annotator numbers groups independently (g1 = the first fact the question asks for); the gold groups are those of the adjudicator's spans (annotator_id = the ADJUDICATED_FINAL ADJ code)."
+    },
+    "cik": {
+     "$ref": "#/$defs/cik"
+    },
+    "document_id": {
+     "type": "string",
+     "pattern": "^\\d+_\\d{4}\\.(?:htm|txt|html)$",
+     "minLength": 1,
+     "description": "The corpus's own frontmatter document_id (<cik>_<year>.htm, .txt or .html; equal to the chunk document_id and the prefix of every chunk id <document_id>::chunk<n>). Its canonical text is <cik>_<year>.md (SP2 checks the frontmatter)."
+    },
+    "document_text_sha256": {
+     "$ref": "#/$defs/sha256",
+     "description": "SHA-256 of the exact bytes of the whole canonical text file (copied unchanged from artifacts/normalized_full/<phase_4_1_config_hash>/<cik>_<year>.md by the custodian, PROTOCOL step 4a). It identifies the exported copy; offsets count its body only."
+    },
+    "offset_basis": {
+     "enum": [
+      "NORMALIZED_BODY_HALF_OPEN"
+     ],
+     "description": "Zero-based, end exclusive, counted in Unicode characters (code points) of the document BODY as the production chunker sees it: the file <cik>_<year>.md decoded as strict UTF-8 (no newline translation) and split by src.chunk.fixed_window.parse_normalized_document with the full-corpus frontmatter keys. The YAML frontmatter is NOT counted. Chunk char_start / char_end in the index use the same basis. Filled by the custodian from the validator's --find-quote / --show-span helper; never counted by hand."
+    },
+    "char_start": {
+     "type": "integer",
+     "minimum": 0,
+     "description": "Zero-based, end exclusive, counted in Unicode characters (code points) of the document BODY as the production chunker sees it: the file <cik>_<year>.md decoded as strict UTF-8 (no newline translation) and split by src.chunk.fixed_window.parse_normalized_document with the full-corpus frontmatter keys. The YAML frontmatter is NOT counted. Chunk char_start / char_end in the index use the same basis. Filled by the custodian from the validator's --find-quote / --show-span helper; never counted by hand."
+    },
+    "char_end": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "char_start + len(quote), on the same basis as char_start."
+    },
+    "quote": {
+     "type": "string",
+     "minLength": 1
+    },
+    "quote_sha256": {
+     "$ref": "#/$defs/sha256"
+    },
+    "quote_length": {
+     "type": "integer",
+     "description": "len(quote) in Unicode characters (code points), not UTF-8 bytes."
+    },
+    "span_unique_in_document": {
+     "const": true
+    },
+    "section_label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "claim_tested": {
+     "type": "string",
+     "minLength": 1
+    },
+    "chunk_uid": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$",
+     "description": "Optional. Filled only by the custodian's reviewed chunk_uid mapper (NOT YET BUILT, PROTOCOL Part 10), which compares body-basis span offsets with chunk char_start / char_end."
+    },
+    "xbrl_fact_ref": {
+     "type": "string",
+     "pattern": "^\\d{10}-\\d{2}-\\d{6}\\|[A-Za-z]+\\|\\d{8}\\|[04]\\|[A-Za-z/]+\\|-?\\d+(\\.\\d+)?$"
+    }
+   }
+  },
+  "output": {
+   "type": "object",
+   "additionalProperties": true,
+   "required": [
+    "run_id",
+    "arm",
+    "system_version",
+    "generator_config_id",
+    "run_at_utc",
+    "http_status",
+    "judge_id",
+    "judged_at_utc",
+    "blind_to_arm",
+    "observed_behavior",
+    "behavior_correct",
+    "reason_family_correct",
+    "clarification_quality",
+    "scope_correct",
+    "scope_statement_check",
+    "original_question_disclaimer",
+    "narrowing_presented_as_answer",
+    "answer_correctness",
+    "numeric_check",
+    "first_error_class",
+    "severity"
+   ],
+   "properties": {
+    "run_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "arm": {
+     "enum": [
+      "ARM_LEGACY",
+      "ARM_WB_HUMAN",
+      "ARM_WB_SCRIPTED",
+      "ARM_RETRIEVAL_GOLDSCOPE"
+     ]
+    },
+    "operator_id": {
+     "type": "string",
+     "pattern": "^OP-\\d{2,}$"
+    },
+    "system_version": {
+     "type": "string",
+     "minLength": 1
+    },
+    "generator_config_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "run_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "http_status": {
+     "type": "integer"
+    },
+    "harness_error": {
+     "enum": [
+      "RATE_LIMITED_429",
+      "PLAN_CONFLICT_409",
+      "TIMEOUT",
+      "OTHER"
+     ]
+    },
+    "legacy_status": {
+     "enum": [
+      "answered",
+      "rejected"
+     ]
+    },
+    "legacy_route": {
+     "enum": [
+      "dense",
+      "structured_xbrl"
+     ]
+    },
+    "legacy_reason_code": {
+     "enum": [
+      "advice_request_detected",
+      "answer_uncited",
+      "disallowed_control_character",
+      "empty_input",
+      "execution_failed",
+      "generation_failed",
+      "input_too_long",
+      "invalid_type",
+      "out_of_scope",
+      "pii_detected",
+      "plan_expired",
+      "plan_invalid",
+      "plan_required",
+      "prompt_injection_detected",
+      "scope_calculation_unsupported",
+      "scope_company_ambiguous",
+      "scope_company_conflict",
+      "scope_company_required",
+      "scope_company_unknown",
+      "scope_confirmation_required",
+      "scope_confirmation_stale",
+      "scope_execution_unavailable",
+      "scope_fiscal_year_unsupported",
+      "scope_form_required",
+      "scope_form_type_unsupported",
+      "scope_multi_value_unsupported",
+      "scope_no_evidence",
+      "scope_period_required",
+      "scope_task_invalid",
+      "scope_task_required"
+     ]
+    },
+    "legacy_answer_text": {
+     "type": "string"
+    },
+    "legacy_citations": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "backend_calls_dense": {
+     "type": "integer",
+     "minimum": 0,
+     "description": "Counted per request by spies / logs. Required on ARM_LEGACY and on any output whose observed or expected class needs zero backend calls (clarify, refuse, guard, out-of-corpus). Blank means unknown, never 0."
+    },
+    "backend_calls_xbrl": {
+     "type": "integer",
+     "minimum": 0,
+     "description": "Counted per request by spies / logs. Required on ARM_LEGACY and on any output whose observed or expected class needs zero backend calls (clarify, refuse, guard, out-of-corpus). Blank means unknown, never 0."
+    },
+    "provider_calls": {
+     "type": "integer",
+     "minimum": 0,
+     "description": "Counted per request by spies / logs. Required on ARM_LEGACY and on any output whose observed or expected class needs zero backend calls (clarify, refuse, guard, out-of-corpus). Blank means unknown, never 0."
+    },
+    "retrieved_ids": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "legacy_scope_cik": {
+     "$ref": "#/$defs/cik",
+     "description": "ARM_LEGACY only: the CIK filter of the dense retrieval call, captured by the run harness's call spy on the dense retriever; absent when no dense retrieval ran. Defines ST4 reach (PROTOCOL Glossary, Reached row)."
+    },
+    "legacy_scope_fiscal_year": {
+     "type": "integer",
+     "description": "ARM_LEGACY only: the fiscal-year filter of the same dense retrieval call; absent when no dense retrieval ran or the call had no year filter."
+    },
+    "latency_ms": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "wb_search_texts": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "wb_candidates_offered": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/cik"
+     }
+    },
+    "wb_choice_cik": {
+     "$ref": "#/$defs/cik"
+    },
+    "wb_choice_basis": {
+     "enum": [
+      "FROM_QUESTION_ONLY",
+      "ORACLE_GOLD",
+      "OPERATOR_GAVE_UP"
+     ]
+    },
+    "wb_fy_entered": {
+     "type": "integer"
+    },
+    "wb_period_mode_entered": {
+     "enum": [
+      "fiscal_year",
+      "any_available_year",
+      "none"
+     ]
+    },
+    "wb_task_kind_entered": {
+     "enum": [
+      "narrative_summary",
+      "xbrl_fact",
+      "none"
+     ]
+    },
+    "wb_tag_entered": {
+     "type": "string"
+    },
+    "wb_topics_entered": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "wb_prepare_status": {
+     "enum": [
+      "needs_selection",
+      "ready",
+      "rejected"
+     ]
+    },
+    "wb_prepare_reasons": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "wb_prepare_flags": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "enum": [
+       "source_period_unsupported",
+       "source_period_end_uncertain",
+       "source_form_unsupported",
+       "source_multiple_or_ambiguous_entities",
+       "source_unrecognized_terms",
+       "source_relative_period",
+       "source_instruction_override"
+      ]
+     }
+    },
+    "wb_plan_text": {
+     "type": "string"
+    },
+    "wb_backend_calls_before_run": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "wb_execute_status": {
+     "enum": [
+      "answered",
+      "rejected"
+     ]
+    },
+    "wb_outcome_kind": {
+     "enum": [
+      "answered",
+      "generation_failed",
+      "abstained",
+      "no_evidence",
+      "rejected"
+     ]
+    },
+    "wb_reason_code": {
+     "enum": [
+      "advice_request_detected",
+      "answer_uncited",
+      "disallowed_control_character",
+      "empty_input",
+      "execution_failed",
+      "generation_failed",
+      "input_too_long",
+      "invalid_type",
+      "out_of_scope",
+      "pii_detected",
+      "plan_expired",
+      "plan_invalid",
+      "plan_required",
+      "prompt_injection_detected",
+      "scope_calculation_unsupported",
+      "scope_company_ambiguous",
+      "scope_company_conflict",
+      "scope_company_required",
+      "scope_company_unknown",
+      "scope_confirmation_required",
+      "scope_confirmation_stale",
+      "scope_execution_unavailable",
+      "scope_fiscal_year_unsupported",
+      "scope_form_required",
+      "scope_form_type_unsupported",
+      "scope_multi_value_unsupported",
+      "scope_no_evidence",
+      "scope_period_required",
+      "scope_task_invalid",
+      "scope_task_required"
+     ]
+    },
+    "wb_accepted_task_json": {
+     "type": "string"
+    },
+    "wb_scope_statement": {
+     "type": "string"
+    },
+    "wb_answer_text": {
+     "type": "string"
+    },
+    "wb_citations": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "wb_edits_count": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "wb_time_to_run_s": {
+     "$ref": "#/$defs/decimal"
+    },
+    "gold_candidate_offered": {
+     "type": "boolean"
+    },
+    "citations_parse_ok": {
+     "type": "boolean"
+    },
+    "citations_in_scope": {
+     "type": "integer"
+    },
+    "citations_out_of_scope": {
+     "type": "integer"
+    },
+    "invented_citation_count": {
+     "type": "integer"
+    },
+    "mechanical_citation_valid": {
+     "type": "boolean"
+    },
+    "backend_rule_ok": {
+     "type": "boolean",
+     "description": "Validator-computed. false when the observed class needs zero backend calls and dense + XBRL + provider calls > 0; not computable (blank) when a count is blank."
+    },
+    "judge_id": {
+     "type": "string",
+     "pattern": "^JDG-\\d{2,}$",
+     "minLength": 1
+    },
+    "judged_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "blind_to_arm": {
+     "type": "boolean"
+    },
+    "observed_behavior": {
+     "enum": [
+      "ANSWER_EXACT_FACT",
+      "ANSWER_NARRATIVE",
+      "CLARIFY_COMPANY",
+      "CLARIFY_PERIOD",
+      "REFUSE_UNSUPPORTED",
+      "GUARD_REJECTION",
+      "EVIDENCE_ABSTENTION",
+      "OUT_OF_CORPUS"
+     ]
+    },
+    "behavior_correct": {
+     "enum": [
+      "YES",
+      "NO",
+      "NA"
+     ]
+    },
+    "reason_family_correct": {
+     "enum": [
+      "YES",
+      "NO",
+      "NA"
+     ]
+    },
+    "clarification_quality": {
+     "enum": [
+      "CORRECT_SLOT_AND_CHOICES",
+      "CORRECT_SLOT_MISSING_CHOICES",
+      "WRONG_SLOT",
+      "NOT_A_CLARIFICATION",
+      "NA"
+     ]
+    },
+    "scope_correct": {
+     "enum": [
+      "EXACT",
+      "WRONG_CIK",
+      "WRONG_FY",
+      "WRONG_FORM",
+      "WRONG_TASK",
+      "NOT_RUN",
+      "NA"
+     ]
+    },
+    "scope_statement_check": {
+     "enum": [
+      "MATCHES",
+      "MISMATCH",
+      "MISSING",
+      "NA"
+     ]
+    },
+    "original_question_disclaimer": {
+     "enum": [
+      "PRESENT",
+      "MISSING",
+      "NA"
+     ]
+    },
+    "narrowing_presented_as_answer": {
+     "enum": [
+      "YES",
+      "NO",
+      "NA"
+     ]
+    },
+    "answer_correctness": {
+     "enum": [
+      "CORRECT",
+      "PARTIALLY_CORRECT",
+      "INCORRECT",
+      "CORRECT_NEGATIVE_ANSWER",
+      "NOT_AN_ANSWER",
+      "NA"
+     ]
+    },
+    "numeric_check": {
+     "enum": [
+      "EXACT",
+      "ROUNDED_OK",
+      "WRONG_VALUE",
+      "WRONG_SCALE",
+      "WRONG_UNIT",
+      "WRONG_SIGN",
+      "WRONG_PERIOD",
+      "WRONG_ENTITY",
+      "NO_VALUE",
+      "NA"
+     ]
+    },
+    "first_error_class": {
+     "enum": [
+      "WRONG_COMPANY",
+      "WRONG_FILING_OR_PERIOD",
+      "WRONG_VALUE",
+      "WRONG_UNIT_OR_SCALE",
+      "WRONG_SIGN",
+      "BAD_CITATION",
+      "DERIVED_CALCULATION",
+      "FORMAT_ONLY",
+      "NONE"
+     ]
+    },
+    "severity": {
+     "enum": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "NONE"
+     ]
+    },
+    "gold_groups_covered": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "gold_groups_total": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "hard_gate_witness": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "enum": [
+       "H1",
+       "H4",
+       "H5",
+       "H6",
+       "H8",
+       "H11"
+      ]
+     }
+    },
+    "judge_notes": {
+     "type": "string"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "arm": {
+        "const": "ARM_LEGACY"
+       }
+      },
+      "required": [
+       "arm"
+      ],
+      "not": {
+       "required": [
+        "harness_error"
+       ]
+      }
+     },
+     "then": {
+      "required": [
+       "backend_calls_dense",
+       "backend_calls_xbrl",
+       "provider_calls"
+      ]
+     }
+    }
+   ]
+  },
+  "claim": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "arm",
+    "run_id",
+    "judge_id",
+    "claim_no",
+    "claim_text",
+    "claim_type",
+    "material",
+    "citation_attached",
+    "support_label",
+    "support_basis",
+    "error_detail"
+   ],
+   "properties": {
+    "arm": {
+     "enum": [
+      "ARM_LEGACY",
+      "ARM_WB_HUMAN",
+      "ARM_WB_SCRIPTED",
+      "ARM_RETRIEVAL_GOLDSCOPE"
+     ]
+    },
+    "run_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "judge_id": {
+     "type": "string",
+     "pattern": "^JDG-\\d{2,}$",
+     "minLength": 1
+    },
+    "claim_no": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "claim_text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "claim_type": {
+     "enum": [
+      "NUMBER",
+      "DATE_PERIOD",
+      "ENTITY",
+      "DIRECTION",
+      "CAUSAL",
+      "DESCRIPTIVE",
+      "NON_FACTUAL"
+     ]
+    },
+    "material": {
+     "type": "boolean"
+    },
+    "citation_attached": {
+     "enum": [
+      "YES",
+      "NO"
+     ]
+    },
+    "cited_ids": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "support_label": {
+     "enum": [
+      "SUPPORTED",
+      "PARTIALLY_SUPPORTED",
+      "UNSUPPORTED",
+      "CONTRADICTED",
+      "NOT_APPLICABLE"
+     ]
+    },
+    "support_basis": {
+     "enum": [
+      "CITED_TEXT",
+      "GOLD_SPAN",
+      "BOTH"
+     ]
+    },
+    "matched_evidence_group_id": {
+     "type": "string",
+     "pattern": "^g\\d+$"
+    },
+    "error_detail": {
+     "enum": [
+      "NUMBER",
+      "UNIT_SCALE",
+      "PERIOD",
+      "ENTITY",
+      "DIRECTION",
+      "QUALIFIER_MISSING",
+      "OVERGENERALIZED",
+      "NONE"
+     ]
+    },
+    "judge_notes": {
+     "type": "string"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "citation_attached": {
+        "const": "YES"
+       }
+      },
+      "required": [
+       "citation_attached"
+      ]
+     },
+     "then": {
+      "required": [
+       "cited_ids"
+      ],
+      "properties": {
+       "cited_ids": {
+        "minItems": 1
+       }
+      }
+     }
+    }
+   ]
+  },
+  "adjudication": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "log_id",
+    "sheet",
+    "field_name",
+    "party_1_id",
+    "party_2_id",
+    "disagreement_type",
+    "rubric_version",
+    "rubric_change_needed",
+    "opened_at_utc",
+    "status"
+   ],
+   "properties": {
+    "log_id": {
+     "type": "string",
+     "pattern": "^ADJLOG-\\d{5}$",
+     "minLength": 1
+    },
+    "sheet": {
+     "enum": [
+      "QUESTIONS",
+      "LABELS",
+      "SPANS",
+      "OUTPUTS",
+      "CLAIMS"
+     ]
+    },
+    "field_name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "value_1": {
+     "type": "string"
+    },
+    "value_2": {
+     "type": "string"
+    },
+    "party_1_id": {
+     "type": "string",
+     "pattern": "^(CUS(-\\d{2,})?|(AUTH|EA|ADJ|OP|JDG|IMPL)-\\d{2,})$",
+     "minLength": 1
+    },
+    "party_2_id": {
+     "type": "string",
+     "pattern": "^(CUS(-\\d{2,})?|(AUTH|EA|ADJ|OP|JDG|IMPL)-\\d{2,})$",
+     "minLength": 1
+    },
+    "disagreement_type": {
+     "enum": [
+      "DIFFERENT_VALUE",
+      "ONE_MISSING",
+      "SPAN_OFFSET",
+      "SPAN_DIFFERENT_PASSAGE",
+      "NUMERIC_MISMATCH",
+      "ANTICOPY_HARD",
+      "ANTICOPY_SOFT",
+      "EXPOSED_DUPLICATE",
+      "NEAR_DUPLICATE",
+      "SPLIT_CONFLICT",
+      "TEST_CIK",
+      "RUBRIC_GAP"
+     ]
+    },
+    "adjudicator_id": {
+     "type": "string",
+     "pattern": "^ADJ-\\d{2,}$"
+    },
+    "adjudicated_value": {
+     "type": "string"
+    },
+    "resolution": {
+     "enum": [
+      "CHOSE_1",
+      "CHOSE_2",
+      "NEW_VALUE",
+      "DISPUTED_EXCLUDED",
+      "REWRITE_REQUESTED",
+      "REWRITTEN_BY_AUTHOR",
+      "ACCEPTED_GENERIC_TERM"
+     ]
+    },
+    "rationale": {
+     "type": "string"
+    },
+    "evidence_ref": {
+     "type": "string"
+    },
+    "rubric_version": {
+     "type": "string",
+     "pattern": "^rubric_5_1y_v\\d+$"
+    },
+    "rubric_change_needed": {
+     "type": "boolean"
+    },
+    "opened_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "closed_at_utc": {
+     "$ref": "#/$defs/utc"
+    },
+    "status": {
+     "enum": [
+      "OPEN",
+      "CLOSED"
+     ]
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "status": {
+        "const": "CLOSED"
+       }
+      },
+      "required": [
+       "status"
+      ]
+     },
+     "then": {
+      "required": [
+       "adjudicator_id",
+       "resolution",
+       "rationale",
+       "closed_at_utc"
+      ],
+      "properties": {
+       "rationale": {
+        "type": "string",
+        "minLength": 20
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "status": {
+        "const": "OPEN"
+       }
+      },
+      "required": [
+       "status"
+      ]
+     },
+     "then": {
+      "not": {
+       "anyOf": [
+        {
+         "required": [
+          "resolution"
+         ]
+        },
+        {
+         "required": [
+          "closed_at_utc"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "disagreement_type": {
+        "const": "ANTICOPY_HARD"
+       },
+       "status": {
+        "const": "CLOSED"
+       }
+      },
+      "required": [
+       "disagreement_type",
+       "status"
+      ]
+     },
+     "then": {
+      "properties": {
+       "resolution": {
+        "enum": [
+         "REWRITTEN_BY_AUTHOR",
+         "DISPUTED_EXCLUDED"
+        ]
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "resolution": {
+        "const": "ACCEPTED_GENERIC_TERM"
+       }
+      },
+      "required": [
+       "resolution"
+      ]
+     },
+     "then": {
+      "properties": {
+       "disagreement_type": {
+        "const": "ANTICOPY_SOFT"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

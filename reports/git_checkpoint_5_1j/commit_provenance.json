@@ -1,0 +1,211 @@
+{
+  "verdict": "NO-GO ? CHECKPOINT BLOCKED",
+  "candidate_id": "group5_5_1i_candidate_v1",
+  "branch": "main",
+  "starting_head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "ending_head": "8cce38c45f5b70fa015a4a99106b5807a7408470",
+  "commit_created": false,
+  "commit_sha": null,
+  "commit_parent": null,
+  "tree_sha": null,
+  "approved_path_count": 16,
+  "primary_staged_path_count": 0,
+  "approved_paths": [
+    "scripts/verify_group5_5_1g_candidate.py",
+    "scripts/verify_group5_5_1i_candidate.py",
+    "src/api/query_contract.py",
+    "src/guards/input.py",
+    "tests/test_b7t_proposal_policy.py",
+    "tests/test_b7u5_technical_audit.py",
+    "tests/test_b7v_handoff.py",
+    "tests/test_group5_5_1g_candidate.py",
+    "tests/test_group5_5_1i_candidate.py",
+    "reports/versioned_candidate/5_1f_repair.patch",
+    "reports/versioned_candidate/group5_5_1g_candidate_v1.json",
+    "reports/candidate_integrity_5_1i/candidate_specification.json",
+    "reports/candidate_integrity_5_1i/candidate_manifest.json",
+    "reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch",
+    "reports/candidate_integrity_5_1i/candidate-package/candidate_specification.json",
+    "reports/candidate_integrity_5_1i/candidate-package/candidate_manifest.json"
+  ],
+  "candidate_spec_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+  "candidate_manifest_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+  "reconstruction_patch_sha256": "80ff286f941bb865b1b5fd33c84ed9d5c72e24f36c729b22f72d3ed1d2844da6",
+  "independent_authentication": "PENDING",
+  "human_signoff": "PENDING",
+  "simulated_index": {
+    "worktree": "C:\\Om\\Codes\\RAG\\.tmp\\checkpoint_5_1j_simulation",
+    "staged_path_count": 16,
+    "scope_exact": true,
+    "blob_evidence": [
+      {
+        "path": "scripts/verify_group5_5_1g_candidate.py",
+        "git_mode": "100644",
+        "git_blob": "271de17680251150e83a19bc23d2ceb7f47b3c01",
+        "blob_sha256": "5c3e331c2fcfa53947aad7b31ea1478e0ccbbc14ed349c410a943694d73c603f",
+        "normalized_sha256": "5c3e331c2fcfa53947aad7b31ea1478e0ccbbc14ed349c410a943694d73c603f",
+        "expected_sha256": "5c3e331c2fcfa53947aad7b31ea1478e0ccbbc14ed349c410a943694d73c603f",
+        "match": true
+      },
+      {
+        "path": "scripts/verify_group5_5_1i_candidate.py",
+        "git_mode": "100644",
+        "git_blob": "07117f662b03975f9c7342228257bff7e82cc91e",
+        "blob_sha256": "d7f2a1da18e659c6c603ca06785b28b7ad138aa243ebe8c0c543d03b1213386b",
+        "normalized_sha256": "d7f2a1da18e659c6c603ca06785b28b7ad138aa243ebe8c0c543d03b1213386b",
+        "expected_sha256": "d7f2a1da18e659c6c603ca06785b28b7ad138aa243ebe8c0c543d03b1213386b",
+        "match": true
+      },
+      {
+        "path": "src/api/query_contract.py",
+        "git_mode": "100644",
+        "git_blob": "fefcf302640cdebda4183bea0d5a71ad470ba1bc",
+        "blob_sha256": "fde1748b5bac3494f29a96f8d63bef3b78f782f484a26ccd7dc646ffe800e8d3",
+        "normalized_sha256": "fde1748b5bac3494f29a96f8d63bef3b78f782f484a26ccd7dc646ffe800e8d3",
+        "expected_sha256": "fde1748b5bac3494f29a96f8d63bef3b78f782f484a26ccd7dc646ffe800e8d3",
+        "match": true
+      },
+      {
+        "path": "src/guards/input.py",
+        "git_mode": "100644",
+        "git_blob": "b0e3039e66ea5d90f0fd329eef1615b24064d446",
+        "blob_sha256": "a5383e3e608459c1144de2eeb487351c4d7060f8227663a20758afc88c0ed5de",
+        "normalized_sha256": "a5383e3e608459c1144de2eeb487351c4d7060f8227663a20758afc88c0ed5de",
+        "expected_sha256": "a5383e3e608459c1144de2eeb487351c4d7060f8227663a20758afc88c0ed5de",
+        "match": true
+      },
+      {
+        "path": "tests/test_b7t_proposal_policy.py",
+        "git_mode": "100644",
+        "git_blob": "0c0acb5126326fde42338062fddf984b6e2d4e40",
+        "blob_sha256": "13e0d5cf37c38deeda1d6b6ccc9d177ddb7654e74004bb33dcef9d803549fb72",
+        "normalized_sha256": "13e0d5cf37c38deeda1d6b6ccc9d177ddb7654e74004bb33dcef9d803549fb72",
+        "expected_sha256": "13e0d5cf37c38deeda1d6b6ccc9d177ddb7654e74004bb33dcef9d803549fb72",
+        "match": true
+      },
+      {
+        "path": "tests/test_b7u5_technical_audit.py",
+        "git_mode": "100644",
+        "git_blob": "6704a1c7dc24321bdad3e0ec42837317df6bd862",
+        "blob_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
+        "normalized_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
+        "expected_sha256": "b2072a97f99ecd2315e69e96e9c8a0890c2d7d5ebc1636685c9f6a04ade4e289",
+        "match": true
+      },
+      {
+        "path": "tests/test_b7v_handoff.py",
+        "git_mode": "100644",
+        "git_blob": "66557e1ea83d735a9d3493cbd5eb0e27785e0db5",
+        "blob_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
+        "normalized_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
+        "expected_sha256": "df3ca529b923b8cde763ad72afdd65d048a7d0c2da23e90dbe259b83658bb41d",
+        "match": true
+      },
+      {
+        "path": "tests/test_group5_5_1g_candidate.py",
+        "git_mode": "100644",
+        "git_blob": "447b028489919e432c0b9e93eb380dc02bc169df",
+        "blob_sha256": "95a23d85b4a97dd97167ca42e0bc3e8b1c7f9a38638bce9368916664dc0c0ecd",
+        "normalized_sha256": "95a23d85b4a97dd97167ca42e0bc3e8b1c7f9a38638bce9368916664dc0c0ecd",
+        "expected_sha256": "95a23d85b4a97dd97167ca42e0bc3e8b1c7f9a38638bce9368916664dc0c0ecd",
+        "match": true
+      },
+      {
+        "path": "tests/test_group5_5_1i_candidate.py",
+        "git_mode": "100644",
+        "git_blob": "f6b988380a0617fe9145fb97521184cab603f828",
+        "blob_sha256": "2b50986984e4397cc0bb7831a6000488ca420cc567b8ac4c88eeed2e53300125",
+        "normalized_sha256": "2b50986984e4397cc0bb7831a6000488ca420cc567b8ac4c88eeed2e53300125",
+        "expected_sha256": "2b50986984e4397cc0bb7831a6000488ca420cc567b8ac4c88eeed2e53300125",
+        "match": true
+      },
+      {
+        "path": "reports/versioned_candidate/5_1f_repair.patch",
+        "git_mode": "100644",
+        "git_blob": "37426a2331234639889580106714c5fc977a2ab5",
+        "blob_sha256": "17c7aca50aa82ab560ba1ecdc030f2113853d7f58b7965125063e02bac8e1443",
+        "normalized_sha256": "17c7aca50aa82ab560ba1ecdc030f2113853d7f58b7965125063e02bac8e1443",
+        "expected_sha256": "17c7aca50aa82ab560ba1ecdc030f2113853d7f58b7965125063e02bac8e1443",
+        "match": true
+      },
+      {
+        "path": "reports/versioned_candidate/group5_5_1g_candidate_v1.json",
+        "git_mode": "100644",
+        "git_blob": "8795e7986bdac5079c35c9c16ab1905f394b654b",
+        "blob_sha256": "c169194d8931732bcffe5ddfb04e51e453031b18c7d2de7085914cdeed7a8225",
+        "normalized_sha256": "c169194d8931732bcffe5ddfb04e51e453031b18c7d2de7085914cdeed7a8225",
+        "expected_sha256": "c169194d8931732bcffe5ddfb04e51e453031b18c7d2de7085914cdeed7a8225",
+        "match": true
+      },
+      {
+        "path": "reports/candidate_integrity_5_1i/candidate_specification.json",
+        "git_mode": "100644",
+        "git_blob": "f96cf65a57ec357bcf22778b7ebf3972cb3c85ad",
+        "blob_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "normalized_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "expected_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "match": true
+      },
+      {
+        "path": "reports/candidate_integrity_5_1i/candidate_manifest.json",
+        "git_mode": "100644",
+        "git_blob": "f96cf65a57ec357bcf22778b7ebf3972cb3c85ad",
+        "blob_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "normalized_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "expected_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "match": true
+      },
+      {
+        "path": "reports/candidate_integrity_5_1i/candidate-package/candidate_files.patch",
+        "git_mode": "100644",
+        "git_blob": "09fc65cd3273e9914fec39ed64eec646e1019120",
+        "blob_sha256": "80ff286f941bb865b1b5fd33c84ed9d5c72e24f36c729b22f72d3ed1d2844da6",
+        "normalized_sha256": "80ff286f941bb865b1b5fd33c84ed9d5c72e24f36c729b22f72d3ed1d2844da6",
+        "expected_sha256": "80ff286f941bb865b1b5fd33c84ed9d5c72e24f36c729b22f72d3ed1d2844da6",
+        "match": true
+      },
+      {
+        "path": "reports/candidate_integrity_5_1i/candidate-package/candidate_specification.json",
+        "git_mode": "100644",
+        "git_blob": "f96cf65a57ec357bcf22778b7ebf3972cb3c85ad",
+        "blob_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "normalized_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "expected_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "match": true
+      },
+      {
+        "path": "reports/candidate_integrity_5_1i/candidate-package/candidate_manifest.json",
+        "git_mode": "100644",
+        "git_blob": "f96cf65a57ec357bcf22778b7ebf3972cb3c85ad",
+        "blob_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "normalized_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "expected_sha256": "d140f4ef8f4b466f5bf6f9d9ce2a25adeaa86571d2bd1287344518908cbf898b",
+        "match": true
+      }
+    ],
+    "verifier_exit_before": 0,
+    "verifier_exit_after": 1,
+    "verifier_errors": [
+      "Git tracked state changed: scripts/verify_group5_5_1g_candidate.py",
+      "Git tracked state changed: scripts/verify_group5_5_1i_candidate.py",
+      "Git tracked state changed: tests/test_group5_5_1g_candidate.py",
+      "Git tracked state changed: tests/test_group5_5_1i_candidate.py",
+      "Git tracked state changed: reports/versioned_candidate/5_1f_repair.patch",
+      "Git tracked state changed: reports/versioned_candidate/group5_5_1g_candidate_v1.json"
+    ],
+    "diff_check_exit": 2
+  },
+  "precommit_results": {
+    "targeted_passed": 94,
+    "security_passed": 1226,
+    "portable_passed": 5631,
+    "portable_skipped": 2,
+    "portable_deselected": 39,
+    "doctor": "PASS",
+    "historical_b7u5": "PASS",
+    "historical_b7v": "PASS"
+  },
+  "index_unchanged": true,
+  "historical_unchanged": true,
+  "prior_manifest_unchanged": true
+}

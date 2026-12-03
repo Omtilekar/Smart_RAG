@@ -1,0 +1,424 @@
+{
+  "aggregate": {
+    "accession_top1": {
+      "status": "NOT_COMPARABLE"
+    },
+    "cik_top1": {
+      "denominator": 3,
+      "numerator": 3,
+      "value": 1.0
+    },
+    "doc": {
+      "mrr": 1.0,
+      "n": 3,
+      "recall@10": 1.0,
+      "recall@5": 1.0
+    },
+    "filing_form_top1": {
+      "denominator": 3,
+      "numerator": 3,
+      "value": 1.0
+    },
+    "fiscal_year_top1": {
+      "denominator": 3,
+      "numerator": 3,
+      "value": 1.0
+    },
+    "metric_rule_status": "DEV_PROPOSAL_NOT_FROZEN",
+    "passage": {
+      "status": "NO_SCORABLE_ROWS"
+    },
+    "positive_rows": 3,
+    "unscorable_doc": 0,
+    "unscorable_passage": 3
+  },
+  "guard_cases": {
+    "all_backend_avoided": true,
+    "count": 0,
+    "items": []
+  },
+  "latency": {
+    "max_s": 0.8337208999728318,
+    "n": 3,
+    "p50_s": 0.1114565999887418,
+    "p95_s": 0.8337208999728318
+  },
+  "per_question": [
+    {
+      "doc": {
+        "gold_documents": 1,
+        "hit@10": true,
+        "hit@5": true,
+        "recall@10": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "SCORED"
+      },
+      "latency_s": 0.8337208999728318,
+      "metadata": {
+        "accession": {
+          "all_returned": null,
+          "top1": null
+        },
+        "cik": {
+          "all_returned": true,
+          "top1": true
+        },
+        "filing_form": {
+          "all_returned": true,
+          "top1": true
+        },
+        "fiscal_year": {
+          "all_returned": true,
+          "top1": true
+        }
+      },
+      "no_result": false,
+      "passage": {
+        "status": "UNSCORABLE"
+      },
+      "question_id": "hist-phase2-eval-000942",
+      "ranked": [
+        {
+          "chunk_uid": "91d6be59c28796c919f88a172124130c5515afc5c699165209d4926b5a598b50",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 1
+        },
+        {
+          "chunk_uid": "889ed1d65ac73ff6d28fb512770e51ec85c58606dc1e5133a27d541d635e1ba5",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 2
+        },
+        {
+          "chunk_uid": "177fd8814a242d14f45085d074e3a177bc603953dd58336c789c10e9c00879a7",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 3
+        },
+        {
+          "chunk_uid": "7d1441f14558c8988580c6625e0a2e086bfb2776828d0c867bce877f11ea19ec",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 4
+        },
+        {
+          "chunk_uid": "ad61517cb9958119667022d5bad1a182fa1438deb59e70e944b44d80896c2e25",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 5
+        },
+        {
+          "chunk_uid": "352999a877dc9e8e1e5dd6b276a8b9be9d65c173ddb499712dd336d45ee574d5",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 6
+        },
+        {
+          "chunk_uid": "e12a0194767159d5b2d75745d2b760bc0800ab81cacca32171f08a7efafeb99b",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 7
+        },
+        {
+          "chunk_uid": "455be4a4e84d5409e422c4d7de8e3ff6db3e6e79ffb530b7d3d32a9a3fba387e",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 8
+        },
+        {
+          "chunk_uid": "062674f082fca12fdafa75274696ef44ffaae8bc528eb700bdc94bbcc26ea688",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 9
+        },
+        {
+          "chunk_uid": "d8b51c003669ccaacc7f3b0275e84c1c55fe1fa34acf72a4ac7d6b79feacaa3a",
+          "cik": 87347,
+          "document_id": "87347_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 10
+        }
+      ],
+      "result_count": 10
+    },
+    {
+      "doc": {
+        "gold_documents": 1,
+        "hit@10": true,
+        "hit@5": true,
+        "recall@10": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "SCORED"
+      },
+      "latency_s": 0.08638340001925826,
+      "metadata": {
+        "accession": {
+          "all_returned": null,
+          "top1": null
+        },
+        "cik": {
+          "all_returned": true,
+          "top1": true
+        },
+        "filing_form": {
+          "all_returned": true,
+          "top1": true
+        },
+        "fiscal_year": {
+          "all_returned": true,
+          "top1": true
+        }
+      },
+      "no_result": false,
+      "passage": {
+        "status": "UNSCORABLE"
+      },
+      "question_id": "hist-phase2-eval-000044",
+      "ranked": [
+        {
+          "chunk_uid": "e867e8030cc42bc95be9369f318dbb3c9d55c55762f593c6bd2cdc14268b87ac",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 1
+        },
+        {
+          "chunk_uid": "1b013722d9fc831ecd24860f7b42bfe0e8eabc599b3fb4e2ceae02efbaa28400",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 2
+        },
+        {
+          "chunk_uid": "2e94daaada494a57222a0462942758f6489190f307508fe9a04ad687743f9824",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 3
+        },
+        {
+          "chunk_uid": "9e26f8289c20d3bf43609c4944435b44652b8ab85faacdaeb979fdc562d0dae2",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 4
+        },
+        {
+          "chunk_uid": "a3bad9b29033d259d798dc0496806ce6efda2eb43ad0523698413f2fcdc4c548",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 5
+        },
+        {
+          "chunk_uid": "d8008b1108e6ca36b76c813a5278ea33597160ef86ae8702ba213dfc49b03f19",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 6
+        },
+        {
+          "chunk_uid": "0d78fa2419e4cdfbcba47b61a840e15eda2afba1e32c0870319c91a5eea6c658",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 7
+        },
+        {
+          "chunk_uid": "a5a36de2617ded33ce2e6eb7b565c5d2048f035d0b76c1423634213be1bee079",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 8
+        },
+        {
+          "chunk_uid": "9c79f60adeaced50fb374658972266bd4f43cec5f6e28a6211b0bc8698bc60ed",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 9
+        },
+        {
+          "chunk_uid": "92a9046c5333e077fcf1c69090414b698bff1d64b2df357da9ca0c23de3009b0",
+          "cik": 1059562,
+          "document_id": "1059562_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 10
+        }
+      ],
+      "result_count": 10
+    },
+    {
+      "doc": {
+        "gold_documents": 1,
+        "hit@10": true,
+        "hit@5": true,
+        "recall@10": 1.0,
+        "recall@5": 1.0,
+        "rr": 1.0,
+        "status": "SCORED"
+      },
+      "latency_s": 0.1114565999887418,
+      "metadata": {
+        "accession": {
+          "all_returned": null,
+          "top1": null
+        },
+        "cik": {
+          "all_returned": true,
+          "top1": true
+        },
+        "filing_form": {
+          "all_returned": true,
+          "top1": true
+        },
+        "fiscal_year": {
+          "all_returned": true,
+          "top1": true
+        }
+      },
+      "no_result": false,
+      "passage": {
+        "status": "UNSCORABLE"
+      },
+      "question_id": "hist-phase2-eval-000269",
+      "ranked": [
+        {
+          "chunk_uid": "3a32f5e6e5361827afbf06ad1b1f5df57e6732a76bd650fb657c72a9250a400d",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 1
+        },
+        {
+          "chunk_uid": "eb7e767762686f34b4ec1e37cc2557e302230189beb3d8edf390fe7ab272b4bf",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 2
+        },
+        {
+          "chunk_uid": "745dc584516b89b12e65c78d6269fd42310a142163c2c6e98ec6fe3658ff8286",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 3
+        },
+        {
+          "chunk_uid": "76dd58d105c8324ac693d0264fef6c95b1e0d0acb7c11dec58246ecb01c729e4",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 4
+        },
+        {
+          "chunk_uid": "7a93f97fb9061163496d8ba8da0a231b4b92566665f7566ea024628a51e63cc7",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 5
+        },
+        {
+          "chunk_uid": "0a564f90e39817146b9a2c11296dc26d452c1107c61fced1ff5df7d4ba9669df",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 6
+        },
+        {
+          "chunk_uid": "f153dc2fc7f9d02cf3758b03a45a111c1c87921e38ae05b8d8c4445191c8177b",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 7
+        },
+        {
+          "chunk_uid": "9c1f012507c2b7ef6252890649540780bfc886a2270d20e9fe3d0151dd9d9ce8",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 8
+        },
+        {
+          "chunk_uid": "8662cf62108983ab2a807b9a645e7a8fa2fb26057cf242091047771db6ab3ea0",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 9
+        },
+        {
+          "chunk_uid": "b51ac5f86d918f41b2097afe05bbc892d7d0a87202089da3b5b72a67d2b8ee86",
+          "cik": 8868,
+          "document_id": "8868_2016.htm",
+          "fiscal_year": 2016,
+          "rank": 10
+        }
+      ],
+      "result_count": 10
+    }
+  ],
+  "retrieval_performed": true,
+  "run_manifest": {
+    "caches": "not used by this runner",
+    "dataset_classification": "DEV_REGRESSION",
+    "dataset_digest_provenance": "computed locally from mutable files; integrity only, NOT owner approval",
+    "dataset_file_sha256": "9e21b2b50453c9da125014e75bfe25a6dae745bac2c93779cfb8aa28572e12d4",
+    "dataset_manifest_digest_sha256": "2dc5d15e59424a00f5fa7c26f394afcb4de303115512c2d3278c3a03dff1939a",
+    "dataset_pool": "A_historical_regression",
+    "dataset_version": "heldout_candidate_v0_5_1o",
+    "execution_mode": "mechanics",
+    "filter_configuration": {
+      "scoped_arm": "cik+fiscal_year pre-filter from the question's validated scope",
+      "unscoped_arm": "not run"
+    },
+    "git_commit": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+    "live_retrieval": true,
+    "metric_rule_status": "DEV_PROPOSAL_NOT_FROZEN",
+    "output_schema_version": "retrieval_run_v1",
+    "payload_policy": "question text is not logged; question_id only",
+    "retrieval_configuration": {
+      "chunk_config_hash": "ba99e2f7861c48bc66b1c3078341fa2305f9d3888df9a4d0ce03b91b58e32b06",
+      "chunk_schema_version": 2,
+      "distance_metric": "cosine",
+      "embedding_dimension": 1024,
+      "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+      "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+      "retriever_kind": "production_exact_cosine",
+      "search_mode": "exact",
+      "table_name": "chunks"
+    },
+    "row_count": 3,
+    "runtime_dependencies": {
+      "lancedb": "0.37.1",
+      "numpy": "2.4.6",
+      "pyarrow": "25.0.1",
+      "python": "3.11.9",
+      "torch": "2.13.0+cu130"
+    },
+    "timing_method": "time.perf_counter() around ProductionDenseRetriever.retrieve (query encode + exact search)",
+    "top_k": {
+      "reported_ks": [
+        5,
+        10
+      ],
+      "retrieved_k": 10
+    }
+  },
+  "validation": {
+    "problems": [],
+    "rows": 3
+  }
+}

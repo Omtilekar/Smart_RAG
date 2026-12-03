@@ -1,0 +1,137 @@
+{
+ "note": "Question drafts written by a Claude Code session from metadata-selected chunks; LLM-assisted, unreviewed, NOT gold. 'claim' is a note of the tested claim, not a reference answer.",
+ "drafts": [
+  {
+   "cik": 1331463,
+   "company": "FEDERAL HOME LOAN BANK OF BOSTON",
+   "fiscal_year": 2020,
+   "accession": "0001331463-21-000052",
+   "document_id": "1331463_2020.htm",
+   "chunk_local_id": "chunk000016",
+   "question": "In its fiscal 2020 10-K, how does the Federal Home Loan Bank of Boston describe its liability for consolidated obligations issued through the Office of Finance relative to the other FHLBanks?",
+   "quote": "we are jointly and severally liable with the other FHLBanks for the COs issued by the FHLBanks through the Office of Finance",
+   "claim": "The bank is jointly and severally liable with the other FHLBanks for consolidated obligations."
+  },
+  {
+   "cik": 901491,
+   "company": "PAPA JOHNS INTERNATIONAL INC",
+   "fiscal_year": 2019,
+   "accession": "0001558370-20-001393",
+   "document_id": "901491_2019.htm",
+   "chunk_local_id": "chunk000030",
+   "question": "In Papa John's fiscal 2019 annual report, in how many foreign countries does it say it has registered or applied to register the PIZZA PAPA JOHN'S & Design mark?",
+   "quote": "in more than 100 foreign countries and the European Community",
+   "claim": "Registrations or applications in more than 100 foreign countries and the European Community."
+  },
+  {
+   "cik": 55785,
+   "company": "KIMBERLY CLARK CORP",
+   "fiscal_year": 2019,
+   "accession": "0000055785-20-000016",
+   "document_id": "55785_2019.htm",
+   "chunk_local_id": "chunk000020",
+   "question": "Per Kimberly-Clark's fiscal 2019 10-K, in how many facilities are consumer tissue and K-C Professional products produced, and in how many are personal care products produced?",
+   "quote": "Consumer tissue and KCP products are produced in 52 facilities and personal care products are produced in 47 facilities",
+   "claim": "52 facilities for consumer tissue/KCP and 47 for personal care products."
+  },
+  {
+   "cik": 51644,
+   "company": "INTERPUBLIC GROUP OF COMPANIES, INC.",
+   "fiscal_year": 2020,
+   "accession": "0000051644-21-000012",
+   "document_id": "51644_2020.htm",
+   "chunk_local_id": "chunk000020",
+   "question": "Which acquisition does Interpublic cite in its fiscal 2020 MD&A as contributing net revenue from acquisitions in the first nine months ended September 30, 2019?",
+   "quote": "net revenue during the first nine months ended September 30, 2019 from Acxiom, which we acquired on October 1, 2018",
+   "claim": "Acxiom, acquired October 1, 2018, contributed net acquisition revenue in the first nine months of 2019."
+  },
+  {
+   "cik": 868278,
+   "company": "PROPHASE LABS, INC.",
+   "fiscal_year": 2017,
+   "accession": "0001493152-18-004041",
+   "document_id": "868278_2017.htm",
+   "chunk_local_id": "chunk000014",
+   "question": "What substantiation requirement does ProPhase Labs say applies to its advertising claims in its fiscal 2017 annual report?",
+   "quote": "required to have adequate substantiation for all material advertising claims that we make for any products sold in the United States",
+   "claim": "It must have adequate substantiation for all material advertising claims for products sold in the U.S."
+  },
+  {
+   "cik": 1395937,
+   "company": "SYNDAX PHARMACEUTICALS INC",
+   "fiscal_year": 2020,
+   "accession": "0001564590-21-012607",
+   "document_id": "1395937_2020.htm",
+   "chunk_local_id": "chunk000013",
+   "question": "In Syndax's fiscal 2020 10-K, in clinical trials with how many cancer patients has the safety profile of entinostat been demonstrated?",
+   "quote": "The favorable safety profile of entinostat has been demonstrated in clinical trials in more than 1,200 cancer patients",
+   "claim": "More than 1,200 cancer patients."
+  },
+  {
+   "cik": 1130713,
+   "company": "OVERSTOCK.COM, INC",
+   "fiscal_year": 2019,
+   "accession": "0001130713-20-000014",
+   "document_id": "1130713_2019.htm",
+   "chunk_local_id": "chunk000014",
+   "question": "What businesses does Overstock's fiscal 2019 10-K say tZERO's remaining businesses include?",
+   "quote": "tZERO's remaining businesses include tZERO Crypto, Inc., a cryptocurrency wallet and exchange services business, and Verify Investor, LLC, an accredited investor verification company",
+   "claim": "tZERO Crypto (wallet/exchange) and Verify Investor (accredited investor verification)."
+  },
+  {
+   "cik": 1333493,
+   "company": "EHEALTH, INC.",
+   "fiscal_year": 2020,
+   "accession": "0001333493-21-000019",
+   "document_id": "1333493_2020.htm",
+   "chunk_local_id": "chunk000018",
+   "question": "According to eHealth's fiscal 2020 10-K, for how long have many of its major carriers been selling products through eHealth?",
+   "quote": "Many of these major carriers have been selling their products through us for over ten years",
+   "claim": "Over ten years."
+  },
+  {
+   "cik": 91767,
+   "company": "SONOCO PRODUCTS CO",
+   "fiscal_year": 2016,
+   "accession": "0001193125-17-064495",
+   "document_id": "91767_2016.htm",
+   "chunk_local_id": "chunk000021",
+   "question": "In Sonoco's fiscal 2016 annual report, what kind of charge does it say could be required if an acquisition falls significantly short of projected results?",
+   "quote": "it is possible that a noncash impairment charge of any related goodwill would be required",
+   "claim": "A noncash impairment charge of related goodwill."
+  },
+  {
+   "cik": 101594,
+   "company": "US ENERGY CORP",
+   "fiscal_year": 2016,
+   "accession": "0001615774-17-001735",
+   "document_id": "101594_2016.htm",
+   "chunk_local_id": "chunk000010",
+   "question": "What does US Energy Corp state in its fiscal 2016 10-K about payments received to date on its royalty?",
+   "quote": "To date, we have not received any payments related to this royalty",
+   "claim": "No payments received to date on the royalty."
+  },
+  {
+   "cik": 1453818,
+   "company": "HINES GLOBAL REIT, INC.",
+   "fiscal_year": 2020,
+   "accession": "0001453818-21-000008",
+   "document_id": "1453818_2020.htm",
+   "chunk_local_id": "chunk000029",
+   "question": "In Hines Global REIT's fiscal 2020 10-K, when does it say the remaining USD LIBOR settings will cease publication according to the LIBOR announcement?",
+   "quote": "the remaining USD LIBOR settings immediately following the LIBOR publication on June 30, 2023",
+   "claim": "Immediately following the LIBOR publication on June 30, 2023."
+  },
+  {
+   "cik": 1423902,
+   "company": "WESTERN GAS EQUITY PARTNERS, LP",
+   "fiscal_year": 2016,
+   "accession": "0001423902-17-000012",
+   "document_id": "1423902_2016.htm",
+   "chunk_local_id": "chunk000023",
+   "question": "At what quarterly rate per unit does Western Gas Equity Partners' fiscal 2016 10-K say distributions on the WES Series A Preferred units accrue?",
+   "quote": "distributions on the WES Series A Preferred units accrue and are cumulative, at a quarterly rate of $0.68 per unit",
+   "claim": "$0.68 per unit quarterly, cumulative."
+  }
+ ]
+}

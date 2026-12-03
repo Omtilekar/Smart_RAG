@@ -19,6 +19,26 @@ from typing import Collection
 from src.api.identity_boundary import DENY, SAFE, word_is_safe
 from src.router.understanding import normalize_query
 
+# 5.1x: a month name inside a strict calendar date ("December 31, 2015", "March 2019", "31 March 2019") is a date, not a
+# company-shaped word; only the month token is blanked (numbers are never entity-like). Dates themselves are still refused or
+# accepted by the period rules (src.api.period_intent), which now report the date instead of a false "second company".
+_MONTHS = (r"(?:january|february|march|april|may|june|july|august|september|october|november|december|"
+           r"jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)")
+_MONTH_FIRST = re.compile(r"\b" + _MONTHS + r"(?=\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+(?:19|20)\d{2}\b|\.?\s+(?:19|20)\d{2}\b)", re.IGNORECASE)
+_DAY_FIRST = re.compile(r"(\b\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?)(" + _MONTHS + r")(?=\s+(?:19|20)\d{2}\b)", re.IGNORECASE)
+# 5.1x: a hyphen joins a compound word (not a separator) ONLY for these explicit lowercase compounds with no whitespace around the
+# hyphen, outside any recognised name. "and-samsung", "competitor-samsung" and every spaced dash keep the separator rule.
+_COMPOUND_WORDS = frozenset(pair for w in (
+    "full-time part-time year-end fiscal-year-end long-term short-term mid-term near-term non-cash pre-tax after-tax "
+    "year-over-year end-of-year one-time non-recurring self-insurance cross-border in-house off-balance on-balance "
+    "health-care co-op non-gaap first-quarter second-quarter third-quarter fourth-quarter").split()
+    for parts in [w.split("-")] for pair in zip(parts, parts[1:]))
+
+
+def _mask_date_months(question: str) -> str:
+    question = _MONTH_FIRST.sub(lambda m: " " * len(m.group()), question)
+    return _DAY_FIRST.sub(lambda m: m.group(1) + " " * len(m.group(2)), question)
+
 _CUES: tuple[tuple[str, re.Pattern], ...] = tuple((name, re.compile(rx, re.IGNORECASE)) for name, rx in (
     ("compare", r"\bcompar(?:e|es|ed|ing|ison|isons|ative|atively)\b"),
     ("versus", r"\b(?:versus|vs)\b\.?"),
@@ -103,7 +123,7 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
     """Reasons (rule ids) why the question looks multi-entity / multi-period; empty = none found.
     `years` = every distinct year mentioned in any role (fiscal, filing, bare);
     `explicit_fiscal_years` = those marked as fiscal years."""
-    question = normalize_query(question)
+    question = _mask_date_months(normalize_query(question))
     matches = list(_WORD_RE.finditer(question))
     words = [m.group() for m in matches]
     covered = _covered_words(words, name_keys, max_name_tokens) if name_keys else set()
@@ -111,6 +131,9 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
     for i in covered:
         cue_text[matches[i].start():matches[i].end()] = " " * len(words[i])
     cue_text = "".join(cue_text)
+    compound = {i for i in range(1, len(words) - 1)
+                if words[i] == "-" and matches[i - 1].end() == matches[i].start() and matches[i].end() == matches[i + 1].start()
+                and (words[i - 1], words[i + 1]) in _COMPOUND_WORDS and (i - 1) not in covered and (i + 1) not in covered}
     reasons: list[str] = []
     for name, rx in _CUES:
         if rx.search(cue_text):
@@ -149,7 +172,7 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
         if covered and "unrecognized_coordinated_entity" not in reasons:
             lw = [x.casefold().strip(".,;:()'’\"") or x.casefold() for x in words]
             for i, w in enumerate(words):
-                if i in covered:
+                if i in covered or i in compound:
                     continue
                 strong = next((ph for ph in _STRONG_PHRASES if tuple(lw[i:i + len(ph)]) == ph and not any(j in covered for j in range(i, i + len(ph)))), None)
                 if strong is None and lw[i] not in _GENERAL_SEPARATORS:
@@ -173,7 +196,7 @@ def comparison_reasons(question: str, *, name_keys: Collection[str] = (), max_na
                     break
     # Inspect references over the entire request, including later sentences and requests with no known name.
     # shortcut: noun phrases made entirely of ordinary vocabulary are linguistically ambiguous; require an explicit identity field to resolve them.
-    low = [w.casefold() for w in words]
+    low = [("<compound-hyphen>" if i in compound else w.casefold()) for i, w in enumerate(words)]
     for i, word in enumerate(words):
         if i in covered:
             continue

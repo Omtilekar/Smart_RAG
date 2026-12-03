@@ -1,0 +1,48 @@
+{
+  "manifest_version": "freeze_candidate_5_1q_v1",
+  "manifest_type": "freeze_refusal_record",
+  "freeze_status": "NOT_FROZEN_UPSTREAM_5_1P_MISSING",
+  "verdict": "CONDITIONAL - DATASET OR SCORING DEPENDENCIES REMAIN",
+  "dataset_version": null,
+  "schema_version": null,
+  "candidate_question_count": 0,
+  "category_counts": {},
+  "tier_counts": {"A": 0, "B": 0, "C": 0},
+  "eligible_count": 0,
+  "quarantined_count": 0,
+  "candidate_dataset_digest_sha256": null,
+  "candidate_digest_reason": "No Task 5.1p candidate exists; the incomplete 5.1o draft was not frozen.",
+  "last_available_5_1o": {
+    "dataset_version": "heldout_candidate_v0_5_1o",
+    "question_count": 162,
+    "registry_digest_sha256": "a3d0959a173735768733e96a3d2cacc75253cb6e9b0870e7ec4ab11f9ae6502b",
+    "dataset_file_sha256": "779aad3a63c7a136d60086c00aa640e005e9ff94dd098518a2e55745b0e8f80c",
+    "contamination_classification": "UNKNOWN_ALL_162",
+    "automated_dev_eligible": 0
+  },
+  "scoring_specification": {
+    "version": "retrieval_scoring_5_1q_v1",
+    "canonical_sha256": "c48cc6b7902e79dcf5049a4b83e8ecc061249440bc360980751b9331ea25dcaf",
+    "approval_status": "PENDING"
+  },
+  "retrieval_configuration_identity": {
+    "retriever_kind": "production_exact_cosine",
+    "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+    "embedding_model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "chunk_config_hash": "ba99e2f7861c48bc66b1c3078341fa2305f9d3888df9a4d0ce03b91b58e32b06",
+    "index_identity_hash": "158e6b0605ad483e882bef8611e7c3a3ecafc65100f246ab99e91578048d5501",
+    "index_row_count": 10487096,
+    "access_mode": "configuration and summary read-only; index not opened"
+  },
+  "git_checkpoint_identity": "11513fea1576cf7111321e7fb712776f67d2bdcd",
+  "external_authentication": "PENDING; no local digest is owner authorization",
+  "known_limitations": [
+    "Task 5.1p artifacts absent",
+    "38 narrative rows missing from 200-row target",
+    "no assigned evidence tiers or automated eligibility",
+    "all available candidate contamination statuses UNKNOWN",
+    "production chunks lack accession, filing date, period end, and section identity",
+    "December fiscal-year-end selection concentration",
+    "filtered filing-level metric saturation"
+  ]
+}

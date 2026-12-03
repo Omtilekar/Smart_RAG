@@ -1,0 +1,61 @@
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, how many employees did it report as of December 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, how many employees did it report as of March 1, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, how many employees did it report as of December 31, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what happened from January 1, 2015 to March 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what acquisitions were completed between January 1, 2016 and June 30, 2016?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what acquisitions were completed after June 30, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what acquisitions were completed since January 1, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what did the company expect to happen before June 30, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what risks existed until March 31, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, what happened through March 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "According to KADANT INC's fiscal 2015 Form 10-K, compare its backlog at December 31, 2015 to its backlog at March 31, 2016.", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was AUTOMATIC DATA PROCESSING INC's headcount as of June 30, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What risks did AUTOMATIC DATA PROCESSING INC describe for the year ended December 31, 2015 in its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What risks did AUTOMATIC DATA PROCESSING INC describe for the fiscal year ended June 30, 2016 in its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was AUTOMATIC DATA PROCESSING INC's total assets as of June 30, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's total assets as of March 31, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's revenue as of March 31, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's net income for the year ended March 31, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What were KADANT INC's sales on March 31, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's cash as of March 31, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's long-term debt as of March 31, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's stockholders equity as of June 30, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's revenue in fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 886346, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What were KADANT INC's sales in fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 886346, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What was KADANT INC's cash in fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 886346, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What was KADANT INC's long-term debt in fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 886346, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What was KADANT INC's stockholders equity in fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 886346, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What were KADANT INC's revenues as of March 31, 2016 according to its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's total revenue for the period from January 1, 2016 to March 31, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's operating income through March 31, 2016 per its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's earnings per share as of June 30, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's total liabilities as of March 31, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What was KADANT INC's net income as of March 31, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "How many employees did KADANT INC have as of December 31, 2015 compared with a year earlier, per its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "How many employees did KADANT INC have in fiscal 2015 compared with a year earlier?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "How many employees did NAVIGATORS GROUP INC have as of December 31, 2015 versus the year before, per its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "How many employees did NAVIGATORS GROUP INC have in fiscal 2015 versus the year before?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report as of December 31, 2015 and how did it change by year-end 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP say would happen in the next twelve months as of December 31, 2015 in its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP say would happen over the following year as of December 31, 2015 in its fiscal 2015 10-K?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report as of Dec. 31 2015 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report as of February 31, 2015 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report as of December 31, '15 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report as of December 2015 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in FY2015 as of December 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in FY15 as of December 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 as of December 31, 2015 compared to December 31, 2014?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 at year-end 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 at year-end 2016?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 at the end of 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 at the end of fiscal 2015?", "s": "rejected", "rc": "scope_no_evidence", "x": 0, "d": [{"cik": 35214, "fiscal_year": 2015}], "a": ""}
+ROW{"q": "What did FERRO CORP report as of December 31, 2015, March 1, 2016 and June 30, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 for the first quarter ended March 31, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 for Q1 as of March 31, 2016?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 as of March 31, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 as of June 30, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 as of September 30, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did FERRO CORP report in fiscal 2015 as of January 1, 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did KADANT INC and FERRO CORP report as of December 31, 2015 in fiscal 2015?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did KADANT INC report as of December 31, 2015 in fiscal 2015, and what did FERRO CORP report?", "s": "rejected", "rc": "scope_multi_value_unsupported", "x": 0, "d": [], "a": ""}
+ROW{"q": "What did KADANT INC report on December 31, 2015 and on June 30, 2016 in fiscal 2015?", "s": "rejected", "rc": "scope_fiscal_year_unsupported", "x": 0, "d": [], "a": ""}

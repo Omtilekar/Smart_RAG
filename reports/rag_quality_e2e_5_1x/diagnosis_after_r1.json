@@ -1,0 +1,1938 @@
+[
+ {
+  "question_id": "cand-B-001",
+  "gold": {
+   "cik": 1331463,
+   "fiscal_year": 2020
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   1331463
+  ],
+  "mentions": [
+   [
+    "federal home loan bank of boston",
+    [
+     1331463
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "cue:relative_to",
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "In its fiscal 2020 10-K, how does the Federal Home Loan Bank of Boston describe its liability for consolidated obligations issued through the Office of Finance relative to the other FHLBanks?"
+ },
+ {
+  "question_id": "cand-B-002",
+  "gold": {
+   "cik": 901491,
+   "fiscal_year": 2019
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "In Papa John's fiscal 2019 annual report, in how many foreign countries does it say it has registered or applied to register the PIZZA PAPA JOHN'S & Design mark?"
+ },
+ {
+  "question_id": "cand-B-003",
+  "gold": {
+   "cik": 55785,
+   "fiscal_year": 2019
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "Per Kimberly-Clark's fiscal 2019 10-K, in how many facilities are consumer tissue and K-C Professional products produced, and in how many are personal care products produced?"
+ },
+ {
+  "question_id": "cand-B-004",
+  "gold": {
+   "cik": 51644,
+   "fiscal_year": 2020
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_fiscal_year_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "subannual",
+   [
+    "subannual_marker"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "Which acquisition does Interpublic cite in its fiscal 2020 MD&A as contributing net revenue from acquisitions in the first nine months ended September 30, 2019?"
+ },
+ {
+  "question_id": "cand-B-005",
+  "gold": {
+   "cik": 868278,
+   "fiscal_year": 2017
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "What substantiation requirement does ProPhase Labs say applies to its advertising claims in its fiscal 2017 annual report?"
+ },
+ {
+  "question_id": "cand-B-006",
+  "gold": {
+   "cik": 1395937,
+   "fiscal_year": 2020
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "In Syndax's fiscal 2020 10-K, in clinical trials with how many cancer patients has the safety profile of entinostat been demonstrated?"
+ },
+ {
+  "question_id": "cand-B-007",
+  "gold": {
+   "cik": 1130713,
+   "fiscal_year": 2019
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "What businesses does Overstock's fiscal 2019 10-K say tZERO's remaining businesses include?"
+ },
+ {
+  "question_id": "cand-B-008",
+  "gold": {
+   "cik": 1333493,
+   "fiscal_year": 2020
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to eHealth's fiscal 2020 10-K, for how long have many of its major carriers been selling products through eHealth?"
+ },
+ {
+  "question_id": "cand-B-009",
+  "gold": {
+   "cik": 91767,
+   "fiscal_year": 2016
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "In Sonoco's fiscal 2016 annual report, what kind of charge does it say could be required if an acquisition falls significantly short of projected results?"
+ },
+ {
+  "question_id": "cand-B-010",
+  "gold": {
+   "cik": 101594,
+   "fiscal_year": 2016
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   101594
+  ],
+  "mentions": [
+   [
+    "us energy corp",
+    [
+     101594
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "What does US Energy Corp state in its fiscal 2016 10-K about payments received to date on its royalty?"
+ },
+ {
+  "question_id": "cand-B-011",
+  "gold": {
+   "cik": 1453818,
+   "fiscal_year": 2020
+  },
+  "behavior": "CLARIFICATION_REQUIRED",
+  "reason_code": "scope_company_required",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   []
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "In Hines Global REIT's fiscal 2020 10-K, when does it say the remaining USD LIBOR settings will cease publication according to the LIBOR announcement?"
+ },
+ {
+  "question_id": "cand-B-012",
+  "gold": {
+   "cik": 1423902,
+   "fiscal_year": 2016
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_fiscal_year_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [],
+  "mentions": [],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "subannual",
+   [
+    "subannual_marker"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "At what quarterly rate per unit does Western Gas Equity Partners' fiscal 2016 10-K say distributions on the WES Series A Preferred units accrue?"
+ },
+ {
+  "question_id": "cand-B-013",
+  "gold": {
+   "cik": 793547,
+   "fiscal_year": 2015
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   793547
+  ],
+  "mentions": [
+   [
+    "navigators group inc",
+    [
+     793547
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2015
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Navigators Group Inc's fiscal 2015 Form 10-K, how many full-time employees did it report for December 31, 2015?"
+ },
+ {
+  "question_id": "cand-B-014",
+  "gold": {
+   "cik": 704562,
+   "fiscal_year": 2016
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   704562
+  ],
+  "mentions": [
+   [
+    "peregrine pharmaceuticals inc",
+    [
+     704562
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Peregrine Pharmaceuticals Inc's fiscal 2016 Form 10-K, how many full-time employees did it report for April 30, 2016?"
+ },
+ {
+  "question_id": "cand-B-015",
+  "gold": {
+   "cik": 7623,
+   "fiscal_year": 2017
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 7623,
+    "fiscal_year": 2017
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   7623
+  ],
+  "mentions": [
+   [
+    "arts way manufacturing co inc",
+    [
+     7623
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Arts Way Manufacturing Co Inc's fiscal 2017 Form 10-K, how many employees did it report for November 30, 2017?"
+ },
+ {
+  "question_id": "cand-B-016",
+  "gold": {
+   "cik": 726513,
+   "fiscal_year": 2018
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 726513,
+    "fiscal_year": 2018
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   726513
+  ],
+  "mentions": [
+   [
+    "tribune media co",
+    [
+     726513
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Tribune Media Co's fiscal 2018 Form 10-K, how many employees did it report for December 31, 2018?"
+ },
+ {
+  "question_id": "cand-B-017",
+  "gold": {
+   "cik": 90896,
+   "fiscal_year": 2019
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 90896,
+    "fiscal_year": 2019
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   90896
+  ],
+  "mentions": [
+   [
+    "skyline champion corp",
+    [
+     90896
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Skyline Champion Corp's fiscal 2019 Form 10-K, how many employees did it report for March 30, 2019?"
+ },
+ {
+  "question_id": "cand-B-018",
+  "gold": {
+   "cik": 798359,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 798359,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   798359
+  ],
+  "mentions": [
+   [
+    "investors real estate trust",
+    [
+     798359
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Investors Real Estate Trust's fiscal 2020 Form 10-K, how many employees did it report for December 31, 2020?"
+ },
+ {
+  "question_id": "cand-B-019",
+  "gold": {
+   "cik": 822663,
+   "fiscal_year": 2015
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   822663
+  ],
+  "mentions": [
+   [
+    "inter parfums inc",
+    [
+     822663
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2015
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Inter Parfums Inc's fiscal 2015 Form 10-K, how many full-time employees did it report for March 1, 2016?"
+ },
+ {
+  "question_id": "cand-B-020",
+  "gold": {
+   "cik": 880115,
+   "fiscal_year": 2016
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   880115
+  ],
+  "mentions": [
+   [
+    "clayton williams energy inc de",
+    [
+     880115
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Clayton Williams Energy Inc /De's fiscal 2016 Form 10-K, how many full-time employees did it report for December 31, 2016?"
+ },
+ {
+  "question_id": "cand-B-021",
+  "gold": {
+   "cik": 35214,
+   "fiscal_year": 2017
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   35214
+  ],
+  "mentions": [
+   [
+    "ferro corp",
+    [
+     35214
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Ferro Corp's fiscal 2017 Form 10-K, how many full-time employees did it report for December 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-022",
+  "gold": {
+   "cik": 790816,
+   "fiscal_year": 2018
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   790816
+  ],
+  "mentions": [
+   [
+    "brandywine realty trust",
+    [
+     790816
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Brandywine Realty Trust's fiscal 2018 Form 10-K, how many full-time employees did it report for December 31, 2018?"
+ },
+ {
+  "question_id": "cand-B-023",
+  "gold": {
+   "cik": 882361,
+   "fiscal_year": 2019
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 882361,
+    "fiscal_year": 2019
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   882361
+  ],
+  "mentions": [
+   [
+    "aptose biosciences inc",
+    [
+     882361
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Aptose Biosciences Inc.'s fiscal 2019 Form 10-K, how many employees did it report for December 31, 2019?"
+ },
+ {
+  "question_id": "cand-B-024",
+  "gold": {
+   "cik": 798949,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 798949,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   798949
+  ],
+  "mentions": [
+   [
+    "unit corp",
+    [
+     798949
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Unit Corp's fiscal 2020 Form 10-K, how many employees did it report for March 10, 2021?"
+ },
+ {
+  "question_id": "cand-B-025",
+  "gold": {
+   "cik": 891532,
+   "fiscal_year": 2015
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 891532,
+    "fiscal_year": 2015
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   891532
+  ],
+  "mentions": [
+   [
+    "perma fix environmental services inc",
+    [
+     891532
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2015
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Perma Fix Environmental Services Inc's fiscal 2015 Form 10-K, how many employees did it report for December 31, 2015?"
+ },
+ {
+  "question_id": "cand-B-026",
+  "gold": {
+   "cik": 889609,
+   "fiscal_year": 2016
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 889609,
+    "fiscal_year": 2016
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   889609
+  ],
+  "mentions": [
+   [
+    "consumer portfolio services inc",
+    [
+     889609
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Consumer Portfolio Services Inc's fiscal 2016 Form 10-K, how many employees did it report for December 31, 2016?"
+ },
+ {
+  "question_id": "cand-B-027",
+  "gold": {
+   "cik": 310354,
+   "fiscal_year": 2017
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 310354,
+    "fiscal_year": 2017
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   310354
+  ],
+  "mentions": [
+   [
+    "standex international corp de",
+    [
+     310354
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Standex International Corp/De/'s fiscal 2017 Form 10-K, how many employees did it report for June 30, 2017?"
+ },
+ {
+  "question_id": "cand-B-028",
+  "gold": {
+   "cik": 798081,
+   "fiscal_year": 2018
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   798081
+  ],
+  "mentions": [
+   [
+    "lakeland industries inc",
+    [
+     798081
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Lakeland Industries Inc's fiscal 2018 Form 10-K, how many full-time employees did it report for January 31, 2018?"
+ },
+ {
+  "question_id": "cand-B-029",
+  "gold": {
+   "cik": 887247,
+   "fiscal_year": 2019
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   887247
+  ],
+  "mentions": [
+   [
+    "adamis pharmaceuticals corp",
+    [
+     887247
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Adamis Pharmaceuticals Corp's fiscal 2019 Form 10-K, how many full-time employees did it report for December 31, 2019?"
+ },
+ {
+  "question_id": "cand-B-030",
+  "gold": {
+   "cik": 864270,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 864270,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   864270
+  ],
+  "mentions": [
+   [
+    "american honda finance corp",
+    [
+     864270
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to American Honda Finance Corp's fiscal 2020 Form 10-K, how many employees did it report for March 31, 2020?"
+ },
+ {
+  "question_id": "cand-B-031",
+  "gold": {
+   "cik": 923796,
+   "fiscal_year": 2015
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   923796
+  ],
+  "mentions": [
+   [
+    "geo group inc",
+    [
+     923796
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2015
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Geo Group Inc's fiscal 2015 Form 10-K, how many full-time employees did it report for December 31, 2015?"
+ },
+ {
+  "question_id": "cand-B-032",
+  "gold": {
+   "cik": 894315,
+   "fiscal_year": 2016
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   894315
+  ],
+  "mentions": [
+   [
+    "ddr corp",
+    [
+     894315
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Ddr Corp's fiscal 2016 Form 10-K, how many full-time employees did it report for January 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-033",
+  "gold": {
+   "cik": 778946,
+   "fiscal_year": 2017
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 778946,
+    "fiscal_year": 2017
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   778946
+  ],
+  "mentions": [
+   [
+    "bluegreen vacations corp",
+    [
+     778946
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Bluegreen Vacations Corp's fiscal 2017 Form 10-K, how many employees did it report for December 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-034",
+  "gold": {
+   "cik": 842183,
+   "fiscal_year": 2018
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   842183
+  ],
+  "mentions": [
+   [
+    "rpt realty",
+    [
+     842183
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Rpt Realty's fiscal 2018 Form 10-K, how many full-time employees did it report for December 31, 2018?"
+ },
+ {
+  "question_id": "cand-B-035",
+  "gold": {
+   "cik": 906345,
+   "fiscal_year": 2019
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 906345,
+    "fiscal_year": 2019
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   906345
+  ],
+  "mentions": [
+   [
+    "camden property trust",
+    [
+     906345
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Camden Property Trust's fiscal 2019 Form 10-K, how many employees did it report for December 31, 2019?"
+ },
+ {
+  "question_id": "cand-B-036",
+  "gold": {
+   "cik": 879169,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 879169,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   879169
+  ],
+  "mentions": [
+   [
+    "incyte corp",
+    [
+     879169
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Incyte Corp's fiscal 2020 Form 10-K, how many employees did it report for December 31, 2020?"
+ },
+ {
+  "question_id": "cand-B-037",
+  "gold": {
+   "cik": 910521,
+   "fiscal_year": 2016
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 910521,
+    "fiscal_year": 2016
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   910521
+  ],
+  "mentions": [
+   [
+    "deckers outdoor corp",
+    [
+     910521
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Deckers Outdoor Corp's fiscal 2016 Form 10-K, how many employees did it report for March 31, 2016?"
+ },
+ {
+  "question_id": "cand-B-038",
+  "gold": {
+   "cik": 781902,
+   "fiscal_year": 2017
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   781902
+  ],
+  "mentions": [
+   [
+    "international baler corp",
+    [
+     781902
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to International Baler Corp's fiscal 2017 Form 10-K, how many full-time employees did it report for October 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-039",
+  "gold": {
+   "cik": 855654,
+   "fiscal_year": 2018
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   855654
+  ],
+  "mentions": [
+   [
+    "immunogen inc",
+    [
+     855654
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Immunogen Inc's fiscal 2018 Form 10-K, how many full-time employees did it report for December 31, 2018?"
+ },
+ {
+  "question_id": "cand-B-040",
+  "gold": {
+   "cik": 944809,
+   "fiscal_year": 2019
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   944809
+  ],
+  "mentions": [
+   [
+    "opko health inc",
+    [
+     944809
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Opko Health, Inc.'s fiscal 2019 Form 10-K, how many full-time employees did it report for December 31, 2019?"
+ },
+ {
+  "question_id": "cand-B-041",
+  "gold": {
+   "cik": 897077,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 897077,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   897077
+  ],
+  "mentions": [
+   [
+    "alamo group inc",
+    [
+     897077
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Alamo Group Inc's fiscal 2020 Form 10-K, how many employees did it report for December 31, 2020?"
+ },
+ {
+  "question_id": "cand-B-042",
+  "gold": {
+   "cik": 911109,
+   "fiscal_year": 2016
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 911109,
+    "fiscal_year": 2016
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   911109
+  ],
+  "mentions": [
+   [
+    "mobile mini inc",
+    [
+     911109
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Mobile Mini Inc's fiscal 2016 Form 10-K, how many employees did it report for December 31, 2016?"
+ },
+ {
+  "question_id": "cand-B-043",
+  "gold": {
+   "cik": 802481,
+   "fiscal_year": 2017
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 802481,
+    "fiscal_year": 2017
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   802481
+  ],
+  "mentions": [
+   [
+    "pilgrims pride corp",
+    [
+     802481
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Pilgrims Pride Corp's fiscal 2017 Form 10-K, how many employees did it report for December 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-044",
+  "gold": {
+   "cik": 886346,
+   "fiscal_year": 2018
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 886346,
+    "fiscal_year": 2018
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   886346
+  ],
+  "mentions": [
+   [
+    "kadant inc",
+    [
+     886346
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Kadant Inc's fiscal 2018 Form 10-K, how many employees did it report for year-end 2018?"
+ },
+ {
+  "question_id": "cand-B-045",
+  "gold": {
+   "cik": 1014052,
+   "fiscal_year": 2019
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 1014052,
+    "fiscal_year": 2019
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   1014052
+  ],
+  "mentions": [
+   [
+    "digerati technologies inc",
+    [
+     1014052
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Digerati Technologies, Inc.'s fiscal 2019 Form 10-K, how many employees did it report for July 31, 2019?"
+ },
+ {
+  "question_id": "cand-B-046",
+  "gold": {
+   "cik": 910329,
+   "fiscal_year": 2020
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 910329,
+    "fiscal_year": 2020
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   910329
+  ],
+  "mentions": [
+   [
+    "medifast inc",
+    [
+     910329
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2020
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Medifast Inc's fiscal 2020 Form 10-K, how many employees did it report for December 31, 2020?"
+ },
+ {
+  "question_id": "cand-B-047",
+  "gold": {
+   "cik": 913142,
+   "fiscal_year": 2016
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 913142,
+    "fiscal_year": 2016
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   913142
+  ],
+  "mentions": [
+   [
+    "belden inc",
+    [
+     913142
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2016
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Belden Inc.'s fiscal 2016 Form 10-K, how many employees did it report for December 31, 2016?"
+ },
+ {
+  "question_id": "cand-B-048",
+  "gold": {
+   "cik": 846913,
+   "fiscal_year": 2017
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 846913,
+    "fiscal_year": 2017
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   846913
+  ],
+  "mentions": [
+   [
+    "fuel tech inc",
+    [
+     846913
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2017
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Fuel Tech, Inc.'s fiscal 2017 Form 10-K, how many employees did it report for December 31, 2017?"
+ },
+ {
+  "question_id": "cand-B-049",
+  "gold": {
+   "cik": 895447,
+   "fiscal_year": 2018
+  },
+  "behavior": "RETRIEVAL_PERMITTED",
+  "reason_code": "scope_no_evidence",
+  "dense_filters": [
+   {
+    "cik": 895447,
+    "fiscal_year": 2018
+   }
+  ],
+  "reaches_gold_scope": true,
+  "resolved_ciks": [
+   895447
+  ],
+  "mentions": [
+   [
+    "shoe carnival inc",
+    [
+     895447
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2018
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [],
+  "question": "According to Shoe Carnival Inc's fiscal 2018 Form 10-K, how many employees did it report for February 3, 2018?"
+ },
+ {
+  "question_id": "cand-B-050",
+  "gold": {
+   "cik": 1025953,
+   "fiscal_year": 2019
+  },
+  "behavior": "GUARD_REJECTION",
+  "reason_code": "scope_multi_value_unsupported",
+  "dense_filters": [],
+  "reaches_gold_scope": false,
+  "resolved_ciks": [
+   1025953
+  ],
+  "mentions": [
+   [
+    "novation companies inc",
+    [
+     1025953
+    ]
+   ]
+  ],
+  "fiscal_years": [
+   2019
+  ],
+  "unqualified_years": [],
+  "ambiguities": [
+   "calendar_date_not_fiscal_year"
+  ],
+  "xbrl_concepts": [],
+  "period": [
+   "fiscal_annual",
+   [
+    "point_in_time_within_fiscal_year"
+   ]
+  ],
+  "comparison_reasons": [
+   "unrecognized_coordinated_entity"
+  ],
+  "question": "According to Novation Companies, Inc.'s fiscal 2019 Form 10-K, how many full-time employees did it report for March 17, 2020?"
+ }
+]

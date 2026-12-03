@@ -1,0 +1,57 @@
+# P1 R2-only concepts
+What was KADANT INC's diluted EPS for the period from January 1, 2016 to March 31, 2016 in fiscal 2016?
+What was FERRO CORP's diluted EPS through March 31, 2016 in fiscal 2016?
+What was NAVIGATORS GROUP INC's diluted EPS from September 30, 2016 to December 31, 2016 in fiscal 2016?
+What was KADANT INC's diluted EPS as of September 30, 2016 in fiscal 2016?
+What was NAVIGATORS GROUP INC's diluted EPS after March 31, 2016 in fiscal 2016?
+# P2 FYE conflict
+What was BEST BUY CO INC's diluted EPS for the fiscal year ended January 30, 2016 in fiscal 2016?
+What was HOME DEPOT INC's diluted EPS for the fiscal year ended January 31, 2016 in fiscal 2016?
+What was APPLE INC's diluted EPS for the year ended December 31, 2016 in fiscal 2016?
+What was AUTOMATIC DATA PROCESSING INC's diluted EPS for the year ended December 31, 2016 in fiscal 2016?
+What risks did AUTOMATIC DATA PROCESSING INC describe for the fiscal year ended June 30, 2016 in its fiscal 2015 10-K?
+What was AUTOMATIC DATA PROCESSING INC's headcount as of June 30, 2016 according to its fiscal 2015 10-K?
+# P3 open-ended
+According to KADANT INC's fiscal 2015 Form 10-K, what acquisitions were completed after June 30, 2016?
+According to KADANT INC's fiscal 2015 Form 10-K, what acquisitions were completed since January 1, 2016?
+According to KADANT INC's fiscal 2015 Form 10-K, what risks existed until March 31, 2016?
+According to KADANT INC's fiscal 2015 Form 10-K, what happened through March 31, 2015?
+What did KADANT INC disclose by June 30, 2016 in its fiscal 2015 10-K?
+What did KADANT INC disclose prior to March 31, 2016 in its fiscal 2015 10-K?
+What did KADANT INC disclose up to March 31, 2016 in its fiscal 2015 10-K?
+What did KADANT INC disclose ending June 30, 2016 in its fiscal 2015 10-K?
+What did KADANT INC disclose on or after January 1, 2016 in its fiscal 2015 10-K?
+How many employees did KADANT INC have since December 31, 2015 per its fiscal 2015 10-K?
+How many employees did KADANT INC have up to December 31, 2015 per its fiscal 2015 10-K?
+How many employees did KADANT INC have on or before December 31, 2015 per its fiscal 2015 10-K?
+# P4 ranges
+According to KADANT INC's fiscal 2015 Form 10-K, what happened from January 1, 2015 to March 31, 2015?
+What was KADANT INC's total revenue for the period from January 1, 2016 to March 31, 2016 in fiscal 2015?
+What did KADANT INC disclose for the transition period from July 1, 2015 to December 31, 2015 in its fiscal 2015 10-K?
+What was FERRO CORP's average headcount from January 1, 2015 to December 31, 2015 per its fiscal 2015 10-K?
+How many employees did FERRO CORP have from December 31, 2015 to February 1, 2016 per its fiscal 2015 10-K?
+# P5 several dates
+What did FERRO CORP report as of December 31, 2015, March 1, 2016 and June 30, 2016 in fiscal 2015?
+What did KADANT INC report on December 31, 2015 and on June 30, 2016 in fiscal 2015?
+How many employees did KADANT INC have on December 31, 2015 and on February 1, 2016 in fiscal 2015?
+# P6 mid-year
+What did FERRO CORP report in fiscal 2015 as of March 31, 2015?
+What did FERRO CORP report in fiscal 2015 as of June 30, 2015?
+How many employees did FERRO CORP have in fiscal 2015 as of June 30, 2015?
+How many employees did FERRO CORP have in fiscal 2015 as of September 30, 2015?
+What was KADANT INC's basic EPS on January 1, 2016 in fiscal 2016?
+# P7 financial synonyms
+What were KADANT INC's revenues as of March 31, 2016 according to its fiscal 2015 10-K?
+What were KADANT INC's sales on March 31, 2016 in fiscal 2015?
+What was KADANT INC's long-term debt as of March 31, 2016 according to its fiscal 2015 10-K?
+What was KADANT INC's stockholders equity as of June 30, 2016 in fiscal 2015?
+What was KADANT INC's earnings per share as of June 30, 2016 in fiscal 2015?
+# P8 impossible dates
+What did FERRO CORP report as of February 31, 2015 in fiscal 2015?
+What was FERRO CORP's diluted EPS for the year ended Feb. 31, 2016 in fiscal 2016?
+How many employees did FERRO CORP have as of February 30, 2016 in fiscal 2015?
+How many employees did FERRO CORP have as of Feb. 29, 2015 in fiscal 2015?
+# positive controls (should be accepted)
+How many employees did FERRO CORP have as of December 31, 2015 according to its fiscal 2015 10-K?
+How many holders of record did KADANT INC have as of March 1, 2016 per its fiscal 2015 10-K?
+How many employees did APPLE INC have as of September 24, 2016 in fiscal 2016?

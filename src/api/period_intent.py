@@ -70,6 +70,29 @@ _AMENDED = re.compile(r"\b(?:amended|amendment|restated)\b.{0,20}\b(?:10[\s-]*k|
                       r"\b(?:10[\s-]*k|annual\s+report)\b.{0,20}\b(?:amended|amendment|restated)\b")
 
 
+# 5.1x: relative-period REQUESTS for the company-only (no fiscal year) path of ScopePolicy.decide (contract Q05: ask for an
+# explicit fiscal year; never run an any-year search). Time-anchored forms only, so documentary uses ("current assets",
+# "currently pending", "costs incurred to date", "recent accounting pronouncements", "subsequent year") are not refused;
+# number words are covered ("last three years"). Revised after two adversarial review rounds (reported misses remain).
+_NUM = r"(?:\d+|a\s+couple\s+of|couple\s+of|a\s+few|few|several|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+_RELATIVE_REQUEST = tuple(re.compile(p) for p in (
+    r"\b(?:current|latest|most\s+recent|newest|freshest|recent|last|previous|prior|this|past|upcoming|next|coming|present)\s+"
+    r"(?:fiscal\s+)?(?:years?|quarters?|periods?|10-?ks?|filings?|annual\s+(?:reports?|filings?)|reports?|results|figures|numbers|financials)\b",
+    r"\b(?:lately|nowadays|these\s+days|right\s+now|at\s+present|at\s+the\s+moment|at\s+the\s+current\s+time|as\s+things\s+stand|currently\s+reported|"
+    r"as\s+of\s+(?:now|today|this\s+(?:minute|moment|second|week|month))|up[- ]to[- ]date|up[- ]to[- ]the[- ](?:minute|moment|second))\b",
+    r"\b(?:over|during|in|for|within|across)\s+(?:the\s+)?(?:last|past|prior|previous|recent|trailing)\s+(?:" + _NUM + r"\s+)?(?:years?|quarters?|months?)\b",
+    r"\b(?:last|past|previous|prior|trailing)\s+" + _NUM + r"\s+(?:years?|quarters?|months?)\b",
+    r"\b" + _NUM + r"\s+years?\s+(?:ago|back)\b|\ba\s+year\s+ago\b",
+    r"\bthe\s+year\s+(?:prior|before)\b|\b(?:year|period)\s+just\s+(?:ended|finished|closed|completed)\b|\bjust[- ](?:released|filed|issued|published)\b"
+    r"|\bnewly[- ](?:filed|released|issued)\b|\bthis\s+past\s+year\b|\bback\s+in\s+the\s+day\b",
+))
+
+
+def relative_period_request(lowered_masked_text: str) -> bool:
+    """True when casefolded, company-name-masked text asks for a relative period."""
+    return any(p.search(lowered_masked_text) for p in _RELATIVE_REQUEST)
+
+
 def strip_invisible(text: str) -> str:
     """Remove invisible token splitters, retaining ordinary whitespace controls."""
     return "".join(ch for ch in text if ch in "\t\n\r" or unicodedata.category(ch) not in ("Cf", "Cc", "Cs"))

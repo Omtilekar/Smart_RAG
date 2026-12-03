@@ -25,13 +25,14 @@ import re
 import unicodedata
 from functools import lru_cache
 
+from src.api.calculation_intent import calculation_request
 from src.api.comparison_guard import comparison_reasons
 from src.api.identity_boundary import boundary_violation, safe_vocabulary
-from src.api.period_intent import classify_period, unsupported_form_shorthand
+from src.api.period_intent import classify_period, relative_period_request, unsupported_form_shorthand
 from src.router.understanding import (
     AMBIGUOUS, MULTI_VALUE, SCOPED, UNSUPPORTED_YEAR,
     QueryUnderstandingExtractor, propose_retrieval_filter,
-    normalize_query,
+    mask_company_names, normalize_query,
 )
 
 # EDGAR-CORPUS span of the production index (project_plan/PHASE4_FULL_CORPUS_NORMALIZATION.md).
@@ -48,8 +49,13 @@ REASON_COMPANY_AMBIGUOUS = "scope_company_ambiguous"
 REASON_MULTI_VALUE = "scope_multi_value_unsupported"
 REASON_YEAR_UNSUPPORTED = "scope_fiscal_year_unsupported"
 REASON_FORM_UNSUPPORTED = "scope_form_type_unsupported"
+# 5.1w: a derived calculation (ratio / margin / return / growth / arithmetic) is not a supported task (product contract Q04).
+REASON_CALCULATION_UNSUPPORTED = "scope_calculation_unsupported"
+# 5.1w: an XBRL-fact question with no period at all must ask for one (contract I6: no default period), never run a CIK-only search.
+REASON_PERIOD_REQUIRED = "scope_period_required"
 SCOPE_REASON_CODES = (REASON_COMPANY_REQUIRED, REASON_COMPANY_AMBIGUOUS, REASON_MULTI_VALUE,
-                      REASON_YEAR_UNSUPPORTED, REASON_FORM_UNSUPPORTED)
+                      REASON_YEAR_UNSUPPORTED, REASON_FORM_UNSUPPORTED, REASON_CALCULATION_UNSUPPORTED,
+                      REASON_PERIOD_REQUIRED)
 
 ACTION_FILTER = "filter"
 ACTION_REFUSE = "refuse"
@@ -119,6 +125,9 @@ class ScopePolicy:
             return _refuse(REASON_COMPANY_AMBIGUOUS)
         if any(r != "unrecognized_coordinated_entity" for r in reasons) or len(u.resolved_ciks) > 1 or len(u.fiscal_years) > 1:
             return _refuse(REASON_MULTI_VALUE)
+        # 5.1w: after the multi-value refusal (a calculation across periods/companies keeps that reason), before both routes.
+        if calculation_request(question):
+            return _refuse(REASON_CALCULATION_UNSUPPORTED)
         # Both routes serve 10-K evidence only (XBRL facts are 10-K-eligible; the index is 10-K),
         # so a 10-Q/8-K/10-K/A/10-KT question must not be answered from a 10-K fact either.
         if (u.form_type is not None and u.form_type not in SUPPORTED_FORM_TYPES) or unsupported_form_shorthand(question, name_keys=[m.name for m in u.company_mentions]) \
@@ -151,6 +160,14 @@ class ScopePolicy:
         if proposal.status == UNSUPPORTED_YEAR:
             return _refuse(REASON_YEAR_UNSUPPORTED)
         if proposal.status == SCOPED and proposal.cik is not None:
+            if proposal.fiscal_year is None and u.xbrl_concepts and not (u.fiscal_years or u.filing_years or u.unqualified_years):
+                return _refuse(REASON_PERIOD_REQUIRED)
+            if proposal.fiscal_year is None:
+                # 5.1x (contract Q05): relative-time wording ("lately", "latest", "over the past couple of years") names a period
+                # the service never infers, so it must not become a company-only, any-year search.
+                masked = mask_company_names(normalize_query(question).casefold(), [m.name for m in u.company_mentions])
+                if relative_period_request(masked):
+                    return _refuse(REASON_YEAR_UNSUPPORTED)
             label = "filtered_cik_fy" if proposal.fiscal_year is not None else "filtered_cik"
             return ScopeDecision(ACTION_FILTER, filters=proposal.retriever_kwargs(), label=label)
         # UNSCOPED, or year-only (still an unbounded multi-company scan)
@@ -164,5 +181,5 @@ __all__ = [
     "ScopePolicy", "ScopeDecision", "DENSE_CORPUS_FISCAL_YEAR_WINDOW", "SCOPE_REASON_CODES", "SUPPORTED_FORM_TYPES",
     "ACTION_FILTER", "ACTION_REFUSE", "ACTION_PASSTHROUGH",
     "REASON_COMPANY_REQUIRED", "REASON_COMPANY_AMBIGUOUS", "REASON_MULTI_VALUE",
-    "REASON_YEAR_UNSUPPORTED", "REASON_FORM_UNSUPPORTED",
+    "REASON_YEAR_UNSUPPORTED", "REASON_FORM_UNSUPPORTED", "REASON_CALCULATION_UNSUPPORTED", "REASON_PERIOD_REQUIRED",
 ]

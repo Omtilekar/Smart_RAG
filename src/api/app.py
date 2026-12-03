@@ -179,6 +179,7 @@ def create_app(*, dependencies=None, settings=None, request_id_factory=None, que
         retrieval_cache = snapshot["retrieval_cache"] if "retrieval_cache" in snapshot else None
         retrieval_security = snapshot["retrieval_security"] if "retrieval_security" in snapshot else None
         prompt_cache = snapshot["prompt_cache"] if "prompt_cache" in snapshot else None
+        semantic_prompt_cache = snapshot["semantic_prompt_cache"] if "semantic_prompt_cache" in snapshot else None
         return StatusResponse(
             ready=True,
             dependencies=snapshot["dependencies"],
@@ -186,6 +187,7 @@ def create_app(*, dependencies=None, settings=None, request_id_factory=None, que
             retrieval_cache=retrieval_cache,
             retrieval_security=retrieval_security,
             prompt_cache=prompt_cache,
+            semantic_prompt_cache=semantic_prompt_cache,
         )
 
     @app.post("/query", response_model=QueryResponse)

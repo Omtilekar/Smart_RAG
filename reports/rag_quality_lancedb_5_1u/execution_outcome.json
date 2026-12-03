@@ -1,0 +1,88 @@
+{
+  "error": {
+    "frames": [
+      {
+        "file": "run_5_1t_local_dev.py",
+        "function": "main",
+        "line": 128
+      },
+      {
+        "file": "retrieval_runner.py",
+        "function": "open_live_production_retriever",
+        "line": 577
+      },
+      {
+        "file": "model_registry.py",
+        "function": "load_model",
+        "line": 143
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 10
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 5
+      },
+      {
+        "file": "quantize.py",
+        "function": "<module>",
+        "line": 7
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 30
+      },
+      {
+        "file": "retrieval.py",
+        "function": "<module>",
+        "line": 14
+      },
+      {
+        "file": "similarity.py",
+        "function": "<module>",
+        "line": 8
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 6
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 28
+      },
+      {
+        "file": "_unsupervised.py",
+        "function": "<module>",
+        "line": 13
+      },
+      {
+        "file": "pairwise.py",
+        "function": "<module>",
+        "line": 21
+      },
+      {
+        "file": "__init__.py",
+        "function": "<module>",
+        "line": 36
+      },
+      {
+        "file": "_target_encoder.py",
+        "function": "<module>",
+        "line": 11
+      }
+    ],
+    "type": "ImportError"
+  },
+  "historical_receipt_unchanged": true,
+  "outputs_sha256": {},
+  "production_store_unchanged": true,
+  "question_counts": null,
+  "receipt_state": "FAILED",
+  "run_id": "992a70f4-ca76-4bf6-a603-059c94bc010e"
+}
